@@ -1,0 +1,9 @@
+{
+ "date": "2026-11-29",
+ "timezone": "America/New_York",
+ "gathered_at": "2026-11-29T16:22:39-05:00",
+ "gathered_by": "claude",
+ "files": ["ordo.json","calendar.json","saint_mass.json","markets.json","inbox_letters.json","wire_news.json","work_status.json","task_runs.json"],
+ "headline_hint": "First Sunday of Advent; Philosophia Naturalis exam tomorrow at 9; OPEC+ meets with output seen unchanged",
+ "unreachable": ["calendar (unattended cloud run)","WCS (no OilPriceAPI key)","X timelines (no browser)","Cursus dashboard (not opened, token budget)","recent chats (no tool)","Mac library (no device)","Wikimedia portrait download (HTTP 429; this morning's sketch reused)","banks other than Saxo and Goldman, analysts, company outlooks (search budget)"]
+}
