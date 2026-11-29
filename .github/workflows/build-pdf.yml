@@ -10,6 +10,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: build-pdf
+  cancel-in-progress: false
+
 jobs:
   render-pdf:
     runs-on: ubuntu-latest
@@ -42,6 +46,20 @@ jobs:
 
       - name: Render US Letter PDF
         run: node tools/render_pdf.mjs
+
+      - name: Commit the PDF as pdf/<date>.pdf
+        run: |
+          D=$(grep -o 'data-date="[0-9-]*"' index.html | head -1 | cut -d'"' -f2)
+          test -n "$D"
+          mkdir -p pdf
+          cp "dist/Breve Matutinum.pdf" "pdf/$D.pdf"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "pdf/$D.pdf"
+          if git diff --cached --quiet; then echo "PDF unchanged"; exit 0; fi
+          git commit -m "pdf: Breve Matutinum $D"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && exit 0; sleep 5; done
+          exit 1
 
       - name: Upload PDF artifact
         uses: actions/upload-artifact@v4

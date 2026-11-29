@@ -1,1 +1,159 @@
-{"note": "The archive begins with the brief of 13 Nov 2026; earlier mornings were not saved as files. Prices are the prior session's closes (gold, WTI and silver front-month futures; US 10y Treasury yield).", "briefs": [{"date": "2026-11-29", "feast": "Dominica I Adventus (semiduplex Iæ classis)", "href": "data/archive/2026-11-29.html", "gold": 3668.5, "wti": 83.08, "silver": 43.702, "spx": 7297.49, "us10y": 4.936}, {"date": "2026-11-28", "feast": "Vigilia S. Andreæ Apostoli, anticipata (simplex)", "href": "data/archive/2026-11-28.html", "gold": 3668.5, "wti": 83.08, "silver": 43.702, "spx": 7297.49, "us10y": 4.936}, {"date": "2026-11-27", "feast": "Feria, de Dominica XXVI post Pentecosten (simplex)", "href": "data/archive/2026-11-27.html", "gold": 3599.7, "wti": 85.04, "silver": 41.8, "spx": 7182.78, "us10y": 4.848}, {"date": "2026-11-26", "feast": "S. Silvestri, Abbatis (duplex)", "href": "data/archive/2026-11-26.html", "gold": 3515.4, "wti": 83.98, "silver": 41.035, "spx": 7237.17, "us10y": 4.918}, {"date": "2026-11-25", "feast": "S. Catharinæ, Virginis et Martyris (duplex)", "href": "data/archive/2026-11-25.html", "gold": 3515.4, "wti": 83.98, "silver": 41.035, "spx": 7237.17, "us10y": 4.918}, {"date": "2026-11-23", "feast": "S. Clementis I, Papæ et Martyris (duplex)", "href": "data/archive/2026-11-23.html", "gold": 3741.9, "wti": 83.26, "silver": 44.999, "spx": 7175.83, "us10y": 5.052}, {"date": "2026-11-22", "feast": "Dominica XXVI et ultima post Pentecosten (semiduplex)", "href": "data/archive/2026-11-22.html", "gold": 3741.9, "wti": 83.26, "silver": 44.999, "spx": 7175.83, "us10y": 5.052}, {"date": "2026-11-21", "feast": "In Præsentatione B.M.V. (duplex majus)", "href": "data/archive/2026-11-21.html", "gold": 3741.9, "wti": 83.26, "silver": 44.999, "spx": 7175.83, "us10y": 5.052}, {"date": "2026-11-20", "feast": "S. Felicis a Valois, Confessoris (duplex)", "href": "data/archive/2026-11-20.html", "gold": 3685.5, "wti": 83.21, "silver": 44.318, "spx": 7175.83, "us10y": 5.052}, {"date": "2026-11-19", "feast": "S. Elisabeth, Viduæ (duplex)", "href": "data/archive/2026-11-19.html", "gold": 3741.9, "wti": 83.26, "silver": 44.999, "spx": 7323.63, "us10y": 5.066}, {"date": "2026-11-17", "feast": "S. Gregorii Thaumaturgi, Episcopi et Confessoris (semiduplex)", "href": "data/archive/2026-11-17.html", "gold": 3853.0, "wti": 85.72, "silver": 46.785, "spx": 7416.59, "us10y": 5.121}, {"date": "2026-11-15", "feast": "Dominica XXV post Pentecosten (semiduplex)", "gold": 3886.3, "wti": 88.56, "silver": 49.031, "spx": 7561.67, "us10y": 5.154, "href": "data/archive/2026-11-15.html"}, {"date": "2026-11-14", "feast": "S. Josaphat, Episcopi et Martyris (duplex)", "gold": 3886.3, "wti": 88.56, "silver": 49.031, "spx": 7561.67, "us10y": 5.154, "href": "data/archive/2026-11-14.html"}, {"date": "2026-11-13", "feast": "S. Didaci, Confessoris (semiduplex)", "gold": 3885.3, "wti": 88.74, "silver": 49.97, "spx": 7592.4, "us10y": 5.103, "href": "data/archive/2026-11-13.html"}]}
+{
+ "note": "The archive begins with the brief of 13 Nov 2026; earlier mornings were not saved as files. Prices are the prior session's closes (gold, WTI and silver front-month futures; US 10y Treasury yield).",
+ "briefs": [
+  {
+   "date": "2026-11-29",
+   "feast": "Dominica I Adventus (semiduplex Iæ classis)",
+   "href": "data/archive/2026-11-29.html",
+   "gold": 3668.5,
+   "wti": 83.08,
+   "silver": 43.702,
+   "spx": 7297.49,
+   "us10y": 4.936,
+   "pdf": "pdf/2026-11-29.pdf"
+  },
+  {
+   "date": "2026-11-28",
+   "feast": "Vigilia S. Andreæ Apostoli, anticipata (simplex)",
+   "href": "data/archive/2026-11-28.html",
+   "gold": 3668.5,
+   "wti": 83.08,
+   "silver": 43.702,
+   "spx": 7297.49,
+   "us10y": 4.936,
+   "pdf": null
+  },
+  {
+   "date": "2026-11-27",
+   "feast": "Feria, de Dominica XXVI post Pentecosten (simplex)",
+   "href": "data/archive/2026-11-27.html",
+   "gold": 3599.7,
+   "wti": 85.04,
+   "silver": 41.8,
+   "spx": 7182.78,
+   "us10y": 4.848,
+   "pdf": null
+  },
+  {
+   "date": "2026-11-26",
+   "feast": "S. Silvestri, Abbatis (duplex)",
+   "href": "data/archive/2026-11-26.html",
+   "gold": 3515.4,
+   "wti": 83.98,
+   "silver": 41.035,
+   "spx": 7237.17,
+   "us10y": 4.918,
+   "pdf": null
+  },
+  {
+   "date": "2026-11-25",
+   "feast": "S. Catharinæ, Virginis et Martyris (duplex)",
+   "href": "data/archive/2026-11-25.html",
+   "gold": 3515.4,
+   "wti": 83.98,
+   "silver": 41.035,
+   "spx": 7237.17,
+   "us10y": 4.918,
+   "pdf": null
+  },
+  {
+   "date": "2026-11-23",
+   "feast": "S. Clementis I, Papæ et Martyris (duplex)",
+   "href": "data/archive/2026-11-23.html",
+   "gold": 3741.9,
+   "wti": 83.26,
+   "silver": 44.999,
+   "spx": 7175.83,
+   "us10y": 5.052,
+   "pdf": null
+  },
+  {
+   "date": "2026-11-22",
+   "feast": "Dominica XXVI et ultima post Pentecosten (semiduplex)",
+   "href": "data/archive/2026-11-22.html",
+   "gold": 3741.9,
+   "wti": 83.26,
+   "silver": 44.999,
+   "spx": 7175.83,
+   "us10y": 5.052,
+   "pdf": null
+  },
+  {
+   "date": "2026-11-21",
+   "feast": "In Præsentatione B.M.V. (duplex majus)",
+   "href": "data/archive/2026-11-21.html",
+   "gold": 3741.9,
+   "wti": 83.26,
+   "silver": 44.999,
+   "spx": 7175.83,
+   "us10y": 5.052,
+   "pdf": null
+  },
+  {
+   "date": "2026-11-20",
+   "feast": "S. Felicis a Valois, Confessoris (duplex)",
+   "href": "data/archive/2026-11-20.html",
+   "gold": 3685.5,
+   "wti": 83.21,
+   "silver": 44.318,
+   "spx": 7175.83,
+   "us10y": 5.052,
+   "pdf": null
+  },
+  {
+   "date": "2026-11-19",
+   "feast": "S. Elisabeth, Viduæ (duplex)",
+   "href": "data/archive/2026-11-19.html",
+   "gold": 3741.9,
+   "wti": 83.26,
+   "silver": 44.999,
+   "spx": 7323.63,
+   "us10y": 5.066,
+   "pdf": null
+  },
+  {
+   "date": "2026-11-17",
+   "feast": "S. Gregorii Thaumaturgi, Episcopi et Confessoris (semiduplex)",
+   "href": "data/archive/2026-11-17.html",
+   "gold": 3853.0,
+   "wti": 85.72,
+   "silver": 46.785,
+   "spx": 7416.59,
+   "us10y": 5.121,
+   "pdf": null
+  },
+  {
+   "date": "2026-11-15",
+   "feast": "Dominica XXV post Pentecosten (semiduplex)",
+   "gold": 3886.3,
+   "wti": 88.56,
+   "silver": 49.031,
+   "spx": 7561.67,
+   "us10y": 5.154,
+   "href": "data/archive/2026-11-15.html",
+   "pdf": null
+  },
+  {
+   "date": "2026-11-14",
+   "feast": "S. Josaphat, Episcopi et Martyris (duplex)",
+   "gold": 3886.3,
+   "wti": 88.56,
+   "silver": 49.031,
+   "spx": 7561.67,
+   "us10y": 5.154,
+   "href": "data/archive/2026-11-14.html",
+   "pdf": null
+  },
+  {
+   "date": "2026-11-13",
+   "feast": "S. Didaci, Confessoris (semiduplex)",
+   "gold": 3885.3,
+   "wti": 88.74,
+   "silver": 49.97,
+   "spx": 7592.4,
+   "us10y": 5.103,
+   "href": "data/archive/2026-11-13.html",
+   "pdf": null
+  }
+ ]
+}

@@ -17,7 +17,13 @@
 
 ---
 
-## 2. Editorial & House Style Rules (Strict)
+## 2. Same brief, same look (Daniel, 29 Nov 2026)
+
+- **Content parity.** Today's page carries everything the old Claude scheduled task "Cursus morning brief" put in it: every section listed under *Section Order* below, built from all eight snapshots, with the same depth (the Missa section with its pencil picture, the full Tabula Mercatuum with its nine charts and trend columns, the letters subsection with its themes and To-write table, the bank and analyst tables, the Optiones with working `claude.ai/new?q=…` seeds). If a snapshot marks a source `not_reached`, say so in one calm line where that section would be; never fill the gap from memory.
+- **Same look as the artifact.** Start from yesterday's `index.html` on `main` (it is the same page Daniel sees as the *Breve Matutinum* artifact on claude.ai). Keep its `<head>` (the embedded base64 fonts and every `<style>`), the tab script, the Fluxus and Archivum code, the midnight *Paratur* logic and the pager byte for byte. Replace only the content blocks inside `<main>` and the `data-date`, `data-rh` and `data-rr` attributes. Never link a CDN, never restyle, never drop the tab script.
+- **Today's PDF on the page.** The masthead ends with a download button for today's PDF, hidden in print and in the PDF itself. Add it exactly as `tools/add_pdf_link.py` does: the `<style id="pdf-dl-css">…</style>` block in `<head>` and, as the last child of `<div class="mast">`, `<p class="dl"><a href="pdf/YYYY-MM-DD.pdf" download="Breve Matutinum YYYY-MM-DD.pdf">Download today’s PDF</a></p>`. In the archive copy the href is `../../pdf/YYYY-MM-DD.pdf`. Copy the style block from yesterday's page.
+
+## 3. Editorial & House Style Rules (Strict)
 
 - **Mensura Visual Template:** Use `templates/mensura.css` and `templates/pager.js` verbatim (`#F7F0DE` cream paper, `#22190F` ink, `#A11A1E` crimson, double frame with corner diamonds, `UnifrakturMaguntia` masthead/drop cap, `IM FELL English SC` labels, `EB Garamond` body, booktabs tables, `.optio` boxes, closing `✠`).
 - **Pre-1955 Catholic Sources Only:** Copy the Latin Introit, Collect, Gospel epigraph, and saint life directly from `saint_mass.json`. Never substitute post-1955 or memory-recalled liturgical text.
@@ -37,13 +43,17 @@
 
 ---
 
-## 3. Output Files to Commit (`main`)
+## 4. Output Files to Commit (`main`)
 
 In a single `push_files` commit (`chore(brief): assemble Breve Matutinum YYYY-MM-DD`):
 
 1. `index.html` — Complete self-contained tabbed Mensura page with `<main data-date="YYYY-MM-DD" ...>`.
-2. `data/archive/YYYY-MM-DD.html` — Identical archive copy of today's `index.html`.
-3. `data/archive/index.json` — Updated with today's row (`{date, feast, gold, wti, silver, spx, us10y, href: "data/archive/YYYY-MM-DD.html"}`), newest first.
+2. `data/archive/YYYY-MM-DD.html` — Archive copy of today's `index.html`, identical except that the PDF button's href is `../../pdf/YYYY-MM-DD.pdf`.
+3. `data/archive/index.json` — Updated with today's row (`{date, feast, gold, wti, silver, spx, us10y, href: "data/archive/YYYY-MM-DD.html", pdf: "pdf/YYYY-MM-DD.pdf"}`), newest first.
 4. `data/feed.json` — Merged 7-day Fluxus feed following the `cursus-morning-brief` schema (`{built, from, to, sources, rules, items}`).
 
-Pushing `index.html` automatically triggers `.github/workflows/build-pdf.yml` to compile `Breve Matutinum.pdf`.
+Pushing `index.html` automatically triggers `.github/workflows/build-pdf.yml`, which renders the US Letter PDF and commits it as `pdf/YYYY-MM-DD.pdf` about three to five minutes later. Don't commit a PDF yourself.
+
+## 5. Offer the PDF
+
+When the assembly is pushed, give Daniel today's PDF: wait for `pdf/YYYY-MM-DD.pdf` to appear on `main` (check every minute, up to ten minutes), then reply with the link https://github.com/dmic7995/breve-matutinum/blob/main/pdf/YYYY-MM-DD.pdf (and attach the file if your interface can). If it hasn't appeared, say the build is still running and give the link anyway. Claude's 7:55 AM watchdog also sends the same PDF to Daniel's iPad and puts it on the artifact.
