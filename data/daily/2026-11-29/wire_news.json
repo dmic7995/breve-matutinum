@@ -1,0 +1,185 @@
+{
+ "window": {
+  "from": "2026-11-28T12:00Z",
+  "to": "2026-11-29T21:20Z",
+  "basis": "since the previous brief"
+ },
+ "source": "Energy coverage tracker database, collection wire (https://claude.ai/artifact/KjJWbE8sYvzEVbWARFAXHh)",
+ "wire_rows": [
+  {
+   "id": "f719",
+   "ts": "2026-11-28T22:00Z",
+   "tier": "Specialist",
+   "handle": "OilPrice",
+   "tickers": [
+    "WMB"
+   ],
+   "summary": "Researchers at Carnegie Mellon warn US high-voltage transmission build-out is running at roughly 10% of what surging demand from AI data centres, industry and electrification requires.",
+   "why": "A transmission shortfall favours on-site and near-load gas generation, supporting demand for Williams' pipeline-fed power projects.",
+   "url": "https://oilprice.com/Energy/Energy-General/US-Builds-Just-10-of-Power-Lines-Needed-to-Meet-Demand.html"
+  },
+  {
+   "id": "f720",
+   "ts": "2026-11-28T14:58Z",
+   "tier": "Specialist",
+   "handle": "gCaptain",
+   "tickers": [],
+   "summary": "The International Tribunal for the Law of the Sea turned down Argentina's request to stop British-authorised oil drilling around the Falkland Islands, a setback for Buenos Aires' effort to curb activity in the disputed waters.",
+   "why": "Removes a legal overhang on a new non-OPEC supply source, marginally adding to the 2027 oversupply narrative.",
+   "url": "https://gcaptain.com/argentinas-bid-to-stop-uk-oil-activity-near-falklands-rejected-by-international-court/"
+  },
+  {
+   "id": "f721",
+   "ts": "2026-11-28T15:12Z",
+   "tier": "Specialist",
+   "handle": "gCaptain",
+   "tickers": [],
+   "summary": "Armed individuals who had boarded and seized a cargo ship off Yemen have left the vessel and its crew is reported safe.",
+   "why": "Keeps war-risk premiums and rerouting elevated around Bab el-Mandeb, which supports tonne-miles for crude tankers.",
+   "url": "https://gcaptain.com/armed-individuals-exit-ship-off-yemen-with-crew-safe/"
+  },
+  {
+   "id": "f722",
+   "ts": "2026-11-28T12:00Z",
+   "tier": "Specialist",
+   "handle": "Rigzone",
+   "tickers": [
+    "PSX",
+    "VLO",
+    "PARR"
+   ],
+   "summary": "Rystad Energy estimates Russian crude runs at 2.6-2.7 million b/d, roughly half the level of late October, as Ukraine strikes refineries almost daily.",
+   "why": "Fewer Russian product exports tighten global diesel balances and support crack spreads for Phillips 66, Valero and Par Pacific.",
+   "url": "https://www.rigzone.com/news/wire/rystad_says_russian_refinery_runs_drop_to_lowest_in_decades-28-nov-2026-185187-article/?rss=true"
+  },
+  {
+   "id": "f723",
+   "ts": "2026-11-29T11:30Z",
+   "tier": "Reuters",
+   "handle": "Reuters",
+   "tickers": [],
+   "summary": "Sources say OPEC+ is set to leave its oil production targets unchanged for January to March 2027 when ministers meet on Sunday, with the Iran war still disrupting Gulf exports.",
+   "why": "A rollover keeps the supply backdrop unchanged for upstream names such as APA and AMPY; the capacity dispute is the thing to watch for any future quota fight.",
+   "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/"
+  },
+  {
+   "id": "f724",
+   "ts": "2026-11-29T01:16Z",
+   "tier": "Specialist",
+   "handle": "gCaptain",
+   "tickers": [
+    "FRO"
+   ],
+   "summary": "The US military said on Friday it disabled a commercial vessel that tried to sail out of Iran in breach of the US blockade, and Iran said it would confront the blockade.",
+   "why": "Higher Gulf shipping risk tends to lift crude-tanker rates and war-risk premiums, supportive for FRO's spot-exposed VLCC fleet.",
+   "url": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/"
+  }
+ ],
+ "groups": {
+  "watchlist": [
+   "f723",
+   "f722",
+   "f724"
+  ],
+  "petroleum_engineering": {
+   "wire": [],
+   "web_search": [
+    {
+     "h": "Global E&P roundup: FIDs, discoveries and new frontiers, November 2026",
+     "outlet": "JPT (SPE)",
+     "url": "https://jpt.spe.org/global-exploration-and-production-roundup-fids-discoveries-and-new-frontiers-november-2026",
+     "note": "headline only (search result)"
+    },
+    {
+     "h": "Optimized gauge technology improves PDC bit tracking in longer laterals",
+     "outlet": "World Oil, November 2026 issue",
+     "url": "https://www.worldoil.com/magazine/2026/november/features/optimized-gauge-technology-improves-pdc-drill-bit-tracking-in-longer-lateral-wells/",
+     "note": "headline only (search result)"
+    },
+    {
+     "h": "Petronas greenlights Suriname's first offshore gas project",
+     "outlet": "Rigzone, 27 Nov 2026",
+     "url": "https://rigzone.com/news/petronas_greenlights_surinames_1st_offshore_gas_project-27-nov-2026-185181-article",
+     "note": "headline only (search result)"
+    },
+    {
+     "h": "Aramco completes $7B petrochemical project in South Korea",
+     "outlet": "Rigzone, 25 Nov 2026",
+     "url": "https://rigzone.com/news/aramco_completes_7b_petrochemical_project_in_south_korea-25-nov-2026-185162-article",
+     "note": "headline only (search result)"
+    }
+   ],
+   "other_wire": [
+    "f720"
+   ]
+  },
+  "sp_global_mckinsey": {
+   "items": [
+    {
+     "h": "World oil market set for Q4 surplus as Gulf supply rebounds: IEA",
+     "outlet": "S&P Global Energy, 13 Nov 2026",
+     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/111326-world-oil-market-set-for-q4-surplus-as-gulf-supply-rebounds-iea",
+     "note": "headline only; older than the last brief"
+    }
+   ],
+   "mckinsey": "nothing new found in one domain-restricted search"
+  },
+  "banks": {
+   "items": [
+    {
+     "bank": "Saxo Bank",
+     "date": "2026-11-27",
+     "title": "Commodities weekly: Metals rebound as the cash machine queue thins",
+     "url": "https://www.home.saxo/en-mena/content/articles/commodities/commodities-weekly-metals-rebound-as-the-cash-machine-queue-thins-27112026",
+     "note": "title only; not opened"
+    },
+    {
+     "bank": "Saxo Bank",
+     "date": "2026-11-23",
+     "title": "COT on forex and commodities – week to 17 November 2026",
+     "url": "https://www.home.saxo/en-mena/content/articles/commodities/cot-on-forex-and-commodities---week-to-17-november-2026-23112026",
+     "note": "title only; not opened"
+    },
+    {
+     "bank": "Goldman Sachs",
+     "date": "2026-11-15",
+     "title": "Goldman sees Brent easing to $78 a barrel by end-2027 as markets adapt (as relayed by BOE Report)",
+     "url": "https://boereport.com/2026/11/15/goldman-sees-brent-easing-to-78-a-barrel-by-end-2027-as-markets-adapt/amp/",
+     "note": "headline figure only; older than the last brief"
+    }
+   ],
+   "not_searched": [
+    "Morgan Stanley",
+    "J.P. Morgan",
+    "Bank of America",
+    "UBS",
+    "Citi",
+    "Barclays",
+    "Deutsche Bank"
+   ],
+   "reason": "search budget of 4 for this run"
+  },
+  "analysts_institutes": {
+   "wire": [
+    "f719"
+   ],
+   "not_searched": [
+    "Alhajji",
+    "Berman",
+    "Atlantic Council",
+    "Brookings",
+    "ZeroHedge"
+   ],
+   "reason": "search budget"
+  },
+  "company_macro_outlooks": {
+   "status": "not_searched",
+   "reason": "search budget"
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in an unattended cloud run"
+  }
+ },
+ "rules": "Headlines from search results are listed as found; write items in your own words; a figure only one lower-tier source gives is (single source). No price targets or buy/sell language."
+}

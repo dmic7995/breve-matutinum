@@ -1,0 +1,187 @@
+{
+ "date": "2026-11-29",
+ "scheduled_tasks": {
+  "source": "list_triggers (2 pages read)",
+  "enabled": 5,
+  "tasks": [
+   {
+    "task_id": "trig_01UtzjzMpo61tHKajwzAvMDH",
+    "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+    "cron": "CRON_TZ=America/New_York 55 7 * * *",
+    "enabled": true,
+    "last_run_status": null,
+    "last_fired_at": null,
+    "next_run_at": "2026-11-30T12:55:00Z"
+   },
+   {
+    "task_id": "trig_01JLHwErYKJggWwc7Qgsd2Yz",
+    "name": "Breve Matutinum: Gather (Claude)",
+    "cron": "CRON_TZ=America/New_York 15 7 * * *",
+    "enabled": true,
+    "last_run_status": "PENDING",
+    "last_fired_at": "2026-11-29T21:18:00.328451Z",
+    "next_run_at": "2026-11-30T12:15:00Z"
+   },
+   {
+    "task_id": "trig_01FLSAEZy4dicYR2ym3MWziF",
+    "name": "Energy write-ups: filings + newsletters + petroleum notes (on demand)",
+    "cron": "",
+    "enabled": false,
+    "last_run_status": null,
+    "last_fired_at": null,
+    "next_run_at": null
+   },
+   {
+    "task_id": "trig_01PeQ2cqqfGkLedxSsdLKpPy",
+    "name": "Recognitio Ordinis 2027 — daily proofreading",
+    "cron": "CRON_TZ=America/New_York 47 5 21-26 11 *",
+    "enabled": false,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-26T15:55:07.689887Z",
+    "next_run_at": "2027-11-21T10:47:00Z"
+   },
+   {
+    "task_id": "trig_019qHwwwhg4Vtf1pwGF3Ty6c",
+    "name": "Memoria Litterarum: backlog",
+    "cron": "CRON_TZ=America/New_York 47 23 * * *",
+    "enabled": true,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-29T04:47:53.290830Z",
+    "next_run_at": "2026-11-30T04:47:00Z"
+   },
+   {
+    "task_id": "trig_01PWprHiXnh1gpj97cJjKbWt",
+    "name": "Memoria Litterarum: read the inbox",
+    "cron": "CRON_TZ=America/New_York 54 21 * * *",
+    "enabled": true,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-29T02:54:37.128310Z",
+    "next_run_at": "2026-11-30T02:54:00Z"
+   },
+   {
+    "task_id": "trig_01685rKApwS3LNnihhkrSXza",
+    "name": "Tabula Mercatuum: market watch (half past)",
+    "cron": "CRON_TZ=America/New_York 4 7-17 * * *",
+    "enabled": false,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-20T14:05:35.665703Z",
+    "next_run_at": null
+   },
+   {
+    "task_id": "trig_015k7okKfWTWMZ83vJk7GaYh",
+    "name": "Tabula Mercatuum: market watch",
+    "cron": "CRON_TZ=America/New_York 34 9,11,13,15,17 * * 1-5",
+    "enabled": true,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-27T22:35:07.337771Z",
+    "next_run_at": "2026-11-30T14:34:00Z"
+   },
+   {
+    "task_id": "trig_01DqXGF1MbeCxoQS45b5dFuE",
+    "name": "Cursus morning brief",
+    "cron": "CRON_TZ=America/New_York 41 7 * * *",
+    "enabled": false,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-29T12:41:21.200195Z",
+    "next_run_at": null
+   },
+   {
+    "task_id": "trig_017VHkQjmFayEj3i8iYXrCw2",
+    "name": "Ordotools GitHub sync",
+    "cron": "CRON_TZ=America/New_York 49 7,13,21 * * *",
+    "enabled": false,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-22T18:49:11.516917Z",
+    "next_run_at": null
+   },
+   {
+    "task_id": "trig_01D5zHJpTwAFG1NbeesJFcpm",
+    "name": "Urbano book digitization",
+    "cron": "CRON_TZ=America/New_York 34 14 * * *",
+    "enabled": false,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-12T19:34:44.967538Z",
+    "next_run_at": null
+   },
+   {
+    "task_id": "trig_014aCG1iseRDrqiUdRcGYCg6",
+    "name": "Cursus: 5 Logic + 5 Natural Philosophy modules a day",
+    "cron": "CRON_TZ=America/New_York 49 8 * * *",
+    "enabled": false,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-21T13:49:10.764830Z",
+    "next_run_at": null
+   },
+   {
+    "task_id": "trig_01MbE9BfXREhd5ZbjDBkjnLd",
+    "name": "Cursus: 5 Logic + 5 Natural Philosophy modules a day (older)",
+    "cron": "CRON_TZ=America/New_York 49 8 * * *",
+    "enabled": false,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-10-29T14:01:45.911707Z",
+    "next_run_at": null
+   },
+   {
+    "task_id": "trig_01VSM3uqwGMcfiqjD9M6PA8P",
+    "name": "Hugon tracker: map 5 articles",
+    "cron": "CRON_TZ=America/New_York 36 5 * * *",
+    "enabled": false,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-10-23T09:37:05.268028Z",
+    "next_run_at": null
+   }
+  ],
+  "ran_since_last_brief": [
+   "Memoria Litterarum: backlog 2026-11-29T04:47:53.290830Z",
+   "Memoria Litterarum: read the inbox 2026-11-29T02:54:37.128310Z",
+   "Cursus morning brief 2026-11-29T12:41:21.200195Z"
+  ],
+  "failed_since_last_brief": [],
+  "notes": [
+   "Cursus morning brief (7:41) is now disabled, replaced by the Gather (7:15) and Watchdog (7:55) pair created 29 Nov 21:17Z.",
+   "Energy news feed task (trig_017jJtL2ADmBtMLwNEXK1PTi) was not on the pages read; its last recorded run in data/task-runs.json is 2026-11-29T12:08Z SUCCEEDED."
+  ]
+ },
+ "artifacts": {
+  "source": "Artifact list (limit 30; 27 returned)",
+  "updated_24h": 1,
+  "updated_7d": 7,
+  "updated_24h_names": [
+   "Breve Matutinum"
+  ],
+  "updated_7d_names": [
+   "Breve Matutinum (29 Nov)",
+   "Hugon's Cursus Tracker (27 Nov)",
+   "Tabula Mercatuum (27 Nov)",
+   "Arbor Porphyriana Cosmos (26 Nov)",
+   "Memoria Litterarum (23 Nov)",
+   "Recurring task analytics (23 Nov)",
+   "Arbor Porphyriana Cosmos — Compiled 3D Fleet & Station Preview (23 Nov)"
+  ]
+ },
+ "trackers_last_updated": {
+  "Denzinger to Pius XII": "2026-10-08",
+  "Darras Church History": "2026-10-09",
+  "Acts of the Apostles": "2026-10-16",
+  "Mensura Implementation": "2026-11-03",
+  "Energy coverage tracker (page)": "2026-10-11",
+  "Energy coverage tracker wire (newest row)": "2026-11-29T11:30Z",
+  "Hugon's Cursus Tracker": "2026-11-27"
+ },
+ "cursus_dashboard": {
+  "status": "not_reached",
+  "reason": "not opened in this lean gather (token budget)"
+ },
+ "recent_chats": {
+  "status": "not_reached",
+  "reason": "no chat-history tool in this run"
+ },
+ "library": {
+  "status": "not_reached",
+  "reason": "no Mac shell in an unattended cloud run"
+ },
+ "inbox_store": {
+  "last_run": "28 Nov 2026",
+  "fresh": true
+ }
+}

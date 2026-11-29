@@ -1,0 +1,196 @@
+{
+ "date": "2026-11-29",
+ "appended_to": "data/task-runs.json",
+ "new_records": [
+  {
+   "date": "2026-11-29",
+   "task_id": "trig_01DqXGF1MbeCxoQS45b5dFuE",
+   "name": "Cursus morning brief",
+   "cron": "CRON_TZ=America/New_York 41 7 * * *",
+   "enabled": false,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-11-29T12:41:21.200195Z",
+   "finished_at": "2026-11-29T12:46:54.272983Z",
+   "duration_s": 333,
+   "failure_reason": null,
+   "next_run_at": null
+  }
+ ],
+ "records_seen_this_run": [
+  {
+   "date": "2026-11-29",
+   "task_id": "trig_01PeQ2cqqfGkLedxSsdLKpPy",
+   "name": "Recognitio Ordinis 2027 — daily proofreading",
+   "cron": "CRON_TZ=America/New_York 47 5 21-26 11 *",
+   "enabled": false,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-11-26T15:55:07.689887Z",
+   "finished_at": "2026-11-26T16:02:36.785558Z",
+   "duration_s": 449,
+   "failure_reason": null,
+   "next_run_at": "2027-11-21T10:47:00Z"
+  },
+  {
+   "date": "2026-11-29",
+   "task_id": "trig_019qHwwwhg4Vtf1pwGF3Ty6c",
+   "name": "Memoria Litterarum: backlog",
+   "cron": "CRON_TZ=America/New_York 47 23 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-11-29T04:47:53.290830Z",
+   "finished_at": "2026-11-29T04:56:55.750446Z",
+   "duration_s": 542,
+   "failure_reason": null,
+   "next_run_at": "2026-11-30T04:47:00Z"
+  },
+  {
+   "date": "2026-11-29",
+   "task_id": "trig_01PWprHiXnh1gpj97cJjKbWt",
+   "name": "Memoria Litterarum: read the inbox",
+   "cron": "CRON_TZ=America/New_York 54 21 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-11-29T02:54:37.128310Z",
+   "finished_at": "2026-11-29T02:57:36.251012Z",
+   "duration_s": 179,
+   "failure_reason": null,
+   "next_run_at": "2026-11-30T02:54:00Z"
+  },
+  {
+   "date": "2026-11-29",
+   "task_id": "trig_01685rKApwS3LNnihhkrSXza",
+   "name": "Tabula Mercatuum: market watch (half past)",
+   "cron": "CRON_TZ=America/New_York 4 7-17 * * *",
+   "enabled": false,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-11-20T14:05:35.665703Z",
+   "finished_at": "2026-11-20T14:06:06.518874Z",
+   "duration_s": 30,
+   "failure_reason": null,
+   "next_run_at": null
+  },
+  {
+   "date": "2026-11-29",
+   "task_id": "trig_015k7okKfWTWMZ83vJk7GaYh",
+   "name": "Tabula Mercatuum: market watch",
+   "cron": "CRON_TZ=America/New_York 34 9,11,13,15,17 * * 1-5",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-11-27T22:35:07.337771Z",
+   "finished_at": "2026-11-27T22:44:13.946231Z",
+   "duration_s": 546,
+   "failure_reason": null,
+   "next_run_at": "2026-11-30T14:34:00Z"
+  },
+  {
+   "date": "2026-11-29",
+   "task_id": "trig_01DqXGF1MbeCxoQS45b5dFuE",
+   "name": "Cursus morning brief",
+   "cron": "CRON_TZ=America/New_York 41 7 * * *",
+   "enabled": false,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-11-29T12:41:21.200195Z",
+   "finished_at": "2026-11-29T12:46:54.272983Z",
+   "duration_s": 333,
+   "failure_reason": null,
+   "next_run_at": null
+  },
+  {
+   "date": "2026-11-29",
+   "task_id": "trig_017VHkQjmFayEj3i8iYXrCw2",
+   "name": "Ordotools GitHub sync",
+   "cron": "CRON_TZ=America/New_York 49 7,13,21 * * *",
+   "enabled": false,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-11-22T18:49:11.516917Z",
+   "finished_at": "2026-11-22T18:49:28.783295Z",
+   "duration_s": 17,
+   "failure_reason": null,
+   "next_run_at": null
+  },
+  {
+   "date": "2026-11-29",
+   "task_id": "trig_01D5zHJpTwAFG1NbeesJFcpm",
+   "name": "Urbano book digitization",
+   "cron": "CRON_TZ=America/New_York 34 14 * * *",
+   "enabled": false,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-11-12T19:34:44.967538Z",
+   "finished_at": "2026-11-12T19:52:43.729763Z",
+   "duration_s": 1078,
+   "failure_reason": null,
+   "next_run_at": null
+  },
+  {
+   "date": "2026-11-29",
+   "task_id": "trig_014aCG1iseRDrqiUdRcGYCg6",
+   "name": "Cursus: 5 Logic + 5 Natural Philosophy modules a day",
+   "cron": "CRON_TZ=America/New_York 49 8 * * *",
+   "enabled": false,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-11-21T13:49:10.764830Z",
+   "finished_at": "2026-11-21T13:49:13.602013Z",
+   "duration_s": 2,
+   "failure_reason": null,
+   "next_run_at": null
+  },
+  {
+   "date": "2026-11-29",
+   "task_id": "trig_01MbE9BfXREhd5ZbjDBkjnLd",
+   "name": "Cursus: 5 Logic + 5 Natural Philosophy modules a day (older)",
+   "cron": "CRON_TZ=America/New_York 49 8 * * *",
+   "enabled": false,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-10-29T14:01:45.911707Z",
+   "finished_at": "2026-10-29T14:02:25.341561Z",
+   "duration_s": 39,
+   "failure_reason": null,
+   "next_run_at": null
+  },
+  {
+   "date": "2026-11-29",
+   "task_id": "trig_01VSM3uqwGMcfiqjD9M6PA8P",
+   "name": "Hugon tracker: map 5 articles",
+   "cron": "CRON_TZ=America/New_York 36 5 * * *",
+   "enabled": false,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-10-23T09:37:05.268028Z",
+   "finished_at": "2026-10-23T09:46:00.618473Z",
+   "duration_s": 535,
+   "failure_reason": null,
+   "next_run_at": null
+  }
+ ],
+ "versions": [
+  {
+   "date": "2026-11-29",
+   "artifact": "Hugon's Cursus Tracker",
+   "label": null,
+   "updated": "2026-11-27",
+   "note": "version label not read in this lean gather; artifact listing date only"
+  },
+  {
+   "date": "2026-11-29",
+   "artifact": "Tempus et Relativitas",
+   "label": null,
+   "updated": "2026-11-12",
+   "note": "version label not read in this lean gather; artifact listing date only"
+  },
+  {
+   "date": "2026-11-29",
+   "artifact": "Ordotools Project Dashboard",
+   "label": null,
+   "updated": "2026-11-06",
+   "note": "version label not read in this lean gather; artifact listing date only"
+  },
+  {
+   "date": "2026-11-29",
+   "artifact": "Energy coverage tracker",
+   "label": null,
+   "updated": "2026-10-11",
+   "note": "version label not read in this lean gather; artifact listing date only"
+  }
+ ],
+ "history_total_runs": 105,
+ "note": "list_triggers read two pages (has_more true on the second; remaining entries are older one-shot or long-disabled tasks). This Gather run (trig_01JLHwErYKJggWwc7Qgsd2Yz, fired 2026-11-29T21:18:00Z) was still PENDING and is not recorded."
+}

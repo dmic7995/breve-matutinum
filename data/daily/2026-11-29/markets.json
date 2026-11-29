@@ -1,0 +1,819 @@
+{
+ "as_of_summary": "2026-11-27T22:40:28Z",
+ "last_us_session": "2026-11-27",
+ "source_artifact": "https://claude.ai/artifact/RhPEr74iQkkCqoFBw48UHT",
+ "errors": {
+  "WCS": "no OILPRICEAPI_KEY set"
+ },
+ "commodities": {
+  "WTI": {
+   "name": "WTI crude",
+   "unit": "USD/bbl",
+   "date": "2026-11-27",
+   "close": 83.08,
+   "prev_close": 85.04,
+   "chg_pct": -2.3,
+   "hi_52w": 119.48,
+   "lo_52w": 54.98,
+   "wtd": {
+    "start": "2026-11-23",
+    "close": 83.08,
+    "chg_pct": -0.71
+   },
+   "mtd": {
+    "start": "2026-11-02",
+    "close": 83.08,
+    "chg_pct": -18.86
+   },
+   "source": "Tabula Mercatuum data/summary.json"
+  },
+  "BRENT": {
+   "name": "Brent crude",
+   "unit": "USD/bbl",
+   "date": "2026-11-27",
+   "close": 90.84,
+   "prev_close": 91.54,
+   "chg_pct": -0.76,
+   "hi_52w": 126.1,
+   "lo_52w": 58.72,
+   "wtd": {
+    "start": "2026-11-23",
+    "close": 90.84,
+    "chg_pct": -1.87
+   },
+   "mtd": {
+    "start": "2026-11-02",
+    "close": 90.84,
+    "chg_pct": -18.78
+   },
+   "source": "Tabula Mercatuum data/summary.json"
+  },
+  "GOLD": {
+   "name": "Gold",
+   "unit": "USD/oz",
+   "date": "2026-11-27",
+   "close": 3668.5,
+   "prev_close": 3599.7,
+   "chg_pct": 1.91,
+   "hi_52w": 5586.2,
+   "lo_52w": 3425.2,
+   "wtd": {
+    "start": "2026-11-23",
+    "close": 3668.5,
+    "chg_pct": 2.74
+   },
+   "mtd": {
+    "start": "2026-11-02",
+    "close": 3668.5,
+    "chg_pct": -5.69
+   },
+   "source": "Tabula Mercatuum data/summary.json"
+  },
+  "SILVER": {
+   "name": "Silver",
+   "unit": "USD/oz",
+   "date": "2026-11-27",
+   "close": 43.702,
+   "prev_close": 41.8,
+   "chg_pct": 4.55,
+   "hi_52w": 121.3,
+   "lo_52w": 40.052,
+   "wtd": {
+    "start": "2026-11-23",
+    "close": 43.702,
+    "chg_pct": 2.82
+   },
+   "mtd": {
+    "start": "2026-11-02",
+    "close": 43.702,
+    "chg_pct": -12.77
+   },
+   "source": "Tabula Mercatuum data/summary.json"
+  },
+  "PALLADIUM": {
+   "name": "Palladium",
+   "unit": "USD/oz",
+   "date": "2026-11-27",
+   "close": 891.0,
+   "prev_close": 878.5,
+   "chg_pct": 1.42,
+   "hi_52w": 2169.9,
+   "lo_52w": 831.1,
+   "wtd": {
+    "start": "2026-11-23",
+    "close": 891.0,
+    "chg_pct": -0.47
+   },
+   "mtd": {
+    "start": "2026-11-02",
+    "close": 891.0,
+    "chg_pct": -7.68
+   },
+   "source": "Tabula Mercatuum data/summary.json"
+  },
+  "WCS": {
+   "status": "not_connected",
+   "reason": "no OILPRICEAPI_KEY set (summary.json errors)"
+  },
+  "HENRY_HUB": {
+   "source": "Yahoo Finance chart API (NG=F)",
+   "date": "2026-11-27",
+   "close": 3.491,
+   "prev_close": 3.269,
+   "chg_pct": 6.79,
+   "hi_52w": 7.46,
+   "lo_52w": 2.523,
+   "currency": "USD",
+   "note": "not stored in Tabula Mercatuum; front-month future from Yahoo"
+  },
+  "RBOB": {
+   "source": "Yahoo Finance chart API (RB=F)",
+   "date": "2026-11-27",
+   "close": 2.443,
+   "prev_close": 2.4423,
+   "chg_pct": 0.03,
+   "hi_52w": 3.7715,
+   "lo_52w": 1.6809,
+   "currency": "USD",
+   "note": "not stored in Tabula Mercatuum; front-month future from Yahoo"
+  },
+  "ULSD": {
+   "source": "Yahoo Finance chart API (HO=F)",
+   "date": "2026-11-27",
+   "close": 3.6752,
+   "prev_close": 3.7025,
+   "chg_pct": -0.74,
+   "hi_52w": 5.262,
+   "lo_52w": 2.0567,
+   "currency": "USD",
+   "note": "not stored in Tabula Mercatuum; front-month future from Yahoo"
+  },
+  "COPPER": {
+   "source": "Yahoo Finance chart API (HG=F)",
+   "date": "2026-11-27",
+   "close": 5.6005,
+   "prev_close": 5.3325,
+   "chg_pct": 5.03,
+   "hi_52w": 6.8035,
+   "lo_52w": 5.161,
+   "currency": "USD",
+   "note": "not stored in Tabula Mercatuum; front-month future from Yahoo"
+  }
+ },
+ "indices": {
+  "SPX": {
+   "name": "S&P 500",
+   "unit": "points",
+   "date": "2026-11-27",
+   "close": 7297.49,
+   "prev_close": 7182.78,
+   "chg_pct": 1.6,
+   "hi_52w": 7844.52,
+   "lo_52w": 6316.91,
+   "wtd": {
+    "start": "2026-11-23",
+    "close": 7297.49,
+    "chg_pct": 0.97
+   },
+   "mtd": {
+    "start": "2026-11-02",
+    "close": 7297.49,
+    "chg_pct": -4.12
+   },
+   "source": "Tabula Mercatuum data/summary.json"
+  },
+  "DJI": {
+   "name": "Dow Jones Industrial Average",
+   "unit": "points",
+   "date": "2026-11-27",
+   "close": 50774.94,
+   "prev_close": 50182.95,
+   "chg_pct": 1.18,
+   "hi_52w": 54744.33,
+   "lo_52w": 45057.28,
+   "wtd": {
+    "start": "2026-11-23",
+    "close": 50774.94,
+    "chg_pct": 3.12
+   },
+   "mtd": {
+    "start": "2026-11-02",
+    "close": 50774.94,
+    "chg_pct": -2.37
+   },
+   "source": "Tabula Mercatuum data/summary.json"
+  },
+  "RUT": {
+   "name": "Russell 2000",
+   "unit": "points",
+   "date": "2026-11-27",
+   "close": 2750.3,
+   "prev_close": 2704.06,
+   "chg_pct": 1.71,
+   "hi_52w": 3069.71,
+   "lo_52w": 2404.99,
+   "wtd": {
+    "start": "2026-11-23",
+    "close": 2750.3,
+    "chg_pct": 4.51
+   },
+   "mtd": {
+    "start": "2026-11-02",
+    "close": 2750.3,
+    "chg_pct": -2.81
+   },
+   "source": "Tabula Mercatuum data/summary.json"
+  }
+ },
+ "fx": {
+  "DXY": {
+   "name": "US Dollar Index",
+   "unit": "index",
+   "date": "2026-11-27",
+   "close": 104.014,
+   "prev_close": 103.75,
+   "chg_pct": 0.25,
+   "hi_52w": 104.53,
+   "lo_52w": 95.55,
+   "wtd": {
+    "start": "2026-11-23",
+    "close": 104.014,
+    "chg_pct": 0.17
+   },
+   "mtd": {
+    "start": "2026-11-02",
+    "close": 104.014,
+    "chg_pct": 2.0
+   },
+   "source": "Tabula Mercatuum data/summary.json"
+  },
+  "EURUSD": {
+   "source": "Yahoo Finance chart API (EURUSD=X)",
+   "date": "2026-11-27",
+   "close": 1.0972,
+   "prev_close": 1.097,
+   "chg_pct": 0.02,
+   "hi_52w": 1.0972,
+   "lo_52w": 1.0908,
+   "currency": "USD",
+   "stored": {
+    "name": "EUR/USD",
+    "unit": "USD per EUR",
+    "date": "2026-11-26",
+    "close": 1.09701,
+    "prev_close": 1.09623,
+    "chg_pct": 0.07,
+    "hi_52w": 1.20236,
+    "lo_52w": 1.08844,
+    "wtd": {
+     "start": "2026-11-23",
+     "close": 1.09701,
+     "chg_pct": -0.03
+    },
+    "mtd": {
+     "start": "2026-11-02",
+     "close": 1.09701,
+     "chg_pct": -1.68
+    },
+    "source": "Tabula Mercatuum data/summary.json"
+   },
+   "note": "stored close lagged the last US session; refreshed from Yahoo"
+  },
+  "USDJPY": {
+   "source": "Yahoo Finance chart API (JPY=X)",
+   "date": "2026-11-29",
+   "close": 159.461,
+   "prev_close": 159.281,
+   "chg_pct": 0.11,
+   "hi_52w": 159.461,
+   "lo_52w": 158.931,
+   "currency": "JPY",
+   "stored": {
+    "name": "USD/JPY",
+    "unit": "JPY per USD",
+    "date": "2026-11-26",
+    "close": 159.215,
+    "prev_close": 159.262,
+    "chg_pct": -0.03,
+    "hi_52w": 163.979,
+    "lo_52w": 152.278,
+    "wtd": {
+     "start": "2026-11-23",
+     "close": 159.215,
+     "chg_pct": 0.17
+    },
+    "mtd": {
+     "start": "2026-11-02",
+     "close": 159.215,
+     "chg_pct": 0.98
+    },
+    "source": "Tabula Mercatuum data/summary.json"
+   },
+   "note": "stored close lagged the last US session; refreshed from Yahoo"
+  },
+  "GBPUSD": {
+   "source": "Yahoo Finance chart API (GBPUSD=X)",
+   "date": "2026-11-29",
+   "close": 1.3099,
+   "prev_close": 1.3107,
+   "chg_pct": -0.07,
+   "hi_52w": 1.3113,
+   "lo_52w": 1.3035,
+   "currency": "USD",
+   "stored": {
+    "name": "GBP/USD",
+    "unit": "USD per GBP",
+    "date": "2026-11-26",
+    "close": 1.3113,
+    "prev_close": 1.31118,
+    "chg_pct": 0.01,
+    "hi_52w": 1.38468,
+    "lo_52w": 1.30132,
+    "wtd": {
+     "start": "2026-11-23",
+     "close": 1.3113,
+     "chg_pct": 0.12
+    },
+    "mtd": {
+     "start": "2026-11-02",
+     "close": 1.3113,
+     "chg_pct": -2.04
+    },
+    "source": "Tabula Mercatuum data/summary.json"
+   },
+   "note": "stored close lagged the last US session; refreshed from Yahoo"
+  },
+  "USDCAD": {
+   "source": "Yahoo Finance chart API (CAD=X)",
+   "date": "2026-11-29",
+   "close": 1.4234,
+   "prev_close": 1.4245,
+   "chg_pct": -0.08,
+   "hi_52w": 1.4365,
+   "lo_52w": 1.4216,
+   "currency": "CAD",
+   "stored": {
+    "name": "USD/CAD",
+    "unit": "CAD per USD",
+    "date": "2026-11-26",
+    "close": 1.42156,
+    "prev_close": 1.42729,
+    "chg_pct": -0.4,
+    "hi_52w": 1.43738,
+    "lo_52w": 1.3484,
+    "wtd": {
+     "start": "2026-11-23",
+     "close": 1.42156,
+     "chg_pct": -0.86
+    },
+    "mtd": {
+     "start": "2026-11-02",
+     "close": 1.42156,
+     "chg_pct": 1.75
+    },
+    "source": "Tabula Mercatuum data/summary.json"
+   },
+   "note": "stored close lagged the last US session; refreshed from Yahoo"
+  }
+ },
+ "rates": {
+  "US2Y": {
+   "name": "US Treasury 2-year",
+   "unit": "% yield",
+   "date": "2026-11-27",
+   "close": 4.69,
+   "prev_close": 4.61,
+   "chg_pct": 1.74,
+   "chg_bp": 8.0,
+   "hi_52w": 4.92,
+   "lo_52w": 3.38,
+   "wtd": {
+    "start": "2026-11-23",
+    "close": 4.69,
+    "chg_pct": 1.3,
+    "chg_bp": 6.0
+   },
+   "mtd": {
+    "start": "2026-11-02",
+    "close": 4.69,
+    "chg_pct": 2.18,
+    "chg_bp": 10.0
+   },
+   "source": "Tabula Mercatuum data/summary.json"
+  },
+  "US10Y": {
+   "name": "US Treasury 10-year",
+   "unit": "% yield",
+   "date": "2026-11-27",
+   "close": 4.936,
+   "prev_close": 4.848,
+   "chg_pct": 1.82,
+   "chg_bp": 8.8,
+   "hi_52w": 5.364,
+   "lo_52w": 3.956,
+   "wtd": {
+    "start": "2026-11-23",
+    "close": 4.936,
+    "chg_pct": 0.04,
+    "chg_bp": 0.2
+   },
+   "mtd": {
+    "start": "2026-11-02",
+    "close": 4.936,
+    "chg_pct": 0.65,
+    "chg_bp": 3.2
+   },
+   "source": "Tabula Mercatuum data/summary.json"
+  },
+  "UK10Y": {
+   "name": "UK gilt 10-year (zero coupon)",
+   "unit": "% yield",
+   "date": "2026-11-25",
+   "close": 5.13,
+   "prev_close": 5.18,
+   "chg_pct": -0.96,
+   "chg_bp": -5.0,
+   "hi_52w": 5.478,
+   "lo_52w": 4.352,
+   "wtd": {
+    "start": "2026-11-23",
+    "close": 5.13,
+    "chg_pct": -1.21,
+    "chg_bp": -6.3
+   },
+   "mtd": {
+    "start": "2026-11-02",
+    "close": 5.13,
+    "chg_pct": -0.99,
+    "chg_bp": -5.1
+   },
+   "source": "Tabula Mercatuum data/summary.json"
+  },
+  "JP10Y": {
+   "name": "JGB 10-year",
+   "unit": "% yield",
+   "date": "2026-11-26",
+   "close": 2.704,
+   "prev_close": 2.713,
+   "chg_pct": -0.33,
+   "chg_bp": -0.9,
+   "hi_52w": 3.111,
+   "lo_52w": 1.807,
+   "wtd": {
+    "start": "2026-11-24",
+    "close": 2.704,
+    "chg_pct": -2.77,
+    "chg_bp": -7.7
+   },
+   "mtd": {
+    "start": "2026-11-02",
+    "close": 2.704,
+    "chg_pct": -4.01,
+    "chg_bp": -11.3
+   },
+   "source": "Tabula Mercatuum data/summary.json"
+  },
+  "EA10Y": {
+   "name": "Euro area 10-year (ECB AAA curve)",
+   "unit": "% yield",
+   "date": "2026-11-26",
+   "close": 3.305,
+   "prev_close": 3.259,
+   "chg_pct": 1.41,
+   "chg_bp": 4.6,
+   "hi_52w": 3.631,
+   "lo_52w": 2.727,
+   "wtd": {
+    "start": "2026-11-23",
+    "close": 3.305,
+    "chg_pct": -0.47,
+    "chg_bp": -1.6
+   },
+   "mtd": {
+    "start": "2026-11-02",
+    "close": 3.305,
+    "chg_pct": -0.64,
+    "chg_bp": -2.1
+   },
+   "source": "Tabula Mercatuum data/summary.json"
+  }
+ },
+ "spreads_bp": {
+  "US10Y-US2Y": 24.6,
+  "US10Y-EA10Y": 163.1,
+  "US10Y-JP10Y": 223.2,
+  "note": "from each series last stored close; UK/JP/EA dates lag (BoE, MOF, ECB publish later)"
+ },
+ "stocks": [
+  {
+   "ticker": "VLO",
+   "name": "Valero Energy",
+   "group": "Coverage",
+   "date": "2026-11-27",
+   "close": 329.39,
+   "chg_pct": 1.98,
+   "wtd_pct": -2.47,
+   "mtd_pct": -16.12,
+   "hi_52w": 461.52,
+   "lo_52w": 159.9,
+   "div_gold": 0.08979
+  },
+  {
+   "ticker": "HOS",
+   "name": "Hornbeck Offshore",
+   "group": "Coverage",
+   "date": "2026-11-27",
+   "close": 5.53,
+   "chg_pct": 3.75,
+   "wtd_pct": 3.36,
+   "mtd_pct": -20.89,
+   "hi_52w": 11.13,
+   "lo_52w": 4.87,
+   "div_gold": 0.001507
+  },
+  {
+   "ticker": "PARR",
+   "name": "Par Pacific",
+   "group": "Coverage",
+   "date": "2026-11-27",
+   "close": 60.92,
+   "chg_pct": 2.18,
+   "wtd_pct": -5.2,
+   "mtd_pct": -17.41,
+   "hi_52w": 90.74,
+   "lo_52w": 34.37,
+   "div_gold": 0.01661
+  },
+  {
+   "ticker": "PSX",
+   "name": "Phillips 66",
+   "group": "Coverage",
+   "date": "2026-11-27",
+   "close": 242.12,
+   "chg_pct": 2.56,
+   "wtd_pct": 0.13,
+   "mtd_pct": -13.63,
+   "hi_52w": 299.39,
+   "lo_52w": 127.16,
+   "div_gold": 0.066
+  },
+  {
+   "ticker": "RRC",
+   "name": "Range Resources",
+   "group": "Coverage",
+   "date": "2026-11-27",
+   "close": 51.1,
+   "chg_pct": 0.93,
+   "wtd_pct": 7.06,
+   "mtd_pct": -4.98,
+   "hi_52w": 56.9,
+   "lo_52w": 32.68,
+   "div_gold": 0.01393
+  },
+  {
+   "ticker": "FRO",
+   "name": "Frontline",
+   "group": "Coverage",
+   "date": "2026-11-27",
+   "close": 47.66,
+   "chg_pct": 0.02,
+   "wtd_pct": 2.6,
+   "mtd_pct": -13.38,
+   "hi_52w": 59.75,
+   "lo_52w": 20.47,
+   "div_gold": 0.01299
+  },
+  {
+   "ticker": "ALVOF",
+   "name": "Alvopetro Energy",
+   "group": "Coverage",
+   "date": "2026-11-27",
+   "close": 5.76,
+   "chg_pct": 1.77,
+   "wtd_pct": 3.6,
+   "mtd_pct": -15.91,
+   "hi_52w": 8.22,
+   "lo_52w": 4.22,
+   "div_gold": 0.00157
+  },
+  {
+   "ticker": "NESR",
+   "name": "National Energy Services Reunited",
+   "group": "Coverage",
+   "date": "2026-11-27",
+   "close": 19.67,
+   "chg_pct": 3.53,
+   "wtd_pct": 2.82,
+   "mtd_pct": -8.13,
+   "hi_52w": 36.94,
+   "lo_52w": 13.74,
+   "div_gold": 0.005362
+  },
+  {
+   "ticker": "AR",
+   "name": "Antero Resources",
+   "group": "Coverage",
+   "date": "2026-11-27",
+   "close": 37.41,
+   "chg_pct": 0.75,
+   "wtd_pct": 5.98,
+   "mtd_pct": -10.78,
+   "hi_52w": 45.75,
+   "lo_52w": 31.15,
+   "div_gold": 0.0102
+  },
+  {
+   "ticker": "TTE",
+   "name": "TotalEnergies",
+   "group": "Coverage",
+   "date": "2026-11-27",
+   "close": 85.83,
+   "chg_pct": 0.28,
+   "wtd_pct": 1.17,
+   "mtd_pct": -8.24,
+   "hi_52w": 95.78,
+   "lo_52w": 62.16,
+   "div_gold": 0.0234
+  },
+  {
+   "ticker": "LNG",
+   "name": "Cheniere Energy",
+   "group": "Coverage",
+   "date": "2026-11-27",
+   "close": 305.04,
+   "chg_pct": 1.01,
+   "wtd_pct": 3.05,
+   "mtd_pct": -3.92,
+   "hi_52w": 330.73,
+   "lo_52w": 186.2,
+   "div_gold": 0.08315
+  },
+  {
+   "ticker": "WMB",
+   "name": "Williams Companies",
+   "group": "Coverage",
+   "date": "2026-11-27",
+   "close": 67.13,
+   "chg_pct": 1.02,
+   "wtd_pct": 1.97,
+   "mtd_pct": -9.49,
+   "hi_52w": 80.08,
+   "lo_52w": 58.09,
+   "div_gold": 0.0183
+  },
+  {
+   "ticker": "AMPY",
+   "name": "Amplify Energy",
+   "group": "Coverage",
+   "date": "2026-11-27",
+   "close": 3.53,
+   "chg_pct": 2.32,
+   "wtd_pct": -6.12,
+   "mtd_pct": -14.32,
+   "hi_52w": 6.79,
+   "lo_52w": 3.14,
+   "div_gold": 0.0009622
+  },
+  {
+   "ticker": "APA",
+   "name": "APA Corporation",
+   "group": "Coverage",
+   "date": "2026-11-27",
+   "close": 46.1,
+   "chg_pct": 1.36,
+   "wtd_pct": 2.99,
+   "mtd_pct": -10.62,
+   "hi_52w": 52.96,
+   "lo_52w": 23.25,
+   "div_gold": 0.01257
+  },
+  {
+   "ticker": "MPLX",
+   "name": "MPLX LP",
+   "group": "Coverage",
+   "date": "2026-11-27",
+   "close": 56.58,
+   "chg_pct": 0.53,
+   "wtd_pct": 1.07,
+   "mtd_pct": -5.51,
+   "hi_52w": 60.95,
+   "lo_52w": 51.6,
+   "div_gold": 0.01542
+  },
+  {
+   "ticker": "LBRT",
+   "name": "Liberty Energy",
+   "group": "To write",
+   "date": "2026-11-27",
+   "close": 12.26,
+   "chg_pct": 2.85,
+   "wtd_pct": 2.17,
+   "mtd_pct": -26.76,
+   "hi_52w": 34.48,
+   "lo_52w": 10.62,
+   "div_gold": 0.003342
+  },
+  {
+   "ticker": "NUCL",
+   "name": null,
+   "group": "To write",
+   "date": "2026-11-27",
+   "close": 2.65,
+   "chg_pct": 10.42,
+   "wtd_pct": 6.0,
+   "mtd_pct": -41.76,
+   "hi_52w": 14.22,
+   "lo_52w": 2.14,
+   "div_gold": 0.0007224
+  },
+  {
+   "ticker": "EROK",
+   "name": null,
+   "group": "To write",
+   "date": "2026-11-27",
+   "close": 21.97,
+   "chg_pct": 2.57,
+   "wtd_pct": -1.13,
+   "mtd_pct": 10.9,
+   "hi_52w": 27.42,
+   "lo_52w": 16.99,
+   "div_gold": 0.005989
+  },
+  {
+   "ticker": "BDCO",
+   "name": null,
+   "group": "To write",
+   "date": "2026-11-27",
+   "close": 7.14,
+   "chg_pct": 5.15,
+   "wtd_pct": 8.02,
+   "mtd_pct": -35.21,
+   "hi_52w": 24.89,
+   "lo_52w": 1.01,
+   "div_gold": 0.001946
+  },
+  {
+   "ticker": "TVK:CA",
+   "name": null,
+   "group": "To write",
+   "date": "2026-11-27",
+   "close": 109.54,
+   "chg_pct": 0.97,
+   "wtd_pct": 3.71,
+   "mtd_pct": 1.37,
+   "hi_52w": 175.2,
+   "lo_52w": 95.0,
+   "div_gold": 0.02986
+  },
+  {
+   "ticker": "CPK",
+   "name": null,
+   "group": "To write",
+   "date": "2026-11-27",
+   "close": 139.29,
+   "chg_pct": 0.05,
+   "wtd_pct": 1.26,
+   "mtd_pct": 2.12,
+   "hi_52w": 145.54,
+   "lo_52w": 118.88,
+   "div_gold": 0.03797
+  },
+  {
+   "ticker": "KLXE",
+   "name": null,
+   "group": "To write",
+   "date": "2026-11-27",
+   "close": 0.95,
+   "chg_pct": 2.38,
+   "wtd_pct": -10.18,
+   "mtd_pct": -13.45,
+   "hi_52w": 4.5,
+   "lo_52w": 0.85,
+   "div_gold": 0.000259
+  },
+  {
+   "ticker": "NC",
+   "name": null,
+   "group": "To write",
+   "date": "2026-11-27",
+   "close": 30.61,
+   "chg_pct": 2.68,
+   "wtd_pct": -0.1,
+   "mtd_pct": -13.34,
+   "hi_52w": 59.42,
+   "lo_52w": 29.39,
+   "div_gold": 0.008344
+  }
+ ],
+ "stock_list_source": {
+  "tracker": "97ac8676-a99e-4ca2-9542-41cd95972608",
+  "coverage_url": "/_blob/9332b81787b171f980e5038539ff632d",
+  "queue_version": 7,
+  "read_at": "2026-11-13"
+ },
+ "premarket": {
+  "status": "not_applicable",
+  "reason": "Sunday: no US pre-market session; gathered Sun 29 Nov afternoon ET"
+ },
+ "notes": "Stored closes of Fri 27 Nov are the last US session. Sparkline series not built in this lean gather; Gemini may read bars from the Tabula Mercatuum artifact."
+}
