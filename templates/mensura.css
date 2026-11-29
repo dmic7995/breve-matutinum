@@ -1,0 +1,55 @@
+:root{--paper:#F7F0DE;--ink:#22190F;--soft:#5A4E3E;--grey:#9C9077;--hair:#D9CBAE;--red:#A11A1E;--tint:#F1E3CF}
+@page{size:Letter;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink)}
+body{font:11.5pt/1.42 "EB Garamond",Garamond,Georgia,serif;font-variant-numeric:oldstyle-nums;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.frame{position:fixed;inset:.34in;border:2.4px solid var(--red);pointer-events:none;z-index:0}
+.frame::after{content:"";position:absolute;inset:5px;border:.8px solid var(--red)}
+.frame i{position:absolute;width:9px;height:9px;background:var(--red);transform:rotate(45deg)}
+.frame i:nth-child(1){top:-6px;left:-6px}.frame i:nth-child(2){top:-6px;right:-6px}.frame i:nth-child(3){bottom:-6px;left:-6px}.frame i:nth-child(4){bottom:-6px;right:-6px}
+.seal{position:fixed;left:50%;top:50%;width:4.2in;transform:translate(-50%,-50%);opacity:.07;z-index:0}
+main{position:relative;z-index:1;max-width:6.1in;margin:0 auto;padding:.95in 0 .9in}
+.rh{display:flex;justify-content:space-between;font:9pt "IM FELL English SC",serif;letter-spacing:.06em;text-transform:lowercase;color:var(--ink);margin-bottom:.35in}
+.mast{text-align:center;margin-bottom:.3in}
+.mast svg{display:block;margin:0 auto;fill:none;stroke:var(--red);stroke-width:1.4}
+.mast h1{font:400 44pt/1.05 "UnifrakturMaguntia",serif;color:var(--ink);margin:.12in 0 .06in}
+h1 .ini{color:var(--red)}
+.sc{font-family:"IM FELL English SC",serif;letter-spacing:.04em}
+.mast .sub{font-size:13pt}.mast .date{color:var(--red);font-size:10pt;margin-top:.06in}
+.epi{font-style:italic;text-align:center;font-size:10.5pt;margin:.14in 0 0}.epi span{display:block;font:normal 9pt "IM FELL English SC",serif;color:var(--red)}
+h2{font:500 15pt "EB Garamond",serif;color:var(--red);margin:.32in 0 .02in}
+h2 em{display:block;font:italic 11pt "EB Garamond",serif;color:var(--soft)}
+h2,h3{break-after:avoid}
+.lead::first-letter{float:left;font:400 40pt/.82 "UnifrakturMaguntia",serif;color:var(--red);padding:.04in .06in 0 0}
+.lead .sc{font-size:105%}
+p{margin:.06in 0;text-align:justify;hyphens:auto}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--hair);text-underline-offset:2px}
+table{width:100%;border-collapse:collapse;margin:.12in 0 .04in;font-size:10.5pt}
+thead th{font:400 9.5pt "IM FELL English SC",serif;text-align:left;border-top:1.3px solid var(--ink);border-bottom:.6px solid var(--ink);padding:4px 6px}
+td{padding:5px 6px;vertical-align:top;border:0}td:first-child{color:var(--red)}
+tbody tr:last-child td{border-bottom:1.3px solid var(--ink)}
+.bar{height:3px;background:var(--hair);margin-top:4px}.bar>span{display:block;height:100%;background:var(--red)}
+.cap{font-size:9.5pt;margin:.04in 0 .1in}.cap b{font:400 9.5pt "IM FELL English SC",serif;color:var(--red)}
+ol.items{list-style:none;padding:0;margin:.06in 0;counter-reset:n}
+ol.items li{counter-increment:n;position:relative;padding-left:.32in;margin:.09in 0;break-inside:avoid}
+ol.items li::before{content:counter(n,lower-roman)".";position:absolute;left:0;color:var(--grey);font-size:10pt}
+ol.items strong{font-weight:600}
+.tk{font:400 9pt "IM FELL English SC",serif;color:var(--red);letter-spacing:.05em}
+.optio{border:3.2px double var(--red);padding:.1in .16in .12in;margin:.14in 0;break-inside:avoid}
+.optio h3{margin:0 0 .04in;font:400 10.5pt "IM FELL English SC",serif;color:var(--red);letter-spacing:.05em}
+.optio p{font-size:10pt;margin:.02in 0;text-align:left}.optio p b{font:italic 600 10pt "EB Garamond",serif}
+.optio a.go{display:inline-block;margin-top:.06in;font:400 10pt "IM FELL English SC",serif;color:var(--paper);background:var(--red);padding:3px 12px;border-radius:2px;text-decoration:none}
+.optio a.go:hover{background:#7F1418}
+.exemplum{background:var(--tint);padding:.1in .16in;margin:.12in 0}.exemplum h3{margin:0;font:400 10pt "IM FELL English SC",serif;color:var(--red)}
+details summary{cursor:pointer;font:400 10pt "IM FELL English SC",serif;color:var(--red)}
+.terrain{width:100%;height:auto;margin:.1in 0 0}.terrain path{fill:none;stroke:var(--ink);stroke-width:1.6}
+.acts{display:grid;grid-template-columns:repeat(3,1fr);font-size:10pt}.acts div{padding:0 .1in;border-left:.6px solid var(--hair)}.acts div:first-child{border:0;padding-left:0}.acts b{display:block;font-weight:600}
+.fin{text-align:center;margin-top:.3in}
+@media (max-width:640px){main{padding:.6in .35in}.acts{grid-template-columns:1fr}.acts div{border:0;padding:0}.mast h1{font-size:32pt}}
+.paged .frame.fixed{display:none}
+.sheet{position:relative;width:8.5in;height:11in;overflow:hidden;break-after:page;background:var(--paper)}
+.sheet .frame{position:absolute}
+.sheet main{height:11in;padding:.9in 0 .85in;max-width:6.1in}
+.sheet .rh{position:absolute;top:.55in;left:1.2in;right:1.2in;margin:0}
+.sheet .folio{position:absolute;bottom:.5in;left:0;right:0;text-align:center;font:9pt "IM FELL English SC",serif;color:var(--red)}
+@media screen{body{position:relative;min-height:100vh}.frame.fixed{position:absolute;top:.34in;bottom:.34in;left:.34in;right:.34in}}

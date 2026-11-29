@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//dmic7995//Breve Matutinum Daily Trigger//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Breve Matutinum Trigger
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:breve-matutinum-daily-0741@dmic7995.github.io
+DTSTAMP:20261129T210000Z
+DTSTART;TZID=America/New_York:20261130T074100
+DTEND;TZID=America/New_York:20261130T075000
+RRULE:FREQ=DAILY
+SUMMARY:Breve Matutinum — Assemble Morning Brief (Gemini MCP)
+DESCRIPTION:Claude's 7:15 AM ET gather should have committed data/daily/YYYY-MM-DD/ready.json to dmic7995/breve-matutinum.\n\nCopy-paste into Gemini (with GitHub MCP Server active):\n@GitHub MCP Server Assemble today's Breve Matutinum in dmic7995/breve-matutinum following GEMINI.md.\n\n(Fallback: if not assembled by 7:55 AM ET, Claude's watchdog trigger will assemble and notify your iPad.)
+URL:https://github.com/dmic7995/breve-matutinum
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Time to assemble Breve Matutinum via Gemini MCP
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
