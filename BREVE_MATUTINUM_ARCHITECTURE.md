@@ -48,9 +48,11 @@ If your Mac is asleep, **Claude's 7:55 AM ET Watchdog** automatically catches th
 
 ---
 
-## 3. Private iPad Viewing (Cloudflare Pages + Access)
+## 3. Viewing: GitHub Pages (since 29 Nov 2026)
 
-Because `dmic7995/breve-matutinum` contains private emails, schedules, and seminary notes, **keep the repository private**:
-1. Connect `dmic7995/breve-matutinum` to **Cloudflare Pages** (free tier; build command: none, output directory: `/`).
-2. Protect the `*.pages.dev` URL with **Cloudflare Zero Trust → Access** (free tier, allow only Daniel's email via one-time PIN).
-3. Bookmark the protected URL on your iPad Home Screen—every commit from Gemini or Claude redeploys automatically in ~20 seconds.
+Daniel chose GitHub Pages, publishing the whole repository, in place of the claude.ai artifact:
+**https://dmic7995.github.io/breve-matutinum/** (today's brief; each day's PDF at `pdf/YYYY-MM-DD.pdf`; the archive at `data/archive/`).
+- `.github/workflows/pages.yml` deploys on every push to `main` and after each PDF build.
+- One-time setup: repository **Settings → Pages → Build and deployment → Source: GitHub Actions** (Pages on a private repository needs a paid GitHub plan).
+- A Pages site is **public** on the internet even though the repository is private; Daniel accepted this on 29 Nov 2026. Never put email addresses, passwords, tokens or Proton message ids in the repo.
+- The *Breve Matutinum* artifact on claude.ai is retired once the site is confirmed working.

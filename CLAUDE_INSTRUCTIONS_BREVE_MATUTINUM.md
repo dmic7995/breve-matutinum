@@ -13,9 +13,10 @@
 | Read `data/daily/YYYY-MM-DD/*.json` + `dmic7995/Cursus` + `dmic7995/Token-Analytics`, write editorial prose, assemble `index.html`, archive `data/archive/YYYY-MM-DD.html`, update `data/archive/index.json` and `data/feed.json` | **Gemini** (MCP / `agy`) | **7:41 AM ET** daily (Calendar / `launchd` trigger) |
 | Verify `index.html` carries today's `data-date="YYYY-MM-DD"`. If assembled, send iPad push notification. If NOT assembled by 7:55 AM ET, run full fallback assembly in Mensura style and notify iPad | **Claude** | **7:55 AM ET** daily (Timed Ping #2 — Watchdog) |
 | Render the US Letter PDF and commit it as `pdf/YYYY-MM-DD.pdf` (the page's download button points there) | **GitHub Actions** (Playwright, `.github/workflows/build-pdf.yml`) | Automatic on push to `index.html` (~3–5 min) |
-| Send Daniel the day's PDF (iPad) and republish the page and PDF to the *Breve Matutinum* artifact | **Claude** (watchdog) | **7:55 AM ET** |
+| Send Daniel the day's PDF (iPad) with the site link | **Claude** (watchdog) | **7:55 AM ET** |
+| Publish the whole repo to https://dmic7995.github.io/breve-matutinum/ (public) | **GitHub Actions** (`.github/workflows/pages.yml`) | Every push to `main` and after each PDF build |
 
-**Parity and look (Daniel, 29 Nov 2026).** The repo's brief must carry everything the old "Cursus morning brief" scheduled task produced (the `cursus-morning-brief` skill is the reference), the page must look exactly like the artifact (start from yesterday's `index.html`; see GEMINI.md §2), and every day's PDF must be downloadable from the page, kept in the repo under `pdf/`, and offered by both Claude and Gemini.
+**Parity and look (Daniel, 29 Nov 2026).** The repo's brief must carry everything the old "Cursus morning brief" scheduled task produced (the `cursus-morning-brief` skill is the reference), the page must look exactly like the former claude.ai artifact (now the GitHub Pages site) (start from yesterday's `index.html`; see GEMINI.md §2), and every day's PDF must be downloadable from the page, kept in the repo under `pdf/`, and offered by both Claude and Gemini.
 
 ---
 
@@ -94,8 +95,8 @@ Replace or update the existing `Cursus morning brief` trigger (`update_trigger`)
 - **Notifications:** `{ "push": true }`
 - **Prompt:**
   > Check `index.html` in `dmic7995/breve-matutinum` on `main` for `data-date="YYYY-MM-DD"` matching today (`America/New_York`).
-  > - **If today's brief is already assembled by Gemini:** Verify `data/archive/YYYY-MM-DD.html` and `data/feed.json` are present; wait up to 10 minutes for `pdf/YYYY-MM-DD.pdf` (render it yourself from `index.html?paged=1` and commit it if the Action hasn't); republish `index.html`, the archive copy, `data/archive/index.json`, `data/feed.json` and `pdf/YYYY-MM-DD.pdf` to the *Breve Matutinum* artifact; send the PDF with `SendUserFile` (`display: "render"`); then one iPad push notification: `"Your morning brief is ready: <headline from lead paragraph, under 110 chars>"`.
-  > - **If today's brief has NOT been assembled yet by 7:55 AM ET:** Read `data/daily/YYYY-MM-DD/*.json`, assemble `index.html`, `data/archive/YYYY-MM-DD.html`, `data/archive/index.json`, and `data/feed.json` in the exact Mensura house style (starting from yesterday's `index.html`, with the PDF button from `tools/add_pdf_link.py`), render the PDF and commit it as `pdf/YYYY-MM-DD.pdf` with the page, republish all of it to the artifact, send the PDF (`display: "render"`), and send the iPad push notification beginning `"Your morning brief is ready."` On Mondays also rebuild the *Recurring task analytics* deck, as the old task did.
+  > - **If today's brief is already assembled by Gemini:** Verify `data/archive/YYYY-MM-DD.html` and `data/feed.json` are present; wait up to 10 minutes for `pdf/YYYY-MM-DD.pdf` (render it yourself from `index.html?paged=1` and commit it if the Action hasn't); send the PDF with `SendUserFile` (`display: "render"`); then one iPad push notification: `"Your morning brief is ready: <headline from lead paragraph, under 110 chars>"`.
+  > - **If today's brief has NOT been assembled yet by 7:55 AM ET:** Read `data/daily/YYYY-MM-DD/*.json`, assemble `index.html`, `data/archive/YYYY-MM-DD.html`, `data/archive/index.json`, and `data/feed.json` in the exact Mensura house style (starting from yesterday's `index.html`, with the PDF button from `tools/add_pdf_link.py`), render the PDF and commit it as `pdf/YYYY-MM-DD.pdf` with the page, send the PDF (`display: "render"`), and send the iPad push notification beginning `"Your morning brief is ready."` On Mondays also rebuild the *Recurring task analytics* deck, as the old task did.
 
 ---
 
