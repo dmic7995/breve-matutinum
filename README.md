@@ -1,5 +1,7 @@
 # Breve Matutinum (`dmic7995/breve-matutinum`)
 
+**Read it:** https://dmic7995.github.io/breve-matutinum/ (today's brief; each day's PDF in `pdf/`).
+
 Dual-model daily morning brief in the **Mensura, Numerus, Pondus** house style:
 - **Claude (Gatherer & Timed Triggers):** Runs scheduled collection at **7:15 AM ET**, commits structured daily JSON snapshots (`data/daily/YYYY-MM-DD/*.json`, finishing with `ready.json`), and runs a **7:55 AM ET watchdog** with iPad push notifications and automatic fallback assembly.
 - **Gemini (Assembler via GitHub MCP Server / `agy`):** Reads the daily JSON snapshots alongside `dmic7995/Cursus` and `dmic7995/Token-Analytics`, writes the editorial prose, assembles `index.html`, updates `data/archive/index.json` and `data/feed.json`, and commits back to `main`.
