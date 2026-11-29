@@ -1,0 +1,124 @@
+#!/usr/bin/env python3
+"""cot.py: CFTC Commitments of Traders history for the Breve Matutinum (energy, metals, rates, FX).
+
+  python3 cot.py fetch OUT_RAW.json            download the full history from the CFTC public API
+  python3 cot.py build RAW.json OUTDIR          write OUTDIR/cot.csv (every report, every group) and OUTDIR/summary.json
+  python3 cot.py html SUMMARY.json SAXO.json [NUM TAB LEADIN]   print the brief's COT section (HTML) to stdout
+
+Reports: legacy futures-only (6dca-aqww, from 1986), disaggregated futures-only (72hh-3qpy, from 2006),
+traffic in financial futures (gpe5-46if, from 2006). Primary series, as Saxo reads them:
+commodities = managed money (disaggregated); currencies = non-commercial (legacy); Treasuries = leveraged funds (TFF).
+"""
+import json, subprocess, csv, sys, datetime as dt
+M={'WTI':('067651','WTI crude','NYMEX','E'),'BRENT':('06765T','Brent last day','NYMEX','E'),'NATGAS':('023651','Henry Hub gas','NYMEX','E'),'RBOB':('111659','RBOB gasoline','NYMEX','E'),'ULSD':('022651','NY Harbor ULSD','NYMEX','E'),
+'GOLD':('088691','Gold','COMEX','M'),'SILVER':('084691','Silver','COMEX','M'),'COPPER':('085692','Copper','COMEX','M'),'PLATINUM':('076651','Platinum','NYMEX','M'),'PALLADIUM':('075651','Palladium','NYMEX','M'),
+'UST2Y':('042601','2-year T-note','CBOT','R'),'UST10Y':('043602','10-year T-note','CBOT','R'),'UST30Y':('020601','T-bond','CBOT','R'),
+'DXY':('098662','US dollar index','ICE','F'),'EUR':('099741','Euro','CME','F'),'JPY':('097741','Japanese yen','CME','F'),'GBP':('096742','British pound','CME','F'),'CAD':('090741','Canadian dollar','CME','F'),'CHF':('092741','Swiss franc','CME','F'),'AUD':('232741','Australian dollar','CME','F')}
+GROUPS={'legacy':[('noncomm','noncomm_positions_long_all','noncomm_positions_short_all'),('comm','comm_positions_long_all','comm_positions_short_all')],
+'disagg':[('m_money','m_money_positions_long_all','m_money_positions_short_all'),('prod_merc','prod_merc_positions_long','prod_merc_positions_short'),('swap','swap_positions_long_all','swap__positions_short_all')],
+'tff':[('lev_money','lev_money_positions_long','lev_money_positions_short'),('asset_mgr','asset_mgr_positions_long','asset_mgr_positions_short'),('dealer','dealer_positions_long_all','dealer_positions_short_all')]}
+DS={'legacy':'6dca-aqww','disagg':'72hh-3qpy','tff':'gpe5-46if'}
+PRIMARY={'E':('disagg','m_money'),'M':('disagg','m_money'),'F':('legacy','noncomm'),'R':('tff','lev_money')}
+LABEL={'m_money':'managed money','noncomm':'non-commercial','lev_money':'leveraged funds'}
+
+def fetch(out):
+    codes=','.join("'%s'"%v[0] for v in M.values()); W=f"cftc_contract_market_code in({codes})"
+    res={}
+    for rep,ds in DS.items():
+        sel='report_date_as_yyyy_mm_dd,cftc_contract_market_code,open_interest_all,'+','.join(f for g in GROUPS[rep] for f in g[1:])
+        rows=[];off=0
+        while True:
+            r=subprocess.run(['curl','-sS','-m','120','-G',f'https://publicreporting.cftc.gov/resource/{ds}.json','--data-urlencode','$where='+W,'--data-urlencode','$select='+sel,'--data-urlencode','$limit=50000','--data-urlencode',f'$offset={off}','--data-urlencode','$order=report_date_as_yyyy_mm_dd'],capture_output=True,text=True).stdout
+            d=json.loads(r); rows+=d
+            if len(d)<50000: break
+            off+=50000
+        res[rep]=rows
+    res['markets']=M; json.dump(res,open(out,'w')); print({k:len(v) for k,v in res.items() if k!='markets'})
+
+def series(raw):
+    inv={v[0]:k for k,v in M.items()}; S={}
+    for rep in DS:
+        for x in raw[rep]:
+            k=inv.get(x['cftc_contract_market_code'])
+            if not k: continue
+            d=x['report_date_as_yyyy_mm_dd'][:10]
+            for g,lf,sf in GROUPS[rep]:
+                try: L=int(float(x[lf])); Sh=int(float(x[sf]))
+                except (KeyError,TypeError,ValueError): continue
+                S.setdefault((k,rep,g),{})[d]=(L,Sh,int(float(x.get('open_interest_all') or 0)))
+    return S
+
+def build(rawp,outdir):
+    raw=json.load(open(rawp)); S=series(raw)
+    with open(outdir+'/cot.csv','w',newline='') as f:
+        w=csv.writer(f); w.writerow(['date','market','report','group','long','short','net','open_interest'])
+        for (k,rep,g),ser in sorted(S.items()):
+            for d in sorted(ser): L,Sh,oi=ser[d]; w.writerow([d,k,rep,g,L,Sh,L-Sh,oi])
+    summ={'built':dt.datetime.now(dt.UTC).strftime('%Y-%m-%dT%H:%M:%SZ'),'markets':{}}
+    for k,(code,name,exch,cls) in M.items():
+        rep,g=PRIMARY[cls]; ser=S.get((k,rep,g))
+        if not ser: continue
+        ds=sorted(ser); net=[ser[d][0]-ser[d][1] for d in ds]
+        last=net[-1]; prev=net[-2]
+        # since when is the net this high / low?
+        hi_since=lo_since=None
+        for i in range(len(net)-2,-1,-1):
+            if hi_since is None and net[i]>=last: hi_since=ds[i]
+            if lo_since is None and net[i]<=last: lo_since=ds[i]
+            if hi_since and lo_since: break
+        w3=net[-156:]; pct=round(100*sum(1 for v in w3 if v<last)/max(1,len(w3)-1))
+        legacy=S.get((k,'legacy','noncomm'),{})
+        summ['markets'][k]={'name':name,'exchange':exch,'class':cls,'code':code,'report':rep,'group':g,'group_label':LABEL[g],
+            'date':ds[-1],'long':ser[ds[-1]][0],'short':ser[ds[-1]][1],'net':last,'chg':last-prev,'oi':ser[ds[-1]][2],
+            'pct_3y':pct,'max_3y':max(w3),'min_3y':min(w3),'highest_since':hi_since,'lowest_since':lo_since,
+            'first':ds[0],'legacy_first':min(legacy) if legacy else None,
+            'spark':[[ds[i],net[i]] for i in range(max(0,len(ds)-156),len(ds))]}
+    json.dump(summ,open(outdir+'/summary.json','w'))
+    print({k:(v['date'],v['net'],v['chg']) for k,v in summ['markets'].items()})
+
+
+INK='#22190F';RED='#A11A1E';GREY='#9C9077';HAIR='#D9CBAE'
+def fk(v):
+    a=abs(v); s='−' if v<0 else ''
+    return s+(f'{a/1e6:.2f}M' if a>=1e6 else f'{a/1e3:.1f}k')
+def fchg(v):
+    t=('+' if v>0 else '')+fk(v)
+    return f'<span style="color:{RED}">{t}</span>' if v<0 else t
+def nice(d): 
+    x=dt.date.fromisoformat(d); return f"{x.day} {x.strftime('%b')} {x.year}"
+def spark(sp):
+    v=[n for _,n in sp]; lo=min(v+[0]); hi=max(v+[0]); r=(hi-lo) or 1
+    X=lambda i:1+86*i/(len(v)-1); Y=lambda n:13-12*(n-lo)/r
+    pts=' '.join(f'{X(i):.1f},{Y(n):.1f}' for i,n in enumerate(v))
+    return (f'<svg class="sp" viewBox="0 0 88 14" width="88" height="14"><line x1="1" x2="87" y1="{Y(0):.1f}" y2="{Y(0):.1f}" stroke="{HAIR}" stroke-width=".6"/>'
+            f'<polyline points="{pts}" fill="none" stroke="{INK}" stroke-width="1" stroke-linejoin="round"/><circle cx="{X(len(v)-1):.1f}" cy="{Y(v[-1]):.1f}" r="1.8" fill="{RED}"/></svg>')
+def extreme(m):
+    net=m['net']
+    if net>=m['max_3y']: return 'highest in 3 years'+(f', since {nice(m["highest_since"])}' if m['highest_since'] else ', on record')
+    if net<=m['min_3y']: return 'lowest in 3 years'+(f', since {nice(m["lowest_since"])}' if m['lowest_since'] else ', a record')
+    return ''
+def html(summp,saxop,num='IX',tab='V',day=''):
+    S=json.load(open(summp))['markets']; X=json.load(open(saxop)); d=max(m['date'] for m in S.values())
+    o=[f'<h2>{num}. Tabula Positionum<em>Commitments of Traders: who is long and who is short</em></h2>']
+    o.append(f'<p>{day}The latest CFTC report covers the week to Tuesday {nice(d)}. Each row is the net position of the group Saxo follows (managed money in commodities, non-commercial traders in currencies, leveraged funds in Treasuries), with the week’s change and a three-year line ending at the crimson dot.</p>')
+    G=[('E','Energy'),('M','Metals'),('R','Treasuries'),('F','Currencies')]
+    for c,t in G:
+        rows=''.join(f'<tr><td>{m["name"]}</td><td>{fk(m["net"])}</td><td>{fchg(m["chg"])}</td><td class="tr">{spark(m["spark"])}</td><td>{m["pct_3y"]}%</td><td style="font-size:9.5pt">{extreme(m)}</td></tr>' for m in S.values() if m['class']==c)
+        o.append(f'<div><table class="cmp cot" style="table-layout:fixed"><colgroup><col style="width:22%"><col style="width:12%"><col style="width:12%"><col style="width:20%"><col style="width:9%"><col style="width:25%"></colgroup><thead><tr><th>{t}</th><th>Net</th><th>Week</th><th class="tr">3 years</th><th>Rank</th><th>Note</th></tr></thead><tbody>{rows}</tbody></table></div>')
+    yrs=min(m['legacy_first'] or m['first'] for m in S.values())[:4]
+    o.append(f'<p class="cap"><b>Tabula {tab}.</b> CFTC Commitments of Traders, futures only, week to {nice(d)}; net = long minus short contracts. Rank is where this week sits among the last 156 weeks (0% the shortest, 100% the longest). Single contracts, not Saxo’s combined crude and gas totals. Full history from {yrs} (legacy) and 2006 (disaggregated and financial) in <a href="data/cot/cot.csv">data/cot/cot.csv</a>.</p>')
+    L=X['latest']
+    pts=''.join(f'<li>{p}</li>' for p in L['points'])
+    o.append(f'<div><p><b>Saxo’s reading.</b> “{L["title"]}” (Ole Hansen, {nice(L["date"])}), on the week to {nice(L["week_to"])}: <a href="{L["url"]}">Saxo</a>.</p><ol class="items" style="margin:0">{pts}</ol></div>')
+    if X.get('check'): o.append(f'<p class="cap">{X["check"]}</p>')
+    prev=''.join(f'<a href="{n["url"]}">{nice(n["date"])}</a> · ' for n in X['notes'][1:6])
+    o.append(f'<p class="cap">Earlier Saxo notes: {prev}{len(X["notes"])} indexed back to {nice(X["notes"][-1]["date"])} in <a href="data/cot/saxo.json">data/cot/saxo.json</a>.</p>')
+    return '\n'.join(o)
+
+if __name__=='__main__':
+    a=sys.argv[1:]
+    if not a: sys.exit(__doc__)
+    if a[0]=='fetch': fetch(a[1])
+    elif a[0]=='build': build(a[1],a[2])
+    elif a[0]=='html': print(html(a[1],a[2],*(a[3:6])))
+    else: sys.exit(__doc__)

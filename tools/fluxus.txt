@@ -1,0 +1,45 @@
+/* Fluxus tab for Breve Matutinum. Three insertions, each anchored on a string found once in the tab script:
+ 1. TAB entry after the nuntii line.
+ 2. CSS before '.mods{display:grid;'.
+ 3. JS before "// after midnight the day's brief belongs to the archive".
+ Data: data/feed.json (see the cursus-morning-brief skill, step 3b-2d). */
+
+/* 1. TAB */
+ {id:'fluxus',name:'Fluxus',gloss:'Wire and letters in one feed, filtered',re:/^\b$/},
+
+/* 2. CSS */
+.fx-ctl{margin:.1in 0 .06in;font-size:10pt}.fx-row{margin:.03in 0}.fx-l{font:400 9.5pt "IM FELL English SC",serif;color:#A11A1E;letter-spacing:.05em;display:inline-block;min-width:.6in}.fx-row button{background:none;border:0;padding:0;font:inherit;color:#5A4E3E;cursor:pointer;text-decoration:underline;text-decoration-color:#D9CBAE;text-underline-offset:2px}.fx-row button[aria-pressed=true]{color:#A11A1E;text-decoration-color:#A11A1E}.fx-row select{font:inherit;background:#F7F0DE;border:.6px solid #D9CBAE;color:#22190F;padding:1px 4px;border-radius:0}h3.fx-d{font:400 11pt "IM FELL English SC",serif;color:#A11A1E;margin:.22in 0 .02in;padding-bottom:2px;border-bottom:.6px solid #D9CBAE;letter-spacing:.04em}.fx-also{border-left:1.4px solid #A11A1E;padding-left:.1in;margin:.05in 0 0;font-size:10pt}.fx-also p{margin:.02in 0;text-align:left}.fx-also span{font:400 9.5pt "IM FELL English SC",serif;color:#A11A1E}#tab-fluxus li.lt>strong::after{content:" \00B7  letter";font:400 9pt "IM FELL English SC",serif;color:#A11A1E}
+
+/* 3. JS */
+// Fluxus: the tracker's wire and the Memoria Litterarum letters merged into one filtered feed (data/feed.json)
+if(!inArch&&panels.fluxus){const p=panels.fluxus;
+ const h=document.createElement('h2');h.innerHTML='Fluxus Nuntiorum<em>Wire and letters in one feed</em>';p.appendChild(h);
+ const intro=document.createElement('p');intro.textContent='The Reuters and X wire from the Energy coverage tracker and the Proton Mail letters kept in Memoria Litterarum, merged over the last seven days and filtered for your coverage. Where a letter confirms, adds to or contradicts a wire item, it sits beneath it.';p.appendChild(intro);
+ const ctl=document.createElement('div');ctl.className='fx-ctl';p.appendChild(ctl);
+ const out=document.createElement('div');out.className='fx-out';out.innerHTML='<p><i>Loading the feed…</i></p>';p.appendChild(out);
+ const cap=document.createElement('p');cap.className='cap';p.appendChild(cap);
+ const TOP=[['all','All'],['refining','Refining'],['crude','Crude'],['gas','Gas and LNG'],['tankers','Tankers'],['upstream','Upstream and services'],['power','Power and policy'],['macro','Rates']];
+ const SRC=[['all','All'],['wire','Wire only'],['letter','With letters']];
+ const st={topic:'all',src:'all',tk:''};
+ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ fetch(root+'data/feed.json',{cache:'no-store'}).then(r=>r.json()).then(F=>{
+  const tks=[...new Set(F.items.flatMap(i=>i.tk))].sort();
+  const row=(label,list,key)=>{const d=document.createElement('div');d.className='fx-row';const l=document.createElement('span');l.className='fx-l';l.textContent=label;d.appendChild(l);
+   list.forEach(([v,t],k)=>{if(k)d.appendChild(document.createTextNode(' · '));const b=document.createElement('button');b.type='button';b.textContent=t;b.dataset.v=v;b.setAttribute('aria-pressed',String(st[key]===v));
+    b.onclick=()=>{st[key]=v;d.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.v===v)));render();};d.appendChild(b);});return d;};
+  ctl.appendChild(row('Topic',TOP,'topic'));ctl.appendChild(row('Source',SRC,'src'));
+  const tr=document.createElement('div');tr.className='fx-row';tr.innerHTML='<span class="fx-l">Name</span>';const sel=document.createElement('select');sel.setAttribute('aria-label','Filter by ticker');
+  sel.innerHTML='<option value="">All names</option>'+tks.map(t=>'<option>'+esc(t)+'</option>').join('');sel.onchange=()=>{st.tk=sel.value;render();};tr.appendChild(sel);ctl.appendChild(tr);
+  function render(){const L=F.items.filter(i=>(st.topic==='all'||i.topic===st.topic)&&(!st.tk||i.tk.includes(st.tk))&&(st.src==='all'||(st.src==='wire'?i.tier!=='Letter':(i.tier==='Letter'||i.also.length>0))));
+   if(!L.length){out.innerHTML='<p><i>Nothing in the last seven days under this filter.</i></p>';return;}
+   let html='',day='',n=0;
+   L.forEach(i=>{if(i.d!==day){if(day)html+='</ol>';day=i.d;html+='<h3 class="fx-d">'+fmt(i.d,{weekday:'long',day:'numeric',month:'long'})+'</h3><ol class="items" style="counter-reset:n '+n+'">';}
+    n++;
+    html+='<li'+(i.tier==='Letter'?' class="lt"':'')+'><strong>'+esc(i.h)+'.</strong> '+esc(i.s)+' '+esc(i.why)+' <a href="'+esc(i.url)+'" target="_blank" rel="noopener">'+esc(i.src)+'</a>.'+(i.tk.length?' <span class="tk">'+i.tk.map(t=>esc(t.toLowerCase())).join(' · ')+'</span>':'');
+    if(i.also.length&&st.src!=='wire')html+='<div class="fx-also">'+i.also.map(a=>'<p><span>From the letters.</span> '+esc(a.text)+' <a href="'+esc(a.url)+'" target="_blank" rel="noopener">'+esc(a.src)+'</a>.</p>').join('')+'</div>';
+    html+='</li>';});
+   out.innerHTML=html+'</ol>';}
+  render();
+  const s=F.sources;
+  cap.innerHTML='<b>Fluxus.</b> '+F.items.length+' items, '+fmt(F.from,{day:'numeric',month:'short'})+' to '+fmt(F.to,{day:'numeric',month:'short',year:'numeric'})+': '+s.wire.kept+' of '+s.wire.read+' wire rows from the <a href="'+esc(s.wire.url)+'">'+esc(s.wire.where)+'</a>, and '+s.letters.kept+' letter entries from <a href="'+esc(s.letters.url)+'">'+esc(s.letters.name)+'</a> (last read '+esc(s.letters.last_run)+'). '+F.rules.map(esc).join(' ');
+ }).catch(()=>{out.innerHTML='<p><i>The feed could not be loaded here; it opens on the published page.</i></p>';});}
