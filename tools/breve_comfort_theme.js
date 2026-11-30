@@ -3,7 +3,8 @@
  * 1. Fixes both vertical (dropped negative numbers) and horizontal (column drift across tables)
  *    alignment in Tabula Mercatuum, Rates, Stocks, and Archivum.
  * 2. Detects browser, viewport, pointer modality (touch vs. fine), OS font scale, and contrast/motion
- *    preferences to dynamically adjust font size, object scale, and paragraph alignment for comfort.
+ *    preferences to fill the screen gracefully with comfortable EB Garamond sizing and compact
+ *    editorial vertical rhythm (compensating for EB Garamond's small x-height on iPad/desktop).
  * 3. Provides a floating top-right theme switcher (inset cleanly inside the crimson double frame)
  *    with a Crucifix icon for Mensura Light Mode and a Crowned Marian Monogram icon for Marian
  *    Nocturne Dark Mode, plus an Aa comfort menu.
@@ -236,13 +237,13 @@
     }
     table.bm-price-tbl tbody td{
       vertical-align:top !important;
-      padding:6px 6px !important;
-      line-height:1.35 !important;
+      padding:7px 7px !important;
+      line-height:1.36 !important;
     }
     table.bm-price-tbl thead th{
       vertical-align:bottom !important;
       white-space:nowrap;
-      padding:5px 6px !important;
+      padding:6px 7px !important;
     }
     table.bm-price-tbl td.bm-num > *,
     table.bm-price-tbl td.bm-num span,
@@ -251,14 +252,14 @@
       margin-top:0 !important;
       padding-top:0 !important;
       vertical-align:top !important;
-      line-height:1.35 !important;
+      line-height:1.36 !important;
     }
     table.bm-price-tbl td.bm-range small,
     table.bm-price-tbl td.bm-range .sub,
     table.bm-price-tbl td.bm-range span:last-child{
       display:block;
-      margin-top:1px !important;
-      font-size:8.6pt;
+      margin-top:2px !important;
+      font-size:0.86em;
       line-height:1.2 !important;
     }
     table.bm-price-tbl th:first-child,
@@ -299,14 +300,75 @@
       text-overflow:ellipsis;
     }
 
-    /* ===== 2. Adaptive Comfort Typography & Object Sizing ===== */
+    /* ===== 2. Screen Full-Frame Fill & Generous EB Garamond Typography ===== */
     @media screen {
       body.bm-comfort-active{
-        font-size:var(--bm-font-size,11.5pt) !important;
-        line-height:var(--bm-line-height,1.44) !important;
+        font-size:var(--bm-font-size,15pt) !important;
+        line-height:var(--bm-line-height,1.46) !important;
       }
       body.bm-comfort-active main{
-        max-width:var(--bm-max-width,6.1in);
+        max-width:var(--bm-max-width, min(980px, calc(100vw - 1.15in))) !important;
+        width:100% !important;
+        padding-top:var(--bm-pad-top, .48in) !important;
+        padding-bottom:.65in !important;
+      }
+      /* Tighten masthead & top bar so rich content fills the iPad/desktop screen cleanly */
+      body.bm-comfort-active .tabs,
+      body.bm-comfort-active .tabbar,
+      body.bm-comfort-active nav[role="tablist"]{
+        padding-top:4px !important;
+        padding-bottom:6px !important;
+        margin-bottom:.14in !important;
+      }
+      body.bm-comfort-active .tabs button,
+      body.bm-comfort-active .tabbar button,
+      body.bm-comfort-active [role="tab"]{
+        font-size:var(--bm-tab-font, 10.6pt) !important;
+      }
+      body.bm-comfort-active .mast{
+        margin-bottom:.14in !important;
+      }
+      body.bm-comfort-active .mast h1{
+        font-size:var(--bm-h1-size, 46pt) !important;
+        margin:.06in 0 .04in !important;
+      }
+      body.bm-comfort-active .mast .sub{
+        font-size:var(--bm-sub-size, 15.5pt) !important;
+      }
+      body.bm-comfort-active .mast .date{
+        font-size:var(--bm-meta-size, 12pt) !important;
+        margin-top:.04in !important;
+      }
+      body.bm-comfort-active .mast svg{
+        max-height:28px;
+      }
+      body.bm-comfort-active .epi{
+        font-size:var(--bm-epi-size, 13pt) !important;
+        margin:.08in auto .04in !important;
+        max-width:7.2in !important;
+      }
+      body.bm-comfort-active .epi span{
+        font-size:var(--bm-small-size, 10.5pt) !important;
+      }
+      body.bm-comfort-active h2{
+        font-size:var(--bm-h2-size, 19pt) !important;
+        margin:.24in 0 .04in !important;
+      }
+      body.bm-comfort-active h2 em{
+        font-size:var(--bm-h2-em-size, 13.5pt) !important;
+      }
+      body.bm-comfort-active h3{
+        font-size:var(--bm-h3-size, 14pt) !important;
+      }
+      body.bm-comfort-active .lead{
+        font-size:var(--bm-lead-size, 15.5pt) !important;
+        line-height:var(--bm-line-height, 1.46) !important;
+        margin:.08in 0 .1in !important;
+      }
+      body.bm-comfort-active .lead::first-letter{
+        font-size:var(--bm-drop-size, 48pt) !important;
+        line-height:.80 !important;
+        padding:.04in .08in 0 0 !important;
       }
       body.bm-comfort-active p,
       body.bm-comfort-active .lead,
@@ -314,6 +376,16 @@
       body.bm-comfort-active .ltw-p{
         text-align:var(--bm-para-align,justify) !important;
         hyphens:var(--bm-hyphens,auto) !important;
+      }
+      body.bm-comfort-active .acts{
+        font-size:var(--bm-act-size, 12.5pt) !important;
+        line-height:1.4 !important;
+      }
+      body.bm-comfort-active .cap{
+        font-size:var(--bm-small-size, 11.2pt) !important;
+      }
+      body.bm-comfort-active .cap b{
+        font-size:var(--bm-small-size, 11.2pt) !important;
       }
       body.bm-comfort-active .acts div,
       body.bm-comfort-active .acts p,
@@ -336,7 +408,21 @@
         text-align:center !important;
       }
       body.bm-comfort-active table{
-        font-size:var(--bm-table-font,10pt) !important;
+        font-size:var(--bm-table-font,12.2pt) !important;
+      }
+      body.bm-comfort-active thead th{
+        font-size:var(--bm-th-font,10.5pt) !important;
+      }
+      body.bm-comfort-active .optio h3{
+        font-size:var(--bm-h3-size, 13pt) !important;
+      }
+      body.bm-comfort-active .optio p{
+        font-size:var(--bm-table-font, 12.2pt) !important;
+      }
+      body.bm-comfort-active .optio a.go,
+      body.bm-comfort-active a.go{
+        font-size:var(--bm-small-size, 11pt) !important;
+        padding:5px 14px !important;
       }
       body.bm-comfort-active .terrain,
       body.bm-comfort-active figure svg{
@@ -545,18 +631,17 @@
     :root[data-theme="nocturne"] .bm-neg{color:#F08277 !important}
     :root[data-theme="nocturne"] .bm-pos{color:#5FD394 !important}
 
-    /* ===== 4. Floating Theme (Crucifix / Marian) & Comfort Control Bar
-       Positioned cleanly INSIDE the top-right crimson double frame (never covering the corner diamond) ===== */
+    /* ===== 4. Floating Theme (Crucifix / Marian) & Comfort Control Bar ===== */
     .bm-ctrl{
       position:fixed;
-      top:calc(.34in + 14px);
+      top:calc(.34in + 12px);
       right:calc(.34in + 18px);
       z-index:2147483000;
       display:flex;
       align-items:center;
       gap:7px;
       zoom:var(--bm-inv-zoom, 1);
-      font:400 8.8pt/1.2 "IM FELL English SC",Georgia,serif;
+      font:400 9.2pt/1.2 "IM FELL English SC",Georgia,serif;
       letter-spacing:.04em;
     }
     .bm-ctrl-btn{
@@ -564,7 +649,7 @@
       align-items:center;
       justify-content:center;
       gap:6px;
-      padding:5px 11px;
+      padding:5px 12px;
       border-radius:999px;
       cursor:pointer;
       font:inherit;
@@ -622,17 +707,17 @@
 
     .bm-pop{
       position:fixed;
-      top:calc(.34in + 54px);
+      top:calc(.34in + 52px);
       right:calc(.34in + 18px);
       z-index:2147483001;
       zoom:var(--bm-inv-zoom, 1);
-      width:min(288px,calc(100vw - 24px));
-      padding:12px 14px;
+      width:min(296px,calc(100vw - 24px));
+      padding:13px 15px;
       border:2px double var(--red,#A11A1E);
       background:var(--surface,#FDFAF2);
       color:var(--ink,#22190F);
       box-shadow:0 10px 28px rgba(0,0,0,.22);
-      font:10pt/1.38 "EB Garamond",Garamond,Georgia,serif;
+      font:10.5pt/1.38 "EB Garamond",Garamond,Georgia,serif;
       text-align:left;
       hyphens:none;
       opacity:0;
@@ -661,13 +746,13 @@
     }
     .bm-pop h4{
       margin:0 0 4px;
-      font:400 10.5pt/1.2 "IM FELL English SC",Georgia,serif;
+      font:400 11pt/1.2 "IM FELL English SC",Georgia,serif;
       color:var(--red,#A11A1E);
       letter-spacing:.04em;
     }
     .bm-pop-env{
       margin:0 0 10px;
-      font-size:9pt;
+      font-size:9.5pt;
       font-style:italic;
       color:var(--soft,#5A4E3E);
       text-align:left !important;
@@ -681,7 +766,7 @@
       margin:7px 0;
     }
     .bm-pop-label{
-      font:400 9pt/1.2 "IM FELL English SC",Georgia,serif;
+      font:400 9.5pt/1.2 "IM FELL English SC",Georgia,serif;
       color:var(--soft,#5A4E3E);
     }
     .bm-seg{
@@ -695,8 +780,8 @@
       border-right:1px solid var(--hair,#D9CBAE);
       background:transparent;
       color:inherit;
-      font:400 8.5pt/1.2 "IM FELL English SC",Georgia,serif;
-      padding:3px 7px;
+      font:400 9pt/1.2 "IM FELL English SC",Georgia,serif;
+      padding:3px 8px;
       cursor:pointer;
     }
     .bm-seg button:last-child{border-right:0}
@@ -712,7 +797,7 @@
     @media (max-width:640px){
       .bm-ctrl{top:calc(.16in + 10px);right:calc(.16in + 12px);gap:5px}
       .bm-pop{top:calc(.16in + 46px);right:calc(.16in + 12px)}
-      .bm-ctrl-btn{padding:4px 8px;font-size:8.2pt;gap:4px}
+      .bm-ctrl-btn{padding:4px 8px;font-size:8.4pt;gap:4px}
       .bm-ctrl-btn .bm-ico{width:16px;height:16px}
     }
     @media print{
@@ -735,7 +820,6 @@
     document.head.appendChild(st);
   }
 
-  /* Keep floating controls crisp even when the brief's own script sets CSS zoom on html/body */
   function syncInverseZoom() {
     const htmlZoom = parseFloat(getComputedStyle(document.documentElement).zoom) || 1;
     const bodyZoom = parseFloat(getComputedStyle(document.body).zoom) || 1;
@@ -875,7 +959,7 @@
 
     let device = 'Desktop';
     if (isIphone || w <= 640) device = 'Phone';
-    else if (isIpad || (coarse && w <= 1180) || (w > 640 && w <= 900)) device = 'Tablet';
+    else if (isIpad || (coarse && w <= 1380) || (w > 640 && w <= 960)) device = 'Tablet';
     else if (w >= 1600) device = 'Large Display';
 
     const rootPx = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
@@ -894,45 +978,53 @@
     document.body.classList.toggle('bm-high-contrast', env.highContrast);
     document.body.classList.toggle('bm-reduced-motion', env.reducedMotion);
 
-    let basePt = 11.5;
-    let lineH = 1.44;
-    let maxW = '6.1in';
-    let objScale = 1;
-    let tablePt = 10;
+    // EB Garamond has a compact x-height; scale generously for screen comfort & fill the frame
+    let basePt = 14.8;
+    let lineH = 1.46;
+    let maxW = 'min(960px, calc(100vw - 1.2in))';
+    let padTop = '.46in';
+    let h1Pt = 46;
+    let tabPt = 10.6;
+    let tablePt = 12.2;
 
     if (env.device === 'Phone') {
-      basePt = 11.2;
+      basePt = 13.5;
       lineH = 1.48;
       maxW = '100%';
-      objScale = 0.85;
-      tablePt = 9.2;
+      padTop = '.38in';
+      h1Pt = 30;
+      tabPt = 10.2;
+      tablePt = 10.8;
     } else if (env.device === 'Tablet') {
-      basePt = 12.0;
-      lineH = 1.48;
-      maxW = 'min(6.4in, 86vw)';
-      objScale = 1.02;
-      tablePt = 10.0;
+      // iPad portrait & landscape: generous, book-like reading size filling the crimson frame
+      basePt = env.w >= 1000 ? 15.8 : 14.6;
+      lineH = 1.46;
+      maxW = 'min(1020px, calc(100vw - 1.05in))';
+      padTop = '.44in';
+      h1Pt = env.w >= 1000 ? 48 : 40;
+      tabPt = env.w >= 1000 ? 11.2 : 10.2;
+      tablePt = env.w >= 1000 ? 12.8 : 11.8;
     } else if (env.device === 'Large Display') {
-      basePt = 12.0;
+      basePt = 16.0;
       lineH = 1.48;
-      maxW = '6.5in';
-      objScale = 1.06;
-      tablePt = 10.4;
+      maxW = 'min(1080px, calc(100vw - 1.4in))';
+      padTop = '.5in';
+      h1Pt = 50;
+      tabPt = 11.4;
+      tablePt = 13.0;
     }
 
     basePt = basePt * env.osScale;
     tablePt = tablePt * env.osScale;
 
     const step = prefs.fontScale === 'auto' ? 0 : Number(prefs.fontScale) || 0;
-    basePt = Math.max(9.5, Math.min(17, basePt + step * 0.9));
-    tablePt = Math.max(8.2, Math.min(14, tablePt + step * 0.6));
+    basePt = Math.max(11.0, Math.min(21, basePt + step * 1.15));
+    tablePt = Math.max(9.5, Math.min(16.5, tablePt + step * 0.85));
 
     if (prefs.density === 'compact') {
-      lineH = Math.max(1.32, lineH - 0.1);
-      objScale *= 0.94;
+      lineH = Math.max(1.34, lineH - 0.1);
     } else if (prefs.density === 'comfort') {
       lineH = Math.min(1.62, lineH + 0.08);
-      objScale *= 1.06;
     }
 
     let align = prefs.align;
@@ -941,11 +1033,25 @@
     }
     const hyphens = align === 'justify' ? 'auto' : 'none';
 
+    const scaleRatio = basePt / 14.8;
     root.style.setProperty('--bm-font-size', basePt.toFixed(2) + 'pt');
+    root.style.setProperty('--bm-lead-size', (basePt * 1.05).toFixed(2) + 'pt');
+    root.style.setProperty('--bm-drop-size', (basePt * 3.15).toFixed(1) + 'pt');
     root.style.setProperty('--bm-line-height', lineH.toFixed(2));
     root.style.setProperty('--bm-max-width', maxW);
-    root.style.setProperty('--bm-object-scale', objScale.toFixed(2));
+    root.style.setProperty('--bm-pad-top', padTop);
+    root.style.setProperty('--bm-h1-size', (h1Pt * Math.min(1.15, Math.max(0.88, scaleRatio))).toFixed(1) + 'pt');
+    root.style.setProperty('--bm-sub-size', (basePt * 1.06).toFixed(2) + 'pt');
+    root.style.setProperty('--bm-meta-size', (basePt * 0.84).toFixed(2) + 'pt');
+    root.style.setProperty('--bm-epi-size', (basePt * 0.90).toFixed(2) + 'pt');
+    root.style.setProperty('--bm-h2-size', (basePt * 1.30).toFixed(2) + 'pt');
+    root.style.setProperty('--bm-h2-em-size', (basePt * 0.92).toFixed(2) + 'pt');
+    root.style.setProperty('--bm-h3-size', (basePt * 0.96).toFixed(2) + 'pt');
+    root.style.setProperty('--bm-act-size', (basePt * 0.88).toFixed(2) + 'pt');
+    root.style.setProperty('--bm-small-size', (basePt * 0.78).toFixed(2) + 'pt');
+    root.style.setProperty('--bm-tab-font', tabPt.toFixed(2) + 'pt');
     root.style.setProperty('--bm-table-font', tablePt.toFixed(2) + 'pt');
+    root.style.setProperty('--bm-th-font', (tablePt * 0.86).toFixed(2) + 'pt');
     root.style.setProperty('--bm-para-align', align);
     root.style.setProperty('--bm-hyphens', hyphens);
 
@@ -953,7 +1059,7 @@
 
     const envEl = document.getElementById('bm-pop-env');
     if (envEl) {
-      envEl.textContent = `${env.device} · ${env.browser} · ${env.w}px · ${env.coarse ? 'Touch' : 'Pointer'}`;
+      envEl.textContent = `${env.device} · ${env.browser} · ${env.w}px · ${basePt.toFixed(1)}pt`;
     }
   }
 

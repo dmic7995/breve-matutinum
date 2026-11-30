@@ -3,6 +3,7 @@
  * of the brief (Tabula Mercatuum, Nuntii, The week in your letters, Quae te exspectant,
  * Examina, and Tabula Laborum) directly into the opening drop-cap paragraph and a
  * Mensura-styled Conspectus strip + two-column Dispatches below it.
+ * Scales proportionally with --bm-font-size so iPad/desktop viewports feel rich and full.
  * Automatically adapts to Mensura Light Mode & Marian Nocturne Dark Mode.
  * Hidden in @media print and ?paged=1 US Letter PDF renders so PDF pagination stays untouched.
  */
@@ -46,13 +47,13 @@
 
     /* Mensura Booktabs Ledger Strip (Conspectus) */
     .bm-conspectus{
-      border-top:1.4px solid var(--ink,#22190F);
-      border-bottom:1.4px solid var(--ink,#22190F);
-      padding:.08in 0;
+      border-top:1.5px solid var(--ink,#22190F);
+      border-bottom:1.5px solid var(--ink,#22190F);
+      padding:.1in 0;
       margin:.06in 0 .14in;
       display:grid;
       grid-template-columns:repeat(4,minmax(0,1fr));
-      gap:.06in .1in;
+      gap:.08in .12in;
     }
     :root[data-theme="nocturne"] .bm-conspectus{
       border-top-color:#DFB668;
@@ -61,8 +62,8 @@
     .bm-stat{
       display:flex;
       flex-direction:column;
-      gap:2px;
-      padding:2px 6px 2px 10px;
+      gap:3px;
+      padding:4px 8px 4px 12px;
       border-left:.6px solid var(--hair,#D9CBAE);
       text-align:left;
       text-decoration:none !important;
@@ -82,13 +83,13 @@
       background:rgba(30,78,140,.32);
     }
     .bm-stat-k{
-      font:400 8.2pt/1.2 "IM FELL English SC",Georgia,serif;
+      font:400 calc(var(--bm-font-size,14.8pt) * 0.68)/1.2 "IM FELL English SC",Georgia,serif;
       letter-spacing:.05em;
       color:var(--red,#A11A1E);
       text-transform:lowercase;
     }
     .bm-stat-v{
-      font:600 12pt/1.18 "EB Garamond",Garamond,Georgia,serif;
+      font:600 calc(var(--bm-font-size,14.8pt) * 1.04)/1.18 "EB Garamond",Garamond,Georgia,serif;
       font-variant-numeric:tabular-nums lining-nums;
       color:var(--ink,#22190F);
       white-space:nowrap;
@@ -96,7 +97,7 @@
       text-overflow:ellipsis;
     }
     .bm-stat-sub{
-      font:italic 8.8pt/1.22 "EB Garamond",Garamond,Georgia,serif;
+      font:italic calc(var(--bm-font-size,14.8pt) * 0.76)/1.22 "EB Garamond",Garamond,Georgia,serif;
       font-variant-numeric:tabular-nums lining-nums;
       color:var(--soft,#5A4E3E);
       white-space:nowrap;
@@ -112,13 +113,13 @@
     .bm-dispatches{
       display:grid;
       grid-template-columns:repeat(2,minmax(0,1fr));
-      gap:.14in;
-      margin:.1in 0 .04in;
+      gap:.16in;
+      margin:.1in 0 .06in;
     }
     .bm-disp{
       background:var(--tint,#F1E3CF);
-      border-left:2.4px solid var(--red,#A11A1E);
-      padding:.1in .14in .11in;
+      border-left:2.6px solid var(--red,#A11A1E);
+      padding:.12in .16in .13in;
       text-align:left;
       hyphens:none;
     }
@@ -131,20 +132,20 @@
       align-items:baseline;
       justify-content:space-between;
       gap:8px;
-      margin:0 0 6px;
-      padding-bottom:4px;
+      margin:0 0 8px;
+      padding-bottom:5px;
       border-bottom:.6px solid var(--hair,#D9CBAE);
     }
     :root[data-theme="nocturne"] .bm-disp-h{
       border-bottom-color:#274470;
     }
     .bm-disp-title{
-      font:400 9.4pt/1.2 "IM FELL English SC",Georgia,serif;
+      font:400 calc(var(--bm-font-size,14.8pt) * 0.78)/1.2 "IM FELL English SC",Georgia,serif;
       letter-spacing:.05em;
       color:var(--red,#A11A1E);
     }
     .bm-disp-more{
-      font:400 8.2pt/1.2 "IM FELL English SC",Georgia,serif;
+      font:400 calc(var(--bm-font-size,14.8pt) * 0.68)/1.2 "IM FELL English SC",Georgia,serif;
       letter-spacing:.04em;
       color:var(--soft,#5A4E3E);
       text-decoration:none;
@@ -157,12 +158,12 @@
       margin:0;
       padding:0;
       display:grid;
-      gap:5px;
+      gap:6px;
     }
     .bm-disp li{
       position:relative;
-      padding-left:12px;
-      font:9.8pt/1.36 "EB Garamond",Garamond,Georgia,serif;
+      padding-left:14px;
+      font:calc(var(--bm-font-size,14.8pt) * 0.85)/1.38 "EB Garamond",Garamond,Georgia,serif;
       color:var(--ink,#22190F);
       text-align:left !important;
       hyphens:none !important;
@@ -358,8 +359,6 @@
       work;
     if (!hasAnything) return;
 
-    // 1. Weave the editorial continuation directly into p.lead so the crimson drop cap
-    //    wraps cleanly across 2–3 full lines of prose with zero orphaned float gap.
     const clauses = [];
     const mParts = [];
     if (markets['WTI']) mParts.push(`WTI at <span class="bm-hl">${markets['WTI'].close}</span> (${markets['WTI'].day})`);
@@ -369,7 +368,6 @@
       clauses.push(`On the tape, ${mParts.join(', ')}—full closes and spreads sit in <a class="bm-jump" data-jump="mercatus">Mercatus</a>.`);
     }
 
-    // Pick a Needs-You item that isn't already stated in the opening lead sentence
     const freshNeeds = needs.filter((item) => !alreadyInLead(leadText, item));
     if (freshNeeds.length) {
       const pick = freshNeeds[0].replace(/\.$/, '');
@@ -401,7 +399,6 @@
     wrap.className = 'bm-vivify';
     wrap.setAttribute('aria-label', 'Front page morning overview');
 
-    // 2. Mensura Booktabs Conspectus Strip (4 clickable glance metrics)
     const stats = [];
     if (markets['WTI']) {
       stats.push({
@@ -466,7 +463,6 @@
       wrap.appendChild(strip);
     }
 
-    // 3. Two-column Front Page Dispatches (Needs / Schedule + Nuntii / Letters)
     const dispGrid = document.createElement('div');
     dispGrid.className = 'bm-dispatches';
 
