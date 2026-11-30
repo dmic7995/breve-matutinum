@@ -4,8 +4,9 @@
  *    alignment in Tabula Mercatuum, Rates, Stocks, and Archivum.
  * 2. Detects browser, viewport, pointer modality (touch vs. fine), OS font scale, and contrast/motion
  *    preferences to dynamically adjust font size, object scale, and paragraph alignment for comfort.
- * 3. Provides a floating top-right theme switcher (iPad-zoom safe) with a Crucifix icon for Mensura
- *    Light Mode and a Crowned Marian Monogram icon for Marian Nocturne Dark Mode, plus an Aa menu.
+ * 3. Provides a floating top-right theme switcher (inset cleanly inside the crimson double frame)
+ *    with a Crucifix icon for Mensura Light Mode and a Crowned Marian Monogram icon for Marian
+ *    Nocturne Dark Mode, plus an Aa comfort menu.
  * 4. Smooth, calming transitions for theme shifts, tab/window switches, popovers, scrolling,
  *    and gentle fade-in reveals for all pictures.
  * Automatically disabled in @media print and ?paged=1 US Letter PDF renders.
@@ -233,8 +234,6 @@
       border-collapse:collapse;
       width:100%;
     }
-    /* Pin every cell in price tables to top baseline so multi-line Range/Date cells
-       never pull negative or positive numbers out of horizontal row alignment */
     table.bm-price-tbl tbody td{
       vertical-align:top !important;
       padding:6px 6px !important;
@@ -245,7 +244,6 @@
       white-space:nowrap;
       padding:5px 6px !important;
     }
-    /* Strip stray top-margins/block-offsets on negative-value wrappers inside cells */
     table.bm-price-tbl td.bm-num > *,
     table.bm-price-tbl td.bm-num span,
     table.bm-price-tbl td.bm-num p,
@@ -547,15 +545,16 @@
     :root[data-theme="nocturne"] .bm-neg{color:#F08277 !important}
     :root[data-theme="nocturne"] .bm-pos{color:#5FD394 !important}
 
-    /* ===== 4. Floating Theme (Crucifix / Marian) & Comfort Control Bar (iPad-Zoom Safe) ===== */
+    /* ===== 4. Floating Theme (Crucifix / Marian) & Comfort Control Bar
+       Positioned cleanly INSIDE the top-right crimson double frame (never covering the corner diamond) ===== */
     .bm-ctrl{
       position:fixed;
-      top:max(12px, env(safe-area-inset-top, 12px));
-      right:max(14px, env(safe-area-inset-right, 14px));
+      top:calc(.34in + 14px);
+      right:calc(.34in + 18px);
       z-index:2147483000;
       display:flex;
       align-items:center;
-      gap:6px;
+      gap:7px;
       zoom:var(--bm-inv-zoom, 1);
       font:400 8.8pt/1.2 "IM FELL English SC",Georgia,serif;
       letter-spacing:.04em;
@@ -574,7 +573,7 @@
       outline-offset:2px;
       background:rgba(253,250,242,.95);
       color:#22190F;
-      box-shadow:0 4px 14px rgba(34,25,15,.16);
+      box-shadow:0 4px 14px rgba(34,25,15,.14);
       backdrop-filter:blur(6px);
       -webkit-backdrop-filter:blur(6px);
       white-space:nowrap;
@@ -623,8 +622,8 @@
 
     .bm-pop{
       position:fixed;
-      top:max(52px, calc(env(safe-area-inset-top, 12px) + 40px));
-      right:max(14px, env(safe-area-inset-right, 14px));
+      top:calc(.34in + 54px);
+      right:calc(.34in + 18px);
       z-index:2147483001;
       zoom:var(--bm-inv-zoom, 1);
       width:min(288px,calc(100vw - 24px));
@@ -711,7 +710,8 @@
     }
 
     @media (max-width:640px){
-      .bm-ctrl{top:8px;right:8px;gap:5px}
+      .bm-ctrl{top:calc(.16in + 10px);right:calc(.16in + 12px);gap:5px}
+      .bm-pop{top:calc(.16in + 46px);right:calc(.16in + 12px)}
       .bm-ctrl-btn{padding:4px 8px;font-size:8.2pt;gap:4px}
       .bm-ctrl-btn .bm-ico{width:16px;height:16px}
     }
@@ -987,7 +987,6 @@
         let numMatches = 0;
         let nonEmpty = 0;
         colCells.forEach((td) => {
-          // Skip colspan status rows (e.g. "not connected (no OilPriceAPI key)")
           if (td.colSpan && td.colSpan > 1) return;
           const txt = (td.textContent || '').trim();
           if (!txt || txt === '—' || txt === '-' || txt === '–' || /^not\s/i.test(txt)) return;
@@ -1036,7 +1035,6 @@
       }
     });
 
-    // Harmonize column widths across sibling market & stock tables so headers and prices align vertically
     groups.forEach((items, sig) => {
       if (items.length < 2) return;
       const colCount = items[0].colCount;
@@ -1044,10 +1042,8 @@
 
       let widths = null;
       if (colCount === 6 && /range/.test(sig)) {
-        // Series · Close · Day · Week · Month · 52-wk range · date
         widths = [17, 14, 12, 12, 13, 32];
       } else if (colCount === 9 && /gold/.test(sig)) {
-        // Ticker · Close · Pre-market · 5Y · 1Y · 1M · 1W · 1D · ÷ Gold
         widths = [12, 10, 12, 11, 11, 11, 11, 11, 11];
       } else {
         const firstW = colCount >= 8 ? 16 : 20;
@@ -1217,7 +1213,6 @@
     });
 
     bar.append(themeBtn, aaBtn);
-    // Attach to documentElement so iPad Safari zoom on <body> never pushes fixed controls off-screen
     document.documentElement.append(bar, pop);
     applyTheme(currentTheme, false);
     syncInverseZoom();
@@ -1243,7 +1238,6 @@
       }, 120);
     });
 
-    // Re-check zoom after the brief's own resize/zoom script settles
     setTimeout(syncInverseZoom, 250);
     setTimeout(syncInverseZoom, 900);
 
