@@ -39,6 +39,10 @@ jobs:
           rsync -a --exclude '.git' --exclude '.github' --exclude '_site' ./ _site/
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
+      - name: Inject Energy Desk brief bridge
+        run: |
+          shopt -s nullglob
+          python3 tools/add_desk_links.py index.html data/archive/*.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
