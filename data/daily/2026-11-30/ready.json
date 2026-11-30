@@ -1,0 +1,29 @@
+{
+ "date": "2026-11-30",
+ "timezone": "America/New_York",
+ "gathered_at": "2026-11-30T07:21:25-05:00",
+ "gathered_by": "claude",
+ "files": [
+  "ordo.json",
+  "calendar.json",
+  "saint_mass.json",
+  "markets.json",
+  "inbox_letters.json",
+  "wire_news.json",
+  "work_status.json",
+  "task_runs.json"
+ ],
+ "headline_hint": "St Andrew; Philosophia Naturalis exam at 9; oil set for first monthly loss since June",
+ "unreachable": [
+  "calendar (unattended cloud run)",
+  "WCS (no OilPriceAPI key)",
+  "stock pre-market (gathered before 8 AM ET)",
+  "X timelines (no browser)",
+  "Cursus dashboard (not opened, token budget)",
+  "recent chats (no tool)",
+  "Mac library (no device)",
+  "Wikimedia portrait download (HTTP 429; Met Open Access used instead)",
+  "OPEC+ meeting outcome (not confirmed in search)",
+  "most banks, analysts, McKinsey, company outlooks (search budget)"
+ ]
+}
