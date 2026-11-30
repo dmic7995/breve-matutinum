@@ -8,6 +8,15 @@
 
   const isArchive = /\/data\/archive\//.test(location.pathname);
   const INDEX_URL = (isArchive ? '../../' : '') + 'data/energy_desk_index.json';
+  const COMFORT_URL = (isArchive ? '../../' : '') + 'tools/breve_comfort_theme.js';
+
+  // Ensure price table alignment, adaptive comfort engine, and Marian Nocturne theme load automatically
+  if (!window.__BREVE_COMFORT_LOADED && !document.querySelector('script[src*="breve_comfort_theme.js"]')) {
+    const s = document.createElement('script');
+    s.src = COMFORT_URL;
+    s.defer = true;
+    document.head.appendChild(s);
+  }
 
   const CSS = `
     /* Non-destructive screen typography & alignment guardrails */
@@ -288,14 +297,12 @@
 
   function extractTickers(el, stockKeys) {
     const found = new Set();
-    // 1. Explicit ticker spans (.tk in Nuntii or Fluxus)
     el.querySelectorAll('.tk, [data-tk]').forEach((node) => {
       const raw = (node.dataset.tk || node.textContent || '').toUpperCase();
       raw.split(/[^A-Z0-9:]+/).forEach((tok) => {
         if (stockKeys.has(tok)) found.add(tok);
       });
     });
-    // 2. Bold or standalone uppercase ticker mentions (skip 2-letter common words unless in .tk or bold)
     const AMBIGUOUS = new Set(['AR', 'NC']);
     el.querySelectorAll('strong, b').forEach((node) => {
       const raw = (node.textContent || '').trim();
@@ -364,7 +371,6 @@
     }
     decorateContainers(data);
 
-    // Re-run when Fluxus or tab panels render dynamically
     const obs = new MutationObserver(() => decorateContainers(data));
     obs.observe(document.body, { childList: true, subtree: true });
   }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Inject the Energy Desk news-to-brief bridge script into Breve Matutinum HTML pages.
+"""Inject the Energy Desk bridge and Comfort/Marian Nocturne theme scripts into Breve Matutinum HTML pages.
 
 Idempotent: safe to run after every Gemini or Claude assembly run.
 Usage:
@@ -11,21 +11,29 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-MARKER = 'tools/desk_links.js'
+SCRIPTS = [
+    'tools/breve_comfort_theme.js',
+    'tools/desk_links.js',
+]
 
 
 def patch_html(path: Path) -> bool:
     text = path.read_text(encoding='utf-8')
-    if MARKER in text:
+    prefix = '../../' if 'data/archive/' in path.as_posix() else ''
+    tags = []
+
+    for script in SCRIPTS:
+        if script not in text:
+            tags.append(f'<script src="{prefix}{script}" defer></script>\n')
+
+    if not tags:
         return False
 
-    rel = '../../tools/desk_links.js' if 'data/archive/' in path.as_posix() else 'tools/desk_links.js'
-    tag = f'<script src="{rel}" defer></script>\n'
-
+    block = ''.join(tags)
     if '</body>' in text:
-        updated = text.replace('</body>', f'{tag}</body>', 1)
+        updated = text.replace('</body>', f'{block}</body>', 1)
     else:
-        updated = text + '\n' + tag
+        updated = text + '\n' + block
 
     path.write_text(updated, encoding='utf-8')
     return True
