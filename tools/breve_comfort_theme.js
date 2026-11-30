@@ -1,11 +1,11 @@
 /* Breve Matutinum — Price Table Alignment, Adaptive Device Comfort,
  * Marian Nocturne Dark Mode & Calming Motion System
- * 1. Fixes price, yield, percentage, range, and sparkline alignment across all brief tables
- *    using tabular-nums, consistent right-alignment of headers + values, and sibling-table column locking.
+ * 1. Fixes both vertical (dropped negative numbers) and horizontal (column drift across tables)
+ *    alignment in Tabula Mercatuum, Rates, Stocks, and Archivum.
  * 2. Detects browser, viewport, pointer modality (touch vs. fine), OS font scale, and contrast/motion
  *    preferences to dynamically adjust font size, object scale, and paragraph alignment for comfort.
- * 3. Provides a floating top-right theme switcher with a Crucifix icon for Mensura Light Mode
- *    and a Crowned Marian Monogram icon for Marian Nocturne Dark Mode, plus an Aa comfort menu.
+ * 3. Provides a floating top-right theme switcher (iPad-zoom safe) with a Crucifix icon for Mensura
+ *    Light Mode and a Crowned Marian Monogram icon for Marian Nocturne Dark Mode, plus an Aa menu.
  * 4. Smooth, calming transitions for theme shifts, tab/window switches, popovers, scrolling,
  *    and gentle fade-in reveals for all pictures.
  * Automatically disabled in @media print and ?paged=1 US Letter PDF renders.
@@ -87,6 +87,7 @@
       --bm-dur-panel:480ms;
       --bm-dur-theme:640ms;
       --bm-dur-img:780ms;
+      --bm-inv-zoom:1;
     }
 
     @media screen {
@@ -142,7 +143,6 @@
         text-decoration-color var(--bm-dur-theme) var(--bm-ease-calm) !important;
     }
 
-    /* Atmospheric veil that gently breathes during Light <-> Nocturne switch */
     .bm-theme-veil{
       position:fixed;
       inset:0;
@@ -161,23 +161,15 @@
       opacity:1;
     }
 
-    /* Smooth tab/window entrance animation */
     @keyframes bmPanelEnter{
-      from{
-        opacity:0;
-        transform:translateY(8px);
-      }
-      to{
-        opacity:1;
-        transform:translateY(0);
-      }
+      from{opacity:0;transform:translateY(8px)}
+      to{opacity:1;transform:translateY(0)}
     }
     .bm-panel-enter{
       animation:bmPanelEnter var(--bm-dur-panel) var(--bm-ease-calm) both;
       will-change:opacity,transform;
     }
 
-    /* Smooth icon crossfade when switching Crucifix <-> Marian */
     @keyframes bmIconBreath{
       0%{opacity:.25;transform:scale(.88) rotate(-8deg)}
       100%{opacity:1;transform:scale(1) rotate(0deg)}
@@ -208,7 +200,6 @@
       }
     }
 
-    /* Smooth interactive links, tabs, and cards */
     @media screen {
       a, button, [role="tab"], .mod, .card, .optio, .optio a.go, details summary{
         transition:
@@ -224,7 +215,7 @@
       }
     }
 
-    /* ===== 1. Price & Data Table Alignment ===== */
+    /* ===== 1. Price & Data Table Alignment (Strict Row-Top Baseline + Column Locking) ===== */
     .bm-table-wrap{
       width:100%;
       overflow-x:auto;
@@ -242,14 +233,35 @@
       border-collapse:collapse;
       width:100%;
     }
-    table.bm-price-tbl th,
-    table.bm-price-tbl td{
-      vertical-align:middle;
-      padding:5px 6px;
+    /* Pin every cell in price tables to top baseline so multi-line Range/Date cells
+       never pull negative or positive numbers out of horizontal row alignment */
+    table.bm-price-tbl tbody td{
+      vertical-align:top !important;
+      padding:6px 6px !important;
+      line-height:1.35 !important;
     }
     table.bm-price-tbl thead th{
-      vertical-align:bottom;
+      vertical-align:bottom !important;
       white-space:nowrap;
+      padding:5px 6px !important;
+    }
+    /* Strip stray top-margins/block-offsets on negative-value wrappers inside cells */
+    table.bm-price-tbl td.bm-num > *,
+    table.bm-price-tbl td.bm-num span,
+    table.bm-price-tbl td.bm-num p,
+    table.bm-price-tbl td.bm-num div:not(.ed-bar){
+      margin-top:0 !important;
+      padding-top:0 !important;
+      vertical-align:top !important;
+      line-height:1.35 !important;
+    }
+    table.bm-price-tbl td.bm-range small,
+    table.bm-price-tbl td.bm-range .sub,
+    table.bm-price-tbl td.bm-range span:last-child{
+      display:block;
+      margin-top:1px !important;
+      font-size:8.6pt;
+      line-height:1.2 !important;
     }
     table.bm-price-tbl th:first-child,
     table.bm-price-tbl td:first-child{
@@ -261,12 +273,11 @@
       white-space:nowrap !important;
       font-variant-numeric:tabular-nums lining-nums !important;
       font-feature-settings:"tnum" 1,"lnum" 1 !important;
-      vertical-align:middle !important;
     }
     th.bm-spark, td.bm-spark{
       text-align:right !important;
       white-space:nowrap !important;
-      vertical-align:middle !important;
+      vertical-align:top !important;
       font-variant-numeric:tabular-nums lining-nums !important;
       padding-left:4px !important;
       padding-right:4px !important;
@@ -283,7 +294,7 @@
       line-height:1.15;
     }
     table.bm-fixed{
-      table-layout:fixed;
+      table-layout:fixed !important;
     }
     table.bm-fixed td:first-child{
       overflow:hidden;
@@ -536,15 +547,16 @@
     :root[data-theme="nocturne"] .bm-neg{color:#F08277 !important}
     :root[data-theme="nocturne"] .bm-pos{color:#5FD394 !important}
 
-    /* ===== 4. Floating Theme (Crucifix / Marian) & Comfort Control Bar ===== */
+    /* ===== 4. Floating Theme (Crucifix / Marian) & Comfort Control Bar (iPad-Zoom Safe) ===== */
     .bm-ctrl{
       position:fixed;
-      top:12px;
-      right:14px;
+      top:max(12px, env(safe-area-inset-top, 12px));
+      right:max(14px, env(safe-area-inset-right, 14px));
       z-index:2147483000;
       display:flex;
       align-items:center;
       gap:6px;
+      zoom:var(--bm-inv-zoom, 1);
       font:400 8.8pt/1.2 "IM FELL English SC",Georgia,serif;
       letter-spacing:.04em;
     }
@@ -609,12 +621,12 @@
       color:#DFB668;
     }
 
-    /* Smooth animated Comfort Popover (no abrupt display:none snap) */
     .bm-pop{
       position:fixed;
-      top:52px;
-      right:14px;
+      top:max(52px, calc(env(safe-area-inset-top, 12px) + 40px));
+      right:max(14px, env(safe-area-inset-right, 14px));
       z-index:2147483001;
+      zoom:var(--bm-inv-zoom, 1);
       width:min(288px,calc(100vw - 24px));
       padding:12px 14px;
       border:2px double var(--red,#A11A1E);
@@ -723,6 +735,15 @@
     document.head.appendChild(st);
   }
 
+  /* Keep floating controls crisp even when the brief's own script sets CSS zoom on html/body */
+  function syncInverseZoom() {
+    const htmlZoom = parseFloat(getComputedStyle(document.documentElement).zoom) || 1;
+    const bodyZoom = parseFloat(getComputedStyle(document.body).zoom) || 1;
+    const effective = (htmlZoom !== 1 ? htmlZoom : bodyZoom) || 1;
+    const inv = effective > 0.2 ? 1 / effective : 1;
+    document.documentElement.style.setProperty('--bm-inv-zoom', inv.toFixed(4));
+  }
+
   /* ===== Gentle Picture Fade-In Engine ===== */
   let imgObserver = null;
 
@@ -744,7 +765,6 @@
     } else {
       img.addEventListener('load', done, { once: true });
       img.addEventListener('error', () => img.classList.add('bm-img-in'), { once: true });
-      // Fallback safety so no image is ever stuck hidden
       setTimeout(() => img.classList.add('bm-img-in'), 1800);
     }
   }
@@ -783,9 +803,8 @@
   function animatePanelIn(el) {
     if (!el || prefersReducedMotion()) return;
     el.classList.remove('bm-panel-enter');
-    void el.offsetWidth; // trigger gentle reflow for fresh entrance
+    void el.offsetWidth;
     el.classList.add('bm-panel-enter');
-    // Re-trigger image fade-in for any newly revealed pictures inside the tab
     el.querySelectorAll('img').forEach((img) => {
       if (!img.classList.contains('bm-img-in')) revealImage(img);
     });
@@ -830,7 +849,6 @@
 
     attach();
 
-    // Also catch hashchange / tab clicks smoothly
     window.addEventListener('hashchange', () => {
       setTimeout(() => {
         document.querySelectorAll(panelSelector).forEach((el) => {
@@ -889,11 +907,11 @@
       objScale = 0.85;
       tablePt = 9.2;
     } else if (env.device === 'Tablet') {
-      basePt = 12.2;
-      lineH = 1.5;
+      basePt = 12.0;
+      lineH = 1.48;
       maxW = 'min(6.4in, 86vw)';
       objScale = 1.02;
-      tablePt = 10.2;
+      tablePt = 10.0;
     } else if (env.device === 'Large Display') {
       basePt = 12.0;
       lineH = 1.48;
@@ -931,6 +949,8 @@
     root.style.setProperty('--bm-para-align', align);
     root.style.setProperty('--bm-hyphens', hyphens);
 
+    syncInverseZoom();
+
     const envEl = document.getElementById('bm-pop-env');
     if (envEl) {
       envEl.textContent = `${env.device} · ${env.browser} · ${env.w}px · ${env.coarse ? 'Touch' : 'Pointer'}`;
@@ -939,6 +959,7 @@
 
   /* ===== Price Table Alignment & Column Harmonizer ===== */
   const NUM_HEAD_RE = /^(close|price|pre-?market|pre-?bell|day|1d|1w|1m|1y|5y|week|month|wtd|mtd|52-?wk|range|yield|gold|wti|silver|s&p|spx|us\s*10y|÷\s*gold|\/\s*gold|chg|change|net|open|high|low|days|bps?|spread)/i;
+  const RANGE_HEAD_RE = /(52-?wk|range)/i;
   const SPARK_HEAD_RE = /^(5y|1y|1m|1w|1d)$/i;
   const NUM_VAL_RE = /^[\s$€£¥+\-−–—]*\d[\d,.\s%bp–—\-+x×÷]*(\s*\*)?$/;
 
@@ -961,10 +982,13 @@
         const colCells = bodyRows.map((tr) => tr.children[idx]).filter(Boolean);
         const hasSvg = colCells.some((td) => td.querySelector('svg'));
         const isSpark = hasSvg || SPARK_HEAD_RE.test(hText);
+        const isRange = RANGE_HEAD_RE.test(hText);
 
         let numMatches = 0;
         let nonEmpty = 0;
         colCells.forEach((td) => {
+          // Skip colspan status rows (e.g. "not connected (no OilPriceAPI key)")
+          if (td.colSpan && td.colSpan > 1) return;
           const txt = (td.textContent || '').trim();
           if (!txt || txt === '—' || txt === '-' || txt === '–' || /^not\s/i.test(txt)) return;
           nonEmpty++;
@@ -975,15 +999,23 @@
           else if (/^\+\d/.test(txt)) td.classList.add('bm-pos');
         });
 
-        const isNumeric = isSpark || NUM_HEAD_RE.test(hText) || (nonEmpty > 0 && numMatches / nonEmpty >= 0.55);
+        const isNumeric = isSpark || isRange || NUM_HEAD_RE.test(hText) || (nonEmpty > 0 && numMatches / nonEmpty >= 0.55);
 
         if (isSpark) {
           th.classList.add('bm-spark');
-          colCells.forEach((td) => td.classList.add('bm-spark'));
+          colCells.forEach((td) => {
+            if (!td.colSpan || td.colSpan === 1) td.classList.add('bm-spark');
+          });
           numericCols++;
         } else if (isNumeric) {
           th.classList.add('bm-num');
-          colCells.forEach((td) => td.classList.add('bm-num'));
+          if (isRange) th.classList.add('bm-range');
+          colCells.forEach((td) => {
+            if (!td.colSpan || td.colSpan === 1) {
+              td.classList.add('bm-num');
+              if (isRange) td.classList.add('bm-range');
+            }
+          });
           numericCols++;
         }
       });
@@ -1004,16 +1036,29 @@
       }
     });
 
-    groups.forEach((items) => {
+    // Harmonize column widths across sibling market & stock tables so headers and prices align vertically
+    groups.forEach((items, sig) => {
       if (items.length < 2) return;
       const colCount = items[0].colCount;
       if (colCount < 4) return;
-      const firstW = colCount >= 8 ? 16 : 22;
-      const restW = ((100 - firstW) / (colCount - 1)).toFixed(2);
+
+      let widths = null;
+      if (colCount === 6 && /range/.test(sig)) {
+        // Series · Close · Day · Week · Month · 52-wk range · date
+        widths = [17, 14, 12, 12, 13, 32];
+      } else if (colCount === 9 && /gold/.test(sig)) {
+        // Ticker · Close · Pre-market · 5Y · 1Y · 1M · 1W · 1D · ÷ Gold
+        widths = [12, 10, 12, 11, 11, 11, 11, 11, 11];
+      } else {
+        const firstW = colCount >= 8 ? 16 : 20;
+        const restW = (100 - firstW) / (colCount - 1);
+        widths = [firstW, ...Array(colCount - 1).fill(restW)];
+      }
+
       items.forEach(({ tbl, ths }) => {
         tbl.classList.add('bm-fixed');
         ths.forEach((th, i) => {
-          th.style.width = (i === 0 ? firstW : restW) + '%';
+          th.style.width = Number(widths[i]).toFixed(2) + '%';
         });
       });
     });
@@ -1172,8 +1217,10 @@
     });
 
     bar.append(themeBtn, aaBtn);
-    document.body.append(bar, pop);
+    // Attach to documentElement so iPad Safari zoom on <body> never pushes fixed controls off-screen
+    document.documentElement.append(bar, pop);
     applyTheme(currentTheme, false);
+    syncInverseZoom();
   }
 
   function init() {
@@ -1190,8 +1237,15 @@
     let resizeTimer = null;
     window.addEventListener('resize', () => {
       clearTimeout(resizeTimer);
-      resizeTimer = setTimeout(() => applyComfort(prefs), 120);
+      resizeTimer = setTimeout(() => {
+        applyComfort(prefs);
+        syncInverseZoom();
+      }, 120);
     });
+
+    // Re-check zoom after the brief's own resize/zoom script settles
+    setTimeout(syncInverseZoom, 250);
+    setTimeout(syncInverseZoom, 900);
 
     const obs = new MutationObserver(() => {
       classifyAndAlignTables();
