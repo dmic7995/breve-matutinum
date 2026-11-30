@@ -1,6 +1,6 @@
 /* Energy Desk <-> Breve Matutinum News-to-Brief Bridge
  * Scans Nuntii and Fluxus news items for stocks covered on dmic7995/energy-desk
- * and attaches inline Mensura-styled "Desk Brief" retrieval actions.
+ * and attaches cleanly aligned, Mensura-styled "Desk Brief" retrieval actions.
  * Hidden automatically in print and ?paged=1 PDF renders.
  */
 (function () {
@@ -10,56 +10,163 @@
   const INDEX_URL = (isArchive ? '../../' : '') + 'data/energy_desk_index.json';
 
   const CSS = `
-    .ed-bar{display:inline-flex;flex-wrap:wrap;gap:5px;margin-left:6px;vertical-align:baseline}
+    /* Non-destructive screen typography & alignment guardrails */
+    @media screen {
+      .acts div, .acts p { text-align: left !important; hyphens: none !important; }
+      .cap { text-align: left !important; hyphens: none !important; }
+      .optio, .optio p { text-align: left !important; hyphens: none !important; }
+      ol.items li::before { width: .28in; text-align: right; }
+    }
+    @media screen and (max-width: 640px) {
+      .frame.fixed { top: .16in !important; bottom: .16in !important; left: .16in !important; right: .16in !important; }
+      main { padding-left: .38in !important; padding-right: .38in !important; }
+      ol.items li { text-align: left !important; }
+    }
+
+    /* Desk Brief inline action strip: sits cleanly below text so justified lines never stretch */
+    .ed-bar{
+      display:flex;
+      flex-wrap:wrap;
+      align-items:center;
+      gap:5px;
+      margin:5px 0 2px;
+      text-align:left;
+      hyphens:none;
+    }
+    td .ed-bar{
+      margin:4px 0 0;
+      gap:4px;
+    }
     .ed-chip{
-      font:400 8.5pt "IM FELL English SC",Georgia,serif;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      box-sizing:border-box;
+      font:400 8.5pt/1.2 "IM FELL English SC",Georgia,serif;
       letter-spacing:.04em;
       color:var(--red,#A11A1E);
       background:var(--tint,#F1E3CF);
       border:1px solid var(--red,#A11A1E);
       border-radius:2px;
-      padding:1px 6px;
+      padding:2px 7px;
       cursor:pointer;
       text-decoration:none;
-      line-height:1.25;
+      white-space:nowrap;
       transition:background .15s,color .15s;
+    }
+    td .ed-chip{
+      font-size:7.8pt;
+      padding:1px 5px;
     }
     .ed-chip:hover,.ed-chip:focus-visible{
       background:var(--red,#A11A1E);
       color:var(--paper,#F7F0DE);
       outline:none;
     }
+
+    /* Modal dialog: explicit alignment & safe viewport sizing */
     .ed-modal-bg{
-      position:fixed;inset:0;z-index:9999;
-      background:rgba(34,25,15,.48);
-      display:flex;align-items:center;justify-content:center;
+      position:fixed;
+      inset:0;
+      z-index:9999;
+      background:rgba(34,25,15,.52);
+      display:flex;
+      align-items:center;
+      justify-content:center;
       padding:16px;
+      box-sizing:border-box;
+      text-align:left;
     }
     .ed-modal-bg[hidden]{display:none!important}
     .ed-card{
+      box-sizing:border-box;
       background:var(--paper,#F7F0DE);
       color:var(--ink,#22190F);
       border:3.2px double var(--red,#A11A1E);
-      max-width:440px;width:100%;
+      max-width:min(430px,calc(100vw - 32px));
+      max-height:calc(100dvh - 32px);
+      overflow-y:auto;
+      width:100%;
       padding:16px 20px 18px;
       box-shadow:0 12px 32px rgba(0,0,0,.25);
       font:11pt/1.42 "EB Garamond",Garamond,Georgia,serif;
+      text-align:left;
+      hyphens:none;
     }
-    .ed-card-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;border-bottom:.8px solid var(--hair,#D9CBAE);padding-bottom:6px;margin-bottom:10px}
-    .ed-card-title{margin:0;font:400 13pt "IM FELL English SC",serif;color:var(--red,#A11A1E);letter-spacing:.04em}
-    .ed-card-close{background:none;border:0;font-size:18pt;line-height:1;color:var(--soft,#5A4E3E);cursor:pointer;padding:0 4px}
-    .ed-card-meta{font-size:9.5pt;color:var(--soft,#5A4E3E);margin:0 0 10px}
-    .ed-card-actions{display:grid;gap:8px;margin-top:10px}
+    .ed-card-head{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:10px;
+      border-bottom:.8px solid var(--hair,#D9CBAE);
+      padding-bottom:7px;
+      margin-bottom:10px;
+    }
+    .ed-card-title{
+      margin:0;
+      font:400 12.5pt/1.25 "IM FELL English SC",Georgia,serif;
+      color:var(--red,#A11A1E);
+      letter-spacing:.04em;
+      text-align:left;
+    }
+    .ed-card-close{
+      flex-shrink:0;
+      width:28px;
+      height:28px;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      background:none;
+      border:1px solid transparent;
+      border-radius:2px;
+      font:400 16pt/1 Georgia,serif;
+      color:var(--soft,#5A4E3E);
+      cursor:pointer;
+      padding:0;
+    }
+    .ed-card-close:hover,.ed-card-close:focus-visible{
+      color:var(--red,#A11A1E);
+      border-color:var(--hair,#D9CBAE);
+      outline:none;
+    }
+    .ed-card-meta{
+      font:italic 10pt/1.38 "EB Garamond",Garamond,Georgia,serif;
+      color:var(--soft,#5A4E3E);
+      margin:0 0 12px;
+      text-align:left;
+      hyphens:none;
+    }
+    .ed-card-actions{
+      display:grid;
+      gap:8px;
+      margin-top:8px;
+    }
     .ed-btn{
-      display:block;text-align:center;
-      font:400 9.5pt "IM FELL English SC",serif;letter-spacing:.05em;
-      padding:6px 12px;border-radius:2px;text-decoration:none;cursor:pointer;
-      border:1px solid var(--red,#A11A1E);color:var(--red,#A11A1E);background:transparent;
+      box-sizing:border-box;
+      width:100%;
+      display:block;
+      text-align:center;
+      font:400 9.5pt/1.3 "IM FELL English SC",Georgia,serif;
+      letter-spacing:.05em;
+      padding:7px 12px;
+      border-radius:2px;
+      text-decoration:none;
+      cursor:pointer;
+      border:1px solid var(--red,#A11A1E);
+      color:var(--red,#A11A1E);
+      background:transparent;
     }
-    .ed-btn:hover{background:var(--tint,#F1E3CF)}
+    .ed-btn:hover,.ed-btn:focus-visible{background:var(--tint,#F1E3CF);outline:none}
     .ed-btn-primary{background:var(--red,#A11A1E);color:var(--paper,#F7F0DE)}
-    .ed-btn-primary:hover{background:#7F1418;color:var(--paper,#F7F0DE)}
-    .ed-copy-note{font-size:9pt;font-style:italic;color:var(--soft,#5A4E3E);margin:6px 0 0;min-height:1.2em}
+    .ed-btn-primary:hover,.ed-btn-primary:focus-visible{background:#7F1418;color:var(--paper,#F7F0DE)}
+    .ed-copy-note{
+      font:italic 9.2pt/1.35 "EB Garamond",Garamond,Georgia,serif;
+      color:var(--soft,#5A4E3E);
+      margin:8px 0 0;
+      min-height:1.2em;
+      text-align:left;
+      hyphens:none;
+    }
     @media print{.ed-bar,.ed-modal-bg{display:none!important}}
     .paged .ed-bar,.paged .ed-modal-bg{display:none!important}
   `;
@@ -223,7 +330,7 @@
       if (!tks.length) return;
       el.dataset.edLinked = '1';
 
-      const bar = document.createElement('span');
+      const bar = document.createElement('div');
       bar.className = 'ed-bar';
       tks.forEach((tk) => {
         const entry = stocks[tk];
