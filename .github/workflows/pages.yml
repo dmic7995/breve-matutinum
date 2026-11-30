@@ -42,7 +42,7 @@ jobs:
       - name: Inject Energy Desk brief bridge
         run: |
           shopt -s nullglob
-          python3 tools/add_desk_links.py index.html data/archive/*.html
+          python3 tools/add_desk_links.py _site/index.html _site/data/archive/*.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
