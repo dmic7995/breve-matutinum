@@ -1,7 +1,8 @@
 /* Breve Matutinum — Domus Front Page Vivifier (Conspectus Diei)
- * Enriches the opening front page (Domus) by drawing live elements from the rest
+ * Enriches the opening front page (Domus) by weaving live elements from the rest
  * of the brief (Tabula Mercatuum, Nuntii, The week in your letters, Quae te exspectant,
- * Examina, and Tabula Laborum) into a cohesive, Mensura-styled executive introduction.
+ * Examina, and Tabula Laborum) directly into the opening drop-cap paragraph and a
+ * Mensura-styled Conspectus strip + two-column Dispatches below it.
  * Automatically adapts to Mensura Light Mode & Marian Nocturne Dark Mode.
  * Hidden in @media print and ?paged=1 US Letter PDF renders so PDF pagination stays untouched.
  */
@@ -11,8 +12,31 @@
   if (/paged=1/.test(location.search)) return;
 
   const CSS = `
+    /* Keep the blackletter drop cap cleanly contained to p.lead so it never bleeds downward */
+    p.lead::after{
+      content:"";
+      display:table;
+      clear:both;
+    }
+    .bm-lead-ext .bm-hl{
+      color:var(--red,#A11A1E);
+      font-variant-numeric:tabular-nums lining-nums;
+      white-space:nowrap;
+    }
+    .bm-lead-ext a.bm-jump{
+      color:var(--red,#A11A1E);
+      text-decoration:underline;
+      text-decoration-color:var(--hair,#D9CBAE);
+      text-underline-offset:2px;
+      cursor:pointer;
+    }
+    .bm-lead-ext a.bm-jump:hover{
+      text-decoration-color:var(--red,#A11A1E);
+    }
+
     .bm-vivify{
-      margin:.14in 0 .2in;
+      clear:both;
+      margin:.1in 0 .16in;
       animation:bmVivifyIn 540ms cubic-bezier(0.22,1,0.36,1) both;
     }
     @keyframes bmVivifyIn{
@@ -20,37 +44,15 @@
       to{opacity:1;transform:translateY(0)}
     }
 
-    /* Second lead paragraph that weaves markets, news & work into the intro */
-    .bm-viv-prose{
-      margin:.08in 0 .16in !important;
-      font:11.2pt/1.46 "EB Garamond",Garamond,Georgia,serif;
-      color:var(--ink,#22190F);
-    }
-    .bm-viv-prose .bm-hl{
-      color:var(--red,#A11A1E);
-      font-variant-numeric:tabular-nums lining-nums;
-      white-space:nowrap;
-    }
-    .bm-viv-prose a.bm-jump{
-      color:var(--red,#A11A1E);
-      text-decoration:underline;
-      text-decoration-color:var(--hair,#D9CBAE);
-      text-underline-offset:2px;
-      cursor:pointer;
-    }
-    .bm-viv-prose a.bm-jump:hover{
-      text-decoration-color:var(--red,#A11A1E);
-    }
-
     /* Mensura Booktabs Ledger Strip (Conspectus) */
     .bm-conspectus{
       border-top:1.4px solid var(--ink,#22190F);
       border-bottom:1.4px solid var(--ink,#22190F);
-      padding:.1in 0;
-      margin:.12in 0 .16in;
+      padding:.08in 0;
+      margin:.06in 0 .14in;
       display:grid;
       grid-template-columns:repeat(4,minmax(0,1fr));
-      gap:.08in .12in;
+      gap:.06in .1in;
     }
     :root[data-theme="nocturne"] .bm-conspectus{
       border-top-color:#DFB668;
@@ -86,7 +88,7 @@
       text-transform:lowercase;
     }
     .bm-stat-v{
-      font:600 12.2pt/1.18 "EB Garamond",Garamond,Georgia,serif;
+      font:600 12pt/1.18 "EB Garamond",Garamond,Georgia,serif;
       font-variant-numeric:tabular-nums lining-nums;
       color:var(--ink,#22190F);
       white-space:nowrap;
@@ -110,8 +112,8 @@
     .bm-dispatches{
       display:grid;
       grid-template-columns:repeat(2,minmax(0,1fr));
-      gap:.16in;
-      margin:.12in 0 .06in;
+      gap:.14in;
+      margin:.1in 0 .04in;
     }
     .bm-disp{
       background:var(--tint,#F1E3CF);
@@ -180,8 +182,8 @@
       .bm-stat:nth-child(3){border-left:0;padding-left:2px}
       .bm-dispatches{grid-template-columns:1fr}
     }
-    @media print{.bm-vivify{display:none!important}}
-    .paged .bm-vivify{display:none!important}
+    @media print{.bm-vivify,.bm-lead-ext{display:none!important}}
+    .paged .bm-vivify,.paged .bm-lead-ext{display:none!important}
   `;
 
   function injectStyle() {
@@ -210,7 +212,6 @@
     location.hash = '#' + tabId;
   }
 
-  /* Extract real market rows from Tabula Mercatuum tables already in DOM */
   function extractMarkets() {
     const wanted = ['WTI', 'Brent', 'Gold', 'Silver', 'S&P 500', 'US 10y'];
     const found = {};
@@ -229,18 +230,6 @@
     return found;
   }
 
-  /* Extract market lead sentence from Mercatus section if present */
-  function extractMarketLead() {
-    const h2 = [...document.querySelectorAll('h2')].find((el) =>
-      /Tabula Mercatuum/i.test(el.textContent || '')
-    );
-    if (!h2) return '';
-    let n = h2.nextElementSibling;
-    while (n && n.tagName !== 'P' && n.tagName !== 'TABLE') n = n.nextElementSibling;
-    return n && n.tagName === 'P' ? cleanText(n.textContent) : '';
-  }
-
-  /* Extract top items from Quae te exspectant (Needs you) */
   function extractNeedsYou() {
     const h2 = [...document.querySelectorAll('h2')].find((el) =>
       /Quae te exspectant/i.test(el.textContent || '')
@@ -261,7 +250,6 @@
     return items;
   }
 
-  /* Extract next upcoming Exam from Examina table */
   function extractNextExam() {
     const h2 = [...document.querySelectorAll('h2')].find((el) =>
       /Examina/i.test(el.textContent || '')
@@ -285,7 +273,6 @@
     return null;
   }
 
-  /* Extract top Nuntii headlines & The week in your letters lead */
   function extractNews() {
     const h2 = [...document.querySelectorAll('h2')].find((el) =>
       /Nuntii/i.test(el.textContent || '')
@@ -313,7 +300,6 @@
     return { headlines: headlines.slice(0, 4), letterLead };
   }
 
-  /* Extract Cursus / Tabula Laborum highlights */
   function extractWork() {
     const h2 = [...document.querySelectorAll('h2')].find((el) =>
       /Tabula Laborum/i.test(el.textContent || '')
@@ -346,11 +332,18 @@
     return '';
   }
 
+  function alreadyInLead(leadText, phrase) {
+    const normLead = leadText.toLowerCase();
+    const stem = phrase.toLowerCase().replace(/[^a-z0-9\s]/g, '').trim().slice(0, 22);
+    return stem.length >= 6 && normLead.includes(stem);
+  }
+
   function buildVivifiedIntro() {
     if (document.getElementById('bm-vivify')) return;
     const lead = document.querySelector('p.lead');
     if (!lead) return;
 
+    const leadText = cleanText(lead.textContent);
     const markets = extractMarkets();
     const needs = extractNeedsYou();
     const nextExam = extractNextExam();
@@ -365,12 +358,8 @@
       work;
     if (!hasAnything) return;
 
-    const wrap = document.createElement('section');
-    wrap.id = 'bm-vivify';
-    wrap.className = 'bm-vivify';
-    wrap.setAttribute('aria-label', 'Front page morning overview');
-
-    // 1. Vivified second paragraph weaving markets, news, and work into the introduction
+    // 1. Weave the editorial continuation directly into p.lead so the crimson drop cap
+    //    wraps cleanly across 2–3 full lines of prose with zero orphaned float gap.
     const clauses = [];
     const mParts = [];
     if (markets['WTI']) mParts.push(`WTI at <span class="bm-hl">${markets['WTI'].close}</span> (${markets['WTI'].day})`);
@@ -380,24 +369,37 @@
       clauses.push(`On the tape, ${mParts.join(', ')}—full closes and spreads sit in <a class="bm-jump" data-jump="mercatus">Mercatus</a>.`);
     }
 
-    if (needs.length) {
-      const firstNeed = needs[0].replace(/\.$/, '');
-      const more = needs.length > 1 ? ` (+${needs.length - 1} more in <a class="bm-jump" data-jump="quae">Quae te exspectant</a>)` : '';
-      clauses.push(`Calling for attention today: <em>${firstNeed}</em>${more}.`);
-    } else if (nextExam) {
-      clauses.push(`Next on the exam sheet: <em>${nextExam.exam}</em> (${nextExam.day}${nextExam.hour ? ', ' + nextExam.hour : ''}) in <a class="bm-jump" data-jump="examina">Examina</a>.`);
+    // Pick a Needs-You item that isn't already stated in the opening lead sentence
+    const freshNeeds = needs.filter((item) => !alreadyInLead(leadText, item));
+    if (freshNeeds.length) {
+      const pick = freshNeeds[0].replace(/\.$/, '');
+      const more = freshNeeds.length > 1 ? ` (+${freshNeeds.length - 1} more in <a class="bm-jump" data-jump="quae">Quae te exspectant</a>)` : ` (see <a class="bm-jump" data-jump="quae">Quae te exspectant</a>)`;
+      clauses.push(`Also waiting on your desk: <em>${pick}</em>${more}.`);
+    } else if (needs.length) {
+      clauses.push(`${needs.length} item${needs.length === 1 ? '' : 's'} sit in <a class="bm-jump" data-jump="quae">Quae te exspectant</a>.`);
     }
 
     if (news.headlines.length) {
       clauses.push(`Leading the morning wire in <a class="bm-jump" data-jump="nuntii">Nuntii</a>: ${news.headlines[0]}.`);
     }
 
-    if (clauses.length) {
-      const p = document.createElement('p');
-      p.className = 'bm-viv-prose';
-      p.innerHTML = clauses.join(' ');
-      wrap.appendChild(p);
+    if (clauses.length && !lead.querySelector('.bm-lead-ext')) {
+      const ext = document.createElement('span');
+      ext.className = 'bm-lead-ext';
+      ext.innerHTML = ' ' + clauses.join(' ');
+      lead.appendChild(ext);
+      ext.querySelectorAll('[data-jump]').forEach((el) => {
+        el.addEventListener('click', (e) => {
+          e.preventDefault();
+          jumpToTab(el.dataset.jump);
+        });
+      });
     }
+
+    const wrap = document.createElement('section');
+    wrap.id = 'bm-vivify';
+    wrap.className = 'bm-vivify';
+    wrap.setAttribute('aria-label', 'Front page morning overview');
 
     // 2. Mensura Booktabs Conspectus Strip (4 clickable glance metrics)
     const stats = [];
@@ -439,7 +441,7 @@
     stats.push({
       k: needs.length ? 'needs you' : 'tabula laborum',
       v: needs.length ? `${needs.length} item${needs.length === 1 ? '' : 's'}` : (work && work.tasks ? work.tasks.state : 'Clear'),
-      sub: needs.length ? needs[0] : (work && work.logica ? `Logica ${work.logica.state}` : 'All trackers current'),
+      sub: (freshNeeds[0] || needs[0]) || (work && work.logica ? `Logica ${work.logica.state}` : 'All trackers current'),
       cls: '',
       tab: needs.length ? 'quae' : 'tabula'
     });
@@ -521,7 +523,6 @@
 
   function init() {
     injectStyle();
-    // Run after the brief's own tab script has partitioned sections into panels
     setTimeout(buildVivifiedIntro, 180);
   }
 
