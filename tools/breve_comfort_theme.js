@@ -1,10 +1,13 @@
-/* Breve Matutinum — Price Table Alignment, Adaptive Device Comfort & Marian Nocturne Dark Mode
+/* Breve Matutinum — Price Table Alignment, Adaptive Device Comfort,
+ * Marian Nocturne Dark Mode & Calming Motion System
  * 1. Fixes price, yield, percentage, range, and sparkline alignment across all brief tables
  *    using tabular-nums, consistent right-alignment of headers + values, and sibling-table column locking.
  * 2. Detects browser, viewport, pointer modality (touch vs. fine), OS font scale, and contrast/motion
  *    preferences to dynamically adjust font size, object scale, and paragraph alignment for comfort.
  * 3. Provides a floating top-right theme switcher with a Crucifix icon for Mensura Light Mode
  *    and a Crowned Marian Monogram icon for Marian Nocturne Dark Mode, plus an Aa comfort menu.
+ * 4. Smooth, calming transitions for theme shifts, tab/window switches, popovers, scrolling,
+ *    and gentle fade-in reveals for all pictures.
  * Automatically disabled in @media print and ?paged=1 US Letter PDF renders.
  */
 (function () {
@@ -72,7 +75,155 @@
     try { localStorage.setItem(STORAGE_THEME, t); } catch {}
   }
 
+  function prefersReducedMotion() {
+    return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  }
+
   const CSS = `
+    :root{
+      --bm-ease-calm:cubic-bezier(0.22, 1, 0.36, 1);
+      --bm-ease-soft:cubic-bezier(0.25, 0.8, 0.25, 1);
+      --bm-dur-fast:280ms;
+      --bm-dur-panel:480ms;
+      --bm-dur-theme:640ms;
+      --bm-dur-img:780ms;
+    }
+
+    @media screen {
+      html{
+        scroll-behavior:smooth;
+      }
+    }
+
+    /* ===== 0. Calming Theme Crossfade, Window/Tab Transitions & Image Fade-In ===== */
+    html.bm-theme-shifting,
+    html.bm-theme-shifting body,
+    html.bm-theme-shifting .frame,
+    html.bm-theme-shifting .frame::after,
+    html.bm-theme-shifting .frame i,
+    html.bm-theme-shifting main,
+    html.bm-theme-shifting h1,
+    html.bm-theme-shifting h2,
+    html.bm-theme-shifting h3,
+    html.bm-theme-shifting h4,
+    html.bm-theme-shifting p,
+    html.bm-theme-shifting a,
+    html.bm-theme-shifting table,
+    html.bm-theme-shifting th,
+    html.bm-theme-shifting td,
+    html.bm-theme-shifting .optio,
+    html.bm-theme-shifting .optio a.go,
+    html.bm-theme-shifting .exemplum,
+    html.bm-theme-shifting .mod,
+    html.bm-theme-shifting .card,
+    html.bm-theme-shifting .bar,
+    html.bm-theme-shifting .bar > span,
+    html.bm-theme-shifting .tabs,
+    html.bm-theme-shifting .tabbar,
+    html.bm-theme-shifting nav[role="tablist"],
+    html.bm-theme-shifting [role="tab"],
+    html.bm-theme-shifting .ed-chip,
+    html.bm-theme-shifting .ed-card,
+    html.bm-theme-shifting .ed-btn,
+    html.bm-theme-shifting .bm-ctrl-btn,
+    html.bm-theme-shifting .bm-pop,
+    html.bm-theme-shifting svg path,
+    html.bm-theme-shifting svg circle,
+    html.bm-theme-shifting svg polyline,
+    html.bm-theme-shifting svg text{
+      transition:
+        background-color var(--bm-dur-theme) var(--bm-ease-calm),
+        color var(--bm-dur-theme) var(--bm-ease-calm),
+        border-color var(--bm-dur-theme) var(--bm-ease-calm),
+        outline-color var(--bm-dur-theme) var(--bm-ease-calm),
+        box-shadow var(--bm-dur-theme) var(--bm-ease-calm),
+        fill var(--bm-dur-theme) var(--bm-ease-calm),
+        stroke var(--bm-dur-theme) var(--bm-ease-calm),
+        text-decoration-color var(--bm-dur-theme) var(--bm-ease-calm) !important;
+    }
+
+    /* Atmospheric veil that gently breathes during Light <-> Nocturne switch */
+    .bm-theme-veil{
+      position:fixed;
+      inset:0;
+      z-index:2147482990;
+      pointer-events:none;
+      opacity:0;
+      transition:opacity 360ms var(--bm-ease-soft);
+    }
+    .bm-theme-veil.to-nocturne{
+      background:radial-gradient(ellipse 90% 60% at 50% 0%,rgba(24,45,82,.38),rgba(11,21,40,.46));
+    }
+    .bm-theme-veil.to-mensura{
+      background:radial-gradient(ellipse 90% 60% at 50% 0%,rgba(253,250,242,.42),rgba(247,240,222,.36));
+    }
+    .bm-theme-veil.is-active{
+      opacity:1;
+    }
+
+    /* Smooth tab/window entrance animation */
+    @keyframes bmPanelEnter{
+      from{
+        opacity:0;
+        transform:translateY(8px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+    .bm-panel-enter{
+      animation:bmPanelEnter var(--bm-dur-panel) var(--bm-ease-calm) both;
+      will-change:opacity,transform;
+    }
+
+    /* Smooth icon crossfade when switching Crucifix <-> Marian */
+    @keyframes bmIconBreath{
+      0%{opacity:.25;transform:scale(.88) rotate(-8deg)}
+      100%{opacity:1;transform:scale(1) rotate(0deg)}
+    }
+    .bm-ico-anim{
+      animation:bmIconBreath 420ms var(--bm-ease-calm) both;
+    }
+
+    /* Gentle picture fade-in */
+    @media screen {
+      img.bm-img-fade{
+        opacity:0;
+        transform:translateY(4px) scale(0.992);
+        filter:blur(1.5px);
+        transition:
+          opacity var(--bm-dur-img) var(--bm-ease-calm),
+          transform var(--bm-dur-img) var(--bm-ease-calm),
+          filter var(--bm-dur-img) var(--bm-ease-calm);
+        will-change:opacity,transform,filter;
+      }
+      img.bm-img-fade.bm-img-in{
+        opacity:1;
+        transform:translateY(0) scale(1);
+        filter:none;
+      }
+      :root[data-theme="nocturne"] img.bm-img-fade.bm-img-in{
+        filter:brightness(.9) contrast(1.04);
+      }
+    }
+
+    /* Smooth interactive links, tabs, and cards */
+    @media screen {
+      a, button, [role="tab"], .mod, .card, .optio, .optio a.go, details summary{
+        transition:
+          color var(--bm-dur-fast) var(--bm-ease-soft),
+          background-color var(--bm-dur-fast) var(--bm-ease-soft),
+          border-color var(--bm-dur-fast) var(--bm-ease-soft),
+          opacity var(--bm-dur-fast) var(--bm-ease-soft),
+          transform var(--bm-dur-fast) var(--bm-ease-calm),
+          box-shadow var(--bm-dur-fast) var(--bm-ease-soft);
+      }
+      .mod:hover, .card:hover{
+        transform:translateY(-1.5px);
+      }
+    }
+
     /* ===== 1. Price & Data Table Alignment ===== */
     .bm-table-wrap{
       width:100%;
@@ -196,11 +347,20 @@
         --soft:#D6E4F7;
         --grey:#AEC7E6;
       }
+      body.bm-reduced-motion,
+      body.bm-reduced-motion *{
+        scroll-behavior:auto !important;
+      }
       body.bm-reduced-motion *,
       body.bm-reduced-motion *::before,
       body.bm-reduced-motion *::after{
         animation-duration:0.001ms !important;
         transition-duration:0.001ms !important;
+      }
+      body.bm-reduced-motion img.bm-img-fade{
+        opacity:1 !important;
+        transform:none !important;
+        filter:none !important;
       }
     }
 
@@ -348,7 +508,6 @@
     }
     :root[data-theme="nocturne"] img{
       border-radius:2px;
-      filter:brightness(.9) contrast(1.04);
     }
     :root[data-theme="nocturne"] .ed-chip{
       background:#12213D !important;
@@ -407,13 +566,19 @@
       backdrop-filter:blur(6px);
       -webkit-backdrop-filter:blur(6px);
       white-space:nowrap;
-      transition:background .18s ease,color .18s ease,border-color .18s ease,transform .15s ease;
+      transition:
+        background-color 320ms var(--bm-ease-calm),
+        color 320ms var(--bm-ease-calm),
+        border-color 320ms var(--bm-ease-calm),
+        outline-color 320ms var(--bm-ease-calm),
+        box-shadow 320ms var(--bm-ease-calm),
+        transform 280ms var(--bm-ease-calm);
     }
     .bm-ctrl-btn .bm-ico{
       display:block;
       flex-shrink:0;
       color:#A11A1E;
-      transition:color .18s ease;
+      transition:color 320ms var(--bm-ease-calm),transform 360ms var(--bm-ease-calm);
     }
     .bm-ctrl-btn:hover,.bm-ctrl-btn:focus-visible{
       background:#A11A1E;
@@ -443,6 +608,8 @@
     :root[data-theme="nocturne"] .bm-ctrl-btn:focus-visible .bm-ico{
       color:#DFB668;
     }
+
+    /* Smooth animated Comfort Popover (no abrupt display:none snap) */
     .bm-pop{
       position:fixed;
       top:52px;
@@ -457,8 +624,25 @@
       font:10pt/1.38 "EB Garamond",Garamond,Georgia,serif;
       text-align:left;
       hyphens:none;
+      opacity:0;
+      visibility:hidden;
+      pointer-events:none;
+      transform:translateY(-8px) scale(0.985);
+      transform-origin:top right;
+      transition:
+        opacity 320ms var(--bm-ease-calm),
+        transform 360ms var(--bm-ease-calm),
+        visibility 320ms var(--bm-ease-calm),
+        background-color var(--bm-dur-theme) var(--bm-ease-calm),
+        border-color var(--bm-dur-theme) var(--bm-ease-calm),
+        color var(--bm-dur-theme) var(--bm-ease-calm);
     }
-    .bm-pop[hidden]{display:none!important}
+    .bm-pop.is-open{
+      opacity:1;
+      visibility:visible;
+      pointer-events:auto;
+      transform:translateY(0) scale(1);
+    }
     :root[data-theme="nocturne"] .bm-pop{
       background:#12213D;
       color:#EEF4FC;
@@ -520,13 +704,15 @@
       .bm-ctrl-btn .bm-ico{width:16px;height:16px}
     }
     @media print{
-      .bm-ctrl,.bm-pop{display:none!important}
+      .bm-ctrl,.bm-pop,.bm-theme-veil{display:none!important}
+      img.bm-img-fade{opacity:1!important;transform:none!important;filter:none!important}
       :root[data-theme="nocturne"]{
         --paper:#F7F0DE !important;--ink:#22190F !important;--red:#A11A1E !important;
       }
       :root[data-theme="nocturne"] body{background:#F7F0DE !important;color:#22190F !important}
     }
-    .paged .bm-ctrl,.paged .bm-pop{display:none!important}
+    .paged .bm-ctrl,.paged .bm-pop,.paged .bm-theme-veil{display:none!important}
+    .paged img.bm-img-fade{opacity:1!important;transform:none!important;filter:none!important}
   `;
 
   function injectStyle() {
@@ -535,6 +721,127 @@
     st.id = 'bm-comfort-style';
     st.textContent = CSS;
     document.head.appendChild(st);
+  }
+
+  /* ===== Gentle Picture Fade-In Engine ===== */
+  let imgObserver = null;
+
+  function revealImage(img) {
+    if (!img || img.classList.contains('bm-img-in')) return;
+    const done = () => {
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          img.classList.add('bm-img-in');
+        });
+      });
+    };
+    if (img.complete && img.naturalWidth > 0) {
+      if (typeof img.decode === 'function') {
+        img.decode().then(done, done);
+      } else {
+        done();
+      }
+    } else {
+      img.addEventListener('load', done, { once: true });
+      img.addEventListener('error', () => img.classList.add('bm-img-in'), { once: true });
+      // Fallback safety so no image is ever stuck hidden
+      setTimeout(() => img.classList.add('bm-img-in'), 1800);
+    }
+  }
+
+  function setupImageFadeIns() {
+    if (prefersReducedMotion()) return;
+
+    if (!imgObserver && 'IntersectionObserver' in window) {
+      imgObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              revealImage(entry.target);
+              imgObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { rootMargin: '80px 0px 80px 0px', threshold: 0.01 }
+      );
+    }
+
+    document.querySelectorAll('img').forEach((img) => {
+      if (img.dataset.bmFadeInit === '1') return;
+      img.dataset.bmFadeInit = '1';
+      img.classList.add('bm-img-fade');
+
+      if (imgObserver) {
+        imgObserver.observe(img);
+      } else {
+        revealImage(img);
+      }
+    });
+  }
+
+  /* ===== Smooth Tab / Window Panel Transitions ===== */
+  function animatePanelIn(el) {
+    if (!el || prefersReducedMotion()) return;
+    el.classList.remove('bm-panel-enter');
+    void el.offsetWidth; // trigger gentle reflow for fresh entrance
+    el.classList.add('bm-panel-enter');
+    // Re-trigger image fade-in for any newly revealed pictures inside the tab
+    el.querySelectorAll('img').forEach((img) => {
+      if (!img.classList.contains('bm-img-in')) revealImage(img);
+    });
+  }
+
+  function watchTabTransitions() {
+    const panelSelector = '[role="tabpanel"], .panel, .tab-panel, section[data-tab]';
+
+    const obs = new MutationObserver((mutations) => {
+      const revealed = new Set();
+      mutations.forEach((m) => {
+        if (m.type === 'attributes') {
+          const el = m.target;
+          if (!el || !el.matches || !el.matches(panelSelector)) return;
+          const isVisible =
+            !el.hidden &&
+            el.style.display !== 'none' &&
+            getComputedStyle(el).display !== 'none';
+          if (isVisible && el.dataset.bmWasVisible !== '1') {
+            el.dataset.bmWasVisible = '1';
+            revealed.add(el);
+          } else if (!isVisible) {
+            el.dataset.bmWasVisible = '0';
+          }
+        }
+      });
+      revealed.forEach((el) => animatePanelIn(el));
+    });
+
+    const attach = () => {
+      document.querySelectorAll(panelSelector).forEach((el) => {
+        if (el.dataset.bmWatch === '1') return;
+        el.dataset.bmWatch = '1';
+        const isVisible =
+          !el.hidden &&
+          el.style.display !== 'none' &&
+          getComputedStyle(el).display !== 'none';
+        el.dataset.bmWasVisible = isVisible ? '1' : '0';
+        obs.observe(el, { attributes: true, attributeFilter: ['hidden', 'style', 'class', 'aria-hidden'] });
+      });
+    };
+
+    attach();
+
+    // Also catch hashchange / tab clicks smoothly
+    window.addEventListener('hashchange', () => {
+      setTimeout(() => {
+        document.querySelectorAll(panelSelector).forEach((el) => {
+          if (!el.hidden && getComputedStyle(el).display !== 'none') {
+            animatePanelIn(el);
+          }
+        });
+      }, 20);
+    });
+
+    return attach;
   }
 
   /* ===== Environment & Browser Comfort Detection ===== */
@@ -555,7 +862,7 @@
 
     const rootPx = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
     const osScale = Math.max(0.85, Math.min(1.45, rootPx / 16));
-    const reducedMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    const reducedMotion = prefersReducedMotion();
     const highContrast = !!(window.matchMedia && window.matchMedia('(prefers-contrast: more)').matches);
 
     return { w, device, browser, coarse, osScale, reducedMotion, highContrast };
@@ -712,21 +1019,66 @@
     });
   }
 
-  /* ===== Theme (Crucifix / Marian) & Comfort UI ===== */
-  function applyTheme(theme) {
-    document.documentElement.setAttribute('data-theme', theme);
-    const btn = document.getElementById('bm-theme-btn');
-    if (btn) {
-      if (theme === 'nocturne') {
-        btn.innerHTML = `${ICON_MARIAN}<span class="bm-lbl">Nocturne</span>`;
-        btn.setAttribute('aria-label', 'Marian Nocturne dark mode active — switch to Mensura light mode');
-        btn.title = 'Marian Nocturne Dark Mode — click for Mensura Light Mode';
-      } else {
-        btn.innerHTML = `${ICON_CRUCIFIX}<span class="bm-lbl">Mensura</span>`;
-        btn.setAttribute('aria-label', 'Mensura light mode active — switch to Marian Nocturne dark mode');
-        btn.title = 'Mensura Light Mode — click for Marian Nocturne Dark Mode';
+  /* ===== Theme (Crucifix / Marian) with Calming Crossfade ===== */
+  let veilEl = null;
+  let shiftTimer = null;
+
+  function ensureVeil() {
+    if (veilEl) return veilEl;
+    veilEl = document.createElement('div');
+    veilEl.className = 'bm-theme-veil';
+    veilEl.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(veilEl);
+    return veilEl;
+  }
+
+  function applyTheme(theme, animate) {
+    const root = document.documentElement;
+
+    const commitTheme = () => {
+      root.setAttribute('data-theme', theme);
+      const btn = document.getElementById('bm-theme-btn');
+      if (btn) {
+        if (theme === 'nocturne') {
+          btn.innerHTML = `${ICON_MARIAN}<span class="bm-lbl">Nocturne</span>`;
+          btn.setAttribute('aria-label', 'Marian Nocturne dark mode active — switch to Mensura light mode');
+          btn.title = 'Marian Nocturne Dark Mode — click for Mensura Light Mode';
+        } else {
+          btn.innerHTML = `${ICON_CRUCIFIX}<span class="bm-lbl">Mensura</span>`;
+          btn.setAttribute('aria-label', 'Mensura light mode active — switch to Marian Nocturne dark mode');
+          btn.title = 'Mensura Light Mode — click for Marian Nocturne Dark Mode';
+        }
+        if (animate && !prefersReducedMotion()) {
+          const ico = btn.querySelector('.bm-ico');
+          if (ico) ico.classList.add('bm-ico-anim');
+        }
       }
+    };
+
+    if (!animate || prefersReducedMotion()) {
+      commitTheme();
+      return;
     }
+
+    clearTimeout(shiftTimer);
+    const veil = ensureVeil();
+    veil.classList.remove('to-nocturne', 'to-mensura', 'is-active');
+    veil.classList.add(theme === 'nocturne' ? 'to-nocturne' : 'to-mensura');
+    root.classList.add('bm-theme-shifting');
+
+    requestAnimationFrame(() => {
+      veil.classList.add('is-active');
+      setTimeout(() => {
+        commitTheme();
+        requestAnimationFrame(() => {
+          veil.classList.remove('is-active');
+        });
+      }, 140);
+    });
+
+    shiftTimer = setTimeout(() => {
+      root.classList.remove('bm-theme-shifting');
+    }, 760);
   }
 
   function buildControls(prefs, initialTheme) {
@@ -744,7 +1096,7 @@
     themeBtn.addEventListener('click', () => {
       currentTheme = currentTheme === 'nocturne' ? 'mensura' : 'nocturne';
       saveTheme(currentTheme);
-      applyTheme(currentTheme);
+      applyTheme(currentTheme, true);
     });
 
     const aaBtn = document.createElement('button');
@@ -752,12 +1104,13 @@
     aaBtn.type = 'button';
     aaBtn.className = 'bm-ctrl-btn';
     aaBtn.textContent = 'Aa';
+    aaBtn.setAttribute('aria-expanded', 'false');
     aaBtn.title = 'Adjust reading comfort (size, alignment, density)';
 
     const pop = document.createElement('div');
     pop.id = 'bm-pop';
     pop.className = 'bm-pop';
-    pop.hidden = true;
+    pop.setAttribute('aria-hidden', 'true');
 
     const h4 = document.createElement('h4');
     h4.textContent = 'Reading Comfort';
@@ -765,6 +1118,12 @@
     envP.id = 'bm-pop-env';
     envP.className = 'bm-pop-env';
     pop.append(h4, envP);
+
+    function setPopOpen(open) {
+      pop.classList.toggle('is-open', open);
+      pop.setAttribute('aria-hidden', String(!open));
+      aaBtn.setAttribute('aria-expanded', String(open));
+    }
 
     function makeSegRow(label, options, key) {
       const row = document.createElement('div');
@@ -801,28 +1160,32 @@
 
     aaBtn.addEventListener('click', (e) => {
       e.stopPropagation();
-      pop.hidden = !pop.hidden;
+      setPopOpen(!pop.classList.contains('is-open'));
     });
     document.addEventListener('click', (e) => {
-      if (!pop.hidden && !pop.contains(e.target) && e.target !== aaBtn) pop.hidden = true;
+      if (pop.classList.contains('is-open') && !pop.contains(e.target) && e.target !== aaBtn) {
+        setPopOpen(false);
+      }
     });
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && !pop.hidden) pop.hidden = true;
+      if (e.key === 'Escape' && pop.classList.contains('is-open')) setPopOpen(false);
     });
 
     bar.append(themeBtn, aaBtn);
     document.body.append(bar, pop);
-    applyTheme(currentTheme);
+    applyTheme(currentTheme, false);
   }
 
   function init() {
     injectStyle();
     const prefs = loadPrefs();
     const theme = loadTheme();
-    applyTheme(theme);
+    applyTheme(theme, false);
     buildControls(prefs, theme);
     applyComfort(prefs);
     classifyAndAlignTables();
+    setupImageFadeIns();
+    const attachTabs = watchTabTransitions();
 
     let resizeTimer = null;
     window.addEventListener('resize', () => {
@@ -830,7 +1193,11 @@
       resizeTimer = setTimeout(() => applyComfort(prefs), 120);
     });
 
-    const obs = new MutationObserver(() => classifyAndAlignTables());
+    const obs = new MutationObserver(() => {
+      classifyAndAlignTables();
+      setupImageFadeIns();
+      if (attachTabs) attachTabs();
+    });
     obs.observe(document.body, { childList: true, subtree: true });
   }
 

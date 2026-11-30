@@ -1,6 +1,7 @@
 /* Energy Desk <-> Breve Matutinum News-to-Brief Bridge
  * Scans Nuntii and Fluxus news items for stocks covered on dmic7995/energy-desk
- * and attaches cleanly aligned, Mensura-styled "Desk Brief" retrieval actions.
+ * and attaches cleanly aligned, Mensura-styled "Desk Brief" retrieval actions
+ * with smooth, calming modal open/close transitions.
  * Hidden automatically in print and ?paged=1 PDF renders.
  */
 (function () {
@@ -61,7 +62,11 @@
       cursor:pointer;
       text-decoration:none;
       white-space:nowrap;
-      transition:background .15s,color .15s;
+      transition:
+        background-color 280ms cubic-bezier(0.22,1,0.36,1),
+        color 280ms cubic-bezier(0.22,1,0.36,1),
+        border-color 280ms cubic-bezier(0.22,1,0.36,1),
+        transform 260ms cubic-bezier(0.22,1,0.36,1);
     }
     td .ed-chip{
       font-size:7.8pt;
@@ -70,23 +75,36 @@
     .ed-chip:hover,.ed-chip:focus-visible{
       background:var(--red,#A11A1E);
       color:var(--paper,#F7F0DE);
+      transform:translateY(-1px);
       outline:none;
     }
 
-    /* Modal dialog: explicit alignment & safe viewport sizing */
+    /* Modal dialog: calm fade + gentle rise (no sudden snap) */
     .ed-modal-bg{
       position:fixed;
       inset:0;
-      z-index:9999;
-      background:rgba(34,25,15,.52);
+      z-index:2147483010;
+      background:rgba(15,20,30,.46);
+      backdrop-filter:blur(4px);
+      -webkit-backdrop-filter:blur(4px);
       display:flex;
       align-items:center;
       justify-content:center;
       padding:16px;
       box-sizing:border-box;
       text-align:left;
+      opacity:0;
+      visibility:hidden;
+      pointer-events:none;
+      transition:
+        opacity 360ms cubic-bezier(0.22,1,0.36,1),
+        visibility 360ms cubic-bezier(0.22,1,0.36,1);
     }
-    .ed-modal-bg[hidden]{display:none!important}
+    .ed-modal-bg.is-open{
+      opacity:1;
+      visibility:visible;
+      pointer-events:auto;
+    }
     .ed-card{
       box-sizing:border-box;
       background:var(--paper,#F7F0DE);
@@ -97,10 +115,19 @@
       overflow-y:auto;
       width:100%;
       padding:16px 20px 18px;
-      box-shadow:0 12px 32px rgba(0,0,0,.25);
+      box-shadow:0 16px 38px rgba(0,0,0,.28);
       font:11pt/1.42 "EB Garamond",Garamond,Georgia,serif;
       text-align:left;
       hyphens:none;
+      opacity:0;
+      transform:translateY(12px) scale(0.985);
+      transition:
+        opacity 380ms cubic-bezier(0.22,1,0.36,1),
+        transform 420ms cubic-bezier(0.22,1,0.36,1);
+    }
+    .ed-modal-bg.is-open .ed-card{
+      opacity:1;
+      transform:translateY(0) scale(1);
     }
     .ed-card-head{
       display:flex;
@@ -132,6 +159,7 @@
       color:var(--soft,#5A4E3E);
       cursor:pointer;
       padding:0;
+      transition:color 240ms ease,border-color 240ms ease;
     }
     .ed-card-close:hover,.ed-card-close:focus-visible{
       color:var(--red,#A11A1E);
@@ -164,8 +192,13 @@
       border:1px solid var(--red,#A11A1E);
       color:var(--red,#A11A1E);
       background:transparent;
+      transition:
+        background-color 280ms cubic-bezier(0.22,1,0.36,1),
+        color 280ms cubic-bezier(0.22,1,0.36,1),
+        border-color 280ms cubic-bezier(0.22,1,0.36,1),
+        transform 240ms cubic-bezier(0.22,1,0.36,1);
     }
-    .ed-btn:hover,.ed-btn:focus-visible{background:var(--tint,#F1E3CF);outline:none}
+    .ed-btn:hover,.ed-btn:focus-visible{background:var(--tint,#F1E3CF);transform:translateY(-1px);outline:none}
     .ed-btn-primary{background:var(--red,#A11A1E);color:var(--paper,#F7F0DE)}
     .ed-btn-primary:hover,.ed-btn-primary:focus-visible{background:#7F1418;color:var(--paper,#F7F0DE)}
     .ed-copy-note{
@@ -189,16 +222,23 @@
   }
 
   let modalBg = null;
+
+  function closeModal() {
+    if (!modalBg) return;
+    modalBg.classList.remove('is-open');
+    modalBg.setAttribute('aria-hidden', 'true');
+  }
+
   function ensureModal() {
     if (modalBg) return modalBg;
     modalBg = document.createElement('div');
     modalBg.className = 'ed-modal-bg';
-    modalBg.hidden = true;
+    modalBg.setAttribute('aria-hidden', 'true');
     modalBg.addEventListener('click', (e) => {
-      if (e.target === modalBg) modalBg.hidden = true;
+      if (e.target === modalBg) closeModal();
     });
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && modalBg && !modalBg.hidden) modalBg.hidden = true;
+      if (e.key === 'Escape' && modalBg && modalBg.classList.contains('is-open')) closeModal();
     });
     document.body.appendChild(modalBg);
     return modalBg;
@@ -236,7 +276,7 @@
     closeBtn.type = 'button';
     closeBtn.setAttribute('aria-label', 'Close');
     closeBtn.textContent = '×';
-    closeBtn.addEventListener('click', () => (bg.hidden = true));
+    closeBtn.addEventListener('click', closeModal);
     head.append(h, closeBtn);
 
     const pMeta = document.createElement('p');
@@ -292,7 +332,11 @@
 
     card.append(head, pMeta, actions, copyNote);
     bg.appendChild(card);
-    bg.hidden = false;
+
+    requestAnimationFrame(() => {
+      bg.classList.add('is-open');
+      bg.setAttribute('aria-hidden', 'false');
+    });
   }
 
   function extractTickers(el, stockKeys) {
