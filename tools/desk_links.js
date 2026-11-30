@@ -8,15 +8,23 @@
   if (/paged=1/.test(location.search)) return;
 
   const isArchive = /\/data\/archive\//.test(location.pathname);
-  const INDEX_URL = (isArchive ? '../../' : '') + 'data/energy_desk_index.json';
-  const COMFORT_URL = (isArchive ? '../../' : '') + 'tools/breve_comfort_theme.js';
+  const PREFIX = isArchive ? '../../' : '';
+  const INDEX_URL = PREFIX + 'data/energy_desk_index.json';
+  const COMFORT_URL = PREFIX + 'tools/breve_comfort_theme.js?v=20261130e';
+  const VIVIFY_URL = PREFIX + 'tools/domus_vivify.js?v=20261130e';
 
-  // Ensure price table alignment, adaptive comfort engine, and Marian Nocturne theme load automatically
+  // Ensure price table alignment, adaptive comfort engine, Marian Nocturne theme, and Domus vivifier load automatically
   if (!window.__BREVE_COMFORT_LOADED && !document.querySelector('script[src*="breve_comfort_theme.js"]')) {
     const s = document.createElement('script');
     s.src = COMFORT_URL;
     s.defer = true;
     document.head.appendChild(s);
+  }
+  if (!window.__BREVE_DOMUS_VIVIFY_LOADED && !document.querySelector('script[src*="domus_vivify.js"]')) {
+    const v = document.createElement('script');
+    v.src = VIVIFY_URL;
+    v.defer = true;
+    document.head.appendChild(v);
   }
 
   const CSS = `

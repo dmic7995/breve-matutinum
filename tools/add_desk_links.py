@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Inject the Energy Desk bridge and Comfort/Marian Nocturne theme scripts into Breve Matutinum HTML pages.
+"""Inject the Energy Desk bridge, Domus front-page vivifier, and Comfort/Marian Nocturne theme scripts.
 
 Idempotent: safe to run after every Gemini or Claude assembly run.
-Updates cache-buster query string so iPad/Safari always fetches the newest script.
+Updates cache-buster query string so iPad/Safari always fetches the newest scripts.
 Usage:
     python3 tools/add_desk_links.py index.html
     python3 tools/add_desk_links.py data/archive/2026-11-30.html
@@ -13,9 +13,10 @@ import re
 import sys
 from pathlib import Path
 
-CACHE_VER = '20261130d'
+CACHE_VER = '20261130e'
 SCRIPTS = [
     'tools/breve_comfort_theme.js',
+    'tools/domus_vivify.js',
     'tools/desk_links.js',
 ]
 
