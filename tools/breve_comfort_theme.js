@@ -3,8 +3,8 @@
  *    using tabular-nums, consistent right-alignment of headers + values, and sibling-table column locking.
  * 2. Detects browser, viewport, pointer modality (touch vs. fine), OS font scale, and contrast/motion
  *    preferences to dynamically adjust font size, object scale, and paragraph alignment for comfort.
- * 3. Provides the Marian Nocturne dark mode theme (Our Lady of Lourdes, Walsingham, Fatima, Good Success)
- *    with a persistent theme toggle and compact Comfort (Aa) controls.
+ * 3. Provides a floating top-right theme switcher with a Crucifix icon for Mensura Light Mode
+ *    and a Crowned Marian Monogram icon for Marian Nocturne Dark Mode, plus an Aa comfort menu.
  * Automatically disabled in @media print and ?paged=1 US Letter PDF renders.
  */
 (function () {
@@ -16,10 +16,33 @@
   const STORAGE_COMFORT = 'bm-comfort-v1';
 
   const DEFAULT_PREFS = {
-    fontScale: 'auto', // 'auto' | -2 | -1 | 0 | 1 | 2
+    fontScale: 'auto', // 'auto' | -1 | 0 | 1 | 2
     align: 'auto',     // 'auto' | 'justify' | 'left'
     density: 'auto'    // 'auto' | 'compact' | 'comfort'
   };
+
+  // Liturgical Crucifix SVG icon (Light Mode — Mensura)
+  const ICON_CRUCIFIX = `
+    <svg class="bm-ico bm-ico-crucifix" viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+      <path d="M12 2.2v19.6M6.2 7.8h11.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+      <path d="M10.4 3.4h3.2M9.2 19.6h5.6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+      <circle cx="12" cy="5.7" r="1.25" fill="currentColor"/>
+      <path d="M9.3 8.1l2.7.9 2.7-.9M12 9v5.4M11.1 14.4l.9 2.6.9-2.6" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="12" cy="2.2" r="1.1" fill="currentColor"/>
+      <circle cx="6.2" cy="7.8" r="1.05" fill="currentColor"/>
+      <circle cx="17.8" cy="7.8" r="1.05" fill="currentColor"/>
+    </svg>`;
+
+  // Marian Monogram SVG icon: Crowned M with Cross & Stars (Dark Mode — Marian Nocturne)
+  const ICON_MARIAN = `
+    <svg class="bm-ico bm-ico-marian" viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+      <path d="M12 2.2v6.6M9.6 4.7h4.8" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/>
+      <path d="M4.8 20.2V11.2l7.2 5.4 7.2-5.4v9" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M7.6 19.8h8.8" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" opacity=".75"/>
+      <circle cx="5.2" cy="6.2" r="1.05" fill="currentColor"/>
+      <circle cx="18.8" cy="6.2" r="1.05" fill="currentColor"/>
+      <circle cx="12" cy="11.2" r="1.0" fill="currentColor"/>
+    </svg>`;
 
   function loadPrefs() {
     try {
@@ -354,12 +377,12 @@
     :root[data-theme="nocturne"] .bm-neg{color:#F08277 !important}
     :root[data-theme="nocturne"] .bm-pos{color:#5FD394 !important}
 
-    /* ===== 4. Floating Theme & Comfort Control Bar ===== */
+    /* ===== 4. Floating Theme (Crucifix / Marian) & Comfort Control Bar ===== */
     .bm-ctrl{
       position:fixed;
-      top:10px;
-      right:12px;
-      z-index:9990;
+      top:12px;
+      right:14px;
+      z-index:2147483000;
       display:flex;
       align-items:center;
       gap:6px;
@@ -369,37 +392,62 @@
     .bm-ctrl-btn{
       display:inline-flex;
       align-items:center;
-      gap:5px;
-      padding:4px 9px;
-      border-radius:2px;
+      justify-content:center;
+      gap:6px;
+      padding:5px 11px;
+      border-radius:999px;
       cursor:pointer;
       font:inherit;
-      border:1px solid var(--red,#A11A1E);
-      background:var(--surface,#FDFAF2);
-      color:var(--ink,#22190F);
-      box-shadow:0 2px 8px rgba(0,0,0,.14);
+      border:1.5px solid #A11A1E;
+      outline:1px solid rgba(161,26,30,.28);
+      outline-offset:2px;
+      background:rgba(253,250,242,.95);
+      color:#22190F;
+      box-shadow:0 4px 14px rgba(34,25,15,.16);
+      backdrop-filter:blur(6px);
+      -webkit-backdrop-filter:blur(6px);
       white-space:nowrap;
+      transition:background .18s ease,color .18s ease,border-color .18s ease,transform .15s ease;
+    }
+    .bm-ctrl-btn .bm-ico{
+      display:block;
+      flex-shrink:0;
+      color:#A11A1E;
+      transition:color .18s ease;
     }
     .bm-ctrl-btn:hover,.bm-ctrl-btn:focus-visible{
-      background:var(--red,#A11A1E);
-      color:var(--paper,#F7F0DE);
-      outline:none;
+      background:#A11A1E;
+      color:#F7F0DE;
+      transform:translateY(-1px);
+    }
+    .bm-ctrl-btn:hover .bm-ico,.bm-ctrl-btn:focus-visible .bm-ico{
+      color:#F7F0DE;
     }
     :root[data-theme="nocturne"] .bm-ctrl-btn{
-      background:#12213D;
+      background:rgba(18,33,61,.94);
       color:#EEF4FC;
       border-color:#DFB668;
-      box-shadow:0 2px 10px rgba(0,0,0,.4);
+      outline-color:rgba(86,168,220,.45);
+      box-shadow:0 4px 16px rgba(0,0,0,.45);
     }
-    :root[data-theme="nocturne"] .bm-ctrl-btn:hover{
+    :root[data-theme="nocturne"] .bm-ctrl-btn .bm-ico{
+      color:#DFB668;
+    }
+    :root[data-theme="nocturne"] .bm-ctrl-btn:hover,
+    :root[data-theme="nocturne"] .bm-ctrl-btn:focus-visible{
       background:#1E4E8C;
+      color:#DFB668;
+      border-color:#DFB668;
+    }
+    :root[data-theme="nocturne"] .bm-ctrl-btn:hover .bm-ico,
+    :root[data-theme="nocturne"] .bm-ctrl-btn:focus-visible .bm-ico{
       color:#DFB668;
     }
     .bm-pop{
       position:fixed;
-      top:44px;
-      right:12px;
-      z-index:9991;
+      top:52px;
+      right:14px;
+      z-index:2147483001;
       width:min(288px,calc(100vw - 24px));
       padding:12px 14px;
       border:2px double var(--red,#A11A1E);
@@ -467,8 +515,9 @@
     }
 
     @media (max-width:640px){
-      .bm-ctrl{top:6px;right:6px;gap:4px}
-      .bm-ctrl-btn{padding:3px 7px;font-size:8.2pt}
+      .bm-ctrl{top:8px;right:8px;gap:5px}
+      .bm-ctrl-btn{padding:4px 8px;font-size:8.2pt;gap:4px}
+      .bm-ctrl-btn .bm-ico{width:16px;height:16px}
     }
     @media print{
       .bm-ctrl,.bm-pop{display:none!important}
@@ -520,7 +569,6 @@
     document.body.classList.toggle('bm-high-contrast', env.highContrast);
     document.body.classList.toggle('bm-reduced-motion', env.reducedMotion);
 
-    // Base font size tuned to device & browser root font preference
     let basePt = 11.5;
     let lineH = 1.44;
     let maxW = '6.1in';
@@ -547,11 +595,9 @@
       tablePt = 10.4;
     }
 
-    // Respect user browser font-size preference
     basePt = basePt * env.osScale;
     tablePt = tablePt * env.osScale;
 
-    // Apply manual comfort step if set
     const step = prefs.fontScale === 'auto' ? 0 : Number(prefs.fontScale) || 0;
     basePt = Math.max(9.5, Math.min(17, basePt + step * 0.9));
     tablePt = Math.max(8.2, Math.min(14, tablePt + step * 0.6));
@@ -564,7 +610,6 @@
       objScale *= 1.06;
     }
 
-    // Paragraph alignment: left-aligned on narrow/phone/split-view screens, justified on wide viewports
     let align = prefs.align;
     if (align === 'auto') {
       align = env.w <= 720 ? 'left' : 'justify';
@@ -604,7 +649,7 @@
       let numericCols = 0;
 
       ths.forEach((th, idx) => {
-        if (idx === 0) return; // Series / Ticker / Date column stays left-aligned
+        if (idx === 0) return;
         const hText = (th.textContent || '').trim();
         const colCells = bodyRows.map((tr) => tr.children[idx]).filter(Boolean);
         const hasSvg = colCells.some((td) => td.querySelector('svg'));
@@ -619,7 +664,6 @@
           if (NUM_VAL_RE.test(txt) || /[+\-−]\d+(\.\d+)?\s*(%|bp)/i.test(txt) || /^\$?\d[\d,.]*\s*[–\-]\s*\$?\d/.test(txt)) {
             numMatches++;
           }
-          // Tag positive / negative values for Nocturne contrast
           if (/^[−\-]\d/.test(txt)) td.classList.add('bm-neg');
           else if (/^\+\d/.test(txt)) td.classList.add('bm-pos');
         });
@@ -640,7 +684,6 @@
       if (numericCols >= 2) {
         tbl.classList.add('bm-price-tbl');
 
-        // Wrap wide price tables once so narrow screens scroll cleanly instead of crushing columns
         if (!tbl.parentElement.classList.contains('bm-table-wrap') && !tbl.parentElement.classList.contains('tw')) {
           const wrap = document.createElement('div');
           wrap.className = 'bm-table-wrap';
@@ -648,14 +691,12 @@
           wrap.appendChild(tbl);
         }
 
-        // Group sibling price tables with matching headers so columns line up vertically across groups
         const sig = ths.map((th) => (th.textContent || '').trim().toLowerCase()).join('|');
         if (!groups.has(sig)) groups.set(sig, []);
         groups.get(sig).push({ tbl, ths, colCount });
       }
     });
 
-    // Harmonize column widths across multi-table stock/commodity sections (e.g. Tabula III 4 tables)
     groups.forEach((items) => {
       if (items.length < 2) return;
       const colCount = items[0].colCount;
@@ -671,15 +712,20 @@
     });
   }
 
-  /* ===== Theme & Comfort UI ===== */
+  /* ===== Theme (Crucifix / Marian) & Comfort UI ===== */
   function applyTheme(theme) {
     document.documentElement.setAttribute('data-theme', theme);
     const btn = document.getElementById('bm-theme-btn');
     if (btn) {
-      btn.textContent = theme === 'nocturne' ? '☾ Nocturne' : '☀ Mensura';
-      btn.title = theme === 'nocturne'
-        ? 'Marian Nocturne Dark Mode active — click for Mensura Parchment'
-        : 'Mensura Parchment active — click for Marian Nocturne Dark Mode';
+      if (theme === 'nocturne') {
+        btn.innerHTML = `${ICON_MARIAN}<span class="bm-lbl">Nocturne</span>`;
+        btn.setAttribute('aria-label', 'Marian Nocturne dark mode active — switch to Mensura light mode');
+        btn.title = 'Marian Nocturne Dark Mode — click for Mensura Light Mode';
+      } else {
+        btn.innerHTML = `${ICON_CRUCIFIX}<span class="bm-lbl">Mensura</span>`;
+        btn.setAttribute('aria-label', 'Mensura light mode active — switch to Marian Nocturne dark mode');
+        btn.title = 'Mensura Light Mode — click for Marian Nocturne Dark Mode';
+      }
     }
   }
 
