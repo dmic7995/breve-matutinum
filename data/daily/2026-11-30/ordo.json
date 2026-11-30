@@ -1,0 +1,127 @@
+{
+ "date": "2026-11-30",
+ "weekday": "Feria II",
+ "line_as_printed": "30 Mon | S. Andreæ Ap., d. IIæ cl. | | | EX",
+ "source": "docs/ordo-academicum-2026-27.md (November 2026)",
+ "feast": "S. Andreæ Ap.",
+ "rank": "d. IIæ cl.",
+ "commemorations": [],
+ "marks": [],
+ "strip": "EX",
+ "notes": [],
+ "day_type": "Examina",
+ "horarium": "A. Horarium infra Hebdomadam (slots labelled exam; no classes)",
+ "horarium_times": "5:20 Surgunt omnes · 6:00 Prima · 6:30 Meditatio · 7:05 Missa lecta · 8:00 Jentaculum · 9:00, 10:00, 11:00 Cursus · 12:00 Sermo Asceticus · 12:40 Prandium · 2:00, 3:00, 4:00 Cursus · 5:00 Vesperæ/Rosarium · 6:00 Cœna · 7:00 Recreatio · 7:55 Magnum Silentium · 8:00 Completorium · 9:30 Omnes in cubiculis · 10:00 Extinctio lampadarum",
+ "classes_today": [],
+ "classes_rule": "No classes: EX day (Examina, Mon 30 Nov – Wed 2 Dec).",
+ "exam_today": {
+  "time": "9:00 AM",
+  "exam": "Philosophia Naturalis",
+  "magister": "Despósito",
+  "house_sheet_slot": "Feria Secunda 30 Nov, 9:00 A.M.: Theologia Moralis I · Philosophia Naturalis; 2:00 P.M.: SS: Actus App. & Galat. (replaced for Daniel by quizzes 4 and 11 Dec)"
+ },
+ "milestones_next": [
+  {
+   "date": "2026-12-03",
+   "event": "Classes resume (day 53)",
+   "days_until": 3
+  },
+  {
+   "date": "2026-12-08",
+   "event": "Immaculate Conception; dies ferialis",
+   "days_until": 8
+  },
+  {
+   "date": "2026-12-22",
+   "event": "Dies feriales (Tue 22 – Fri 25 Dec)",
+   "days_until": 22
+  }
+ ],
+ "counters": {
+  "year_instructional_day": 52,
+  "year_total": 147,
+  "year_pct": 35,
+  "trimester": "Trimestre I ended Fri 20 Nov at day 52; Trimestre II runs days 53–100 (3 Dec – 26 Feb)",
+  "instructional_days_left_before_next_term_starts": 0
+ },
+ "tomorrow": {
+  "date": "2026-12-01",
+  "line_as_printed": "01 Tue | De ea, sp. | | mark | EX",
+  "day_type": "Examina",
+  "horarium": "A. infra Hebdomadam, slots labelled exam",
+  "exams": [
+   "Historia Ecclesiastica IV 9:00 AM (Petrizzi)",
+   "Acta Magisterii 2:00 PM (Sanborn)"
+  ]
+ },
+ "labores_sabbati": null,
+ "labores_sabbati_note": "Not a Friday or Saturday.",
+ "examina": {
+  "source": "docs/horarium-examinum-trimestre-i.md (emend. 17 Nov 2026; change of 19 Nov)",
+  "rows": [
+   {
+    "date": "2026-11-30",
+    "day": "Mon 30 Nov",
+    "time": "9:00 AM",
+    "exam": "Philosophia Naturalis",
+    "magister": "Despósito",
+    "days_left": 0
+   },
+   {
+    "date": "2026-12-01",
+    "day": "Tue 1 Dec",
+    "time": "9:00 AM",
+    "exam": "Historia Ecclesiastica IV",
+    "magister": "Petrizzi",
+    "days_left": 1
+   },
+   {
+    "date": "2026-12-01",
+    "day": "Tue 1 Dec",
+    "time": "2:00 PM",
+    "exam": "Acta Magisterii",
+    "magister": "Sanborn",
+    "days_left": 1
+   },
+   {
+    "date": "2026-12-02",
+    "day": "Wed 2 Dec",
+    "time": "2:00 PM",
+    "exam": "Lingua Latina III",
+    "magister": "Fliess",
+    "days_left": 2
+   },
+   {
+    "date": "2026-12-04",
+    "day": "Fri 4 Dec",
+    "time": "3:00 PM (class time, per Daniel)",
+    "exam": "SS: Actus App. & Galat., quiz 1 of 2",
+    "magister": "Fliess",
+    "days_left": 4
+   },
+   {
+    "date": "2026-12-11",
+    "day": "Fri 11 Dec",
+    "time": "3:00 PM (class time, per Daniel)",
+    "exam": "SS: Actus App. & Galat., quiz 2 of 2",
+    "magister": "Fliess",
+    "days_left": 11
+   }
+  ],
+  "already_sat": [
+   "Logica, Wed 25 Nov 9:00 AM"
+  ],
+  "caption_facts": "House sheet's other subjects: De Gratia, C.I.C. V, Theologia Moralis I and II, De Deo Trino, Lingua Latina I, II, IV, De Virtutibus, De Novissimis. Finance, Cantus and Pronuntiatio have no exam. Thu 3 Dec carries exams (De Virtutibus, De Novissimis) for others although the Ordo prints it as a class day.",
+  "today": [
+   {
+    "date": "2026-11-30",
+    "day": "Mon 30 Nov",
+    "time": "9:00 AM",
+    "exam": "Philosophia Naturalis",
+    "magister": "Despósito",
+    "days_left": 0
+   }
+  ]
+ },
+ "no_study_questions": true
+}

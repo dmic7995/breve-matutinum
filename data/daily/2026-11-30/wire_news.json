@@ -1,0 +1,411 @@
+{
+ "window": {
+  "from": "2026-11-29T21:20Z",
+  "to": "2026-11-30T12:20Z",
+  "basis": "since the previous brief (29 Nov gather)"
+ },
+ "source": "Energy coverage tracker database, collection wire (https://claude.ai/artifact/KjJWbE8sYvzEVbWARFAXHh); web searches capped at 4 (token budget)",
+ "wire_rows": [
+  {
+   "id": "f727",
+   "ts": "2026-11-30T12:04Z",
+   "tier": "Reuters",
+   "handle": "Reuters",
+   "text": "Iraq weighs suspending its OPEC membership as capacity-quota clash deepens",
+   "summary": "Sources told Reuters that Iraq, OPEC's second-largest producer, is considering suspending its membership after the group failed to agree new capacity-based quotas at Sunday's meeting.",
+   "points": [
+    "Follows Iraq's push to lift its quota to about 5.9 million b/d",
+    "OPEC+ kept Q1 2027 targets unchanged but left the capacity review unresolved",
+    "Iraq has threatened to exit before, in June"
+   ],
+   "why": "An Iraqi exit or suspension would add supply risk to the downside for crude prices, a headwind for upstream names and a mild positive for refiners' feedstock costs.",
+   "tickers": [],
+   "url": "https://www.reuters.com/business/energy/iraq-considers-suspending-opec-membership-amid-capacity-clash-sources-say-2026-11-30/"
+  },
+  {
+   "id": "f728",
+   "ts": "2026-11-30T12:00Z",
+   "tier": "Reuters",
+   "handle": "Reuters",
+   "text": "Targa to buy Kinetik for about $13.3B to expand Permian gas footprint",
+   "summary": "Targa Resources agreed to acquire Kinetik Holdings in a cash-and-stock deal valued at roughly $13.3 billion including $4.1 billion of net debt, citing rising US gas demand.",
+   "points": [
+    "Deal value about $13.3B incl. $4.1B net debt",
+    "Adds Permian gas gathering and processing scale",
+    "Latest in a run of US midstream consolidation"
+   ],
+   "why": "Midstream consolidation at a premium is a valuation marker for gas-focused pipeline peers such as WMB and MPLX, though neither is party to the deal.",
+   "tickers": [],
+   "url": "https://www.reuters.com/legal/litigation/targa-resources-acquire-kinetik-133-billion-deal-expand-permian-gas-footprint-2026-11-30/"
+  },
+  {
+   "id": "f737",
+   "ts": "2026-11-30T11:30Z",
+   "tier": "Specialist",
+   "handle": "OilPrice",
+   "text": "Novatek nears redirecting LNG sales to Asia ahead of EU ban on Russian LNG",
+   "summary": "Novatek, Russia's largest LNG exporter, says it is close to finishing a plan to shift sales to Asia because the EU ban on Russian LNG takes effect on 1 January.",
+   "points": [
+    "EU ban on all Russian LNG from 1 Jan 2027",
+    "Yamal LNG had been a major EU supplier",
+    "Cargoes to be redirected to Asian buyers"
+   ],
+   "why": "Removing Russian LNG from Europe deepens EU reliance on US cargoes, supportive for Cheniere's contracting and spot margins.",
+   "tickers": [
+    "LNG"
+   ],
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html"
+  },
+  {
+   "id": "f729",
+   "ts": "2026-11-30T11:10Z",
+   "tier": "Reuters",
+   "handle": "Reuters",
+   "text": "Oil edges up but heads for first monthly loss since June as Mideast exports recover",
+   "summary": "Crude rose on Monday but was set for its first monthly decline since June as Middle East export flows recovered; Brent was around $96 and WTI about $84 per OilPrice.",
+   "points": [
+    "Brent ~$96.3/bbl, WTI ~$84.1/bbl (OilPrice)",
+    "Both well below October peaks above $100",
+    "Tanker attacks near Hormuz gave support late in the month"
+   ],
+   "why": "Lower crude eases feedstock costs for refiners but trims upstream cash flow for APA, AMPY and other producers in coverage.",
+   "tickers": [],
+   "url": "https://www.reuters.com/business/energy/oil-heads-first-monthly-loss-five-middle-east-exports-2026-11-30/"
+  },
+  {
+   "id": "f731",
+   "ts": "2026-11-30T11:10Z",
+   "tier": "Reuters",
+   "handle": "Reuters",
+   "text": "Japan and UAE agree to triple joint crude stockpiling capacity in Japan",
+   "summary": "Japan and the UAE agreed to triple the capacity of their joint oil stockpiling arrangement in Japan as Tokyo works to rebuild depleted reserves; gCaptain also carried the story.",
+   "points": [
+    "Joint stockpiling capacity to triple",
+    "Japan's reserves were drawn down during the Gulf disruption",
+    "Follows a similar Saudi-Japan restocking deal earlier in November"
+   ],
+   "why": "Asian strategic restocking adds incremental crude demand and long-haul cargoes, mildly supportive for crude-tanker demand.",
+   "tickers": [],
+   "url": "https://www.reuters.com/business/energy/japan-uae-agree-triple-joint-oil-stockpiling-capacity-japan-2026-11-30/"
+  },
+  {
+   "id": "f730",
+   "ts": "2026-11-30T11:10Z",
+   "tier": "Reuters",
+   "handle": "Reuters",
+   "text": "Iraq's SOMO pushes some Basra crude loadings into December on over-allocation",
+   "summary": "Iraq's state oil marketer SOMO deferred part of its November Basra crude loading programme to December because cargoes had been over-allocated.",
+   "points": [
+    "Some November Basra cargoes slip to December",
+    "Cause given as over-allocation, not damage",
+    "Comes amid Iraq's quota dispute in OPEC+"
+   ],
+   "why": "A short timing shift in Iraqi exports; little direct read-through for covered names beyond Gulf tanker scheduling.",
+   "tickers": [],
+   "url": "https://www.reuters.com/business/energy/iraqs-somo-delays-some-basra-crude-loading-december-november-due-over-allocation-2026-11-30/"
+  },
+  {
+   "id": "f733",
+   "ts": "2026-11-30T10:10Z",
+   "tier": "Reuters",
+   "handle": "Reuters",
+   "text": "Russia pledges to import more fuel as domestic shortages worsen",
+   "summary": "Russia said it will raise fuel imports as domestic shortages deepen after drone strikes on refineries cut runs to multi-decade lows.",
+   "points": [
+    "Russian refinery runs at lowest in over two decades (Rystad)",
+    "Jet fuel export ban already extended through March 2027",
+    "Imports to plug domestic gaps"
+   ],
+   "why": "Less Russian product for export and more import demand tighten global diesel balances, supportive for PSX and VLO cracks.",
+   "tickers": [
+    "PSX",
+    "VLO"
+   ],
+   "url": "https://www.reuters.com/business/energy/russia-pledges-import-more-fuel-shortages-worsen-2026-11-30/"
+  },
+  {
+   "id": "f732",
+   "ts": "2026-11-30T10:10Z",
+   "tier": "Reuters",
+   "handle": "Reuters",
+   "text": "Dangote refinery raises about $2B in Africa's largest IPO",
+   "summary": "Nigeria's Dangote oil refinery raised about $2 billion in its listing, Africa's biggest IPO, with the offer reported as heavily oversubscribed.",
+   "points": [
+    "Raises about $2B",
+    "Offer reportedly 272% subscribed",
+    "Rigzone also covered the listing"
+   ],
+   "why": "A well-funded 650,000 b/d Nigerian refinery keeps pressure on Atlantic Basin gasoline and diesel export flows that compete with US Gulf refiners.",
+   "tickers": [],
+   "url": "https://www.reuters.com/business/energy/nigerias-dangote-oil-refinery-says-ipo-gets-272-subscription-rate-2026-11-30/"
+  },
+  {
+   "id": "f738",
+   "ts": "2026-11-30T09:45Z",
+   "tier": "Specialist",
+   "handle": "OilPrice",
+   "text": "China's November LNG imports seen down 15% y/y as high spot prices bite",
+   "summary": "China is on track to import about 5.9 million tonnes of LNG in November, around 15% below a year earlier, as high stocks and expensive spot cargoes curb buying (Kpler data via Bloomberg).",
+   "points": [
+    "~5.9 Mt in November, -15% y/y",
+    "High inventories reduce spot appetite",
+    "Imports up slightly from October"
+   ],
+   "why": "Weak Chinese spot demand frees cargoes for Europe, keeping Atlantic LNG flows tight and supportive of US export margins at LNG.",
+   "tickers": [
+    "LNG"
+   ],
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Cuts-LNG-Imports-as-High-Global-Gas-Prices-Bite.html"
+  },
+  {
+   "id": "f734",
+   "ts": "2026-11-30T09:10Z",
+   "tier": "Reuters",
+   "handle": "Reuters",
+   "text": "Iraq in talks with OPEC to lift its quota to 5.9 million b/d",
+   "summary": "Iraq's deputy prime minister for energy said Baghdad is negotiating with OPEC to raise its production quota to 5.9 million b/d to reflect its higher capacity.",
+   "points": [
+    "Target quota 5.9 million b/d",
+    "OPEC+ meeting left capacity-based targets unresolved",
+    "OilPrice reports Iraq threatened to leave"
+   ],
+   "why": "Upward quota pressure from Iraq points to more supply in 2027, a headwind for crude prices.",
+   "tickers": [],
+   "url": "https://www.reuters.com/business/energy/iraq-talks-with-opec-raise-oil-quota-59-million-bpd-deputy-pm-energy-says-2026-11-30/"
+  },
+  {
+   "id": "f735",
+   "ts": "2026-11-30T08:10Z",
+   "tier": "Reuters",
+   "handle": "Reuters",
+   "text": "Egypt still attractive to gas investors despite output slump, ex-minister says",
+   "summary": "A former Egyptian oil minister said the country remains attractive to gas investors even as domestic output has slumped.",
+   "points": [
+    "Egyptian gas output in decline",
+    "Egypt has become a regular LNG importer",
+    "APA operates in Egypt's Western Desert"
+   ],
+   "why": "Egypt's gas deficit underpins gas pricing for APA's Egyptian operations and adds to Mediterranean LNG demand.",
+   "tickers": [],
+   "url": "https://www.reuters.com/business/energy/egypt-still-attractive-gas-investors-despite-output-slump-ex-oil-minister-says-2026-11-30/"
+  },
+  {
+   "id": "f736",
+   "ts": "2026-11-30T07:10Z",
+   "tier": "Reuters",
+   "handle": "Reuters",
+   "text": "Japan oil industry chief sees no big changes in 2027 Mideast term crude contracts",
+   "summary": "The head of Japan's petroleum association said refiners expect little change to term supply contracts with Middle East producers for 2027.",
+   "points": [
+    "Term volumes broadly steady for 2027",
+    "Japan relies heavily on Gulf crude",
+    "Comes alongside new stockpiling deals"
+   ],
+   "why": "Signals steady Asian demand for Gulf crude, neutral for covered names.",
+   "tickers": [],
+   "url": "https://www.reuters.com/business/energy/japan-petroleum-group-head-says-no-big-changes-2027-mideast-oil-contracts-2026-11-30/"
+  },
+  {
+   "id": "f741",
+   "ts": "2026-11-30T03:10Z",
+   "tier": "Specialist",
+   "handle": "gCaptain",
+   "text": "Satellites show Saudi crude loadings in the Gulf picking up after a lull",
+   "summary": "Satellite imagery showed three tankers appearing to load crude at Saudi Arabia's main Gulf export terminals after a pause following the Houthi attack on Ras Tanura (Bloomberg via gCaptain).",
+   "points": [
+    "Three tankers seen loading at Saudi Gulf terminals",
+    "Follows the 24 Nov Ras Tanura attack",
+    "Signals partial resumption of Saudi exports"
+   ],
+   "why": "Resumed Gulf loadings restore VLCC cargo flow, supporting FRO utilisation even as war-risk premiums persist.",
+   "tickers": [
+    "FRO"
+   ],
+   "url": "https://gcaptain.com/satellites-show-saudi-oil-loadings-in-gulf-pick-up-after-lull/"
+  },
+  {
+   "id": "f739",
+   "ts": "2026-11-30T00:00Z",
+   "tier": "Specialist",
+   "handle": "OilPrice",
+   "text": "OilPrice: Azerbaijan's falling output is reshaping Europe's favoured light sweet barrel",
+   "summary": "An OilPrice analysis says declining Azeri crude production is changing the quality and availability of a benchmark light sweet grade popular with European refiners.",
+   "points": [
+    "Azeri output in structural decline",
+    "Affects Mediterranean light sweet supply",
+    "European refiners seek substitutes"
+   ],
+   "why": "Background on European crude slate tightness; little direct read-through for covered names.",
+   "tickers": [],
+   "url": "https://oilprice.com/Energy/Crude-Oil/Azerbaijans-Oil-Decline-Is-Changing-Europes-Favourite-Barrel.html"
+  },
+  {
+   "id": "f743",
+   "ts": "2026-11-30",
+   "tier": "Newswire",
+   "handle": "S&P Global",
+   "text": "BPCL approves new refinery-petrochemical complex in southern India",
+   "summary": "India's Bharat Petroleum approved plans for a new integrated refinery and petrochemical complex in southern India.",
+   "points": [
+    "New greenfield refinery-petchem complex",
+    "Part of India's refining capacity build-out",
+    "Details on capacity behind S&P paywall"
+   ],
+   "why": "More Indian capacity adds to Asian product export supply over the long run, a slow-burn headwind for global refining margins.",
+   "tickers": [],
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/113026-bpcl-approves-plan-for-new-refinery-petrochemical-complex-in-southern-india"
+  },
+  {
+   "id": "f742",
+   "ts": "2026-11-30",
+   "tier": "Newswire",
+   "handle": "Argus",
+   "text": "German oil product supply tightens on refinery faults and low Rhine levels",
+   "summary": "German wholesale heating oil and diesel supply is tightening in several regions as refinery problems, loading restrictions and low Rhine water bite; Bayernoil's 207,000 b/d Vohburg site has halted heating oil loading, likely until 13 December.",
+   "points": [
+    "Bayernoil (207,000 b/d) halts heating oil loading at Vohburg to ~13 Dec",
+    "Hydrocracker and desulphurisation unit shut for maintenance",
+    "Low Rhine levels limit barge resupply"
+   ],
+   "why": "European distillate tightness supports diesel cracks and transatlantic export margins for PSX and VLO, and indirectly PARR.",
+   "tickers": [
+    "PSX",
+    "VLO",
+    "PARR"
+   ],
+   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2910736-shortages-pressure-german-oil-products-market"
+  },
+  {
+   "id": "f740",
+   "ts": "2026-11-29T22:00Z",
+   "tier": "Specialist",
+   "handle": "OilPrice",
+   "text": "Qatar LNG recovery lags as winter gas demand climbs; TTF near EUR88/MWh",
+   "summary": "LNG flows out of the Persian Gulf remain constrained, hurting Asian and European importers; European gas eased to about EUR88/MWh from almost EUR104 at end-October.",
+   "points": [
+    "TTF ~EUR88/MWh vs ~EUR104 end-October",
+    "Gulf LNG flows still crimped",
+    "Demand destruction and coal switching expected"
+   ],
+   "why": "Constrained Qatari supply keeps the market leaning on US LNG, supportive for Cheniere's spot and contract economics.",
+   "tickers": [
+    "LNG"
+   ],
+   "url": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html"
+  }
+ ],
+ "groups": {
+  "watchlist": [
+   "f737",
+   "f733",
+   "f738",
+   "f741",
+   "f742",
+   "f740"
+  ],
+  "market_and_opec": [
+   "f729",
+   "f727",
+   "f734",
+   "f730",
+   "f736",
+   "f731",
+   "f733",
+   "f732",
+   "f741"
+  ],
+  "gas_lng": [
+   "f740",
+   "f738",
+   "f737",
+   "f735"
+  ],
+  "midstream_deals": {
+   "wire": [
+    "f728"
+   ],
+   "note": "Targa/Kinetik (Reuters, 30 Nov): Permian gas; bears on WMB, MPLX by read-across only, neither named in the row"
+  },
+  "opec_plus_meeting": {
+   "status": "outcome not confirmed",
+   "note": "One web search found only 2025 reports of the 30 Nov 2025 meeting and 1 Nov 2026 releases; the wire carries Iraq quota talks (f734) and Iraq weighing suspending OPEC membership (f727) on 30 Nov. Yesterday's gather expected an OPEC+ meeting on 29 Nov.",
+   "search_results": [
+    {
+     "h": "Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria, and Oman reaffirm commitment to market stability",
+     "outlet": "OPEC press release, 1 Nov 2026",
+     "url": "https://www.opec.org/pr-detail/2033620-1-november-2026.html",
+     "note": "headline only; older than the last brief"
+    }
+   ]
+  },
+  "petroleum_engineering": {
+   "wire": [],
+   "web_search": [
+    {
+     "h": "Superior to acquire intervention and completions specialist Welltec",
+     "outlet": "JPT (SPE)",
+     "url": "https://jpt.spe.org/superior-to-acquire-intervention-and-completions-specialist-welltec",
+     "note": "headline only (search result); date not shown"
+    }
+   ]
+  },
+  "sp_global_mckinsey": {
+   "items": [
+    {
+     "id": "f743",
+     "note": "S&P Global row in the wire: BPCL refinery-petrochemical complex"
+    }
+   ],
+   "mckinsey": "not searched (budget)"
+  },
+  "banks": {
+   "items": [
+    {
+     "bank": "Saxo Bank",
+     "date": "2026-11-30",
+     "title": "Market Quick Take - Global risk sentiment kicks off the week on strong footing - 30 November 2026",
+     "url": "https://home.saxo/en-sg/content/articles/macro/market-quick-take---global-risk-sentiment-kicks-off-the-week-on-strong-footing---30-november-2026-30112026",
+     "note": "title only; not opened. No COT for week to 24 Nov found in this search."
+    },
+    {
+     "bank": "Goldman Sachs",
+     "date": "2026-11-15",
+     "title": "Goldman sees Brent easing to $78 a barrel by end-2027 as markets adapt",
+     "outlet": "BOE Report (relaying the note)",
+     "url": "https://boereport.com/2026/11/15/goldman-sees-brent-easing-to-78-a-barrel-by-end-2027-as-markets-adapt/amp/",
+     "note": "headline only; older than the last brief; no newer public call found"
+    }
+   ],
+   "others": "J.P. Morgan, BofA, UBS, Citi, Barclays, Morgan Stanley, Deutsche Bank not searched (budget)"
+  },
+  "analysts_institutes": {
+   "wire": [
+    "f737",
+    "f738",
+    "f739",
+    "f740"
+   ],
+   "not_searched": [
+    "Alhajji",
+    "Berman",
+    "Atlantic Council",
+    "Brookings",
+    "ZeroHedge"
+   ],
+   "reason": "search budget"
+  },
+  "company_macro_outlooks": {
+   "status": "not_searched",
+   "reason": "search budget"
+  },
+  "developments_challenges": {
+   "status": "none new",
+   "note": "datasets/developments updated 2026-11-26T16:05Z (before the last brief); its row file was not opened"
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in an unattended cloud run"
+  }
+ },
+ "rules": "Headlines from search results are listed as found; write items in your own words; a figure only one lower-tier source gives is (single source). No price targets or buy/sell language."
+}

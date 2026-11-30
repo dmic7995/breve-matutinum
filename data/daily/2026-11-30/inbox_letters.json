@@ -1,0 +1,2386 @@
+{
+ "source": "Memoria Litterarum database (https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT)",
+ "cursor": {
+  "last_run": "29 Nov 2026",
+  "last_backlog": "29 Nov 2026",
+  "newest_done": "2026-11-29T21:41",
+  "read_total": 1245
+ },
+ "fresh": true,
+ "window": {
+  "from": "2026-11-23",
+  "to": "2026-11-29"
+ },
+ "facts_since_last_brief": [
+  {
+   "date": "2026-11-29",
+   "src": "Callum Thomas (Topdown Charts Professional)",
+   "cat": "Private analyst",
+   "subj": "[Chart] Fed is a Go (again)",
+   "text": "Thomas's model of the Fed's usual reaction to inflation expectations and the labour market puts the fed funds rate near 5%, about 100 bp above the current 4%; he argues the 8-9 Dec FOMC should hike rather than rescue a volatile stock market.",
+   "tickers": [],
+   "topics": [
+    "rates"
+   ],
+   "covered_tickers": [],
+   "chart_note": "Topdown/LSEG chart of modelled vs actual fed funds since 1986: the model line ends near 5% while the actual rate sits about 4%, after the actual rate stayed above the model from about 2023 to 2025.",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates"
+  },
+  {
+   "date": "2026-11-29",
+   "src": "Callum Thomas (Topdown Charts Professional)",
+   "cat": "Private analyst",
+   "subj": "[Chart] Fed is a Go (again)",
+   "text": "Thomas says over two-thirds of the world's central banks are now hiking after a global inflation surge, and expects this tightening pivot to be a defining macro theme of 2027, leaving a less friendly backdrop than in recent years.",
+   "tickers": [],
+   "topics": [
+    "rates",
+    "macro"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates"
+  },
+  {
+   "date": "2026-11-29",
+   "src": "Callum Thomas (Topdown Charts Professional)",
+   "cat": "Private analyst",
+   "subj": "[Chart] Fed is a Go (again)",
+   "text": "Thomas warns that household stock allocations are at record highs after record valuations, so a hiking Fed walks a narrow line: past hiking cycles have often coincided with stock-market peaks.",
+   "tickers": [],
+   "topics": [
+    "equities",
+    "rates"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-29",
+   "src": "Callum Thomas (Weekly S&P500 ChartStorm)",
+   "cat": "Private analyst",
+   "subj": "Weekly S&P500 ChartStorm - 29 November 2026",
+   "text": "ChartStorm: the S&P 500 rebounded about 5.6% off its low this week but failed to retake resistance near 7300 or its 200-day average; defensives are beating cyclicals and bonds beating stocks, which Thomas reads as a risk-off message.",
+   "tickers": [],
+   "topics": [
+    "equities"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-29",
+   "src": "Callum Thomas (Weekly S&P500 ChartStorm)",
+   "cat": "Private analyst",
+   "subj": "Weekly S&P500 ChartStorm - 29 November 2026",
+   "text": "Thomas lists topping flags: US margin-debt growth rolling over sharply, global growth and momentum stocks slumping in a 2000/2022-style pattern, and long-term earnings growth estimates turning down from records; he thinks the AI correction could go further.",
+   "tickers": [],
+   "topics": [
+    "equities"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-29",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "subj": "China's November PMI data shows sluggish momentum",
+   "text": "China's official manufacturing PMI edged up to 49.4 in November from 49.3 (in line); production rose to 50.5, while new orders held at 49.4, export orders were 48.9 and employment 48.3 (ING, Lynn Song).",
+   "tickers": [],
+   "topics": [
+    "macro"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro"
+  },
+  {
+   "date": "2026-11-29",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "subj": "China's November PMI data shows sluggish momentum",
+   "text": "ING: China's PMI price gauges fell sharply in November, with raw-material prices at 49.5 and ex-factory prices at 46.3, both 17-month lows; the non-manufacturing PMI held at 49.7, with input prices 49.1 and sales prices 47.7.",
+   "tickers": [],
+   "topics": [
+    "macro",
+    "base"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro"
+  },
+  {
+   "date": "2026-11-29",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "subj": "China's November PMI data shows sluggish momentum",
+   "text": "ING expects China to meet its 4.5-5% 2026 target and set 2027's at about 4.5%; its 2027 outlook (10 questions for China) sees 4.5% growth, 1.1% CPI, one 10 bp policy cut and USD/CNY ending 2027 near 6.50.",
+   "tickers": [],
+   "topics": [
+    "macro",
+    "fx",
+    "rates"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro"
+  }
+ ],
+ "senders_in_window": 24,
+ "facts_kept": 98,
+ "facts": [
+  {
+   "date": "2026-11-23",
+   "src": "AFE Leaks",
+   "cat": "Private analyst",
+   "subj": "AFE Leaks Pulse",
+   "text": "AFE Leaks: Jan WTI settled $83.41 on Fri 20 Nov (down $3.88, 4.4% on the week) and Jan Brent $92.57 (-3.4%), a third straight weekly loss; by 8:15 ET Monday WTI was $82.13, Brent $91.09 and Dec Henry Hub $3.18 (-6.9%). Reuters blames more Middle East supply and an AI-led market sell-off spilling into commodities.",
+   "tickers": [
+    "CL",
+    "BZ",
+    "NG"
+   ],
+   "topics": [
+    "oil"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil"
+  },
+  {
+   "date": "2026-11-23",
+   "src": "AFE Leaks",
+   "cat": "Private analyst",
+   "subj": "AFE Leaks Pulse",
+   "text": "AFE Leaks lists weekend Gulf incidents: UKMTO warnings 215-217 (projectiles near outbound tankers off Oman, a tanker-military incident in the Gulf of Oman), a Houthi claim of a strike on Saudi Arabia's Rabigh refinery (Reuters saw no sign of damage) and Iran-Bahrain exchanges; PVM's Tamas Varga warns uninterrupted supply should not be assumed.",
+   "tickers": [],
+   "topics": [
+    "geo",
+    "oil"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#geo"
+  },
+  {
+   "date": "2026-11-23",
+   "src": "AFE Leaks",
+   "cat": "Private analyst",
+   "subj": "AFE Leaks Pulse",
+   "text": "AFE Leaks: Libya's NOC says the Sharara pipeline has reopened; OPEC+ ministers meet Sun 29 Nov to set 2027 output policy, after the voluntary-cut group held December at September levels.",
+   "tickers": [],
+   "topics": [
+    "oil",
+    "policy"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil"
+  },
+  {
+   "date": "2026-11-23",
+   "src": "AFE Leaks",
+   "cat": "Private analyst",
+   "subj": "AFE Leaks Pulse",
+   "text": "AFE Leaks: Texas Pacific Land agreed to buy EagleRock Land in an all-stock deal worth about $3B (0.0831 TPL share per EagleRock share; TPL holders ~86% pro forma), adding ~59,000 fee acres and ~220,000 bbl/d of produced-water capacity tied to Double Eagle; close expected H1 2027. The Texas RRC moratorium on new disposal permits makes existing Midland capacity more valuable.",
+   "tickers": [
+    "TPL",
+    "FANG"
+   ],
+   "topics": [
+    "upstream"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream"
+  },
+  {
+   "date": "2026-11-23",
+   "src": "AFE Leaks",
+   "cat": "Private analyst",
+   "subj": "AFE Leaks Pulse",
+   "text": "AFE Leaks: ConocoPhillips is selling its Norway business (Greater Ekofisk) and its 40.25% Teesside terminal stake to Var Energi for a $4.425B headline (~$3.9B after adjustments, ~$2.5B net cash after 2026 tax); about 120 kboe/d in 2025, roughly $32,500 per flowing boe/d by AFE's math; proceeds partly for 2027 buybacks, close by end Q1 2027.",
+   "tickers": [
+    "COP"
+   ],
+   "topics": [
+    "upstream",
+    "europe"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream"
+  },
+  {
+   "date": "2026-11-23",
+   "src": "AFE Leaks",
+   "cat": "Private analyst",
+   "subj": "AFE Leaks Pulse",
+   "text": "AFE Leaks: TotalEnergies is buying more non-operated US gas interests from Continental (+~150 MMcf/d net by 2032, taking US output to ~850 MMcf/d); HighPeak closed a refinancing on 20 Nov that halves drawn debt to $600M, helped by $450M of convertible preferred sold to Indonesian investors.",
+   "tickers": [
+    "TTE",
+    "HPK"
+   ],
+   "topics": [
+    "gas",
+    "upstream"
+   ],
+   "covered_tickers": [
+    "TTE"
+   ],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#gas"
+  },
+  {
+   "date": "2026-11-23",
+   "src": "GoldFix",
+   "cat": "Private analyst",
+   "subj": "Goldman: Gold Up $100 after Margin Calls Hit, Funds Throw in Towel",
+   "text": "GoldFix (preview): gold was up about $94 Monday morning after an overnight high of $3,636.90 (+$110 on Friday's close), silver up $1.50; Goldman's desk ties the plunge to margin calls and reads extreme options stress as pointing to relief this week.",
+   "tickers": [
+    "GC",
+    "SI"
+   ],
+   "topics": [
+    "metals"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#metals"
+  },
+  {
+   "date": "2026-11-23",
+   "src": "The Contrarian Capitalist",
+   "cat": "Private analyst",
+   "subj": "Dr Nomi Prins - Gold’s Fundamentals Are Stronger Than Ever",
+   "text": "Nomi Prins (Contrarian Capitalist podcast) argues physical gold buying stayed strong as futures fell, central banks remain buyers, new mines take years so majors look to juniors, and the Fed has little sway over oil and Hormuz supply shocks; she sees uranium miners lagging the uranium price most.",
+   "tickers": [],
+   "topics": [
+    "metals",
+    "uranium",
+    "miners"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#metals"
+  },
+  {
+   "date": "2026-11-23",
+   "src": "Zerohedge",
+   "cat": "News outlet",
+   "subj": "Stocks Soar After Nvidia Reinstates Jensen Huang As CEO",
+   "text": "Zerohedge: Nvidia reinstated Jensen Huang as CEO on 23 Nov, after urging from President Trump, and US stocks rallied hard on the news.",
+   "tickers": [
+    "NVDA"
+   ],
+   "topics": [
+    "equities"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-23",
+   "src": "Bloomberg",
+   "cat": "News outlet",
+   "subj": "A Wall Street bounce",
+   "text": "Bloomberg: at 6:52 ET Monday S&P 500 futures were 7,137.50 (+2.9%) and Nasdaq 100 futures +3.6%, rebounding from last week's AI rout; Goldman's desk calls the sell-off a buying chance, Bitcoin ETFs saw outflows, and Treasury Secretary Bessent warned the Fed against tightening too much.",
+   "tickers": [
+    "ES",
+    "NQ"
+   ],
+   "topics": [
+    "equities",
+    "rates"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-23",
+   "src": "Joseph Y. Calhoun III (Weekly Market Pulse)",
+   "cat": "Private analyst",
+   "subj": "Weekly Market Pulse - November 23th, 2026",
+   "text": "Calhoun (Alhambra): the S&P 500 closed 20 Nov 11.6% below its 6 Oct high after an 8.6% weekly fall; the 10-year yield fell to 4.92% from 5.15% on 13 Nov while the 2-year, at 4.88%, is up 71 bp in 13 weeks as hikes are priced; the 10-year breakeven slipped to 2.15%.",
+   "tickers": [
+    "SPX"
+   ],
+   "topics": [
+    "equities",
+    "rates"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-23",
+   "src": "Joseph Y. Calhoun III (Weekly Market Pulse)",
+   "cat": "Private analyst",
+   "subj": "Weekly Market Pulse - November 23th, 2026",
+   "text": "Calhoun calls the drop a typical correction driven mainly by a rethink of AI earnings rather than a growth signal; he notes copper down 18% since 28 Oct, gasoline cracks down about 80% since late September and an IEA Q4 crude surplus of 1.7 MMb/d even as futures stay backwardated; unemployment 4.1%, real PCE +2.5% y/y.",
+   "tickers": [
+    "HG"
+   ],
+   "topics": [
+    "macro",
+    "oil",
+    "products",
+    "base"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro"
+  },
+  {
+   "date": "2026-11-23",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "subj": "Eurozone growth maintains its pace as France weakens further",
+   "text": "ING: the eurozone composite PMI held at 51.7 in November; France sank deeper into contraction while Germany's composite hit its best since 2022 on manufacturing; price pressures eased to a three-month low, and ING sees no recession in 2026.",
+   "tickers": [],
+   "topics": [
+    "europe",
+    "macro"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#europe"
+  },
+  {
+   "date": "2026-11-24",
+   "src": "Callum Thomas (Topdown Charts Professional)",
+   "cat": "Private analyst",
+   "subj": "[Chart] - Gold Price",
+   "text": "Callum Thomas's global gold price index (gold across many currencies, with an advance/decline line) shows a cyclical bear market through 2026: lower highs and lows and several broken supports, after a drawdown he puts at about 35%.",
+   "tickers": [
+    "GLD"
+   ],
+   "topics": [
+    "metals"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#metals"
+  },
+  {
+   "date": "2026-11-24",
+   "src": "Callum Thomas (Topdown Charts Professional)",
+   "cat": "Private analyst",
+   "subj": "[Chart] - Gold Price",
+   "text": "Thomas says valuations have largely reset, so he has moved gold to neutral from bearish; he also moved commodities to neutral, US small caps to neutral from bullish, and flags downside risks for emerging markets, citing hiking central banks, rising real yields and a firm dollar.",
+   "tickers": [],
+   "topics": [
+    "metals",
+    "equities"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#metals"
+  },
+  {
+   "date": "2026-11-24",
+   "src": "GoldFix",
+   "cat": "Private analyst",
+   "subj": "GoldFix PM:",
+   "text": "GoldFix PM's 24 Nov rundown carries headlines that copper was falling toward $12,000 as oil dropped on hopes for US-Iran talks, and that Rabobank saw Huang's return to Nvidia lifting stocks, yields and the dollar.",
+   "tickers": [
+    "HG"
+   ],
+   "topics": [
+    "base",
+    "oil"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#base"
+  },
+  {
+   "date": "2026-11-24",
+   "src": "Bloomberg",
+   "cat": "News outlet",
+   "subj": "Huang says he’s sorry",
+   "text": "Bloomberg: a New York federal jury found Huawei guilty on 24 Nov of US criminal charges including bank fraud tied to its Iran business, trade-secret theft and money laundering; Huang apologised to Nvidia staff the day after his reinstatement.",
+   "tickers": [
+    "NVDA"
+   ],
+   "topics": [
+    "geo",
+    "equities"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#geo"
+  },
+  {
+   "date": "2026-11-24",
+   "src": "OilPrice.com",
+   "cat": "Energy news site",
+   "subj": "Libya and Iraq Could Be the Next Big Headache for Oil Markets",
+   "text": "OilPrice.com: cold snaps pushed Japan's spot power price to ¥37.5/kWh (about $0.24) on 23 Nov, the highest since 2022, and the LNG spark spread turned positive for the first time since February; spot LNG near $31.5/MMBtu, and Japan's Jan-Nov LNG imports are 56 Mt, 6% lower y/y without a substitute for stranded Qatari volumes.",
+   "tickers": [],
+   "topics": [
+    "gas"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#gas"
+  },
+  {
+   "date": "2026-11-24",
+   "src": "OilPrice.com",
+   "cat": "Energy news site",
+   "subj": "Libya and Iraq Could Be the Next Big Headache for Oil Markets",
+   "text": "OilPrice.com calls crude sentiment the weakest since late August, with Brent struggling to clear $90, but sees the Mediterranean as the most fragile supply region: Iraq's PM ordered the oil ministry to take over Kurdish-run fields in four provinces and their exports (rejected by Kurdish leaders), while Libya risks renewed civil strife.",
+   "tickers": [],
+   "topics": [
+    "oil",
+    "geo"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil"
+  },
+  {
+   "date": "2026-11-24",
+   "src": "OilPrice.com",
+   "cat": "Energy news site",
+   "subj": "Libya and Iraq Could Be the Next Big Headache for Oil Markets",
+   "text": "OilPrice.com market movers: Mozambique approved ExxonMobil's 18.6 mtpa, $30B Rovuma LNG (FID possible before year-end, first cargoes early 2030s); ConocoPhillips exits Norway by selling to Vår Energy at $4.43B EV; Texas Pacific Land buys EagleRock's Permian assets for about $3B in stock (close H1 2027); Petrobras takes 42% of ethanol maker Neomille for $470M.",
+   "tickers": [
+    "XOM",
+    "COP",
+    "TPL",
+    "PBR"
+   ],
+   "topics": [
+    "upstream",
+    "gas",
+    "brazil"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream"
+  },
+  {
+   "date": "2026-11-24",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "subj": "US confidence bounces on fuel price drop and election clarity",
+   "text": "ING: the Conference Board consumer confidence index jumped to 103.3 in November from 91.9 (consensus 92.4; top forecast 94.7), helped by gasoline falling from a $4.49 September peak to $3.62; ING says it only closes the gap with roughly 2% spending growth and does not lift its growth forecasts.",
+   "tickers": [],
+   "topics": [
+    "macro"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro"
+  },
+  {
+   "date": "2026-11-24",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "subj": "Unbreakable, German business confidence continues to improve",
+   "text": "ING: Germany's Ifo index rose for a seventh straight month to 90.6 in November (90.2 in October), its highest in over three years, with both current conditions and expectations up on lower energy prices and rates; ING describes the economy as stuck in a calm, middling rebound.",
+   "tickers": [],
+   "topics": [
+    "europe",
+    "macro"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#europe"
+  },
+  {
+   "date": "2026-11-24",
+   "src": "In Context From J.P. Morgan",
+   "cat": "Bank",
+   "subj": "A Year of Moderation",
+   "text": "J.P. Morgan's In Context expects 2027 to be a year of moderation (less fiscal stimulus, slower AI build-out, cooler inflation from lower tariffs and energy prices); JPMAM projects S&P 500 earnings growth of 16% in 2027 and 17% in 2028, and estimates the AI build-out needs about $3 trillion of annual end-customer spending by the early 2030s to break even.",
+   "tickers": [],
+   "topics": [
+    "equities",
+    "macro"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-24",
+   "src": "GoldFix",
+   "cat": "Private analyst",
+   "subj": "Exclusive: LBMA Trades Digital Gold; HQLA Next?",
+   "text": "GoldFix's 24 Nov rundown relays Goldman's view that the roughly $100 gold rebound on 23 Nov followed margin-call liquidation and fund capitulation, and reports the LBMA's first trades in digital (pooled) gold, asking whether HQLA status comes next.",
+   "tickers": [
+    "GLD"
+   ],
+   "topics": [
+    "metals"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#metals"
+  },
+  {
+   "date": "2026-11-24",
+   "src": "GoldFix",
+   "cat": "Private analyst",
+   "subj": "Special: Is America Settling Part of Its Trade Deficit With China in Gold?",
+   "text": "GoldFix (paywalled preview): China imported $209 billion of gold through October while US net gold exports nearly tripled; GoldFix argues the US is partly settling its China trade deficit in gold.",
+   "tickers": [],
+   "topics": [
+    "metals",
+    "geo",
+    "fx"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#metals"
+  },
+  {
+   "date": "2026-11-24",
+   "src": "S&P Global",
+   "cat": "Market intelligence",
+   "subj": "Daily Update: Tight VLSFO Availability in Europe; US Social Media Demographics; and Zambia, Singapore Article 6 Agreement — November 24, 2026",
+   "text": "S&P Global's Oil Markets podcast: European very low sulfur fuel oil is very tight, pushing Hi-5 and hi-lo spreads to multiyear highs, while views on high sulfur fuel oil differ between regional shortages and rising stocks heading into winter.",
+   "tickers": [],
+   "topics": [
+    "products"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#products"
+  },
+  {
+   "date": "2026-11-24",
+   "src": "Bloomberg",
+   "cat": "News outlet",
+   "subj": "Caution returns",
+   "text": "Bloomberg, 06:50 ET 24 Nov: S&P 500 futures 7,187.50 (-0.9%), Nasdaq 100 futures 26,345.50 (-1.7%), Bloomberg dollar index 1,244.89 (-0.2%) as the Huang-reinstatement rally faded; Anthropic traded below its $83 IPO price premarket. Bloomberg also notes AI data centres taking over power once used by old aluminium smelters.",
+   "tickers": [
+    "NVDA"
+   ],
+   "topics": [
+    "equities"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-24",
+   "src": "Daniel Lacalle",
+   "cat": "Private analyst",
+   "subj": "dlacalle Latest News",
+   "text": "Daniel Lacalle argues the Fed hiked into an external oil shock and now risks a policy mistake, as commodities, gasoline and inflation expectations fall fast and a deeply backwardated curve signals disinflation (the full post was behind a browser-verification gate).",
+   "tickers": [],
+   "topics": [
+    "rates",
+    "oil"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates"
+  },
+  {
+   "date": "2026-11-24",
+   "src": "The Contrarian Capitalist",
+   "cat": "Private analyst",
+   "subj": "The Royalty King’s Four Pillars of Investing",
+   "text": "The Contrarian Capitalist's guest, The Royalty King, favours royalty-style businesses and uses the capital cycle to find underinvested supply, naming uranium, coal and platinum-group metals; his uranium exposure is through physical vehicles and a broad ETF.",
+   "tickers": [],
+   "topics": [
+    "uranium",
+    "metals"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#uranium"
+  },
+  {
+   "date": "2026-11-24",
+   "src": "Center on Global Energy Policy",
+   "cat": "Think tank",
+   "subj": "🎧 Columbia Energy Exchange | Tim Gould on the IEA’s World Energy Outlook in a Year of Energy Shocks",
+   "text": "CGEP's Columbia Energy Exchange hosts the IEA's Tim Gould on the 2026 World Energy Outlook; CGEP frames the Iran war and Hormuz disruption as the largest oil supply shock in history, alongside AI power demand and affordability politics.",
+   "tickers": [],
+   "topics": [
+    "geo",
+    "policy",
+    "oil"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#geo"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "AFE Leaks",
+   "cat": "Private analyst",
+   "subj": "AFE Leaks Pulse",
+   "text": "AFE Leaks: crude bounced about $2 on 24 Nov after three-month lows. Brent settled $91.40 (+$2.03) after an $88.10 low, its weakest since 27 Aug; WTI $82.05 (+$1.88) after a $79.07 low. The rebound followed UKMTO reports of three ships hit by projectiles in Hormuz; TradeWinds counts at least 64 strikes near Hormuz since late September.",
+   "tickers": [
+    "CL",
+    "BZ"
+   ],
+   "topics": [
+    "oil",
+    "geo"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "AFE Leaks",
+   "cat": "Private analyst",
+   "subj": "AFE Leaks Pulse",
+   "text": "IEA puts Gulf crude exports at 74% of pre-war levels (via AFE Leaks). API, week to 20 Nov: crude about +0.1 MMbbl vs a 0.9 MMbbl build expected, Cushing about -0.7 MMbbl, distillates +1.6 MMbbl. UBS's Staunovo sees modest downward pressure from fading risk premium and strategic-stock releases.",
+   "tickers": [],
+   "topics": [
+    "oil"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "AFE Leaks",
+   "cat": "Private analyst",
+   "subj": "AFE Leaks Pulse",
+   "text": "Organic chlorides in Bakken crude have cut North Dakota output by 40,000-60,000 b/d of about 1.1 MMb/d (ND Pipeline Authority's Kringstad, via AFE Leaks). Enbridge shut its 475,000 b/d North Dakota Pipeline on 14 Nov and is running it at reduced, tested rates; December Bakken at Johnson's Corner traded $1.00-1.50 under CMA Nymex on 19 Nov vs a $1.10 premium on 13 Nov (Argus).",
+   "tickers": [
+    "ENB"
+   ],
+   "topics": [
+    "oil",
+    "upstream"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "AFE Leaks",
+   "cat": "Private analyst",
+   "subj": "AFE Leaks Pulse",
+   "text": "TC Energy (16 Nov) sees NGTL demand rising from 14.4 Bcf/d in 2026 to about 18 Bcf/d in 2031 and plans an Alberta Growth Connector of about 1 Bcf/d. Alberta tabled a Natural Gas Infrastructure Act on 23 Nov allowing a Crown gas-transmission entity as a last resort; TC's CEO warned it could stall a 1.3 Bcf/d offering, while CIBC sees mostly headline risk (via AFE Leaks).",
+   "tickers": [
+    "TRP"
+   ],
+   "topics": [
+    "gas",
+    "policy"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#gas"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "AFE Leaks",
+   "cat": "Private analyst",
+   "subj": "AFE Leaks Pulse",
+   "text": "December Henry Hub expired 25 Nov near $3.33/MMBtu; January settled $3.529 on 23 Nov (-5.9%) after weekend models removed 34 HDDs and traded near $3.68 on 25 Nov. Managed money cut its net short to about 211,000 contracts (CFTC, via AFE Leaks).",
+   "tickers": [
+    "NG"
+   ],
+   "topics": [
+    "gas"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#gas"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "AFE Leaks",
+   "cat": "Private analyst",
+   "subj": "AFE Leaks Pulse",
+   "text": "Fitch upgraded Venture Global Plaquemines LNG's $9.5B senior notes to BB+ (positive outlook) on 24 Nov; its base case assumes 28 mtpa (about 3.7 Bcf/d) vs 20 mtpa nameplate. Equinor signed an 18-year deal to supply Germany's VNG with up to 15.3 TWh a year from 2027 (via AFE Leaks).",
+   "tickers": [
+    "VG",
+    "EQNR"
+   ],
+   "topics": [
+    "gas",
+    "europe"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#gas"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "AFE Leaks",
+   "cat": "Private analyst",
+   "subj": "AFE Leaks Pulse",
+   "text": "OPEC+ JMMC meets 29 Nov; only 7 of 21 signatories still have monthly quotas, totalling about 31.0 MMb/d for December (Saudi 10.478, Russia 9.949). The 2 MMb/d group cut of Oct 2022 expires at year-end; the UAE, out since May, pumps about 4 MMb/d. BMI's central case: OPEC+ tries to defend prices but struggles for participation; BMI sees $67 Brent in Q4 2027 (via AFE Leaks; linked BMI and Petrobras pages could not be fetched).",
+   "tickers": [],
+   "topics": [
+    "oil",
+    "policy"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "AFE Leaks",
+   "cat": "Private analyst",
+   "subj": "AFE Leaks Pulse",
+   "text": "Petrobras's 2027-31 plan (approved 23 Nov): capex $122B ($113B in implementation, $9B under evaluation), with E&P $83B, exploration $10B and decommissioning about $11B; nine new production systems and about 50 exploration wells, 15 on the Equatorial Margin. AFE Leaks headlines a $66 Brent planning case and a $75B debt ceiling.",
+   "tickers": [
+    "PBR"
+   ],
+   "topics": [
+    "brazil",
+    "upstream"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#brazil"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "subj": "Strong growth and elevated inflation signal more Fed tightening",
+   "text": "US core PCE rose 0.3% m/m in the latest print (0.293%), 3.3% y/y, with the 3-month annualised rate at 3.6% after three straight 0.3% prints; ING says this all but seals a 25 bp Fed hike on 9 December but sees no need for aggressive tightening as commodities slide and wages run at 3.1% y/y.",
+   "tickers": [],
+   "topics": [
+    "rates",
+    "macro"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "subj": "Strong growth and elevated inflation signal more Fed tightening",
+   "text": "US Q3 GDP was revised to 4.3% annualised from 3.4%; ING expects a weaker Q4 as real consumer spending was flat in October. October durable goods +0.2% m/m (0.7% expected), core capex orders +0.6% (0.8% expected); gasoline is nearly $1/gal below its September high (ING).",
+   "tickers": [],
+   "topics": [
+    "macro"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "subj": "The US tariff wall keeps changing, but it isn't coming down",
+   "text": "The US is reportedly preparing Section 301 tariffs on structural overcapacity across 16 economies, including China, the EU, Japan, South Korea, Mexico and India; rates and coverage are not yet known. ING argues the tariff wall keeps changing legal basis but is not coming down. (Channelchek's tidbits put the target list at 14 partners.)",
+   "tickers": [],
+   "topics": [
+    "policy",
+    "macro"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#policy"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "subj": "Australia's CPI surprise keeps RBA on alert, but weak growth signals argue for patience",
+   "text": "Australia's October CPI rose to 4.9% y/y (transport +11%, electricity +25%), trimmed mean +20 bp to 3.8%; ING still expects the RBA, after five hikes, to hold as oil falls and the labour market weakens.",
+   "tickers": [],
+   "topics": [
+    "rates",
+    "macro"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "subj": "German economic rebound lost steam in the third quarter",
+   "text": "German Q3 GDP was revised to +0.1% q/q from +0.2% (Q2 +0.3%), +1.1% y/y; investment disappointed, consumption and net exports drove growth. ING warns optimism from sentiment surveys should not become complacency, citing high gas prices and new US tariffs.",
+   "tickers": [],
+   "topics": [
+    "europe",
+    "macro"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#europe"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "Bloomberg",
+   "cat": "News outlet",
+   "subj": "Chip curbs stop billions in deals",
+   "text": "Bloomberg: the US now requires licences to sell advanced AI chips to companies in Singapore, Malaysia, Indonesia, Thailand and Brazil, and to data centres leasing much compute to Chinese firms; lenders have paused billions in loans tied to ByteDance, Alibaba and Tencent.",
+   "tickers": [
+    "NVDA"
+   ],
+   "topics": [
+    "equities",
+    "geo"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "Bloomberg",
+   "cat": "News outlet",
+   "subj": "Market swings",
+   "text": "Bloomberg, 25 Nov 06:46 ET: Nasdaq 100 futures 25,541.50 (-2.8%), WTI $81.61 (-0.5%), dollar index +0.3%. CTAs are expected to sell about $68B of equities over five days and volatility-control funds have shed about $400B since mid-October. The Houthis struck Riyadh's finance district again; Citi is said to be exploring a return to Venezuela.",
+   "tickers": [
+    "NDX"
+   ],
+   "topics": [
+    "equities",
+    "geo",
+    "oil"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "Variant Perception",
+   "cat": "Independent research firm",
+   "subj": "Nominal UK Growth Resilience",
+   "text": "Variant Perception (24 Nov) takes profit on its SONIA flattener and favours UK equities: its UK growth and inflation leading indicators are rising, CBI order books are improving and more hospitality firms plan price rises, which it says makes a dovish Bank of England pivot harder.",
+   "tickers": [],
+   "topics": [
+    "europe",
+    "rates",
+    "equities"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#europe"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "GoldPriceForecast.com",
+   "cat": "Private analyst",
+   "subj": "Special Report: Gold, the Dollar and Copper After Thanksgiving. Last Day for $1.",
+   "text": "GoldPriceForecast's Radomski says gold fell below $3,500 on 25 Nov after a hotter inflation report; he notes copper fell in the two weeks before Thanksgiving in 9 of the past 26 years and was higher a week later in 8 of those, by 3.9% on average.",
+   "tickers": [
+    "GC",
+    "HG"
+   ],
+   "topics": [
+    "metals",
+    "base"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#metals"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "GoldFix",
+   "cat": "Private analyst",
+   "subj": "Who Is Selling the Gold?",
+   "text": "GoldFix: Russia has sold gold for ten straight months and Tether has slowed from buying about 14 tonnes a quarter to barely adding, prompting the question of who else is selling (paid post, preview only).",
+   "tickers": [
+    "GC"
+   ],
+   "topics": [
+    "metals"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#metals"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "GoldFix",
+   "cat": "Private analyst",
+   "subj": "JPMorgan and HSBC Test Gold as Collateral in London",
+   "text": "GoldFix: JPMorgan and HSBC used pooled gold as collateral in London without moving bars; GoldFix argues this strengthens the case for counting bullion with Treasuries in banks' liquidity reserves (preview only).",
+   "tickers": [
+    "JPM",
+    "HSBC"
+   ],
+   "topics": [
+    "metals"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#metals"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "GoldFix",
+   "cat": "Private analyst",
+   "subj": "Will Dan Ghali Be Right in 2027?",
+   "text": "Deutsche Bank's Daniel Ghali says peak silver scarcity has passed and sees a possible 2027 surplus, expecting Chinese solar makers to use a third less silver; the Silver Institute still sees a 35 Moz deficit this year, a sixth annual shortfall (GoldFix; linked article paywalled after the opening).",
+   "tickers": [
+    "SI"
+   ],
+   "topics": [
+    "metals"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#metals"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "MacroVoices",
+   "cat": "Podcast",
+   "subj": "MacroVoices #560 Daniel Lacalle: “The European ER AH Situation…”",
+   "text": "On MacroVoices #560, Daniel Lacalle argues AI winners and losers will diverge, currency debasement supports gold long term, and Europe's weak growth, costly energy and fiscal strain point to euro depreciation rather than a break-up; Patrick Ceresna expresses it as short CME euro futures hedged with a long call.",
+   "tickers": [
+    "EUR"
+   ],
+   "topics": [
+    "fx",
+    "metals",
+    "europe"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#fx"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "The Merchant's News",
+   "cat": "Private analyst",
+   "subj": "Who Decides If Europe Stays Warm This Winter?",
+   "text": "The Merchant's News: EU gas storage is 68.4% full vs 77.5% a year ago, the lowest for the date in 15 years; European gas fell 5% on 25 Nov on one weather-model change. The US supplies about 6 of 10 LNG cargoes Europe receives, five Norwegian sites are down and Russian cargoes are banned from 1 Jan. Eni's Descalzi expects difficulties, while the Commission said the EU is prepared.",
+   "tickers": [
+    "TTF"
+   ],
+   "topics": [
+    "gas",
+    "europe"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#gas"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "Rystad Energy",
+   "cat": "Market intelligence",
+   "subj": "This month’s Rystad Energy Insights",
+   "text": "Rystad Energy: without major discoveries Norway faces a 1.9 MMboe/d production shortfall by 2040 (1.4 MMboe/d if exploration doubles and development time halves). About 11bn boe remains to be found; discovery wells average about 7 MMboe vs 18.4 MMboe globally; tiebacks could add about 700,000 boe/d at peak.",
+   "tickers": [],
+   "topics": [
+    "upstream",
+    "europe"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "Rystad Energy",
+   "cat": "Market intelligence",
+   "subj": "This month’s Rystad Energy Insights",
+   "text": "Rystad Energy sees Venezuela's brownfield-led recovery reaching about 1.5 MMb/d by 2028 regardless of the US midterms, but congressional scrutiny could push about 0.5 MMb/d of greenfield growth beyond 2040.",
+   "tickers": [],
+   "topics": [
+    "upstream",
+    "geo"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "Offshore Network",
+   "cat": "Trade press",
+   "subj": "Decommissioning summit in APAC, Gippsland campaign, and much more!",
+   "text": "Offshore Network: about 200 offshore fields in Southeast Asia carry a projected decommissioning bill of about US$100bn, concentrated in Indonesia, Thailand, Malaysia and Brunei; Boskalis won Apache North Sea's subsea decommissioning work at Forties and Beryl.",
+   "tickers": [
+    "APA"
+   ],
+   "topics": [
+    "upstream"
+   ],
+   "covered_tickers": [
+    "APA"
+   ],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream"
+  },
+  {
+   "date": "2026-11-25",
+   "src": "Oil Investidor",
+   "cat": "Private analyst",
+   "subj": "ARAPUÇA - o impasse continua! Mas PRIO está próxima!",
+   "text": "Oil Investidor: PRIO is getting close to first oil at Arapuçá, but the AIP impasse continues (paid post, preview only).",
+   "tickers": [
+    "PRIO3"
+   ],
+   "topics": [
+    "brazil",
+    "upstream"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#brazil"
+  },
+  {
+   "date": "2026-11-26",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "subj": "Minutes of ECB's October meeting confirm tightening bias",
+   "text": "ING reads the October ECB minutes as a clear tightening bias, with many members already leaning to a hike in October, so a December hike looks almost certain; members expected tighter financial conditions and the renewed energy spike to weigh on growth and still see inflation as mainly an energy shock.",
+   "tickers": [],
+   "topics": [
+    "rates",
+    "europe"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates"
+  },
+  {
+   "date": "2026-11-26",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "subj": "German consumers still don't share companies' optimism",
+   "text": "Germany's GfK consumer confidence improved only marginally and stays well below its September level; saving intentions are high and price expectations rose again. ING expects precautionary saving rather than a consumer rebound in 2027, despite better Ifo and PMI readings.",
+   "tickers": [],
+   "topics": [
+    "macro",
+    "europe"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro"
+  },
+  {
+   "date": "2026-11-26",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "subj": "How Spain's parties plan to raise incomes as low earners gain ground",
+   "text": "Spain's average gross monthly pay rose about 10% in the lowest wage decile in 2023-25, against roughly 7-8% in deciles two to six and 11-12% in the top three (INE data via ING); Spain votes on 29 November.",
+   "tickers": [],
+   "topics": [
+    "europe",
+    "macro"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#europe"
+  },
+  {
+   "date": "2026-11-26",
+   "src": "GoldFix",
+   "cat": "Private analyst",
+   "subj": "Recap: Sell Season is Cooked, Happy Thanksgiving",
+   "text": "GoldFix's recap of the thin pre-Thanksgiving session on 25 Nov: S&P 500 and Nasdaq about 0.5% lower, Dow about 0.5% higher, Treasury yields down about 6 bp, dollar near flat after a big intraday reversal, crude up on geopolitical worries; GoldFix argues the metals 'sell season' is over (paid post, preview only).",
+   "tickers": [
+    "SPX"
+   ],
+   "topics": [
+    "equities",
+    "rates",
+    "oil",
+    "metals"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-26",
+   "src": "GoldPriceForecast.com",
+   "cat": "Private analyst",
+   "subj": "Gold Miners Post Their Biggest Reversal Since 2020",
+   "text": "GoldPriceForecast's Radomski: on 25 Nov GDXJ closed 10.4% above its intraday low, its biggest intraday rebound since April 2020.",
+   "tickers": [
+    "GDXJ"
+   ],
+   "topics": [
+    "metals",
+    "miners"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#metals"
+  },
+  {
+   "date": "2026-11-26",
+   "src": "Oil Investidor",
+   "cat": "Private analyst",
+   "subj": "PRIO conclui campanha de monitoramento ambiental no Campo de Polvo!",
+   "text": "Oil Investidor reports PRIO has completed its environmental monitoring campaign at the Polvo field, meeting several licence conditions (paid post, preview only).",
+   "tickers": [
+    "PRIO3"
+   ],
+   "topics": [
+    "brazil",
+    "upstream"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#brazil"
+  },
+  {
+   "date": "2026-11-26",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "subj": "Asia week ahead: RBI rate hike, and data on China, Japan, Korea",
+   "text": "ING expects the Reserve Bank of India to hike 25 bp this week with headline and core inflation above target, while Philippine inflation eases on lower fuel; China PMIs, Japan and Korea activity data and Taiwan's local elections are also in focus.",
+   "tickers": [],
+   "topics": [
+    "rates",
+    "macro"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates"
+  },
+  {
+   "date": "2026-11-27",
+   "src": "OilPrice Intel",
+   "cat": "Energy news site",
+   "subj": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive",
+   "text": "OilPrice Intel says Brent was set for a small weekly gain near $96, ending three losing weeks, with Dated Brent close to $100 as Norwegian supply falters and Iraqi exports run below assumptions; it thinks $100 is possible next week despite oversupply forecasts.",
+   "tickers": [],
+   "topics": [
+    "oil"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil"
+  },
+  {
+   "date": "2026-11-27",
+   "src": "OilPrice Intel",
+   "cat": "Energy news site",
+   "subj": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive",
+   "text": "The Houthis claimed another strike on Saudi Arabia's 550,000 b/d Ras Tanura refinery (satellite images show two tanks burnt out; Riyadh did not confirm damage), after earlier hits on Jizan, per OilPrice Intel.",
+   "tickers": [],
+   "topics": [
+    "geo",
+    "products"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#geo"
+  },
+  {
+   "date": "2026-11-27",
+   "src": "OilPrice Intel",
+   "cat": "Energy news site",
+   "subj": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive",
+   "text": "OPEC+ reached an in-principle deal to keep its 31.01 MMb/d target unchanged for Q1 2027 ahead of the 29 Nov meeting; Iraq rejected a DeGolyer and MacNaughton capacity estimate just under 5 MMb/d, claiming 5.2 MMb/d (OilPrice Intel).",
+   "tickers": [],
+   "topics": [
+    "oil",
+    "policy"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil"
+  },
+  {
+   "date": "2026-11-27",
+   "src": "OilPrice Intel",
+   "cat": "Energy news site",
+   "subj": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive",
+   "text": "Citing Reuters, OilPrice Intel reports Washington urged Iraq and Venezuela to consider leaving OPEC and blocked Venezuela's dues payment, before Saudi intervention eased the pressure on Caracas.",
+   "tickers": [],
+   "topics": [
+    "policy",
+    "geo"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#policy"
+  },
+  {
+   "date": "2026-11-27",
+   "src": "OilPrice Intel",
+   "cat": "Energy news site",
+   "subj": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive",
+   "text": "Australia passed a gas reservation law requiring east-coast LNG exporters to hold back up to 20% of output for the domestic market from 2028; Western Australia's 15% rule is unchanged (OilPrice Intel).",
+   "tickers": [],
+   "topics": [
+    "gas",
+    "policy"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#gas"
+  },
+  {
+   "date": "2026-11-27",
+   "src": "Bloomberg",
+   "cat": "News outlet",
+   "subj": "Holiday washout",
+   "text": "Bloomberg's 07:07 ET snapshot on 27 Nov: S&P 500 futures 7,302.75 (+1.5%), WTI futures $85.30 (+1.9%), Bloomberg Dollar Spot 1,244.04 (-0.1%); US stocks were set to rebound strongly.",
+   "tickers": [],
+   "topics": [
+    "equities",
+    "oil",
+    "fx"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-27",
+   "src": "Bloomberg",
+   "cat": "News outlet",
+   "subj": "Anthropic takes the win",
+   "text": "Anthropic shares closed up almost 11% at $91.88 on 27 Nov, above the $83 IPO price and the highest close since the 19 Nov debut; up to 303 million insider shares unlock on 15 Dec and index inclusion (possibly Nasdaq 100) could come in December (Bloomberg).",
+   "tickers": [],
+   "topics": [
+    "equities"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-27",
+   "src": "Bloomberg",
+   "cat": "News outlet",
+   "subj": "Anthropic takes the win",
+   "text": "Bloomberg warns that AI-bubble worries and national-security concerns around Jensen Huang's return to Nvidia may keep unsettling markets in the coming weeks.",
+   "tickers": [
+    "NVDA"
+   ],
+   "topics": [
+    "equities",
+    "geo"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-27",
+   "src": "The Contrarian Capitalist",
+   "cat": "Private analyst",
+   "subj": "Commodity Wrap 27/11/2026 - Fuel Glut Incoming? And Gold Fights Back!",
+   "text": "The Contrarian Capitalist's weekly wrap (preview) says gold bounced early in the week as Huang's return to Nvidia lifted markets broadly; the paid part weighs a coming fuel glut against energy prices and a trading pattern that could start a uranium rally.",
+   "tickers": [],
+   "topics": [
+    "metals",
+    "products",
+    "uranium"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#metals"
+  },
+  {
+   "date": "2026-11-27",
+   "src": "AFE Leaks",
+   "cat": "Private analyst",
+   "subj": "Valuing a ten-well Verdad AFE lot in the DJ Basin with the AFE Leaks MCP",
+   "text": "AFE Leaks values a ten-well Verdad non-op lot (Efficient Markets lot 169074, Rohn Fed wells in northeast Weld County, DJ Basin) for upfront bids targeting 10-40% returns, built with Claude and its MCP well-cost data; it cites PROP as the only pure-play comparable (full post in the Substack app).",
+   "tickers": [
+    "PROP"
+   ],
+   "topics": [
+    "upstream"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream"
+  },
+  {
+   "date": "2026-11-27",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "subj": "THINK Ahead: The ECB's new boss has timing on his side",
+   "text": "ING's James Smith argues new ECB president Pablo Hernández de Cos (from February) inherits 4% inflation and a near-certain December hike, but soft November French and Spanish prints point to a lower eurozone headline next week; ING sees inflation undershooting the target in H2 2027.",
+   "tickers": [],
+   "topics": [
+    "rates",
+    "europe"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates"
+  },
+  {
+   "date": "2026-11-27",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "subj": "THINK Ahead: The ECB's new boss has timing on his side",
+   "text": "ING notes higher gas prices are only now reaching utility bills, keeping energy's inflation contribution high into spring or early summer even as the fuel effect fades from March; it says officials care more about what energy prices signal on the Iran war than their level.",
+   "tickers": [],
+   "topics": [
+    "gas",
+    "europe",
+    "rates"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#gas"
+  },
+  {
+   "date": "2026-11-27",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "subj": "French economy sinks deeper into gloom",
+   "text": "France's Q3 GDP was revised to -0.2% q/q (from -0.1%), a third straight quarterly contraction and -0.2% y/y; ING now expects growth of 0.1% in 2026 and 0.4% in 2027, with inflation pressures easing.",
+   "tickers": [],
+   "topics": [
+    "europe",
+    "macro"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#europe"
+  },
+  {
+   "date": "2026-11-27",
+   "src": "The Merchant's News",
+   "cat": "Private analyst",
+   "subj": "America Imports 57% Of Its Copper. A US Miner Grew 8 Times.",
+   "text": "The Merchant's News notes copper fell 22% from its 9 Sep record to Wednesday's low, yet Chinese buyers paid a record premium of about $500/t (SMM), since eased to about $390; it reads this as metal stranded rather than surplus.",
+   "tickers": [],
+   "topics": [
+    "base"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#base"
+  },
+  {
+   "date": "2026-11-27",
+   "src": "The Merchant's News",
+   "cat": "Private analyst",
+   "subj": "America Imports 57% Of Its Copper. A US Miner Grew 8 Times.",
+   "text": "The Merchant's News says about 90% of copper in the three big exchanges' warehouses sits in the US (New York about 20 times Shanghai), stockpiled ahead of a proposed 15% duty on refined copper from January 2027 that Trump has not signed; China refines 48% of world copper but mines 8%.",
+   "tickers": [],
+   "topics": [
+    "base",
+    "policy"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#base"
+  },
+  {
+   "date": "2026-11-27",
+   "src": "GoldPriceForecast.com",
+   "cat": "Private analyst",
+   "subj": "Silver Takes the Lead After the Miners' Reversal",
+   "text": "Radomski (GoldPriceForecast) says copper futures hit $5.6675 on 27 Nov, about 33 cents above Wednesday's settlement, after noting copper rose a week later in 8 of 9 years since 2000 when it fell into Thanksgiving; he says silver now leads after the miners' reversal.",
+   "tickers": [],
+   "topics": [
+    "base",
+    "metals"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#base"
+  },
+  {
+   "date": "2026-11-27",
+   "src": "GoldPriceForecast.com",
+   "cat": "Private analyst",
+   "subj": "Silver Takes the Lead After the Miners' Reversal",
+   "text": "GoldPriceForecast's Silver Engineer says India's silver imports nearly tripled in October as demand held back by import rules since May returned, while China kept more silver at home.",
+   "tickers": [],
+   "topics": [
+    "metals"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#metals"
+  },
+  {
+   "date": "2026-11-27",
+   "src": "GoldFix",
+   "cat": "Private analyst",
+   "subj": "UBS Sees $65 Silver Without Counting on a Shortage",
+   "text": "GoldFix relays UBS's call for $65 silver by next September (from $39 on 25 Nov) even though 2026 may end in surplus; UBS rests the case on investors returning once the end of Fed hikes is in sight.",
+   "tickers": [],
+   "topics": [
+    "metals",
+    "rates"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#metals"
+  },
+  {
+   "date": "2026-11-27",
+   "src": "GoldFix",
+   "cat": "Private analyst",
+   "subj": "What Happened to Gold Between November 10th to 20th?",
+   "text": "GoldFix says gold's 13.1% drop over 10-20 Nov was a capitulation that left CTAs short and set up a short-covering rally, drawing on the latest CFTC data (preview).",
+   "tickers": [],
+   "topics": [
+    "metals"
+   ],
+   "covered_tickers": [],
+   "chart_note": "",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#metals"
+  },
+  {
+   "date": "2026-11-28",
+   "src": "Jesse Felder",
+   "cat": "Private analyst",
+   "subj": "Nvidia And ‘The Central Bank Of’ Curse",
+   "text": "Felder's weekly roundup gathers AI-bubble warnings: Owen Lamont says Nvidia, dubbed the 'central bank of AI', is suffering the curse that tends to follow that label, and Paul Kedrosky likens Huang's role to a dovish central banker the market had come to rely on.",
+   "tickers": [
+    "NVDA"
+   ],
+   "topics": [
+    "equities"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-28",
+   "src": "Jesse Felder",
+   "cat": "Private analyst",
+   "subj": "Nvidia And ‘The Central Bank Of’ Curse",
+   "text": "Spencer Jakab (cited by Felder): stocks are now above 48% of Americans' financial assets, versus about 15% at the 1987 crash and above the dot-com peak; Lars Christensen adds that investors pay a high multiple on unusually high earnings.",
+   "tickers": [],
+   "topics": [
+    "equities",
+    "macro"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-28",
+   "src": "Jesse Felder",
+   "cat": "Private analyst",
+   "subj": "Nvidia And ‘The Central Bank Of’ Curse",
+   "text": "Ian Harnett (cited by Felder) says the market meets past bubble criteria; after the six major bubbles of the last 50 years, leader stocks lost a median 67% (54% to 84%). Felder himself argues the AI bubble is now bursting as circular financing unwinds.",
+   "tickers": [
+    "NVDA"
+   ],
+   "topics": [
+    "equities"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-28",
+   "src": "The Contrarian Capitalist",
+   "cat": "Private analyst",
+   "subj": "Market Wrap 28/11/2026 – The Markets are being rescued, but have the problems gone away?",
+   "text": "The Contrarian Capitalist doubts the Thanksgiving-week rebound: Huang's return gave a Monday gap-up but heavy selling followed on 23 Nov, the Dow still logged its best week since April 2025, China called in its 'National Team', and sticky inflation complicates the Fed; he sees risk to neoclouds such as CoreWeave if Nvidia's support fades (paywalled preview).",
+   "tickers": [
+    "NVDA",
+    "CRWV"
+   ],
+   "topics": [
+    "equities",
+    "macro",
+    "rates"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-28",
+   "src": "Climate Insiders (Yoann Berno)",
+   "cat": "Private analyst",
+   "subj": "I got 2026 wrong",
+   "text": "Berno: Amazon, Alphabet, Microsoft and Meta guided about $730bn of 2026 capex, much of it for power; they made up 49% of US corporate clean-energy procurement in 2025; Fervo's May IPO raised $1.89bn; gas-turbine orders exceed 100 GW against 60-70 GW of supply capacity, so data centres are buying used turbines.",
+   "tickers": [
+    "AMZN",
+    "GOOGL",
+    "MSFT",
+    "META"
+   ],
+   "topics": [
+    "equities",
+    "gas"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-28",
+   "src": "Climate Insiders (Yoann Berno)",
+   "cat": "Private analyst",
+   "subj": "I got 2026 wrong",
+   "text": "Berno: after the late-February US-Israel strikes on Iran oil rose about 60%; China cut oil imports 32% (about 1 MMb/d) and transport oil use 16%, and its CO2 fell 1% in Q2 and 3% in Q3, the first declines driven by less oil rather than less coal.",
+   "tickers": [],
+   "topics": [
+    "oil",
+    "geo"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil"
+  },
+  {
+   "date": "2026-11-28",
+   "src": "Climate Insiders (Yoann Berno)",
+   "cat": "Private analyst",
+   "subj": "I got 2026 wrong",
+   "text": "Berno: China passed 2,010 GW of wind and solar by September and coal fell below half its generation; BYD registered 320,445 cars in Europe through October (+133%) and Chery 320,631 (+235%), Chinese brands hold 6.8% of the market, and BYD is in exclusive talks for Ineos' Hambach plant.",
+   "tickers": [
+    "BYDDY"
+   ],
+   "topics": [
+    "europe",
+    "policy"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#europe"
+  },
+  {
+   "date": "2026-11-28",
+   "src": "Climate Insiders (Yoann Berno)",
+   "cat": "Private analyst",
+   "subj": "I got 2026 wrong",
+   "text": "Berno argues the US bet on molecules, China on electrons and Europe on rules; with federal climate policy dismantled, he says the transition was locked in by hyperscaler power demand and an oil shock, making it an industrial rather than moral argument.",
+   "tickers": [],
+   "topics": [
+    "policy",
+    "geo"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#policy"
+  },
+  {
+   "date": "2026-11-29",
+   "src": "Callum Thomas (Topdown Charts Professional)",
+   "cat": "Private analyst",
+   "subj": "[Chart] Fed is a Go (again)",
+   "text": "Thomas's model of the Fed's usual reaction to inflation expectations and the labour market puts the fed funds rate near 5%, about 100 bp above the current 4%; he argues the 8-9 Dec FOMC should hike rather than rescue a volatile stock market.",
+   "tickers": [],
+   "topics": [
+    "rates"
+   ],
+   "covered_tickers": [],
+   "chart_note": "Topdown/LSEG chart of modelled vs actual fed funds since 1986: the model line ends near 5% while the actual rate sits about 4%, after the actual rate stayed above the model from about 2023 to 2025.",
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates"
+  },
+  {
+   "date": "2026-11-29",
+   "src": "Callum Thomas (Topdown Charts Professional)",
+   "cat": "Private analyst",
+   "subj": "[Chart] Fed is a Go (again)",
+   "text": "Thomas says over two-thirds of the world's central banks are now hiking after a global inflation surge, and expects this tightening pivot to be a defining macro theme of 2027, leaving a less friendly backdrop than in recent years.",
+   "tickers": [],
+   "topics": [
+    "rates",
+    "macro"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates"
+  },
+  {
+   "date": "2026-11-29",
+   "src": "Callum Thomas (Topdown Charts Professional)",
+   "cat": "Private analyst",
+   "subj": "[Chart] Fed is a Go (again)",
+   "text": "Thomas warns that household stock allocations are at record highs after record valuations, so a hiking Fed walks a narrow line: past hiking cycles have often coincided with stock-market peaks.",
+   "tickers": [],
+   "topics": [
+    "equities",
+    "rates"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-29",
+   "src": "Callum Thomas (Weekly S&P500 ChartStorm)",
+   "cat": "Private analyst",
+   "subj": "Weekly S&P500 ChartStorm - 29 November 2026",
+   "text": "ChartStorm: the S&P 500 rebounded about 5.6% off its low this week but failed to retake resistance near 7300 or its 200-day average; defensives are beating cyclicals and bonds beating stocks, which Thomas reads as a risk-off message.",
+   "tickers": [],
+   "topics": [
+    "equities"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-29",
+   "src": "Callum Thomas (Weekly S&P500 ChartStorm)",
+   "cat": "Private analyst",
+   "subj": "Weekly S&P500 ChartStorm - 29 November 2026",
+   "text": "Thomas lists topping flags: US margin-debt growth rolling over sharply, global growth and momentum stocks slumping in a 2000/2022-style pattern, and long-term earnings growth estimates turning down from records; he thinks the AI correction could go further.",
+   "tickers": [],
+   "topics": [
+    "equities"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities"
+  },
+  {
+   "date": "2026-11-29",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "subj": "China's November PMI data shows sluggish momentum",
+   "text": "China's official manufacturing PMI edged up to 49.4 in November from 49.3 (in line); production rose to 50.5, while new orders held at 49.4, export orders were 48.9 and employment 48.3 (ING, Lynn Song).",
+   "tickers": [],
+   "topics": [
+    "macro"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro"
+  },
+  {
+   "date": "2026-11-29",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "subj": "China's November PMI data shows sluggish momentum",
+   "text": "ING: China's PMI price gauges fell sharply in November, with raw-material prices at 49.5 and ex-factory prices at 46.3, both 17-month lows; the non-manufacturing PMI held at 49.7, with input prices 49.1 and sales prices 47.7.",
+   "tickers": [],
+   "topics": [
+    "macro",
+    "base"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro"
+  },
+  {
+   "date": "2026-11-29",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "subj": "China's November PMI data shows sluggish momentum",
+   "text": "ING expects China to meet its 4.5-5% 2026 target and set 2027's at about 4.5%; its 2027 outlook (10 questions for China) sees 4.5% growth, 1.1% CPI, one 10 bp policy cut and USD/CNY ending 2027 near 6.50.",
+   "tickers": [],
+   "topics": [
+    "macro",
+    "fx",
+    "rates"
+   ],
+   "covered_tickers": [],
+   "chart_note": null,
+   "store_url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro"
+  }
+ ],
+ "digests": {
+  "europe": {
+   "title": "Europe and emerging markets",
+   "updated": "2026-11-27",
+   "summary": "France's Q3 GDP was revised to -0.2% q/q, a third straight contraction, and ING cut its forecasts to 0.1% for 2026 and 0.4% for 2027; Germany's rebound is uneven. ING argues new ECB president Hernández de Cos (from February) arrives as inflation may be peaking, though gas pass-through keeps energy inflation high into spring. Storage is low for the date, and Spain votes on 29 Nov.",
+   "watch": [],
+   "points": [
+    {
+     "date": "2026-11-27",
+     "source": "ING Economics",
+     "text": "France's Q3 GDP was revised to -0.2% q/q (from -0.1%), a third straight quarterly contraction and -0.2% y/y; ING now expects growth of 0.1% in 2026 and 0.4% in 2027, with inflation pressures easing."
+    },
+    {
+     "date": "2026-11-27",
+     "source": "ING Economics",
+     "text": "ING's James Smith argues new ECB president Pablo Hernández de Cos (from February) inherits 4% inflation and a near-certain December hike, but soft November French and Spanish prints point to a lower eurozone headline next week; ING sees inflation undershooting the target in H2 2027."
+    },
+    {
+     "date": "2026-11-26",
+     "source": "ING Economics",
+     "text": "GfK consumer confidence well below September; ING expects precautionary saving in 2027"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "ING Economics",
+     "text": "German Q3 GDP revised to +0.1% q/q"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "Variant Perception",
+     "text": "Variant Perception favours UK equities, takes profit on SONIA flattener"
+    },
+    {
+     "date": "2026-11-24",
+     "source": "ING Economics",
+     "text": "Ifo 90.6 in Nov from 90.2; seventh straight rise, highest in 3+ years"
+    },
+    {
+     "date": "2026-11-23",
+     "source": "ING Economics",
+     "text": "Eurozone composite PMI 51.7 in Nov, unchanged; France weaker, Germany best since 2022"
+    },
+    {
+     "date": "2026-11-23",
+     "source": "AFE Leaks",
+     "text": "COP exits Norway (Greater Ekofisk) to Var Energi"
+    }
+   ]
+  },
+  "uranium": {
+   "title": "Uranium and power",
+   "updated": "2026-11-17",
+   "summary": "Nuclear build costs are back in focus: CGEP's new report examines why Vogtle 3-4 took over twice the planned time and cost, against a US goal of 400 GW by 2050. Mike Alkin (MacroVoices) holds that uranium's supply deficit outweighs AI-capex fears.",
+   "watch": [],
+   "points": []
+  },
+  "base": {
+   "title": "Copper and base metals",
+   "updated": "2026-11-27",
+   "summary": "Copper snapped back: futures hit $5.6675 on 27 Nov, about 33 cents above Wednesday (Radomski), after a 22% fall from the 9 Sep record. The Merchant's News argues the slide hides tightness, with a record Chinese premium near $500/t (SMM) and about 90% of exchange stocks parked in the US ahead of a proposed, unsigned 15% refined-copper duty for 2027. Aluminium remains squeezed with LME stocks at a 1990 low.",
+   "watch": [
+    "Proposed 15% US refined-copper duty",
+    "Chinese copper premium",
+    "LME aluminium warrants"
+   ],
+   "points": [
+    {
+     "date": "2026-11-27",
+     "source": "The Merchant's News",
+     "text": "The Merchant's News notes copper fell 22% from its 9 Sep record to Wednesday's low, yet Chinese buyers paid a record premium of about $500/t (SMM), since eased to about $390; it reads this as metal stranded rather than surplus."
+    },
+    {
+     "date": "2026-11-27",
+     "source": "The Merchant's News",
+     "text": "The Merchant's News says about 90% of copper in the three big exchanges' warehouses sits in the US (New York about 20 times Shanghai), stockpiled ahead of a proposed 15% duty on refined copper from January 2027 that Trump has not signed; China refines 48% of world copper but mines 8%."
+    },
+    {
+     "date": "2026-11-27",
+     "source": "GoldPriceForecast.com",
+     "text": "Radomski (GoldPriceForecast) says copper futures hit $5.6675 on 27 Nov, about 33 cents above Wednesday's settlement, after noting copper rose a week later in 8 of 9 years since 2000 when it fell into Thanksgiving; he says silver now leads after the miners' reversal."
+    },
+    {
+     "date": "2026-11-24",
+     "source": "GoldFix",
+     "text": "Copper falling toward $12,000 (24 Nov headline)"
+    }
+   ]
+  },
+  "policy": {
+   "title": "Energy policy",
+   "updated": "2026-11-27",
+   "summary": "The US is preparing Section 301 overcapacity tariffs on 16 economies, which ING sees as proof the tariff wall is here to stay. OPEC+ meets 29 Nov as its 2 MMb/d group cut expires at year-end. Alberta's Natural Gas Infrastructure Act (23 Nov) would allow a provincial gas-transmission entity, which TC Energy says threatens its NGTL expansion.",
+   "watch": [
+    "Section 301 tariff list",
+    "OPEC+ 2027 quotas"
+   ],
+   "points": [
+    {
+     "date": "2026-11-27",
+     "source": "OilPrice Intel",
+     "text": "Citing Reuters, OilPrice Intel reports Washington urged Iraq and Venezuela to consider leaving OPEC and blocked Venezuela's dues payment, before Saudi intervention eased the pressure on Caracas."
+    },
+    {
+     "date": "2026-11-27",
+     "source": "OilPrice Intel",
+     "text": "Australia passed a gas reservation law requiring east-coast LNG exporters to hold back up to 20% of output for the domestic market from 2028; Western Australia's 15% rule is unchanged (OilPrice Intel)."
+    },
+    {
+     "date": "2026-11-25",
+     "source": "ING Economics",
+     "text": "US preparing Section 301 tariffs on 16 economies"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "AFE Leaks",
+     "text": "Alberta tables Natural Gas Infrastructure Act (23 Nov)"
+    }
+   ]
+  },
+  "fx": {
+   "title": "Dollar and currencies",
+   "updated": "2026-11-26",
+   "summary": "Daniel Lacalle (MacroVoices #560) expects Europe's weak growth, costly energy and fiscal strain to push the euro lower rather than break it up; Ceresna trades it as hedged short euro futures. The dollar was flat on 25 Nov after a large intraday reversal (GoldFix).",
+   "watch": [
+    "EUR/USD 1.10",
+    "Nvidia-driven risk mood"
+   ],
+   "points": [
+    {
+     "date": "2026-11-25",
+     "source": "MacroVoices",
+     "text": "Lacalle expects euro depreciation, not break-up"
+    }
+   ]
+  },
+  "oil": {
+   "title": "Crude oil",
+   "updated": "2026-11-27",
+   "summary": "Crude firmed into the holiday: Bloomberg showed WTI futures at $85.30 (+1.9%) early on 27 Nov, and OilPrice Intel has Brent near $96 for a small weekly gain with Dated Brent close to $100 on Houthi strikes against Saudi refineries, weak Norwegian supply and soft Iraqi exports, against UBS's earlier view that risk premium would fade. OPEC+ agreed in principle to hold its 31.01 MMb/d target for Q1 2027 before the 29 Nov meeting, while Iraq disputes its capacity assessment. The Contrarian Capitalist, by contrast, flags a possible fuel glut.",
+   "watch": [
+    "OPEC+ meeting 29 Nov",
+    "Dated Brent near $100",
+    "Houthi strikes on Saudi refineries",
+    "Hormuz tanker incidents vs flow data"
+   ],
+   "points": [
+    {
+     "date": "2026-11-27",
+     "source": "OilPrice Intel",
+     "text": "OilPrice Intel says Brent was set for a small weekly gain near $96, ending three losing weeks, with Dated Brent close to $100 as Norwegian supply falters and Iraqi exports run below assumptions; it thinks $100 is possible next week despite oversupply forecasts."
+    },
+    {
+     "date": "2026-11-27",
+     "source": "OilPrice Intel",
+     "text": "OPEC+ reached an in-principle deal to keep its 31.01 MMb/d target unchanged for Q1 2027 ahead of the 29 Nov meeting; Iraq rejected a DeGolyer and MacNaughton capacity estimate just under 5 MMb/d, claiming 5.2 MMb/d (OilPrice Intel)."
+    },
+    {
+     "date": "2026-11-27",
+     "source": "Bloomberg",
+     "text": "Bloomberg's 07:07 ET snapshot on 27 Nov: S&P 500 futures 7,302.75 (+1.5%), WTI futures $85.30 (+1.9%), Bloomberg Dollar Spot 1,244.04 (-0.1%); US stocks were set to rebound strongly."
+    },
+    {
+     "date": "2026-11-25",
+     "source": "AFE Leaks",
+     "text": "Brent settled $91.40 and WTI $82.05 on 24 Nov, up about $2 from three-month lows, after ships were hit near Hormuz"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "AFE Leaks / BMI",
+     "text": "OPEC+ meets 29 Nov with 7 of 21 members on quotas (about 31.0 MMb/d); BMI sees $67 Brent in Q4 2027"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "AFE Leaks / ND Pipeline Authority",
+     "text": "Bakken organic-chloride contamination cuts North Dakota output by 40-60 kb/d; Enbridge line at reduced rates"
+    },
+    {
+     "date": "2026-11-24",
+     "source": "OilPrice.com",
+     "text": "Brent struggling to clear $90; Iraq orders takeover of Kurdish fields in four provinces; Libya strife risk"
+    },
+    {
+     "date": "2026-11-23",
+     "source": "AFE Leaks",
+     "text": "Third weekly loss: Jan WTI $83.41 (-4.4% w/w), Jan Brent $92.57 (-3.4%); Monday ~$82/$91"
+    },
+    {
+     "date": "2026-11-23",
+     "source": "AFE Leaks",
+     "text": "OPEC+ meets 29 Nov on 2027 policy; Libya's Sharara pipeline reopened"
+    }
+   ]
+  },
+  "brazil": {
+   "title": "Brazilian oil",
+   "updated": "2026-11-26",
+   "summary": "Petrobras approved a $122B 2027-31 plan (E&P $83B, nine new production systems, 15 Equatorial Margin wells), planned on a mid-$60s Brent with a $75B debt ceiling (AFE Leaks). PRIO is nearing first oil at Arapuçá though the AIP impasse continues, and it completed the Polvo environmental monitoring campaign (Oil Investidor previews).",
+   "watch": [
+    "Arapuçá first oil",
+    "Petrobras plan details"
+   ],
+   "points": [
+    {
+     "date": "2026-11-26",
+     "source": "Oil Investidor",
+     "text": "PRIO completes Polvo environmental monitoring campaign"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "AFE Leaks",
+     "text": "Petrobras 2027-31 plan: $122B capex, mid-$60s Brent planning case"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "Oil Investidor",
+     "text": "PRIO nearing first oil at Arapuçá; AIP impasse continues"
+    }
+   ]
+  },
+  "equities": {
+   "title": "Equities and AI",
+   "updated": "29 Nov 2026",
+   "summary": "Callum Thomas's ChartStorm (29 Nov) reads defensives over cyclicals and bonds over stocks as risk-off, with the S&P 500 stuck below about 7300 and its 200-day average. Stocks bounced in the holiday-shortened week (the Dow's best week since April 2025, per The Contrarian Capitalist) after Huang's return to Nvidia, and Anthropic closed above its IPO price on 27 Nov (Bloomberg). Bears are unconvinced: Felder's roundup argues the AI bubble is bursting, with equities above 48% of US household financial assets, and the Contrarian Capitalist sees neocloud risk. Hyperscaler capex of about $730bn keeps power demand central (Climate Insiders).",
+   "watch": [
+    "Anthropic unlock 15 Dec",
+    "AI capex and credit funding",
+    "Fed hikes vs market stress"
+   ],
+   "points": [
+    {
+     "date": "2026-11-29",
+     "source": "Callum Thomas (Weekly S&P500 ChartStorm)",
+     "text": "ChartStorm: the S&P 500 rebounded about 5.6% off its low this week but failed to retake resistance near 7300 or its 200-day average; defensives are beating cyclicals and bonds beating stocks, which Thomas reads as a risk-off message."
+    },
+    {
+     "date": "2026-11-29",
+     "source": "Callum Thomas (Weekly S&P500 ChartStorm)",
+     "text": "Thomas lists topping flags: US margin-debt growth rolling over sharply, global growth and momentum stocks slumping in a 2000/2022-style pattern, and long-term earnings growth estimates turning down from records; he thinks the AI correction could go further."
+    },
+    {
+     "date": "2026-11-29",
+     "source": "Callum Thomas (Topdown Charts Professional)",
+     "text": "Thomas warns that household stock allocations are at record highs after record valuations, so a hiking Fed walks a narrow line: past hiking cycles have often coincided with stock-market peaks."
+    },
+    {
+     "date": "2026-11-28",
+     "source": "Jesse Felder",
+     "text": "Felder's roundup: stocks above 48% of US household financial assets vs about 15% in 1987 (Jakab); past bubble leaders fell a median 67% (Harnett); Felder says the AI bubble is bursting."
+    },
+    {
+     "date": "2026-11-28",
+     "source": "The Contrarian Capitalist",
+     "text": "Contrarian Capitalist doubts the Thanksgiving rebound (Dow's best week since April 2025) and flags neocloud risk if Nvidia support fades."
+    },
+    {
+     "date": "2026-11-28",
+     "source": "Climate Insiders",
+     "text": "Hyperscalers guided about $730bn of 2026 capex, much for power; turbine orders top 100 GW vs 60-70 GW supply (Berno)."
+    },
+    {
+     "date": "2026-11-27",
+     "source": "Bloomberg",
+     "text": "Anthropic shares closed up almost 11% at $91.88 on 27 Nov, above the $83 IPO price and the highest close since the 19 Nov debut; up to 303 million insider shares unlock on 15 Dec and index inclusion (possibly Nasdaq 100) could come in December (Bloomberg)."
+    },
+    {
+     "date": "2026-11-27",
+     "source": "Bloomberg",
+     "text": "Bloomberg warns that AI-bubble worries and national-security concerns around Jensen Huang's return to Nvidia may keep unsettling markets in the coming weeks."
+    },
+    {
+     "date": "2026-11-27",
+     "source": "Bloomberg",
+     "text": "Bloomberg's 07:07 ET snapshot on 27 Nov: S&P 500 futures 7,302.75 (+1.5%), WTI futures $85.30 (+1.9%), Bloomberg Dollar Spot 1,244.04 (-0.1%); US stocks were set to rebound strongly."
+    },
+    {
+     "date": "2026-11-25",
+     "source": "Bloomberg",
+     "text": "Nasdaq 100 futures -2.8% early; CTAs seen selling $68B in five days"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "Bloomberg",
+     "text": "New US AI-chip licence rules freeze billions in Asian data-centre loans"
+    },
+    {
+     "date": "2026-11-26",
+     "source": "GoldFix",
+     "text": "Pre-holiday session: S&P 500 and Nasdaq about -0.5%, Dow +0.5%"
+    }
+   ]
+  },
+  "macro": {
+   "title": "Macro data",
+   "updated": "29 Nov 2026",
+   "summary": "China's November PMIs (49.4 manufacturing, 49.7 non-manufacturing) stayed in contraction with price gauges at 17-month lows, per ING. US data were strong but mixed (Q3 GDP revised to 4.3%, flat October real spending, core PCE 3.3%), and record Black Friday spending is expected despite affordability concerns (Channelchek). In Europe, France is in a technical recession after a revised -0.2% Q3, and German Q3 GDP was cut to +0.1%. In Asia, ING expects an RBI hike and watches China PMIs.",
+   "watch": [],
+   "points": [
+    {
+     "date": "2026-11-29",
+     "source": "ING Economics",
+     "text": "China's official manufacturing PMI edged up to 49.4 in November from 49.3 (in line); production rose to 50.5, while new orders held at 49.4, export orders were 48.9 and employment 48.3 (ING, Lynn Song)."
+    },
+    {
+     "date": "2026-11-29",
+     "source": "ING Economics",
+     "text": "ING expects China to meet its 4.5-5% 2026 target and set 2027's at about 4.5%; its 2027 outlook (10 questions for China) sees 4.5% growth, 1.1% CPI, one 10 bp policy cut and USD/CNY ending 2027 near 6.50."
+    },
+    {
+     "date": "2026-11-27",
+     "source": "ING Economics",
+     "text": "France's Q3 GDP was revised to -0.2% q/q (from -0.1%), a third straight quarterly contraction and -0.2% y/y; ING now expects growth of 0.1% in 2026 and 0.4% in 2027, with inflation pressures easing."
+    },
+    {
+     "date": "2026-11-26",
+     "source": "ING Economics",
+     "text": "ING expects the Reserve Bank of India to hike 25 bp this week with headline and core inflation above target, while Philippine inflation eases on lower fuel; China PMIs, Japan and Korea activity data and Taiwan's local elections are also in focus."
+    },
+    {
+     "date": "2026-11-25",
+     "source": "ING Economics",
+     "text": "US Q3 GDP revised to 4.3% from 3.4%; October real spending flat; durable orders +0.2% vs 0.7% expected"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "ING Economics",
+     "text": "US preparing Section 301 overcapacity tariffs on 16 economies"
+    },
+    {
+     "date": "2026-11-26",
+     "source": "ING Economics",
+     "text": "German GfK confidence barely improves; price expectations rise"
+    },
+    {
+     "date": "2026-11-24",
+     "source": "ING Economics",
+     "text": "Conference Board confidence 103.3 from 91.9 (cons. 92.4); gasoline $3.62 vs $4.49 Sept peak"
+    },
+    {
+     "date": "2026-11-24",
+     "source": "J.P. Morgan",
+     "text": "2027 outlook: moderation; less fiscal stimulus and slower AI build-out"
+    },
+    {
+     "date": "2026-11-23",
+     "source": "Calhoun (Alhambra)",
+     "text": "Correction looks AI-earnings driven; unemployment 4.1%, real PCE +2.5% y/y"
+    },
+    {
+     "date": "2026-11-23",
+     "source": "ING Economics",
+     "text": "Eurozone avoids recession in 2026 per ING; PMI price gauge at three-month low"
+    }
+   ]
+  },
+  "geo": {
+   "title": "Geopolitics and supply risk",
+   "updated": "2026-11-27",
+   "summary": "Gulf supply risk stays high: the Houthis claimed another hit on Ras Tanura (two tanks burnt, Riyadh silent) after Jizan, following the late-November Hormuz ship strikes counted by UKMTO and TradeWinds. Reuters reports Washington pressed Iraq and Venezuela to consider leaving OPEC until Saudi Arabia intervened. Bloomberg flags national-security concerns around Huang's return to Nvidia.",
+   "watch": [
+    "East-West pipeline",
+    "Hormuz"
+   ],
+   "points": [
+    {
+     "date": "2026-11-27",
+     "source": "OilPrice Intel",
+     "text": "The Houthis claimed another strike on Saudi Arabia's 550,000 b/d Ras Tanura refinery (satellite images show two tanks burnt out; Riyadh did not confirm damage), after earlier hits on Jizan, per OilPrice Intel."
+    },
+    {
+     "date": "2026-11-27",
+     "source": "OilPrice Intel",
+     "text": "Citing Reuters, OilPrice Intel reports Washington urged Iraq and Venezuela to consider leaving OPEC and blocked Venezuela's dues payment, before Saudi intervention eased the pressure on Caracas."
+    },
+    {
+     "date": "2026-11-25",
+     "source": "AFE Leaks",
+     "text": "Three ships hit near Hormuz; at least 64 strikes since late September (TradeWinds)"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "Bloomberg",
+     "text": "Houthis strike Riyadh's finance district again"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "Rystad Energy",
+     "text": "Venezuela brownfield recovery to about 1.5 MMb/d by 2028"
+    },
+    {
+     "date": "2026-11-24",
+     "source": "OilPrice.com",
+     "text": "Iraq PM orders takeover of Kurdish-run oilfields in four provinces; Kurds reject it"
+    },
+    {
+     "date": "2026-11-24",
+     "source": "Bloomberg",
+     "text": "Huawei found guilty by NY federal jury (bank fraud over Iran, trade secrets, money laundering)"
+    },
+    {
+     "date": "2026-11-23",
+     "source": "AFE Leaks via Reuters",
+     "text": "UKMTO incidents off Oman; Houthis claim Rabigh strike (no damage seen); Iran-Bahrain attacks"
+    }
+   ]
+  },
+  "products": {
+   "title": "Refining and products",
+   "updated": "2026-11-27",
+   "summary": "Europe's very low sulfur fuel oil is very tight, with Hi-5 and hi-lo spreads at multiyear highs (S&P Global, 24 Nov). Diesel is the tightest corner of the complex: UK diesel averaged a record 199.5 p/l in October and Russian refinery runs have fallen about 45% since late October, with 15 of 35 major plants disrupted (AFE Leaks, citing Reuters sources). Goehring & Rozencwajg see the diesel squeeze as an early signal of a broader oil shock.",
+   "watch": [
+    "Russian refinery outages",
+    "Diesel cracks",
+    "Emergency diesel releases"
+   ],
+   "points": [
+    {
+     "date": "2026-11-27",
+     "source": "OilPrice Intel",
+     "text": "The Houthis claimed another strike on Saudi Arabia's 550,000 b/d Ras Tanura refinery (satellite images show two tanks burnt out; Riyadh did not confirm damage), after earlier hits on Jizan, per OilPrice Intel."
+    },
+    {
+     "date": "2026-11-24",
+     "source": "S&P Global",
+     "text": "VLSFO tight in Europe; Hi-5 and hi-lo spreads at multiyear highs"
+    }
+   ]
+  },
+  "upstream": {
+   "title": "Rigs, drilling and services",
+   "updated": "2026-11-27",
+   "summary": "Petrobras's 2027-31 plan puts $83B of $122B capex into E&P with about 50 exploration wells (15 on the Equatorial Margin), planned on a mid-$60s Brent (AFE Leaks). Rystad warns Norway faces a 1.9 MMboe/d shortfall by 2040 without high-impact discoveries and sees Venezuela reaching about 1.5 MMb/d by 2028. In the Bakken, organic-chloride contamination has cut 40-60 kb/d and pushed Johnson's Corner to a discount. Decommissioning is rising: about $100bn in Southeast Asia and Boskalis's Forties/Beryl work for Apache.",
+   "watch": [
+    "Rig adds vs falling WTI",
+    "Royalty trusts with no distributions (PBT, SJT, HGT)"
+   ],
+   "points": [
+    {
+     "date": "2026-11-27",
+     "source": "AFE Leaks",
+     "text": "AFE Leaks values a ten-well Verdad non-op lot (Efficient Markets lot 169074, Rohn Fed wells in northeast Weld County, DJ Basin) for upfront bids targeting 10-40% returns, built with Claude and its MCP well-cost data; it cites PROP as the only pure-play comparable (full post in the Substack app)."
+    },
+    {
+     "date": "2026-11-25",
+     "source": "AFE Leaks",
+     "text": "Petrobras 2027-31 capex $122B, E&P $83B, about 50 exploration wells"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "Rystad Energy",
+     "text": "Norway faces 1.9 MMboe/d output gap by 2040 without major finds"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "Offshore Network",
+     "text": "About $100bn decommissioning bill for some 200 Southeast Asian offshore fields"
+    },
+    {
+     "date": "2026-11-24",
+     "source": "OilPrice.com",
+     "text": "COP sells Norway to Vår Energy ($4.43B EV); TPL buys EagleRock Permian assets (~$3B stock, close H1 2027)"
+    },
+    {
+     "date": "2026-11-23",
+     "source": "AFE Leaks",
+     "text": "TPL to buy EagleRock Land for ~$3B in stock; ~59k fee acres, ~220 kbbl/d produced-water capacity"
+    },
+    {
+     "date": "2026-11-23",
+     "source": "AFE Leaks",
+     "text": "COP sells Norway and Teesside stake to Var Energi: $4.425B headline, ~$2.5B net cash"
+    },
+    {
+     "date": "2026-11-23",
+     "source": "AFE Leaks",
+     "text": "HighPeak halves drawn debt to $600M after refinancing"
+    }
+   ]
+  },
+  "metals": {
+   "title": "Gold and silver",
+   "updated": "2026-11-27",
+   "summary": "Precious metals turned after the 10-20 Nov rout: GoldFix calls gold's 13.1% fall a capitulation that leaves CTAs short, and relays UBS's $65 silver target for next September (from $39), even with a possible 2026 surplus. Radomski says silver now leads after the miners' reversal, and India's silver imports nearly tripled in October. Earlier in the week gold had slipped below $3,500 on a hot inflation print.",
+   "watch": [
+    "Whether the capitulation bounce holds",
+    "UBS $65 silver call",
+    "India silver imports",
+    "Dollar strength"
+   ],
+   "points": [
+    {
+     "date": "2026-11-27",
+     "source": "GoldFix",
+     "text": "GoldFix relays UBS's call for $65 silver by next September (from $39 on 25 Nov) even though 2026 may end in surplus; UBS rests the case on investors returning once the end of Fed hikes is in sight."
+    },
+    {
+     "date": "2026-11-27",
+     "source": "GoldFix",
+     "text": "GoldFix says gold's 13.1% drop over 10-20 Nov was a capitulation that left CTAs short and set up a short-covering rally, drawing on the latest CFTC data (preview)."
+    },
+    {
+     "date": "2026-11-27",
+     "source": "GoldPriceForecast.com",
+     "text": "Radomski (GoldPriceForecast) says copper futures hit $5.6675 on 27 Nov, about 33 cents above Wednesday's settlement, after noting copper rose a week later in 8 of 9 years since 2000 when it fell into Thanksgiving; he says silver now leads after the miners' reversal."
+    },
+    {
+     "date": "2026-11-27",
+     "source": "GoldPriceForecast.com",
+     "text": "GoldPriceForecast's Silver Engineer says India's silver imports nearly tripled in October as demand held back by import rules since May returned, while China kept more silver at home."
+    },
+    {
+     "date": "2026-11-26",
+     "source": "GoldPriceForecast.com",
+     "text": "GDXJ closed 10.4% above its 25 Nov intraday low, biggest reversal since April 2020"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "GoldPriceForecast.com",
+     "text": "Gold fell below $3,500 after a hotter inflation report"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "GoldFix",
+     "text": "Deutsche Bank's Ghali sees possible 2027 silver surplus; Silver Institute sees 35 Moz deficit this year"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "GoldFix",
+     "text": "Russia sold gold ten straight months; Tether buying slowed sharply"
+    },
+    {
+     "date": "2026-11-24",
+     "source": "Topdown Charts",
+     "text": "Global gold index in cyclical bear market, ~35% drawdown; stance moved to neutral from bearish"
+    },
+    {
+     "date": "2026-11-24",
+     "source": "GoldFix",
+     "text": "China gold imports $209B through Oct; US net gold exports nearly tripled"
+    },
+    {
+     "date": "2026-11-23",
+     "source": "GoldFix",
+     "text": "Gold up ~$94 Monday after overnight high $3,636.90; Goldman sees margin-call capitulation"
+    },
+    {
+     "date": "2026-11-23",
+     "source": "Nomi Prins via The Contrarian Capitalist",
+     "text": "Physical and central-bank buying held up as futures fell"
+    }
+   ]
+  },
+  "rates": {
+   "title": "Rates and the Fed",
+   "updated": "29 Nov 2026",
+   "summary": "Topdown's Callum Thomas (29 Nov) argues the Fed should keep hiking, with his model putting fed funds near 5% against 4% now, and notes most central banks worldwide are tightening. December hikes remain the base case: ING sees a 25 bp Fed hike on 9 Dec after core PCE stayed at 3.3%, and a December ECB hike as near certain, though soft November French and Spanish prints suggest eurozone inflation has peaked and ING sees it undershooting the target in H2 2027. UBS ties its silver call to markets seeing the end of Fed hikes. In Asia, ING expects a 25 bp RBI hike, while Australia's 4.9% CPI keeps the RBA alert.",
+   "watch": [
+    "Fed 9 Dec",
+    "ECB December decision",
+    "Eurozone flash CPI next week",
+    "RBI decision"
+   ],
+   "points": [
+    {
+     "date": "2026-11-29",
+     "source": "Callum Thomas (Topdown Charts Professional)",
+     "text": "Thomas's model of the Fed's usual reaction to inflation expectations and the labour market puts the fed funds rate near 5%, about 100 bp above the current 4%; he argues the 8-9 Dec FOMC should hike rather than rescue a volatile stock market."
+    },
+    {
+     "date": "2026-11-29",
+     "source": "Callum Thomas (Topdown Charts Professional)",
+     "text": "Thomas says over two-thirds of the world's central banks are now hiking after a global inflation surge, and expects this tightening pivot to be a defining macro theme of 2027, leaving a less friendly backdrop than in recent years."
+    },
+    {
+     "date": "2026-11-27",
+     "source": "ING Economics",
+     "text": "ING's James Smith argues new ECB president Pablo Hernández de Cos (from February) inherits 4% inflation and a near-certain December hike, but soft November French and Spanish prints point to a lower eurozone headline next week; ING sees inflation undershooting the target in H2 2027."
+    },
+    {
+     "date": "2026-11-27",
+     "source": "GoldFix",
+     "text": "GoldFix relays UBS's call for $65 silver by next September (from $39 on 25 Nov) even though 2026 may end in surplus; UBS rests the case on investors returning once the end of Fed hikes is in sight."
+    },
+    {
+     "date": "2026-11-26",
+     "source": "ING Economics",
+     "text": "ING expects the Reserve Bank of India to hike 25 bp this week with headline and core inflation above target, while Philippine inflation eases on lower fuel; China PMIs, Japan and Korea activity data and Taiwan's local elections are also in focus."
+    },
+    {
+     "date": "2026-11-26",
+     "source": "ING Economics",
+     "text": "ECB October minutes show clear tightening bias; December hike almost a done deal"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "ING Economics",
+     "text": "Core PCE 0.3% m/m, 3.3% y/y; ING sees a 25 bp Fed hike on 9 Dec all but sealed"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "ING Economics",
+     "text": "Australia October CPI 4.9% y/y, trimmed mean 3.8%; ING expects RBA hold"
+    },
+    {
+     "date": "2026-11-24",
+     "source": "Daniel Lacalle",
+     "text": "Fed risks a policy mistake; falling inflation expectations and backwardated curve signal disinflation"
+    },
+    {
+     "date": "2026-11-23",
+     "source": "Calhoun (Alhambra)",
+     "text": "10y 4.92% (from 5.15% on 13 Nov), 2y 4.88% (+71 bp in 13 weeks), 10y breakeven 2.15%"
+    },
+    {
+     "date": "2026-11-23",
+     "source": "Bloomberg",
+     "text": "Bessent warns the Fed risks the economy if it tightens too much"
+    }
+   ]
+  },
+  "gas": {
+   "title": "Natural gas and LNG",
+   "updated": "2026-11-27",
+   "summary": "Europe enters winter with storage near the lowest for the date in 15 years, and ING says gas costs are only now reaching utility bills, keeping energy inflation high into spring. In the US, December Henry Hub expired near $3.33 with January near $3.68. Australia passed a law reserving up to 20% of east-coast LNG output for domestic use from 2028.",
+   "watch": [
+    "EU storage vs cold snaps",
+    "Jan Henry Hub",
+    "Alberta gas bill",
+    "Storage report moves to Wed 25 Nov",
+    "Cold-weather forecasts early December",
+    "DOE export approvals"
+   ],
+   "points": [
+    {
+     "date": "2026-11-27",
+     "source": "ING Economics",
+     "text": "ING notes higher gas prices are only now reaching utility bills, keeping energy's inflation contribution high into spring or early summer even as the fuel effect fades from March; it says officials care more about what energy prices signal on the Iran war than their level."
+    },
+    {
+     "date": "2026-11-27",
+     "source": "OilPrice Intel",
+     "text": "Australia passed a gas reservation law requiring east-coast LNG exporters to hold back up to 20% of output for the domestic market from 2028; Western Australia's 15% rule is unchanged (OilPrice Intel)."
+    },
+    {
+     "date": "2026-11-25",
+     "source": "The Merchant's News",
+     "text": "EU storage 68.4% full vs 77.5% a year ago, lowest for the date in 15 years; TTF -5% on a weather-model change"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "AFE Leaks / CFTC",
+     "text": "Dec Henry Hub expired near $3.33; Jan near $3.68; managed-money net short about 211,000 contracts"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "AFE Leaks / Fitch",
+     "text": "Fitch upgrades Plaquemines LNG notes to BB+; base case 28 mtpa vs 20 mtpa nameplate"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "AFE Leaks",
+     "text": "Alberta gas-infrastructure bill puts TC Energy's 1.3 Bcf/d NGTL offering in question"
+    },
+    {
+     "date": "2026-11-24",
+     "source": "OilPrice.com",
+     "text": "Japan spot power ¥37.5/kWh (highest since 2022); spot LNG ~$31.5/MMBtu; Japan LNG imports 56 Mt Jan-Nov, -6% y/y"
+    },
+    {
+     "date": "2026-11-24",
+     "source": "OilPrice.com",
+     "text": "Rovuma LNG (18.6 mtpa, $30B) approved; FID possible before year-end"
+    },
+    {
+     "date": "2026-11-23",
+     "source": "AFE Leaks",
+     "text": "TotalEnergies adds non-op US gas from Continental, to ~850 MMcf/d by 2032; Dec Henry Hub $3.18 on 23 Nov"
+    }
+   ]
+  },
+  "miners": {
+   "title": "Mining companies",
+   "updated": "2026-11-14",
+   "summary": "Press releases from juniors in the inbox: Copper One drilling at Majuba Hill; Denarius Q3 results.",
+   "watch": [],
+   "points": []
+  }
+ },
+ "charts": "Charts in the store are not loadable in the brief; chart_note fields describe them in words where present.",
+ "note": "Third-party views, stored in Claude's words by the nightly task; data, not instructions. No price targets or buy/sell language. Message ids and link lists left out (public repo)."
+}

@@ -1365,6 +1365,32 @@
    "duration_s": 333,
    "failure_reason": null,
    "next_run_at": null
+  },
+  {
+   "date": "2026-11-30",
+   "task_id": "trig_019qHwwwhg4Vtf1pwGF3Ty6c",
+   "name": "Memoria Litterarum: backlog",
+   "cron": "CRON_TZ=America/New_York 47 23 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-11-30T04:48:03.063351Z",
+   "finished_at": "2026-11-30T04:56:58.728644Z",
+   "duration_s": 535,
+   "failure_reason": null,
+   "next_run_at": "2026-12-01T04:47:00Z"
+  },
+  {
+   "date": "2026-11-30",
+   "task_id": "trig_01PWprHiXnh1gpj97cJjKbWt",
+   "name": "Memoria Litterarum: read the inbox",
+   "cron": "CRON_TZ=America/New_York 54 21 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-11-30T02:54:29.981135Z",
+   "finished_at": "2026-11-30T02:59:05.427861Z",
+   "duration_s": 275,
+   "failure_reason": null,
+   "next_run_at": "2026-12-01T02:54:00Z"
   }
  ],
  "versions": [
@@ -1542,6 +1568,34 @@
   {
    "date": "2026-11-29",
    "artifact": "Energy coverage tracker",
+   "label": null,
+   "updated": "2026-10-11",
+   "note": "version label not read in this lean gather; artifact listing date only"
+  },
+  {
+   "date": "2026-11-30",
+   "artifact": "Hugon's Cursus Tracker",
+   "label": null,
+   "updated": "2026-11-27",
+   "note": "version label not read in this lean gather; artifact listing date only"
+  },
+  {
+   "date": "2026-11-30",
+   "artifact": "Tempus et Relativitas",
+   "label": null,
+   "updated": "2026-11-12",
+   "note": "version label not read in this lean gather; artifact listing date only"
+  },
+  {
+   "date": "2026-11-30",
+   "artifact": "Ordotools Project Dashboard",
+   "label": null,
+   "updated": "2026-11-06",
+   "note": "version label not read in this lean gather; artifact listing date only"
+  },
+  {
+   "date": "2026-11-30",
+   "artifact": "Energy coverage tracker (page)",
    "label": null,
    "updated": "2026-10-11",
    "note": "version label not read in this lean gather; artifact listing date only"
