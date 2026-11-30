@@ -1,26 +1,45 @@
 #!/usr/bin/env python3
-"""Idempotently wire tools/desk_brief_links.js into index.html."""
+"""Inject the Energy Desk news-to-brief bridge script into Breve Matutinum HTML pages.
+
+Idempotent: safe to run after every Gemini or Claude assembly run.
+Usage:
+    python3 tools/add_desk_links.py index.html
+    python3 tools/add_desk_links.py data/archive/2026-11-30.html
+"""
 from __future__ import annotations
 
 import sys
 from pathlib import Path
 
-TAG = '<script src="tools/desk_brief_links.js" defer></script>'
+MARKER = 'tools/desk_links.js'
+
+
+def patch_html(path: Path) -> bool:
+    text = path.read_text(encoding='utf-8')
+    if MARKER in text:
+        return False
+
+    rel = '../../tools/desk_links.js' if 'data/archive/' in path.as_posix() else 'tools/desk_links.js'
+    tag = f'<script src="{rel}" defer></script>\n'
+
+    if '</body>' in text:
+        updated = text.replace('</body>', f'{tag}</body>', 1)
+    else:
+        updated = text + '\n' + tag
+
+    path.write_text(updated, encoding='utf-8')
+    return True
 
 
 def main() -> None:
-    target = Path(sys.argv[1] if len(sys.argv) > 1 else "index.html")
-    html = target.read_text(encoding="utf-8")
-    if "tools/desk_brief_links.js" in html:
-        print(f"Already wired: {target}")
-        return
-    if "</body>" in html:
-        html = html.replace("</body>", f"{TAG}\n</body>", 1)
-    else:
-        html += f"\n{TAG}\n"
-    target.write_text(html, encoding="utf-8")
-    print(f"Injected desk_brief_links.js into {target}")
+    targets = [Path(arg) for arg in sys.argv[1:]] or [Path('index.html')]
+    for t in targets:
+        if not t.exists():
+            print(f'skip (not found): {t}')
+            continue
+        changed = patch_html(t)
+        print(f'{"patched" if changed else "already linked"}: {t}')
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()
