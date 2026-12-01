@@ -1,30 +1,107 @@
 {
- "built": "2026-11-30T13:10Z",
- "from": "2026-11-24",
- "to": "2026-11-30",
+ "built": "2026-12-01T13:15Z",
+ "from": "2026-11-25",
+ "to": "2026-12-01",
  "sources": {
   "wire": {
    "name": "Reuters + X feed",
    "where": "Energy coverage tracker",
    "url": "https://claude.ai/artifact/KjJWbE8sYvzEVbWARFAXHh",
-   "read": 139,
-   "kept": 118
+   "read": 155,
+   "kept": 104
   },
   "letters": {
    "name": "Memoria Litterarum",
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
-   "last_run": "29 Nov 2026",
-   "kept": 6
+   "last_run": "30 Nov 2026",
+   "kept": 9
   }
  },
  "rules": [
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering (rigs, completions, refining, production), gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and others.",
-  "This morning added the wire’s seventeen new rows (29–30 Nov) and the letters’ rates and macro points of 29 Nov; items before 24 Nov dropped out of the seven-day window."
+  "This morning added the wire’s sixteen new rows (30 Nov – 1 Dec) and three letter points of 30 Nov; items before 25 Nov dropped out of the seven-day window."
  ],
  "items": [
+  {
+   "id": "f761",
+   "d": "2026-12-01",
+   "t": "11:50",
+   "tier": "Reuters",
+   "src": "Reuters, 1 Dec",
+   "url": "https://www.reuters.com/business/energy/oil-edges-higher-mideast-disruptions-counter-supply-glut-concern-2026-12-01/",
+   "h": "Oil up about 1% as Hormuz shipping attacks offset signs of returning supply",
+   "s": "Crude prices rose roughly 1% on Tuesday as fresh attacks on shipping in the Strait of Hormuz outweighed evidence that Gulf supply is recovering.",
+   "why": "Keeps the geopolitical floor under crude and tanker risk premia, relevant to APA, AMPY and FRO.",
+   "tk": [],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "f762",
+   "d": "2026-12-01",
+   "t": "11:20",
+   "tier": "Reuters",
+   "src": "Reuters, 1 Dec",
+   "url": "https://www.reuters.com/business/energy/how-soaring-diesel-prices-have-raised-costs-across-us-oil-patch-2026-12-01/",
+   "h": "Soaring diesel prices are lifting operating costs across the US oil patch",
+   "s": "Reuters reports that high diesel prices have pushed up costs for drilling, fracking and trucking across US shale fields.",
+   "why": "Strong diesel cracks favour refiners VLO and PSX, but rising field costs can trim activity for HP and LBRT.",
+   "tk": [
+    "HP",
+    "LBRT",
+    "VLO",
+    "PSX"
+   ],
+   "topic": "refining",
+   "also": []
+  },
+  {
+   "id": "f763",
+   "d": "2026-12-01",
+   "t": "10:10",
+   "tier": "Reuters",
+   "src": "Reuters, 1 Dec",
+   "url": "https://www.reuters.com/business/energy/totalenergies-rwe-merge-three-german-sites-5-gw-wind-hub-2026-12-01/",
+   "h": "TotalEnergies and RWE to combine three German offshore wind sites into a ~5 GW hub",
+   "s": "TotalEnergies and RWE agreed to merge three of their German North Sea offshore wind sites into a single development hub of about 5 GW.",
+   "why": "Adds to the Integrated Power capex leg of the TTE thesis; watch whether it raises spending or improves returns.",
+   "tk": [
+    "TTE"
+   ],
+   "topic": "power",
+   "also": []
+  },
+  {
+   "id": "f767",
+   "d": "2026-12-01",
+   "t": "",
+   "tier": "Newswire",
+   "src": "S&P Global, 1 Dec",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/120126-japans-us-crude-imports-top-120-million-barrels-in-jan-oct-on-diversification-drive",
+   "h": "Japan's US crude imports top 120 million barrels in Jan-Oct, already a full-year record",
+   "s": "Japan imported about 123 million barrels of US crude in January-October, averaging roughly 404,000 b/d, nearly five times last year's pace, as refiners diversified away from the Gulf.",
+   "why": "Asian pull on US barrels supports US crude export demand and WTI differentials.",
+   "tk": [],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "f768",
+   "d": "2026-12-01",
+   "t": "",
+   "tier": "Newswire",
+   "src": "S&P Global, 1 Dec",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/120126-india-eases-deep-water-revenue-sharing-rules-to-attract-global-oil-companies",
+   "h": "India eases deep-water licensing terms and extends bid deadline to lure oil majors",
+   "s": "India's upstream regulator loosened fiscal and bidding terms for deep-water and ultra-deepwater blocks and gave bidders more time.",
+   "why": "Background for global upstream competition for capital; no direct read for covered names.",
+   "tk": [],
+   "topic": "upstream",
+   "also": []
+  },
   {
    "id": "f727",
    "d": "2026-11-30",
@@ -175,6 +252,24 @@
    "also": []
   },
   {
+   "id": "f751",
+   "d": "2026-11-30",
+   "t": "14:00",
+   "tier": "Newswire",
+   "src": "EIA, 30 Nov",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
+   "h": "EIA study maps California’s shrinking, import-reliant West Coast fuel market",
+   "s": "EIA highlighted its West Coast transportation fuels study, describing California as the anchor of the PADD 5 market and the changes under way there as refining capacity shrinks.",
+   "why": "Closures tighten West Coast supply, supportive for PSX and VLO West Coast margins and for PARR’s regional system.",
+   "tk": [
+    "PSX",
+    "VLO",
+    "PARR"
+   ],
+   "topic": "refining",
+   "also": []
+  },
+  {
    "id": "f743",
    "d": "2026-11-30",
    "t": "",
@@ -204,6 +299,212 @@
     "PARR"
    ],
    "topic": "refining",
+   "also": []
+  },
+  {
+   "id": "L1201-1",
+   "d": "2026-11-30",
+   "t": "",
+   "tier": "Letter",
+   "src": "AFE Leaks letter, 30 Nov",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#gas",
+   "h": "Europe’s gas store at a record low for the date",
+   "s": "EU storage stood at 66.0% on 27 Nov (GIE) and Ras Laffan loaded at about half its pre-war pace in November (Kpler).",
+   "why": "",
+   "tk": [
+    "LNG",
+    "CPK"
+   ],
+   "topic": "gas",
+   "also": []
+  },
+  {
+   "id": "L1201-2",
+   "d": "2026-11-30",
+   "t": "",
+   "tier": "Letter",
+   "src": "The Merchant’s News letter, 30 Nov",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#products",
+   "h": "US refining margin down 44% in seven weeks",
+   "s": "Diesel’s margin is about $84/bbl and gasoline’s about $12 by one letter’s arithmetic (single source); five large refiners are down 17–31% since 21 Oct.",
+   "why": "",
+   "tk": [
+    "VLO",
+    "PSX",
+    "PARR"
+   ],
+   "topic": "refining",
+   "also": []
+  },
+  {
+   "id": "L1201-3",
+   "d": "2026-11-30",
+   "t": "",
+   "tier": "Letter",
+   "src": "AFE Leaks letter, 30 Nov",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream",
+   "h": "Enverus sees US crude growth slowing to 372 kb/d in 2027",
+   "s": "A Permian peak near 7.5 MMb/d in 2033 would need $80–100 oil; Devon guides a lower 2027 budget.",
+   "why": "",
+   "tk": [
+    "APA",
+    "LBRT",
+    "KLXE"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
+  {
+   "id": "f752",
+   "d": "2026-11-30",
+   "t": "22:00",
+   "tier": "Other",
+   "src": "OilPrice, 30 Nov",
+   "url": "https://oilprice.com/Alternative-Energy/Biofuels/Corn-Farmers-Want-More-Ethanol-in-Your-Gas-Refiners-Say-Youll-Pay-for-It.html",
+   "h": "Corn lobby pushes higher ethanol blends; refiners warn of costs",
+   "s": "Farm groups are pressing for more ethanol in US gasoline, while refiners argue it would raise costs for consumers.",
+   "why": "Blending mandates affect RIN costs for merchant refiners such as PARR and PSX; VLO also produces ethanol.",
+   "tk": [
+    "VLO",
+    "PSX",
+    "PARR"
+   ],
+   "topic": "refining",
+   "also": []
+  },
+  {
+   "id": "f753",
+   "d": "2026-11-30",
+   "t": "19:30",
+   "tier": "Other",
+   "src": "OilPrice, 30 Nov",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraqi-Panel-Targets-Kurdish-Government-Oil-Firms-and-Barzanis-Son.html",
+   "h": "Iraqi panel targets Kurdish government and oil firms",
+   "s": "An Iraqi government panel has gone after the Kurdistan Regional Government, oil companies operating there and a son of the Barzani family, part of Baghdad's push for central control of Kurdish oil.",
+   "why": "Adds uncertainty to Kurdish export flows; sector-wide, no direct read for covered names.",
+   "tk": [],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "f744",
+   "d": "2026-11-30",
+   "t": "19:23",
+   "tier": "Other",
+   "src": "gCaptain, 30 Nov",
+   "url": "https://gcaptain.com/cheniere-greenlights-major-sabine-pass-lng-export-expansion/",
+   "h": "Cheniere takes FID on Sabine Pass Train 7 expansion, adding 6.5-7 Mtpa",
+   "s": "Cheniere reached a final investment decision on the first phase of its Sabine Pass expansion, authorising Bechtel to build a seventh liquefaction train that adds roughly 6.5-7 Mtpa. A $3.25B loan signed on 24 November covers about half the cost, implying around $6.5B in total.",
+   "why": "Adds contracted, fee-based capacity that extends the LNG growth runway beyond Corpus Christi Stage 3 and trains 8-9.",
+   "tk": [
+    "LNG"
+   ],
+   "topic": "gas",
+   "also": []
+  },
+  {
+   "id": "f760",
+   "d": "2026-11-30",
+   "t": "19:09",
+   "tier": "Other",
+   "src": "gCaptain, 30 Nov",
+   "url": "https://gcaptain.com/trans-mountain-to-ship-fully-loaded-tankers-by-summer/",
+   "h": "Trans Mountain to load tankers fully by summer",
+   "s": "Trans Mountain expects tankers loading at its Westridge terminal to sail fully loaded by summer.",
+   "why": "Sector-wide; supports Pacific Canadian crude exports and Aframax demand.",
+   "tk": [],
+   "topic": "tankers",
+   "also": []
+  },
+  {
+   "id": "f754",
+   "d": "2026-11-30",
+   "t": "17:30",
+   "tier": "Other",
+   "src": "OilPrice, 30 Nov",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Niger-Strips-Chinas-CNPC-of-Undeveloped-Oil-Fields.html",
+   "h": "Niger strips CNPC of undeveloped oil fields",
+   "s": "Niger has taken undeveloped oil fields back from China's CNPC.",
+   "why": "Sector-wide; no direct read for covered names.",
+   "tk": [],
+   "topic": "upstream",
+   "also": []
+  },
+  {
+   "id": "f755",
+   "d": "2026-11-30",
+   "t": "17:00",
+   "tier": "Other",
+   "src": "OilPrice, 30 Nov",
+   "url": "https://oilprice.com/Energy/Energy-General/IEA-Warns-Harsh-Winter-Could-Send-European-Energy-Bills-Soaring.html",
+   "h": "IEA’s Birol warns a harsh winter could push European energy bills higher",
+   "s": "IEA head Fatih Birol warned that a harsh European winter could drive energy bills even higher next year, saying the system is unlikely to return to where it was after the Iran war and the Hormuz closure.",
+   "why": "A cold winter would keep European gas prices high, supporting demand and spot margins for Cheniere cargoes.",
+   "tk": [
+    "LNG"
+   ],
+   "topic": "gas",
+   "also": []
+  },
+  {
+   "id": "f756",
+   "d": "2026-11-30",
+   "t": "16:30",
+   "tier": "Other",
+   "src": "OilPrice, 30 Nov",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Japan-Expects-Little-Change-in-Middle-East-Crude-Share-for-2027.html",
+   "h": "Japan expects little change in Middle East crude share for 2027",
+   "s": "Japan expects its reliance on Middle East crude to stay roughly the same in 2027.",
+   "why": "Sector-wide; no direct read for covered names.",
+   "tk": [],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "f758",
+   "d": "2026-11-30",
+   "t": "15:09",
+   "tier": "Other",
+   "src": "Rigzone, 30 Nov",
+   "url": "https://www.rigzone.com/news/north_america_breaks_rig_addition_streak_bh_shows-30-nov-2026-185200-article/?rss=true",
+   "h": "US rig count flat at 607; North America down two to 836",
+   "s": "Baker Hughes’ count published 25 November showed the US rig count flat week on week at 607 while Canada fell by two, taking North America to 836.",
+   "why": "A flat US count signals activity plateauing, neutral for HP rig demand and LBRT frac work.",
+   "tk": [
+    "HP",
+    "LBRT"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
+  {
+   "id": "f759",
+   "d": "2026-11-30",
+   "t": "14:57",
+   "tier": "Other",
+   "src": "Rigzone, 30 Nov",
+   "url": "https://www.rigzone.com/news/wire/ypf_moves_ahead_with_24b_lng_plant-30-nov-2026-185198-article/?rss=true",
+   "h": "YPF moves ahead with $24B Argentina LNG project with Eni and ADNOC arm",
+   "s": "Argentina’s YPF said it will proceed with a $24B LNG export project, built with Eni and the investment arm of Abu Dhabi’s national oil company, one of Latin America’s largest energy investments.",
+   "why": "Adds future Atlantic LNG supply competing with US exporters such as Cheniere.",
+   "tk": [
+    "LNG"
+   ],
+   "topic": "gas",
+   "also": []
+  },
+  {
+   "id": "f757",
+   "d": "2026-11-30",
+   "t": "13:30",
+   "tier": "Other",
+   "src": "OilPrice, 30 Nov",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Egypts-Gas-Sector-Remains-Attractive-Despite-Production-Drop.html",
+   "h": "Egypt’s gas sector still draws investors despite falling output",
+   "s": "Egypt’s gas sector remains attractive to investors even as production declines.",
+   "why": "Sector-wide; Egyptian LNG import demand is a marginal support for Atlantic LNG.",
+   "tk": [],
+   "topic": "gas",
    "also": []
   },
   {
@@ -1463,454 +1764,6 @@
     "PARR"
    ],
    "topic": "tankers",
-   "also": []
-  },
-  {
-   "id": "f607",
-   "d": "2026-11-24",
-   "t": "11:40",
-   "tier": "Reuters",
-   "src": "Reuters, 24 Nov",
-   "url": "https://www.reuters.com/world/middle-east/iraqi-pm-orders-takeover-kurdistan-regions-border-crossings-after-oil-smuggling-2026-11-24/",
-   "h": "Iraq's PM orders oil ministry to take over oilfields in Kurdish-held areas",
-   "s": "Iraq's prime minister ordered the federal oil ministry to manage oilfields in areas under Kurdish control, alongside a takeover of the region's border crossings after oil smuggling.",
-   "why": "Sector-wide: a Baghdad-Erbil clash could put Kurdish export volumes at risk, a small offset to the current supply glut.",
-   "tk": [],
-   "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "f608",
-   "d": "2026-11-24",
-   "t": "11:35",
-   "tier": "Reuters",
-   "src": "Reuters, 24 Nov",
-   "url": "https://www.reuters.com/business/energy/norways-equinor-signs-18-year-gas-supply-deal-with-germanys-vng-2026-11-24/",
-   "h": "Equinor signs 18-year gas supply deal with Germany's VNG",
-   "s": "Equinor agreed to supply Germany's VNG with up to about 1.4 bcm (15.3 TWh) of gas a year from January 2027 to end-2044, its longest gas sale contract since 1986.",
-   "why": "Long-dated European pipeline-gas contracting signals buyers locking in supply, which competes with but also validates long-term demand underpinning US LNG offtake for Cheniere.",
-   "tk": [
-    "LNG"
-   ],
-   "topic": "gas",
-   "also": []
-  },
-  {
-   "id": "f606",
-   "d": "2026-11-24",
-   "t": "11:30",
-   "tier": "Reuters",
-   "src": "Reuters, 24 Nov",
-   "url": "https://www.reuters.com/business/energy/oil-holds-near-three-month-low-rising-supply-offsets-hormuz-threat-2026-11-24/",
-   "h": "Oil slips to three-month lows as rising supply outweighs Hormuz risk",
-   "s": "Crude extended its slide on Tuesday, touching three-month lows as signs of rising supply and a possible surplus outweighed Iranian claims of tankers hitting mines near Hormuz. OilPrice put Brent near $88.7 and WTI near $79.6, down from October highs above $100.",
-   "why": "A fading war premium weighs on oil producers such as APA and AMPY, while cheaper crude eases feedstock costs for PSX, VLO and PARR.",
-   "tk": [],
-   "topic": "tankers",
-   "also": []
-  },
-  {
-   "id": "f609",
-   "d": "2026-11-24",
-   "t": "09:10",
-   "tier": "Reuters",
-   "src": "Reuters, 24 Nov",
-   "url": "https://www.reuters.com/business/energy/china-india-set-record-russian-oil-imports-2026-demand-seen-peaking-2026-11-24/",
-   "h": "China and India on track for record Russian oil imports in 2026, but demand seen peaking",
-   "s": "China and India are set to import record volumes of Russian crude in 2026, though analysts expect that demand to peak as sanctions tighten and other supply returns.",
-   "why": "Sector-wide: shifting Russian flows keep long-haul tanker demand elevated, relevant to FRO-type crude carriers.",
-   "tk": [],
-   "topic": "tankers",
-   "also": []
-  },
-  {
-   "id": "f641",
-   "d": "2026-11-24",
-   "t": "",
-   "tier": "Newswire",
-   "src": "S&P Global, 24 Nov",
-   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/112426-venezuela-expects-to-increase-oil-production-to-29-million-bd-over-the-next-decade",
-   "h": "Venezuela targets 2.9 mb/d oil output within a decade",
-   "s": "Venezuela's 'Plan Venezuela Renace', published Nov 24, targets oil output of 2.9 million b/d over the next decade, mostly from the Orinoco Belt, with infrastructure rehab adding up to 1 million b/d.",
-   "why": "More heavy sour Venezuelan crude would widen heavy differentials, benefiting complex Gulf Coast refiners like VLO and PSX over time.",
-   "tk": [],
-   "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "f643",
-   "d": "2026-11-24",
-   "t": "",
-   "tier": "Newswire",
-   "src": "S&P Global, 24 Nov",
-   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/112426-germany-gas-supply-risk-low-amid-mild-weather-forecast-bnetza",
-   "h": "Germany's BNetzA sees low gas supply risk on mild winter outlook",
-   "s": "Germany's network regulator said on Nov 24 the risk of a strained gas supply this winter is low, with the weather service forecasting generally mild conditions from December to February.",
-   "why": "A mild European winter could soften TTF and spot LNG margins at the edge for Cheniere's spot volumes.",
-   "tk": [
-    "LNG"
-   ],
-   "topic": "gas",
-   "also": []
-  },
-  {
-   "id": "f622",
-   "d": "2026-11-24",
-   "t": "",
-   "tier": "Newswire",
-   "src": "Argus, 24 Nov",
-   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2908596-petrobras-ups-spending-in-2027-31-plan",
-   "h": "Petrobras raises 2027-31 capex plan 34% to $122bn, mostly upstream",
-   "s": "Petrobras will spend $122bn over 2027-31, 34% more than its prior five-year plan, with $86bn (about 70%) going to exploration and production.",
-   "why": "More Brazilian offshore supply over the decade adds to non-OPEC growth that weighs on long-run crude prices.",
-   "tk": [],
-   "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "f644",
-   "d": "2026-11-24",
-   "t": "",
-   "tier": "Newswire",
-   "src": "S&P Global, 24 Nov",
-   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/112426-dallas-leads-north-america-in-low-cost-data-center-building-survey",
-   "h": "Dallas ranks cheapest North American data-centre build market",
-   "s": "A Turner & Townsend survey of 500+ projects in 62 markets found Dallas has the lowest data-centre construction costs in North America, though local resistance after Texas' Nov 3 vote could change that.",
-   "why": "Texas data-centre growth drives gas-fired power demand relevant to Williams' Gulf Coast and Transco volumes.",
-   "tk": [
-    "WMB"
-   ],
-   "topic": "power",
-   "also": []
-  },
-  {
-   "id": "f638",
-   "d": "2026-11-24",
-   "t": "",
-   "tier": "Newswire",
-   "src": "S&P Global, 24 Nov",
-   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/112426-russian-diesel-exports-rise-despite-ukraines-refinery-attacks",
-   "h": "Russian diesel exports rise despite Ukrainian refinery strikes",
-   "s": "Russian diesel and gasoil exports increased in the week to Nov 19 despite continued Ukrainian drone attacks on refineries, according to S&P Global data.",
-   "why": "Resilient Russian diesel exports cap some upside in Atlantic Basin diesel cracks for US refiners.",
-   "tk": [
-    "PSX",
-    "VLO",
-    "PARR"
-   ],
-   "topic": "tankers",
-   "also": []
-  },
-  {
-   "id": "f623",
-   "d": "2026-11-24",
-   "t": "",
-   "tier": "Newswire",
-   "src": "Argus, 24 Nov",
-   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2908434-iran-rules-out-us-talks-unless-conditions-are-met",
-   "h": "Iran rules out talks with the US until its seven conditions are met",
-   "s": "Iran's chief negotiator said Tehran will not resume talks with Washington until the US accepts its seven conditions, casting doubt on Qatar-led mediation.",
-   "why": "No diplomatic off-ramp keeps Hormuz risk elevated for crude and tanker markets.",
-   "tk": [],
-   "topic": "crude",
-   "also": []
-  },
-  {
-   "id": "f642",
-   "d": "2026-11-24",
-   "t": "",
-   "tier": "Newswire",
-   "src": "S&P Global, 24 Nov",
-   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/112426-trump-administrations-case-by-case-jones-act-review-slows-waiver-shipments-analysis",
-   "h": "Case-by-case Jones Act reviews cut waiver shipments about threefold",
-   "s": "Platts data show Jones Act waiver cargoes have slowed about threefold since the administration moved from a blanket waiver to case-by-case review in August; the programme was extended on Nov 16 through Feb 14.",
-   "why": "Slower waiver use limits cheap foreign-flag coastwise moves, keeping US regional product spreads wider.",
-   "tk": [],
-   "topic": "crude",
-   "also": []
-  },
-  {
-   "id": "f645",
-   "d": "2026-11-24",
-   "t": "",
-   "tier": "Newswire",
-   "src": "Argus, 24 Nov",
-   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2908434-iran-rules-out-us-talks-unless-conditions-are-met",
-   "h": "Iran rules out US talks unless its conditions are met",
-   "s": "Iran's parliament speaker and chief negotiator said Tehran will not resume talks with the US unless its conditions are met.",
-   "why": "Stalled diplomacy prolongs Hormuz disruption, supporting tanker rates while keeping a risk floor under crude.",
-   "tk": [],
-   "topic": "crude",
-   "also": []
-  },
-  {
-   "id": "f639",
-   "d": "2026-11-24",
-   "t": "22:00",
-   "tier": "Other",
-   "src": "OilPrice, 24 Nov",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Crude-Oil-Inventories-Inches-Up-as-Gasoline-Holds-Steady.html",
-   "h": "API: US crude stocks up 126,000 bbl in week to Nov 20",
-   "s": "The API estimated US crude inventories rose 126,000 barrels in the week ended Nov 20 after a 5.3 million barrel build the week before; gasoline stocks were roughly unchanged.",
-   "why": "Flat gasoline stocks and modest crude builds leave refining fundamentals steady into year-end.",
-   "tk": [],
-   "topic": "refining",
-   "also": []
-  },
-  {
-   "id": "f624",
-   "d": "2026-11-24",
-   "t": "21:00",
-   "tier": "Other",
-   "src": "OilPrice, 24 Nov",
-   "url": "https://oilprice.com/Energy/Energy-General/Where-Does-Texas-Data-Center-Boom-Go-From-Here.html",
-   "h": "Texas resumes data-centre permitting after freeze; first permit reportedly to SpaceX",
-   "s": "Texas regulators returned to normal data-centre permit review on Nov 16 after ERCOT finished its impact audit; the first permit reportedly went to a $24bn SpaceX project at Starbase.",
-   "why": "Reopened Texas permitting revives gas-fired behind-the-meter demand, a tailwind for Williams' power-innovation build-out.",
-   "tk": [
-    "WMB"
-   ],
-   "topic": "tankers",
-   "also": []
-  },
-  {
-   "id": "f620",
-   "d": "2026-11-24",
-   "t": "18:30",
-   "tier": "Other",
-   "src": "OilPrice, 24 Nov",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Refuses-to-Accept-OPEC-Assessment-of-its-Production-Capacity.html",
-   "h": "Iraq rejects OPEC+ view that its sustainable capacity is under 5 million bpd",
-   "s": "Iraq is disputing an OPEC+ assessment putting its sustainable capacity below 5 million bpd and wants about 6 million bpd recognised before Sunday's meeting on 2027 targets.",
-   "why": "A baseline fight raises the risk of looser OPEC+ discipline, a bearish factor for crude prices.",
-   "tk": [],
-   "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "f617",
-   "d": "2026-11-24",
-   "t": "18:19",
-   "tier": "Other",
-   "src": "gCaptain, 24 Nov",
-   "url": "https://gcaptain.com/four-more-ships-attacked-as-iran-widens-hormuz-crackdown-to-tugboats/",
-   "h": "Four more vessels hit around Hormuz as Iran extends attacks to tugboats",
-   "s": "Four more commercial ships were attacked in and around the Strait of Hormuz, taking reported tanker strikes there to 10 in one week, and Iran has widened its campaign to service craft such as tugs.",
-   "why": "Escalating Hormuz risk lengthens voyages and tightens effective VLCC supply, supporting Frontline spot earnings.",
-   "tk": [
-    "FRO"
-   ],
-   "topic": "tankers",
-   "also": []
-  },
-  {
-   "id": "f630",
-   "d": "2026-11-24",
-   "t": "18:00",
-   "tier": "Other",
-   "src": "OilPrice, 24 Nov",
-   "url": "https://oilprice.com/Energy/Energy-General/Canadas-Oilfield-Services-Sector-Is-Gearing-Up-for-a-Stronger-2027.html",
-   "h": "Canada's oilfield services sector expects a stronger 2027",
-   "s": "Canadian oilfield service firms are gearing up for higher activity in 2027.",
-   "why": "A firmer North American services outlook is a modest positive read-across for drilling activity.",
-   "tk": [],
-   "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "f619",
-   "d": "2026-11-24",
-   "t": "17:53",
-   "tier": "Other",
-   "src": "gCaptain, 24 Nov",
-   "url": "https://gcaptain.com/opec-faces-its-most-consequential-supply-decision-of-the-year/",
-   "h": "OPEC+ heads into its most consequential supply decision of the year",
-   "s": "OPEC+ meets this weekend to set policy, including 2027 targets, as Gulf exports recover and the market swings toward surplus.",
-   "why": "The quota outcome sets the crude-price backdrop for the upstream names and feedstock costs for the refiners.",
-   "tk": [],
-   "topic": "tankers",
-   "also": []
-  },
-  {
-   "id": "f621",
-   "d": "2026-11-24",
-   "t": "17:00",
-   "tier": "Other",
-   "src": "OilPrice, 24 Nov",
-   "url": "https://oilprice.com/Energy/Natural-Gas/Europes-Gas-Prices-Jumped-163-in-a-Year.html",
-   "h": "GECF: European TTF gas up 163% year on year to four-year highs in October",
-   "s": "Europe's TTF benchmark climbed 12% month on month in October and 163% year on year to four-year highs as balances tightened before winter, according to the GECF monthly report.",
-   "why": "Tight European gas keeps the US-Europe spread wide, supporting Cheniere cargo demand and marketing margins.",
-   "tk": [
-    "LNG"
-   ],
-   "topic": "tankers",
-   "also": []
-  },
-  {
-   "id": "f625",
-   "d": "2026-11-24",
-   "t": "17:00",
-   "tier": "Other",
-   "src": "OilPrice, 24 Nov",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Saudi-Arabia-Sees-Smaller-Economic-Slump-as-More-Oil-Reaches-Market.html",
-   "h": "Saudi Arabia trims its expected economic contraction as more oil reaches market",
-   "s": "Saudi Arabia now expects a smaller economic contraction as its oil exports recover.",
-   "why": "More Saudi barrels add to the supply rebound pressuring crude.",
-   "tk": [],
-   "topic": "tankers",
-   "also": []
-  },
-  {
-   "id": "f618",
-   "d": "2026-11-24",
-   "t": "16:13",
-   "tier": "Other",
-   "src": "gCaptain, 24 Nov",
-   "url": "https://gcaptain.com/used-supertankers-now-cost-more-than-new-ships-as-hormuz-war-upends-shipping-markets/",
-   "h": "Secondhand VLCCs now valued above newbuilds as Hormuz war distorts tanker market",
-   "s": "CMB.TECH said in its Q3 report that 15-year-old supertankers are now worth considerably more than new vessels, reflecting the premium on prompt tanker capacity during the Iran war.",
-   "why": "Asset values rising this fast lift Frontline's fleet NAV and point to sustained strength in VLCC earnings.",
-   "tk": [
-    "FRO"
-   ],
-   "topic": "tankers",
-   "also": []
-  },
-  {
-   "id": "f626",
-   "d": "2026-11-24",
-   "t": "15:21",
-   "tier": "Other",
-   "src": "OilPrice, 24 Nov",
-   "url": "https://oilprice.com/Energy/Crude-Oil/Libya-and-Iraq-Could-Be-the-Next-Big-Headache-for-Oil-Markets.html",
-   "h": "Libya and Iraq flagged as the next supply risks for oil markets",
-   "s": "An analysis piece argues political disputes in Libya and Iraq could become the next source of oil supply disruption.",
-   "why": "Fresh outage risk could offset part of the oversupply narrative for crude.",
-   "tk": [],
-   "topic": "crude",
-   "also": []
-  },
-  {
-   "id": "f627",
-   "d": "2026-11-24",
-   "t": "15:00",
-   "tier": "Other",
-   "src": "OilPrice, 24 Nov",
-   "url": "https://oilprice.com/Energy/Energy-General/Iran-Faces-a-Deepening-Natural-Gas-Crisis-Ahead-of-Winter.html",
-   "h": "Iran faces a worsening natural gas shortage heading into winter",
-   "s": "Iran is heading into winter with a deepening domestic gas shortfall.",
-   "why": "Domestic strain adds to Iran's pressure points but has little direct effect on listed tickers.",
-   "tk": [],
-   "topic": "gas",
-   "also": []
-  },
-  {
-   "id": "f628",
-   "d": "2026-11-24",
-   "t": "14:00",
-   "tier": "Other",
-   "src": "OilPrice, 24 Nov",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-Federal-Control-Over-Disputed-Kurdistan-Oilfields.html",
-   "h": "Baghdad moves to take federal control of disputed Kurdistan oilfields",
-   "s": "Iraq's federal government is seeking control over disputed oilfields in the Kurdistan region.",
-   "why": "Renewed Baghdad-Erbil friction is a possible risk to northern Iraqi exports.",
-   "tk": [],
-   "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "f629",
-   "d": "2026-11-24",
-   "t": "13:00",
-   "tier": "Other",
-   "src": "OilPrice, 24 Nov",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/South-Korea-Says-Its-Crude-Supply-Is-Stable-Through-the-Winter.html",
-   "h": "South Korea says crude supply is secure through winter",
-   "s": "South Korea said its crude supply is stable through the winter.",
-   "why": "Easing Asian supply worries is consistent with a softer crude market.",
-   "tk": [],
-   "topic": "crude",
-   "also": []
-  },
-  {
-   "id": "f610",
-   "d": "2026-11-24",
-   "t": "11:45",
-   "tier": "Other",
-   "src": "OilPrice, 24 Nov",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Climb-as-Cold-Snap-Threatens-Depleted-Reserves.html",
-   "h": "European gas prices rise for a fourth session as cold snap hits low storage",
-   "s": "Dutch TTF front-month gas rose for a fourth straight session to around EUR 90/MWh as a cold snap is set to speed withdrawals from storage that started winter at multi-year lows.",
-   "why": "Tight European gas supports strong margins and cargo demand for Cheniere-sourced US LNG.",
-   "tk": [
-    "LNG"
-   ],
-   "topic": "gas",
-   "also": []
-  },
-  {
-   "id": "f611",
-   "d": "2026-11-24",
-   "t": "10:35",
-   "tier": "Other",
-   "src": "OilPrice, 24 Nov",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Japan-Poised-to-Ramp-Up-LNG-Buying-as-Power-Prices-Surge.html",
-   "h": "Japan set to step up spot LNG buying as power prices surge",
-   "s": "Japanese utilities may buy more spot LNG as a jump in power prices has turned the country's spark spread positive on a seven-day average for the first time since the Iran war began.",
-   "why": "Stronger Asian spot demand alongside Europe tightens the LNG market, supportive of Cheniere cargo margins.",
-   "tk": [
-    "LNG"
-   ],
-   "topic": "gas",
-   "also": []
-  },
-  {
-   "id": "f613",
-   "d": "2026-11-24",
-   "t": "09:29",
-   "tier": "Other",
-   "src": "Rigzone, 24 Nov",
-   "url": "https://www.rigzone.com/news/wire/chinese_refiners_snap_up_cutprice_oil_to_refill_stockpiles-24-nov-2026-185153-article/?rss=true",
-   "h": "Chinese refiners snap up discounted crude to refill war-depleted stocks",
-   "s": "Chinese state and independent refiners stepped up purchases this month on lower crude and freight costs; Sinopec's Unipec bought up to 20 West African cargoes for December loading.",
-   "why": "Sector-wide: Chinese restocking adds long-haul crude tanker demand (FRO) and puts a floor under the price slide.",
-   "tk": [],
-   "topic": "refining",
-   "also": []
-  },
-  {
-   "id": "f614",
-   "d": "2026-11-24",
-   "t": "03:55",
-   "tier": "Other",
-   "src": "gCaptain, 24 Nov",
-   "url": "https://gcaptain.com/u-s-probes-suspected-iranian-cyberattacks-on-up-to-50-ships-wsj-reports/",
-   "h": "US probes suspected Iranian cyberattacks on up to 50 ships",
-   "s": "US authorities are investigating suspected Iranian cyberattacks on as many as 50 vessels, according to a WSJ report cited by gCaptain.",
-   "why": "More risk to Gulf shipping keeps war-risk premia and tanker rates firm, supportive for FRO.",
-   "tk": [
-    "FRO"
-   ],
-   "topic": "tankers",
-   "also": []
-  },
-  {
-   "id": "f612",
-   "d": "2026-11-24",
-   "t": "01:00",
-   "tier": "Other",
-   "src": "OilPrice, 24 Nov",
-   "url": "https://oilprice.com/Energy/Crude-Oil/Americas-Refiners-Drowned-Their-Own-Gasoline-Windfall.html",
-   "h": "US refiners cut gasoline yields for diesel and jet but still oversupplied gasoline",
-   "s": "EIA data show US gasoline yields averaged under 45% in January-August 2026, below the five-year low every month, as refiners chased distillate margins; jet fuel topped 12% of output from March. High runs still left enough gasoline to erode its margin.",
-   "why": "Distillate strength carries refiner margins while gasoline cracks stay weak, a mix that favours diesel-heavy configurations at VLO and PSX over gasoline-heavy PARR.",
-   "tk": [
-    "PSX",
-    "VLO",
-    "PARR"
-   ],
-   "topic": "refining",
    "also": []
   }
  ]
