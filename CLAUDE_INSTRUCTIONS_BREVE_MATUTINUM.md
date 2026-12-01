@@ -100,6 +100,10 @@ Replace or update the existing `Cursus morning brief` trigger (`update_trigger`)
 
 ---
 
+### Parallel handoff (from 1 Dec 2026, see `PARALLEL_HANDOFF.md`)
+- **7:15 gather:** after writing each `data/daily/YYYY-MM-DD/<file>.json`, also run `python3 tools/parallel_handoff.py emit --batch YYYY-MM-DD --source <name> --input data/daily/YYYY-MM-DD/<file>.json`; after `ready.json`, run `finish --batch YYYY-MM-DD`. Collect only; no prose.
+- **7:55 watchdog:** if Gemini assembled, review its page (numbers against the snapshots, no buy/sell language, no study questions, nothing after 1955) and run `review --reviewer claude --subject gemini --status approved|changes_requested --notes "..."`. If not, assemble the fallback as above and run `fallback --batch YYYY-MM-DD`. Finish with `gate --batch YYYY-MM-DD --allow-fallback` and put its `mode` in the push notification.
+
 ## 5. First-Run Verification Command
 
 Once you finish the one-time migration and create both triggers, run **Timed Ping #1** once manually for today's date and confirm `data/daily/YYYY-MM-DD/ready.json` is visible on `main`. Daniel will then run Gemini's first live assembly via GitHub MCP Server.

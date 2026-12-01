@@ -150,6 +150,25 @@ def cmd_review(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_fallback(args: argparse.Namespace) -> int:
+    """Claude (07:55 watchdog): record that Gemini had not organized/assembled the batch,
+    so Claude assembled it alone. The gate then reports mode=fallback instead of failing."""
+    rev_dir = REVIEW_DIR / args.batch
+    rev_dir.mkdir(parents=True, exist_ok=True)
+    rec_file = rev_dir / "claude_fallback.json"
+    record = {
+        "batch_id": args.batch,
+        "assembled_by": "claude",
+        "reason": args.reason,
+        "pending_chunks_at_fallback": len(list_pending(args.batch)),
+        "recorded_at": utc_iso(),
+    }
+    rec_file.write_text(json.dumps(record, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    git_push_files([rec_file], f"review(fallback): {args.batch} assembled by Claude", args.no_git)
+    print(json.dumps({"fallback_recorded": str(rec_file)}))
+    return 0
+
+
 def cmd_gate(args: argparse.Namespace) -> int:
     if not args.no_git:
         git("pull", "--rebase", check=False)
@@ -164,16 +183,22 @@ def cmd_gate(args: argparse.Namespace) -> int:
     c_ok = bool(c_rev and c_rev.get("status") == "approved")
     g_ok = bool(g_rev and g_rev.get("status") == "approved")
     passed = (not pending) and c_ok and g_ok
+    f_path = rev_dir / "claude_fallback.json"
+    fallback = f_path.exists() and not passed
+    mode = "parallel" if passed else ("fallback" if fallback else "incomplete")
 
     summary = {
         "batch_id": args.batch,
         "passed": passed,
+        "mode": mode,
         "pending_chunks": len(pending),
         "claude_checked_gemini": c_rev.get("status") if c_rev else "missing",
         "gemini_checked_claude": g_rev.get("status") if g_rev else "missing",
     }
     print(json.dumps(summary, indent=2))
-    return 0 if passed else 1
+    if passed or (fallback and args.allow_fallback):
+        return 0
+    return 1
 
 
 def cmd_watch(args: argparse.Namespace) -> int:
@@ -245,8 +270,16 @@ def main() -> int:
 
     p_gate = sub.add_parser("gate", help="Verify batch is organized and mutually checked by both models")
     p_gate.add_argument("--batch", required=True)
+    p_gate.add_argument("--allow-fallback", action="store_true",
+                        help="exit 0 when Claude recorded a fallback assembly (Gemini absent)")
     p_gate.add_argument("--no-git", action="store_true")
     p_gate.set_defaults(func=cmd_gate)
+
+    p_fb = sub.add_parser("fallback", help="Claude: record a solo fallback assembly when Gemini was absent")
+    p_fb.add_argument("--batch", required=True)
+    p_fb.add_argument("--reason", default="Gemini had not organized or assembled the batch by 07:55 ET")
+    p_fb.add_argument("--no-git", action="store_true")
+    p_fb.set_defaults(func=cmd_fallback)
 
     p_watch = sub.add_parser("watch", help="Gemini (Mac agy): concurrently organize chunks as Claude emits them")
     p_watch.add_argument("--batch")

@@ -16,6 +16,11 @@
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
    "last_run": "30 Nov 2026",
    "kept": 9
+  },
+  "gmail_sweep": {
+   "name": "Gemini Gmail sweep",
+   "where": "data/daily/2026-12-01/gmail_sweep_news.json",
+   "kept": 6
   }
  },
  "rules": [
@@ -25,6 +30,100 @@
   "This morning added the wire’s sixteen new rows (30 Nov – 1 Dec) and three letter points of 30 Nov; items before 25 Nov dropped out of the seven-day window."
  ],
  "items": [
+  {
+   "id": "G1201-1",
+   "d": "2026-12-01",
+   "t": "",
+   "tier": "Letter",
+   "src": "WSJ Markets PM and DealBook letters, 30 Nov–1 Dec",
+   "url": "",
+   "h": "Nasdaq ends its worst November since 2008",
+   "s": "The S&P 500 lost 3.1% in November and the Nasdaq 3.8%, even after Monday’s bounce of 0.65% and 1.45%; the chip index is down about a quarter over two months.",
+   "why": "A risk-off month that weighed on cyclicals across the watchlist.",
+   "tk": [],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "G1201-2",
+   "d": "2026-12-01",
+   "t": "",
+   "tier": "Letter",
+   "src": "Seeking Alpha and DealBook letters, 30 Nov–1 Dec",
+   "url": "",
+   "h": "Futures now price two Fed hikes by March",
+   "s": "Rising yields lifted the Fed’s unrealized portfolio losses about 27% to $1.1T in the third quarter, while Apollo’s Torsten Slok warns hiking on backward-looking data risks a 2011-ECB-style error.",
+   "why": "Higher short rates bear hardest on the levered names.",
+   "tk": [],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "G1201-3",
+   "d": "2026-12-01",
+   "t": "",
+   "tier": "Letter",
+   "src": "Seeking Alpha and WSJ Logistics letters, 1 Dec",
+   "url": "",
+   "h": "Crude logs its steepest monthly fall since March 2020",
+   "s": "US crude’s November drop was the largest since March 2020; pump gasoline slipped below $3.50 a gallon and diesel fell 34 days running to $5.63, about 10% lower in the month.",
+   "why": "A cooling retail diesel price is worth watching against the strong cracks above.",
+   "tk": [
+    "VLO",
+    "PSX",
+    "PBF",
+    "DINO"
+   ],
+   "topic": "refining",
+   "also": []
+  },
+  {
+   "id": "G1201-4",
+   "d": "2026-12-01",
+   "t": "",
+   "tier": "Letter",
+   "src": "WSJ Logistics letter, 1 Dec (single source)",
+   "url": "",
+   "h": "Golden Pass Train 2 slips past year-end",
+   "s": "The second train at the Texas export plant will not start before the new year.",
+   "why": "Later Gulf Coast start-ups ease the race for 2027 cargoes.",
+   "tk": [
+    "LNG"
+   ],
+   "topic": "gas",
+   "also": []
+  },
+  {
+   "id": "G1201-5",
+   "d": "2026-12-01",
+   "t": "",
+   "tier": "Letter",
+   "src": "Seeking Alpha letter, 30 Nov (single source)",
+   "url": "",
+   "h": "YPF, Eni and XRG approve a $50B Argentina LNG project",
+   "s": "The partners gave the go-ahead to the export scheme built on Vaca Muerta gas.",
+   "why": "A new Atlantic-basin supplier for the next decade’s contract market.",
+   "tk": [
+    "LNG",
+    "TTE"
+   ],
+   "topic": "gas",
+   "also": []
+  },
+  {
+   "id": "G1201-6",
+   "d": "2026-12-01",
+   "t": "",
+   "tier": "Letter",
+   "src": "WSJ Logistics and Seeking Alpha letters, 1 Dec",
+   "url": "",
+   "h": "Copper turns after its worst month since 2011",
+   "s": "Futures fell more than 15% in November, then bounced on the LME as traders began shipping US-stockpiled copper back to China, where the Yangshan premium is near $500 a tonne.",
+   "why": "A pause in the metals rout noted in Saxo’s weekly.",
+   "tk": [],
+   "topic": "macro",
+   "also": []
+  },
   {
    "id": "f761",
    "d": "2026-12-01",

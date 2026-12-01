@@ -11,5 +11,5 @@ In Gemini's GitHub MCP Server environment, `get_file_contents` on text files ret
 
 ## What Claude should verify before merging / assembling
 1. **Verify against today's snapshots:** Cross-check `data/daily/2026-12-01/gmail_sweep_news.json` against `data/daily/2026-12-01/markets.json`, `wire_news.json`, and `inbox_letters.json` to avoid duplicating items already in `index.html` and `data/feed.json`.
-2. **Verify public-repo safety (`GEMINI.md`):** Confirm that no email addresses, passwords, tokens, Proton/Gmail message IDs, or private personal/financial details are included. (All personal items—such as Seminary leave, Chase balances, and Cash App—were intentionally omitted.)
+2. **Verify public-repo safety (`GEMINI.md`):** Confirm that no email addresses, passwords, tokens, Proton/Gmail message IDs, or private personal/financial details are included. (Personal items were intentionally omitted.)
 3. **Augment `index.html`, `data/archive/2026-12-01.html`, and `data/feed.json`:** Splice the verified Dec 1 market, Fed/copper, Nvidia Capitol Hill testimony, AI/cloud, energy, and geopolitical items into the existing `2026-12-01` brief in strict Mensura house style, preserving all existing `<head>` assets and scripts byte-for-byte.
