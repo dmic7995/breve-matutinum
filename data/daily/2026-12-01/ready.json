@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-01",
+ "timezone": "America/New_York",
+ "gathered_at": "2026-12-01T07:22:43-05:00",
+ "gathered_by": "claude",
+ "files": [
+  "ordo.json",
+  "calendar.json",
+  "saint_mass.json",
+  "markets.json",
+  "inbox_letters.json",
+  "wire_news.json",
+  "work_status.json",
+  "task_runs.json"
+ ],
+ "headline_hint": "Exams: Hist. Eccl. IV at 9, Acta Magisterii at 2; Advent feria; crude up ~1% on Hormuz attacks",
+ "unreachable": [
+  "calendar (unattended cloud run)",
+  "X timelines (no browser in cloud run)",
+  "Cursus dashboard (not opened, token budget)",
+  "recent chats (no tool)",
+  "Mac library (no device shell)",
+  "WCS (no OILPRICEAPI_KEY)"
+ ]
+}
