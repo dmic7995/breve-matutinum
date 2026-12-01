@@ -1,0 +1,427 @@
+{
+ "window": {
+  "from": "2026-11-30T12:04Z",
+  "to": "2026-12-01T12:20Z",
+  "basis": "wire rows newer than the newest row in the 30 Nov gather"
+ },
+ "source": "Energy coverage tracker database, collection wire (https://claude.ai/artifact/KjJWbE8sYvzEVbWARFAXHh); web searches capped at 4 (token budget)",
+ "wire_rows": [
+  {
+   "id": "f744",
+   "ts": "2026-11-30T19:23Z",
+   "tier": "Specialist",
+   "handle": "gCaptain",
+   "text": "Cheniere takes FID on Sabine Pass Train 7 expansion, adding 6.5-7 Mtpa",
+   "summary": "Cheniere reached a final investment decision on the first phase of its Sabine Pass expansion, authorising Bechtel to build a seventh liquefaction train that adds roughly 6.5-7 Mtpa. A $3.25B loan signed on 24 November covers about half the cost, implying around $6.5B in total.",
+   "points": [
+    "Takes Sabine Pass capacity to about 36-38 Mtpa",
+    "Capacity backed by long-term customer contracts; balance funded from Cheniere Partners cash flow",
+    "First phase of a wider plan for up to 20 Mtpa across three trains"
+   ],
+   "why": "Adds contracted, fee-based capacity that extends the LNG growth runway beyond Corpus Christi Stage 3 and trains 8-9.",
+   "tickers": [
+    "LNG"
+   ],
+   "url": "https://gcaptain.com/cheniere-greenlights-major-sabine-pass-lng-export-expansion/"
+  },
+  {
+   "id": "f751",
+   "ts": "2026-11-30T14:00Z",
+   "tier": "Newswire",
+   "handle": "EIA",
+   "text": "EIA study maps California’s shrinking, import-reliant West Coast fuel market",
+   "summary": "EIA highlighted its West Coast transportation fuels study, describing California as the anchor of the PADD 5 market and the changes under way there as refining capacity shrinks.",
+   "points": [
+    "California dominates West Coast fuel demand",
+    "Refinery closures are increasing reliance on imports"
+   ],
+   "why": "Closures tighten West Coast supply, supportive for PSX and VLO West Coast margins and for PARR’s regional system.",
+   "tickers": [
+    "PSX",
+    "VLO",
+    "PARR"
+   ],
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68544"
+  },
+  {
+   "id": "f752",
+   "ts": "2026-11-30T22:00Z",
+   "tier": "Specialist",
+   "handle": "OilPrice",
+   "text": "Corn lobby pushes higher ethanol blends; refiners warn of costs",
+   "summary": "Farm groups are pressing for more ethanol in US gasoline, while refiners argue it would raise costs for consumers.",
+   "points": [
+    "Policy fight over blending levels and RIN obligations"
+   ],
+   "why": "Blending mandates affect RIN costs for merchant refiners such as PARR and PSX; VLO also produces ethanol.",
+   "tickers": [
+    "VLO",
+    "PSX",
+    "PARR"
+   ],
+   "url": "https://oilprice.com/Alternative-Energy/Biofuels/Corn-Farmers-Want-More-Ethanol-in-Your-Gas-Refiners-Say-Youll-Pay-for-It.html"
+  },
+  {
+   "id": "f753",
+   "ts": "2026-11-30T19:30Z",
+   "tier": "Specialist",
+   "handle": "OilPrice",
+   "text": "Iraqi panel targets Kurdish government and oil firms",
+   "summary": "An Iraqi government panel has gone after the Kurdistan Regional Government, oil companies operating there and a son of the Barzani family, part of Baghdad's push for central control of Kurdish oil.",
+   "points": [
+    "Follows protests in Kurdistan against Baghdad’s moves"
+   ],
+   "why": "Adds uncertainty to Kurdish export flows; sector-wide, no direct read for covered names.",
+   "tickers": [],
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraqi-Panel-Targets-Kurdish-Government-Oil-Firms-and-Barzanis-Son.html"
+  },
+  {
+   "id": "f754",
+   "ts": "2026-11-30T17:30Z",
+   "tier": "Specialist",
+   "handle": "OilPrice",
+   "text": "Niger strips CNPC of undeveloped oil fields",
+   "summary": "Niger has taken undeveloped oil fields back from China's CNPC.",
+   "points": [
+    "Resource-nationalism step in West Africa"
+   ],
+   "why": "Sector-wide; no direct read for covered names.",
+   "tickers": [],
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Niger-Strips-Chinas-CNPC-of-Undeveloped-Oil-Fields.html"
+  },
+  {
+   "id": "f755",
+   "ts": "2026-11-30T17:00Z",
+   "tier": "Specialist",
+   "handle": "OilPrice",
+   "text": "IEA’s Birol warns a harsh winter could push European energy bills higher",
+   "summary": "IEA head Fatih Birol warned that a harsh European winter could drive energy bills even higher next year, saying the system is unlikely to return to where it was after the Iran war and the Hormuz closure.",
+   "points": [
+    "Hormuz disruption has hit global gas and oil markets",
+    "Winter weather is the key swing factor for European gas"
+   ],
+   "why": "A cold winter would keep European gas prices high, supporting demand and spot margins for Cheniere cargoes.",
+   "tickers": [
+    "LNG"
+   ],
+   "url": "https://oilprice.com/Energy/Energy-General/IEA-Warns-Harsh-Winter-Could-Send-European-Energy-Bills-Soaring.html"
+  },
+  {
+   "id": "f756",
+   "ts": "2026-11-30T16:30Z",
+   "tier": "Specialist",
+   "handle": "OilPrice",
+   "text": "Japan expects little change in Middle East crude share for 2027",
+   "summary": "Japan expects its reliance on Middle East crude to stay roughly the same in 2027.",
+   "points": [
+    "Comes as Japan expands joint stockpiling with Gulf producers"
+   ],
+   "why": "Sector-wide; no direct read for covered names.",
+   "tickers": [],
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Japan-Expects-Little-Change-in-Middle-East-Crude-Share-for-2027.html"
+  },
+  {
+   "id": "f757",
+   "ts": "2026-11-30T13:30Z",
+   "tier": "Specialist",
+   "handle": "OilPrice",
+   "text": "Egypt’s gas sector still draws investors despite falling output",
+   "summary": "Egypt’s gas sector remains attractive to investors even as production declines.",
+   "points": [
+    "Lower output keeps Egypt reliant on LNG imports"
+   ],
+   "why": "Sector-wide; Egyptian LNG import demand is a marginal support for Atlantic LNG.",
+   "tickers": [],
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Egypts-Gas-Sector-Remains-Attractive-Despite-Production-Drop.html"
+  },
+  {
+   "id": "f758",
+   "ts": "2026-11-30T15:09Z",
+   "tier": "Specialist",
+   "handle": "Rigzone",
+   "text": "US rig count flat at 607; North America down two to 836",
+   "summary": "Baker Hughes’ count published 25 November showed the US rig count flat week on week at 607 while Canada fell by two, taking North America to 836.",
+   "points": [
+    "US: 470 oil, 127 gas, 10 miscellaneous rigs",
+    "US total includes 592 land and 14 offshore rigs",
+    "Ends a streak of weekly North American rig additions"
+   ],
+   "why": "A flat US count signals activity plateauing, neutral for HP rig demand and LBRT frac work.",
+   "tickers": [
+    "HP",
+    "LBRT"
+   ],
+   "url": "https://www.rigzone.com/news/north_america_breaks_rig_addition_streak_bh_shows-30-nov-2026-185200-article/?rss=true"
+  },
+  {
+   "id": "f759",
+   "ts": "2026-11-30T14:57Z",
+   "tier": "Specialist",
+   "handle": "Rigzone",
+   "text": "YPF moves ahead with $24B Argentina LNG project with Eni and ADNOC arm",
+   "summary": "Argentina’s YPF said it will proceed with a $24B LNG export project, built with Eni and the investment arm of Abu Dhabi’s national oil company, one of Latin America’s largest energy investments.",
+   "points": [
+    "Seen as a vote of confidence in Milei’s reforms",
+    "Adds a new Atlantic Basin LNG competitor later in the decade"
+   ],
+   "why": "Adds future Atlantic LNG supply competing with US exporters such as Cheniere.",
+   "tickers": [
+    "LNG"
+   ],
+   "url": "https://www.rigzone.com/news/wire/ypf_moves_ahead_with_24b_lng_plant-30-nov-2026-185198-article/?rss=true"
+  },
+  {
+   "id": "f760",
+   "ts": "2026-11-30T19:09Z",
+   "tier": "Specialist",
+   "handle": "gCaptain",
+   "text": "Trans Mountain to load tankers fully by summer",
+   "summary": "Trans Mountain expects tankers loading at its Westridge terminal to sail fully loaded by summer.",
+   "points": [
+    "Fuller cargoes improve export economics for Canadian crude"
+   ],
+   "why": "Sector-wide; supports Pacific Canadian crude exports and Aframax demand.",
+   "tickers": [],
+   "url": "https://gcaptain.com/trans-mountain-to-ship-fully-loaded-tankers-by-summer/"
+  },
+  {
+   "id": "f761",
+   "ts": "2026-12-01T11:50Z",
+   "tier": "Reuters",
+   "handle": "Reuters",
+   "text": "Oil up about 1% as Hormuz shipping attacks offset signs of returning supply",
+   "summary": "Crude prices rose roughly 1% on Tuesday as fresh attacks on shipping in the Strait of Hormuz outweighed evidence that Gulf supply is recovering.",
+   "points": [
+    "Gain of about 1% on Dec. 1 after November closed with a monthly loss",
+    "Hormuz disruption risk versus a looming supply glut remains the market's tug-of-war"
+   ],
+   "why": "Keeps the geopolitical floor under crude and tanker risk premia, relevant to APA, AMPY and FRO.",
+   "tickers": [],
+   "url": "https://www.reuters.com/business/energy/oil-edges-higher-mideast-disruptions-counter-supply-glut-concern-2026-12-01/"
+  },
+  {
+   "id": "f762",
+   "ts": "2026-12-01T11:20Z",
+   "tier": "Reuters",
+   "handle": "Reuters",
+   "text": "Soaring diesel prices are lifting operating costs across the US oil patch",
+   "summary": "Reuters reports that high diesel prices have pushed up costs for drilling, fracking and trucking across US shale fields.",
+   "points": [
+    "Diesel is a major input for rigs, frac fleets and field logistics",
+    "Higher fuel costs squeeze producer budgets at a time of softer crude"
+   ],
+   "why": "Strong diesel cracks favour refiners VLO and PSX, but rising field costs can trim activity for HP and LBRT.",
+   "tickers": [
+    "HP",
+    "LBRT",
+    "VLO",
+    "PSX"
+   ],
+   "url": "https://www.reuters.com/business/energy/how-soaring-diesel-prices-have-raised-costs-across-us-oil-patch-2026-12-01/"
+  },
+  {
+   "id": "f763",
+   "ts": "2026-12-01T10:10Z",
+   "tier": "Reuters",
+   "handle": "Reuters",
+   "text": "TotalEnergies and RWE to combine three German offshore wind sites into a ~5 GW hub",
+   "summary": "TotalEnergies and RWE agreed to merge three of their German North Sea offshore wind sites into a single development hub of about 5 GW.",
+   "points": [
+    "Builds on the 2024 partnership in which TotalEnergies took stakes in RWE German offshore projects",
+    "Pooling sites aims to share grid connection and construction costs"
+   ],
+   "why": "Adds to the Integrated Power capex leg of the TTE thesis; watch whether it raises spending or improves returns.",
+   "tickers": [
+    "TTE"
+   ],
+   "url": "https://www.reuters.com/business/energy/totalenergies-rwe-merge-three-german-sites-5-gw-wind-hub-2026-12-01/"
+  },
+  {
+   "id": "f767",
+   "ts": "2026-12-01",
+   "tier": "Newswire",
+   "handle": "S&P Global",
+   "text": "Japan's US crude imports top 120 million barrels in Jan-Oct, already a full-year record",
+   "summary": "Japan imported about 123 million barrels of US crude in January-October, averaging roughly 404,000 b/d, nearly five times last year's pace, as refiners diversified away from the Gulf.",
+   "points": [
+    "Average 404,240 b/d vs 82,370 b/d a year earlier",
+    "Better Dubai sour economics may pull some buying back to Gulf grades early 2027"
+   ],
+   "why": "Asian pull on US barrels supports US crude export demand and WTI differentials.",
+   "tickers": [],
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/120126-japans-us-crude-imports-top-120-million-barrels-in-jan-oct-on-diversification-drive"
+  },
+  {
+   "id": "f768",
+   "ts": "2026-12-01",
+   "tier": "Newswire",
+   "handle": "S&P Global",
+   "text": "India eases deep-water licensing terms and extends bid deadline to lure oil majors",
+   "summary": "India's upstream regulator loosened fiscal and bidding terms for deep-water and ultra-deepwater blocks and gave bidders more time.",
+   "points": [
+    "Eased parent guarantee, partner eligibility and bid security rules",
+    "Bid submission deadline extended"
+   ],
+   "why": "Background for global upstream competition for capital; no direct read for covered names.",
+   "tickers": [],
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/120126-india-eases-deep-water-revenue-sharing-rules-to-attract-global-oil-companies"
+  }
+ ],
+ "groups": {
+  "watchlist": [
+   "f744",
+   "f762",
+   "f751",
+   "f752",
+   "f763"
+  ],
+  "market_and_opec": [
+   "f761",
+   "f753",
+   "f756",
+   "f767"
+  ],
+  "gas_lng": [
+   "f744",
+   "f759",
+   "f755",
+   "f757"
+  ],
+  "tankers_shipping": [
+   "f760",
+   "f761"
+  ],
+  "upstream_policy": [
+   "f754",
+   "f768",
+   "f753"
+  ],
+  "opec_plus_meeting": {
+   "status": "searched",
+   "note": "One standard search found no report of an OPEC+ decision dated 30 Nov 2026; it surfaced an OPEC press release of 1 Nov 2026 (eight-country group reaffirming market stability) and an OilPrice.com breaking-news headline \"OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota\" (headline only, undated on the page read). Other hits were 2025 meetings and are not used.",
+   "search_results": [
+    {
+     "title": "Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria, and Oman reaffirm commitment to market stability",
+     "url": "https://www.opec.org/pr-detail/2033620-1-november-2026.html",
+     "date": "2026-11-01",
+     "use": "headline only"
+    },
+    {
+     "title": "OPEC+ keeps December oil output targets steady amid Iran war",
+     "url": "https://www.staradvertiser.com/2026/11/01/breaking-news/opec-keeps-december-oil-output-targets-steady-as-iran-war-disrupt-flows/",
+     "date": "2026-11-01",
+     "use": "headline only"
+    },
+    {
+     "title": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Morgan-Stanley-Cuts-Brent-Forecast-to-75-a-Barrel.amp.html",
+     "date": null,
+     "use": "breaking-news ticker headline seen on OilPrice.com page fetched 1 Dec; single source, not opened"
+    }
+   ]
+  },
+  "petroleum_engineering": {
+   "wire": [
+    "f758",
+    "f762"
+   ],
+   "web_search": [
+    {
+     "title": "Completions - Journal of Petroleum Technology - SPE",
+     "url": "https://jpt.spe.org/completions-2026",
+     "use": "topic page, no dated item read"
+    },
+    {
+     "title": "Drilling automation (JPT topic)",
+     "url": "https://jpt.spe.org/topic/drilling-automation",
+     "use": "topic page, no dated item read"
+    }
+   ],
+   "note": "Search returned JPT topic pages only; no new dated petroleum-engineering article confirmed this run."
+  },
+  "sp_global_mckinsey": {
+   "items": [
+    "f767",
+    "f768"
+   ],
+   "mckinsey": "not searched (4-search cap)"
+  },
+  "banks": {
+   "brent_settlement_30nov": 95.66,
+   "brent_note": "Expiring January Brent (Yahoo BZ=F 30 Nov close); February traded near $91.33 per the AFE Leaks letter of 30 Nov.",
+   "items": [
+    {
+     "bank": "Saxo Bank",
+     "date": "2026-11-20",
+     "call": "Commodities weekly (Ole Hansen): the commodity index headed for a fifth weekly decline, down 11.5% over that run; precious metals down about 9% on the week (silver −14%, platinum −12%); energy down about 5% with Brent in a narrow low-$90s range; falling distillate prices seen as possible inflation relief.",
+     "source": "https://www.home.saxo/content/articles/commodities/commodities-weekly-metal-rout-deepens-as-falling-diesel-offers-inflation-hope-20112026",
+     "read": "page text read this run"
+    },
+    {
+     "bank": "Saxo Bank",
+     "date": "2026-11-27",
+     "call": "Market Quick Take headline: Brent tops $97 and Asian stocks extend rebound (headline only; body not parsed).",
+     "source": "https://home.saxo/en-mena/content/articles/macro/market-quick-take---brent-tops-usd-97-and-asian-stocks-extend-rebound---27-november-2026-27112026",
+     "read": "headline only"
+    },
+    {
+     "bank": "Goldman Sachs",
+     "date": null,
+     "call": "Search headlines: OPIS \"Goldman Cuts 2027 Brent Forecast on Weaker Fundamentals; Still Sees $90 for Q4 2026\"; BOE Report 15 Nov 2026 \"Goldman sees Brent easing to $78 a barrel by end-2027 as markets adapt\". Pages refused (HTTP 403); numbers are from the headlines only.",
+     "source": "https://boereport.com/2026/11/15/goldman-sees-brent-easing-to-78-a-barrel-by-end-2027-as-markets-adapt/amp/",
+     "read": "headline only (single relay)"
+    },
+    {
+     "bank": "Morgan Stanley",
+     "date": "2026-06-30",
+     "call": "Cut Dated Brent to $75/bbl for Q3 and Q4 2026 as the Strait of Hormuz reopening was expected to bring a new glut (note cited by Bloomberg, reported by OilPrice.com). No newer public call found this run.",
+     "source": "https://oilprice.com/Latest-Energy-News/World-News/Morgan-Stanley-Cuts-Brent-Forecast-to-75-a-Barrel.amp.html",
+     "read": "page text read this run"
+    },
+    {
+     "bank": "J.P. Morgan",
+     "date": null,
+     "call": "Search headline only: \"Factbox: JP Morgan lowers Brent price forecast as it sees oil market rebalancing\" (Stockopedia relay of Reuters); date and numbers not read.",
+     "source": "https://www.stockopedia.com/share-prices/hsbc-holdings-HKG:5/news/factbox-jp-morgan-lowers-brent-price-forecast-as-it-sees-oil-market-rebalancing-019ef99c-91e1-7345-8057-b84193b4f4e3/",
+     "read": "headline only"
+    }
+   ],
+   "others": "Bank of America, UBS, Citi, Barclays and Deutsche Bank not searched (4-search cap)."
+  },
+  "analysts_institutes": {
+   "wire": [
+    "f752",
+    "f753",
+    "f754",
+    "f755",
+    "f756",
+    "f757"
+   ],
+   "not_searched": [
+    "Anas Alhajji",
+    "Art Berman",
+    "Atlantic Council Global Energy Center",
+    "Brookings",
+    "ZeroHedge"
+   ],
+   "reason": "4-search cap; OilPrice.com items come from the wire."
+  },
+  "company_macro_outlooks": {
+   "status": "from wire",
+   "items": [
+    "f744",
+    "f763"
+   ],
+   "reason": "No dedicated search; Cheniere Sabine Pass expansion FID and TotalEnergies-RWE North Sea wind hub come from the wire."
+  },
+  "challenges_attention": {
+   "status": "not_read",
+   "reason": "datasets/developments not queried this run (token budget)"
+  }
+ },
+ "x_timelines": {
+  "status": "not_reached",
+  "reason": "unattended cloud run; built-in browser not available"
+ },
+ "searches_used": 4
+}

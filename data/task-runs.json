@@ -1391,6 +1391,58 @@
    "duration_s": 275,
    "failure_reason": null,
    "next_run_at": "2026-12-01T02:54:00Z"
+  },
+  {
+   "date": "2026-12-01",
+   "task_id": "trig_01UtzjzMpo61tHKajwzAvMDH",
+   "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "cron": "CRON_TZ=America/New_York 55 7 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-11-30T12:55:32.786498Z",
+   "finished_at": "2026-11-30T13:02:14.370317Z",
+   "duration_s": 401,
+   "failure_reason": null,
+   "next_run_at": "2026-12-01T12:55:00Z"
+  },
+  {
+   "date": "2026-12-01",
+   "task_id": "trig_019qHwwwhg4Vtf1pwGF3Ty6c",
+   "name": "Memoria Litterarum: backlog",
+   "cron": "CRON_TZ=America/New_York 47 23 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-01T04:47:33.689120Z",
+   "finished_at": "2026-12-01T04:54:27.208454Z",
+   "duration_s": 413,
+   "failure_reason": null,
+   "next_run_at": "2026-12-02T04:47:00Z"
+  },
+  {
+   "date": "2026-12-01",
+   "task_id": "trig_01PWprHiXnh1gpj97cJjKbWt",
+   "name": "Memoria Litterarum: read the inbox",
+   "cron": "CRON_TZ=America/New_York 54 21 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-01T02:54:52.192043Z",
+   "finished_at": "2026-12-01T03:00:16.772924Z",
+   "duration_s": 324,
+   "failure_reason": null,
+   "next_run_at": "2026-12-02T02:54:00Z"
+  },
+  {
+   "date": "2026-12-01",
+   "task_id": "trig_015k7okKfWTWMZ83vJk7GaYh",
+   "name": "Tabula Mercatuum: market watch",
+   "cron": "CRON_TZ=America/New_York 34 9,11,13,15,17 * * 1-5",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-11-30T22:35:24.219708Z",
+   "finished_at": "2026-11-30T22:45:17.144268Z",
+   "duration_s": 592,
+   "failure_reason": null,
+   "next_run_at": "2026-12-01T14:34:00Z"
   }
  ],
  "versions": [
@@ -1599,6 +1651,34 @@
    "label": null,
    "updated": "2026-10-11",
    "note": "version label not read in this lean gather; artifact listing date only"
+  },
+  {
+   "date": "2026-12-01",
+   "artifact": "Hugon's Cursus Tracker (Cursus dashboard)",
+   "label": null,
+   "updated": "2026-11-27",
+   "note": "artifact list date; version label not read (token budget)"
+  },
+  {
+   "date": "2026-12-01",
+   "artifact": "Tempus et Relativitas",
+   "label": null,
+   "updated": "2026-11-12",
+   "note": "artifact list date"
+  },
+  {
+   "date": "2026-12-01",
+   "artifact": "Ordotools Project Dashboard",
+   "label": null,
+   "updated": "2026-11-06",
+   "note": "artifact list date"
+  },
+  {
+   "date": "2026-12-01",
+   "artifact": "Tabula Mercatuum",
+   "label": "version 1796078694-2cbd",
+   "updated": "2026-11-30",
+   "note": "version read with summary.json"
   }
  ],
  "started": "2026-11-13"

@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-01",
+ "scheduled_tasks": {
+  "source": "list_triggers (2 pages read)",
+  "enabled": 5,
+  "failed_last_run": [],
+  "tasks": [
+   {
+    "task_id": "trig_01UtzjzMpo61tHKajwzAvMDH",
+    "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+    "cron": "CRON_TZ=America/New_York 55 7 * * *",
+    "enabled": true,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-30T12:55:32.786498Z",
+    "last_finished_at": "2026-11-30T13:02:14.370317Z",
+    "next_run_at": "2026-12-01T12:55:00Z"
+   },
+   {
+    "task_id": "trig_01JLHwErYKJggWwc7Qgsd2Yz",
+    "name": "Breve Matutinum: Gather (Claude)",
+    "cron": "CRON_TZ=America/New_York 15 7 * * *",
+    "enabled": true,
+    "last_run_status": "PENDING",
+    "last_fired_at": "2026-12-01T12:15:57.937676Z",
+    "last_finished_at": null,
+    "next_run_at": "2026-12-02T12:15:00Z"
+   },
+   {
+    "task_id": "trig_01FLSAEZy4dicYR2ym3MWziF",
+    "name": "Energy write-ups: filings + newsletters + petroleum notes (on demand)",
+    "cron": "",
+    "enabled": false,
+    "last_run_status": null,
+    "last_fired_at": null,
+    "last_finished_at": null,
+    "next_run_at": null
+   },
+   {
+    "task_id": "trig_01PeQ2cqqfGkLedxSsdLKpPy",
+    "name": "Recognitio Ordinis 2027 — daily proofreading",
+    "cron": "CRON_TZ=America/New_York 47 5 21-26 11 *",
+    "enabled": false,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-26T15:55:07.689887Z",
+    "last_finished_at": "2026-11-26T16:02:36.785558Z",
+    "next_run_at": "2027-11-21T10:47:00Z"
+   },
+   {
+    "task_id": "trig_019qHwwwhg4Vtf1pwGF3Ty6c",
+    "name": "Memoria Litterarum: backlog",
+    "cron": "CRON_TZ=America/New_York 47 23 * * *",
+    "enabled": true,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-12-01T04:47:33.689120Z",
+    "last_finished_at": "2026-12-01T04:54:27.208454Z",
+    "next_run_at": "2026-12-02T04:47:00Z"
+   },
+   {
+    "task_id": "trig_01PWprHiXnh1gpj97cJjKbWt",
+    "name": "Memoria Litterarum: read the inbox",
+    "cron": "CRON_TZ=America/New_York 54 21 * * *",
+    "enabled": true,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-12-01T02:54:52.192043Z",
+    "last_finished_at": "2026-12-01T03:00:16.772924Z",
+    "next_run_at": "2026-12-02T02:54:00Z"
+   },
+   {
+    "task_id": "trig_01685rKApwS3LNnihhkrSXza",
+    "name": "Tabula Mercatuum: market watch (half past)",
+    "cron": "CRON_TZ=America/New_York 4 7-17 * * *",
+    "enabled": false,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-20T14:05:35.665703Z",
+    "last_finished_at": "2026-11-20T14:06:06.518874Z",
+    "next_run_at": null
+   },
+   {
+    "task_id": "trig_015k7okKfWTWMZ83vJk7GaYh",
+    "name": "Tabula Mercatuum: market watch",
+    "cron": "CRON_TZ=America/New_York 34 9,11,13,15,17 * * 1-5",
+    "enabled": true,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-30T22:35:24.219708Z",
+    "last_finished_at": "2026-11-30T22:45:17.144268Z",
+    "next_run_at": "2026-12-01T14:34:00Z"
+   },
+   {
+    "task_id": "trig_01DqXGF1MbeCxoQS45b5dFuE",
+    "name": "Cursus morning brief",
+    "cron": "CRON_TZ=America/New_York 41 7 * * *",
+    "enabled": false,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-29T12:41:21.200195Z",
+    "last_finished_at": "2026-11-29T12:46:54.272983Z",
+    "next_run_at": null
+   },
+   {
+    "task_id": "trig_017VHkQjmFayEj3i8iYXrCw2",
+    "name": "Ordotools GitHub sync",
+    "cron": "CRON_TZ=America/New_York 49 7,13,21 * * *",
+    "enabled": false,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-22T18:49:11.516917Z",
+    "last_finished_at": "2026-11-22T18:49:28.783295Z",
+    "next_run_at": null
+   },
+   {
+    "task_id": "trig_01D5zHJpTwAFG1NbeesJFcpm",
+    "name": "Urbano book digitization",
+    "cron": "CRON_TZ=America/New_York 34 14 * * *",
+    "enabled": false,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-12T19:34:44.967538Z",
+    "last_finished_at": "2026-11-12T19:52:43.729763Z",
+    "next_run_at": null
+   },
+   {
+    "task_id": "trig_014aCG1iseRDrqiUdRcGYCg6",
+    "name": "Cursus: 5 Logic + 5 Natural Philosophy modules a day",
+    "cron": "CRON_TZ=America/New_York 49 8 * * *",
+    "enabled": false,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-21T13:49:10.764830Z",
+    "last_finished_at": "2026-11-21T13:49:13.602013Z",
+    "next_run_at": null
+   },
+   {
+    "task_id": "trig_01MbE9BfXREhd5ZbjDBkjnLd",
+    "name": "Cursus: 5 Logic + 5 Natural Philosophy modules a day",
+    "cron": "CRON_TZ=America/New_York 49 8 * * *",
+    "enabled": false,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-10-29T14:01:45.911707Z",
+    "last_finished_at": "2026-10-29T14:02:25.341561Z",
+    "next_run_at": null
+   },
+   {
+    "task_id": "trig_01VSM3uqwGMcfiqjD9M6PA8P",
+    "name": "Hugon tracker: map 5 articles",
+    "cron": "CRON_TZ=America/New_York 36 5 * * *",
+    "enabled": false,
+    "last_run_status": "SUCCEEDED",
+    "last_fired_at": "2026-10-23T09:37:05.268028Z",
+    "last_finished_at": "2026-10-23T09:46:00.618473Z",
+    "next_run_at": null
+   }
+  ]
+ },
+ "artifacts": {
+  "source": "Artifact list (limit 40; 26 returned)",
+  "updated_24h": 1,
+  "updated_7d": 6,
+  "updated_24h_names": [
+   "Darras Church History Tracker (1 Dec)"
+  ],
+  "updated_7d_names": [
+   "Darras Church History Tracker (1 Dec)",
+   "Memoria Litterarum (30 Nov)",
+   "Recurring task analytics (30 Nov)",
+   "Tabula Mercatuum (30 Nov)",
+   "Hugon's Cursus Tracker (27 Nov)",
+   "Arbor Porphyriana Cosmos (26 Nov)"
+  ],
+  "note": "Counts by the listing's dates (day granularity): 24 h = dated 1 Dec; 7 d = dated 25 Nov – 1 Dec.",
+  "analytics_deck": "https://claude.ai/artifact/9hH7RqK7YK94VPhF4aB4HZ"
+ },
+ "trackers_last_updated": {
+  "Denzinger to Pius XII": "2026-10-08",
+  "Darras Church History": "2026-12-01",
+  "Acts of the Apostles": "2026-10-16",
+  "Mensura Implementation": "2026-11-03",
+  "Energy coverage tracker (page)": "2026-10-11",
+  "Energy coverage tracker wire (newest row)": "2026-12-01T11:50Z",
+  "Hugon's Cursus Tracker": "2026-11-27"
+ },
+ "cursus_dashboard": {
+  "status": "not_reached",
+  "reason": "not opened in this lean gather (token budget)"
+ },
+ "recent_chats": {
+  "status": "not_reached",
+  "reason": "no chat-history tool in this run"
+ },
+ "library": {
+  "status": "not_reached",
+  "reason": "no Mac shell in an unattended cloud run"
+ },
+ "inbox_store": {
+  "last_run": "30 Nov 2026",
+  "newest_done": "2026-11-30T20:16",
+  "fresh": true
+ },
+ "darras_note": "Darras Church History Tracker shows an update dated 1 Dec in the artifact list, the day of the Historia Eccl. IV exam; contents not read."
+}
