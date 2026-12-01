@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-01",
+  "source": "Gemini scheduled inbox sweep (Wave 7, 1,013 threads processed on Dec 1; 11,062 cumulative)",
+  "privacy_note": "Public-repo safe: all email addresses, message/thread IDs, personal financial balances, and private family/account details have been omitted per GEMINI.md.",
+  "premarket_snapshot_et": {
+    "window": "2026-12-01 06:30–08:58 ET",
+    "spx_futures": "7,403.75 (+0.7%, approaching 200-day MA ~7,360)",
+    "ndx_futures": "27,394.50 (+1.1%)",
+    "dow_futures": "50,946 (+0.3%)",
+    "bbdxy": "1,247.20 (-0.2%; EUR hit new 2026 low ~$1.0860; JPY near 160)",
+    "us10y": "4.99% (+3 bps)",
+    "wti_crude": "$83.50 (+1.3%)",
+    "gold": "$3,690.10 (+0.7%)",
+    "bitcoin": "$61,239 (+2.8%, after shedding >$350B in Nov)"
+  },
+  "sections": {
+    "markets_macro_fed_commodities": [
+      {
+        "headline": "Nov 30 Close & Worst Month Since 2008",
+        "details": "S&P 500 +0.65% (-3.1% Nov), Nasdaq +1.45% (-3.8% Nov, worst Nov since 2008), Dow +48 pts (+0.1%). SOX fell 25.2% over 2 months (worst since 2008, -40%/-45% off highs to 11.7x fwd P/E). Wall Street 2027 avg S&P target: 8,638 (+18%).",
+        "sources": ["WSJ Markets PM (Nov 30)", "DealBook (Dec 1)", "Seeking Alpha Must Reads (Nov 30)"]
+      },
+      {
+        "headline": "Fed $1.1T Unrealized Loss & 2011 ECB Warning",
+        "details": "Fed posted Q3 operating profit of $6.4B ($20.5B YTD), but rising yields lifted SOMA unrealized losses 27% to $1.1T, hindering balance-sheet reduction. Foreign holders cut $400B of Treasuries in 6 months. Futures price two hikes by March while Apollo's Torsten Slok warned the Fed risks a 2011 ECB-style error by hiking on backward-looking inflation data.",
+        "sources": ["Seeking Alpha Fed (Nov 30)", "SchiffGold (Dec 1)", "DealBook (Dec 1)", "Seeking Alpha Apollo (Dec 1)"]
+      },
+      {
+        "headline": "Copper U-Turn",
+        "details": "Copper futures plunged >15% in Nov (worst month since 2011) before bouncing on LME Tuesday as traders flipped to shipping U.S.-hoarded copper back to China (Yangshan premium $500/t).",
+        "sources": ["WSJ Logistics (Dec 1)", "Seeking Alpha Copper (Dec 1)"]
+      }
+    ],
+    "ai_semis_cloud_deals": [
+      {
+        "headline": "Jensen Huang Capitol Hill Testimony & NVDA Developments",
+        "details": "Huang testified Dec 1 behind closed doors before House Foreign Affairs & China Select committees (4 lawmakers) regarding his relationship with suspected Chinese asset Alice Huang and Sen. Marco Rubio's classified memo; he testified Nvidia complied with all laws and he did not know she was an alleged spy nor share sensitive info. Public Senate Banking hearing set for Thu Dec 3 at 10 AM ET. NVDA (+3% pre-market to $157, -35% from $243 Oct high; 19.74x GAAP vs 28.06x sector median; >200,000 GPUs in Israel through 2030) unveiled Fleet Intelligence chip-tracking, 3 new export-compliance execs, and a Vera Rubin orbital computing platform with SpaceX. Semafor reported Trump weighed a U.S. gov stake in NVDA.",
+        "sources": ["Seeking Alpha NVDA Testimony (Dec 1)", "WSJ Alert (Dec 1)", "WSB (Dec 1)", "WSJ 10-Point (Dec 1)"]
+      },
+      {
+        "headline": "Anthropic Encryption Disclosure, OpenAI & Google Gemini",
+        "details": "Anthropic (+16% Nov 30 to post-IPO high) delayed next model training by >=6 weeks, CEO Dario Amodei urged AI 'speed limits' (criticized by David Sacks), and disclosed Claude found theoretical flaws in NIST post-quantum encryption standards. OpenAI (struggling to close $2B round per FT) urged IQ caps. Jefferies ranked Google Gemini Neon top-tier.",
+        "sources": ["WSJ What's News (Nov 30)", "DealBook (Dec 1)", "Rundown AI (Dec 1)", "Seeking Alpha GOOG (Nov 30)"]
+      },
+      {
+        "headline": "Memory Supercycle Cracked & Cloud/Tech Deals",
+        "details": "Micron (-31% 3m) & SK hynix (-26% 3m) sank as high memory costs hit PC/smartphone demand. AWS accelerated to 39.3% growth (38.7% EBIT margin, $578B backlog, $460.14 PT) and expanded its CrowdStrike partnership with a multi-billion-dollar commitment. Other deals: SpaceX–Tesla merger talks eye >=20% TSLA premium; Meta building $50B+ Richland Parish, LA data center; Apple expanded OpenAI suit alleging 481 stolen trade secrets & signed Siri news deals; Amazon offering $13B convertible notes; Robinhood launching weekend stock/ETF trading in Jan (Fri 8 PM–Mon 4 AM ET via Bruce Markets); Targa Resources buying Kinetik ($13.3B); Clariant–Ashland ($4.7B); Charlesbank bought ~$700M stake in Wood Smith Henning & Berman; L3Harris blamed incompatible routers for Nov 13 FAA ground stop.",
+        "sources": ["Seeking Alpha QQQ (Dec 1)", "Seeking Alpha AMZN (Dec 1)", "Seeking Alpha AMZN-CRWD (Dec 1)", "Bloomberg / DealBook / WSJ (Dec 1)"]
+      }
+    ],
+    "energy_geopolitics_cyber": [
+      {
+        "headline": "Energy Portfolio, Crude Drop & LNG",
+        "details": "SA Energy Portfolio stood at 3.77/5.0 Dec 1 pre-market (Strong Buy: 8, Buy: 3, Hold: 6, Sell: 1, Strong Sell: 2; WTIU +4.55%, EEENF +4.17%, TOT:CA +2.89%, BOIL -6.73%, UNG -3.25%). U.S. crude posted its largest monthly drop since March 2020; U.S. regular gas dipped <$3.50/gal ($3.489) and diesel fell 34 straight days to $5.63/gal (-10% Nov). Iran attacked Hormuz tugboats; Iraq denied OPEC exit; Golden Pass LNG Train 2 slipped past year-end; YPF–Eni–XRG greenlit $50B Argentina LNG.",
+        "sources": ["Seeking Alpha Energy (Dec 1)", "Seeking Alpha Crude (Dec 1)", "WSJ Logistics (Dec 1)", "Seeking Alpha XOM (Nov 30)"]
+      },
+      {
+        "headline": "Geopolitics & Cyber Breaches",
+        "details": "Christine Lagarde set to become WEF Chair; France entered technical recession; Estonia closed land border with Russia; Sweden PM Kristersson won 2nd term; Israel agreed to allow Trump's International Stabilization Force into Gaza; ICC opened trial of Rodrigo Duterte; China restricted humanoid robot exports; LA evacuating hundreds for 6-inch flood deluge; Mark Carney cut 90% of trade irritants with China & seeks Starlink Plan B. Breaches disclosed: Barclays Bank Delaware (early Nov credit card apps: names, DOBs, SSNs), Best Egg (Oct breach), Turnitin (Similarity/iThenticate), and Assort Health (2nd breach).",
+        "sources": ["Bloomberg (Dec 1)", "Epoch Times (Dec 1)", "DealBook (Nov 30)", "WSJ Cyber (Dec 1)"]
+      }
+    ]
+  }
+}
