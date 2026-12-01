@@ -322,9 +322,9 @@ function sheet(){n++;const s=document.createElement('section');s.className='shee
 s.innerHTML='<div class="frame"><i></i><i></i><i></i><i></i></div>'+(n>1?'<div class="rh"><span>'+head+'</span><span>'+(src.dataset.rr||'')+'</span></div>':'')+'<main></main><div class="folio">'+R[n-1]+'</div>';
 document.body.appendChild(s);body=s.querySelector('main');}
 sheet();for(const b of blocks){body.appendChild(b);if(b.getBoundingClientRect().bottom>body.getBoundingClientRect().bottom-parseFloat(getComputedStyle(body).paddingBottom)+1&&body.children.length>1){const prev=b.previousElementSibling,keep=prev&&/^H[23]$/.test(prev.tagName)&&body.children.length>2?prev:null;b.remove();if(keep)keep.remove();sheet();if(keep)body.appendChild(keep);body.appendChild(b);}}if(fin){fin.style.cssText='position:absolute;left:0;right:0;bottom:.64in;margin:0';body.parentNode.appendChild(fin);}document.documentElement.dataset.paged='done';};Promise.all([document.fonts.ready].concat([...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=i.onerror=r;})))).then(go);})();
-</script><script src="../../tools/breve_comfort_theme.js?v=20261130e" defer></script>
-<script src="../../tools/desk_links.js?v=20261130e" defer></script>
-<script src="../../tools/domus_vivify.js?v=20261130e" defer></script>
+</script><script src="../../tools/breve_comfort_theme.js?v=20261130g" defer></script>
+<script src="../../tools/desk_links.js?v=20261130g" defer></script>
+<script src="../../tools/domus_vivify.js?v=20261130g" defer></script>
 </body></html>
 </body></html>
 
