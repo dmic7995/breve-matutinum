@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-02",
+ "timezone": "America/New_York",
+ "gathered_at": "2026-12-02T07:23:07-05:00",
+ "gathered_by": "claude",
+ "files": [
+  "ordo.json",
+  "calendar.json",
+  "saint_mass.json",
+  "markets.json",
+  "inbox_letters.json",
+  "wire_news.json",
+  "work_status.json",
+  "task_runs.json"
+ ],
+ "headline_hint": "Last exam: Lingua Latina III at 2; St Bibiana; WTI +4.9% to $86.41 on Hormuz tanker attacks",
+ "unreachable": [
+  "calendar (unattended cloud run)",
+  "X timelines (no browser in cloud run)",
+  "Cursus dashboard (not opened, token budget)",
+  "recent chats (no tool)",
+  "Mac library (no device shell)",
+  "WCS (no OILPRICEAPI_KEY)",
+  "Memoria Litterarum letters after 30 Nov (1 Dec inbox run failed: usage limit)",
+  "analysts and 7 of 9 banks (not searched, 4-search budget)",
+  "coverage developments file (not opened, token budget)"
+ ]
+}
