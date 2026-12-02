@@ -1443,6 +1443,58 @@
    "duration_s": 592,
    "failure_reason": null,
    "next_run_at": "2026-12-01T14:34:00Z"
+  },
+  {
+   "date": "2026-12-02",
+   "task_id": "trig_01UtzjzMpo61tHKajwzAvMDH",
+   "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "cron": "CRON_TZ=America/New_York 55 7 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-01T12:55:40.794075Z",
+   "finished_at": "2026-12-01T13:02:06.569554Z",
+   "duration_s": 386,
+   "failure_reason": null,
+   "next_run_at": "2026-12-02T12:55:00Z"
+  },
+  {
+   "date": "2026-12-02",
+   "task_id": "trig_019qHwwwhg4Vtf1pwGF3Ty6c",
+   "name": "Memoria Litterarum: backlog",
+   "cron": "CRON_TZ=America/New_York 47 23 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-02T04:48:13.679409Z",
+   "finished_at": "2026-12-02T04:55:10.432485Z",
+   "duration_s": 417,
+   "failure_reason": null,
+   "next_run_at": "2026-12-03T04:47:00Z"
+  },
+  {
+   "date": "2026-12-02",
+   "task_id": "trig_01PWprHiXnh1gpj97cJjKbWt",
+   "name": "Memoria Litterarum: read the inbox",
+   "cron": "CRON_TZ=America/New_York 54 21 * * *",
+   "enabled": true,
+   "status": "FAILED",
+   "fired_at": "2026-12-02T02:54:44.524004Z",
+   "finished_at": "2026-12-02T02:56:40.999524Z",
+   "duration_s": 116,
+   "failure_reason": "USAGE_LIMIT_REACHED",
+   "next_run_at": "2026-12-03T02:54:00Z"
+  },
+  {
+   "date": "2026-12-02",
+   "task_id": "trig_015k7okKfWTWMZ83vJk7GaYh",
+   "name": "Tabula Mercatuum: market watch",
+   "cron": "CRON_TZ=America/New_York 34 9,11,13,15,17 * * 1-5",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-01T22:35:11.341160Z",
+   "finished_at": "2026-12-01T22:42:20.685158Z",
+   "duration_s": 429,
+   "failure_reason": null,
+   "next_run_at": "2026-12-02T14:34:00Z"
   }
  ],
  "versions": [

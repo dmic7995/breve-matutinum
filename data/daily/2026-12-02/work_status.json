@@ -1,0 +1,165 @@
+{
+ "date": "2026-12-02",
+ "scheduled_tasks": {
+  "source": "list_triggers (2 pages) read this run",
+  "enabled": 5,
+  "failed_last_run": [
+   {
+    "name": "Memoria Litterarum: read the inbox",
+    "fired_at": "2026-12-02T02:54:44Z",
+    "reason": "usage limit reached",
+    "effect": "no letters after 30 Nov 20:16 in the store"
+   }
+  ],
+  "tasks": [
+   {
+    "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+    "cron": "CRON_TZ=America/New_York 55 7 * * *",
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-01T12:55:40.794075Z",
+    "finished_at": "2026-12-01T13:02:06.569554Z",
+    "duration_s": 386,
+    "failure_reason": null,
+    "next_run_at": "2026-12-02T12:55:00Z"
+   },
+   {
+    "name": "Breve Matutinum: Gather (Claude)",
+    "cron": "CRON_TZ=America/New_York 15 7 * * *",
+    "status": "PENDING (this run)",
+    "fired_at": "2026-12-02T12:16:08.026163Z",
+    "finished_at": null,
+    "duration_s": null,
+    "failure_reason": null,
+    "next_run_at": "2026-12-03T12:15:00Z"
+   },
+   {
+    "name": "Memoria Litterarum: backlog",
+    "cron": "CRON_TZ=America/New_York 47 23 * * *",
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-02T04:48:13.679409Z",
+    "finished_at": "2026-12-02T04:55:10.432485Z",
+    "duration_s": 417,
+    "failure_reason": null,
+    "next_run_at": "2026-12-03T04:47:00Z"
+   },
+   {
+    "name": "Memoria Litterarum: read the inbox",
+    "cron": "CRON_TZ=America/New_York 54 21 * * *",
+    "status": "FAILED",
+    "fired_at": "2026-12-02T02:54:44.524004Z",
+    "finished_at": "2026-12-02T02:56:40.999524Z",
+    "duration_s": 116,
+    "failure_reason": "USAGE_LIMIT_REACHED",
+    "next_run_at": "2026-12-03T02:54:00Z"
+   },
+   {
+    "name": "Tabula Mercatuum: market watch",
+    "cron": "CRON_TZ=America/New_York 34 9,11,13,15,17 * * 1-5",
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-01T22:35:11.341160Z",
+    "finished_at": "2026-12-01T22:42:20.685158Z",
+    "duration_s": 429,
+    "failure_reason": null,
+    "next_run_at": "2026-12-02T14:34:00Z"
+   },
+   {
+    "task_id": "trig_01DqXGF1MbeCxoQS45b5dFuE",
+    "name": "Cursus morning brief",
+    "enabled": false,
+    "last_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-29T12:41:21Z"
+   },
+   {
+    "task_id": "trig_01FLSAEZy4dicYR2ym3MWziF",
+    "name": "Energy write-ups (on demand)",
+    "enabled": false,
+    "last_status": null
+   },
+   {
+    "task_id": "trig_01PeQ2cqqfGkLedxSsdLKpPy",
+    "name": "Recognitio Ordinis 2027 — daily proofreading",
+    "enabled": false,
+    "last_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-26T15:55:07Z"
+   },
+   {
+    "task_id": "trig_01685rKApwS3LNnihhkrSXza",
+    "name": "Tabula Mercatuum: market watch (half past)",
+    "enabled": false,
+    "last_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-20T14:05:35Z"
+   },
+   {
+    "task_id": "trig_017VHkQjmFayEj3i8iYXrCw2",
+    "name": "Ordotools GitHub sync",
+    "enabled": false,
+    "last_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-22T18:49:11Z"
+   },
+   {
+    "task_id": "trig_01D5zHJpTwAFG1NbeesJFcpm",
+    "name": "Urbano book digitization",
+    "enabled": false,
+    "last_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-12T19:34:44Z"
+   },
+   {
+    "task_id": "trig_014aCG1iseRDrqiUdRcGYCg6",
+    "name": "Cursus: 5 Logic + 5 Natural Philosophy modules a day",
+    "enabled": false,
+    "last_status": "SUCCEEDED",
+    "last_fired_at": "2026-11-21T13:49:10Z"
+   }
+  ]
+ },
+ "artifacts": {
+  "source": "Artifact list (limit 40; 26 returned)",
+  "updated_24h": 1,
+  "updated_7d": 6,
+  "updated_24h_names": [
+   "Darras Church History Tracker (1 Dec)"
+  ],
+  "updated_7d_names": [
+   "Darras Church History Tracker (1 Dec)",
+   "Memoria Litterarum (30 Nov)",
+   "Recurring task analytics (30 Nov)",
+   "Tabula Mercatuum (30 Nov)",
+   "Hugon's Cursus Tracker (27 Nov)",
+   "Arbor Porphyriana Cosmos (26 Nov)"
+  ],
+  "note": "Counts by the listing's dates (day granularity): 24 h = dated 1–2 Dec; 7 d = dated 26 Nov – 2 Dec. Arbor Porphyriana Cosmos — Compiled 3D Fleet & Station Preview is dated 23 Nov (outside 7 d).",
+  "analytics_deck": "https://claude.ai/artifact/9hH7RqK7YK94VPhF4aB4HZ"
+ },
+ "trackers_last_updated": {
+  "Denzinger to Pius XII": "2026-10-08",
+  "Darras Church History": "2026-12-01",
+  "Acts of the Apostles": "2026-10-16",
+  "Mensura Implementation": "2026-11-03",
+  "Energy coverage tracker (page)": "2026-10-11",
+  "Energy coverage tracker wire (newest row)": "2026-12-02T11:20Z",
+  "Hugon's Cursus Tracker": "2026-11-27",
+  "Finance for Seminarians": "2026-11-06"
+ },
+ "cursus_dashboard": {
+  "status": "not_reached",
+  "reason": "not opened (token budget)"
+ },
+ "recent_chats": {
+  "status": "not_reached",
+  "reason": "no tool in this session"
+ },
+ "library": {
+  "status": "not_reached",
+  "reason": "no device shell in cloud run"
+ },
+ "inbox_store": {
+  "last_run": "30 Nov 2026",
+  "last_backlog": "1 Dec 2026",
+  "newest_done": "2026-11-30T20:16",
+  "fresh": true
+ },
+ "mercatus": {
+  "summary_updated_at": "2026-11-30T22:41:15Z",
+  "note": "summary.json not refreshed after the 1 Dec session although the 1 Dec 5:34 PM market-watch run reports SUCCEEDED; this gather used Yahoo for all series."
+ }
+}

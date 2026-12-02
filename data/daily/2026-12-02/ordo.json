@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-02",
+ "weekday": "Feria IV",
+ "line_as_printed": "02 Wed | S. Bibianæ VM, sd. | | mark | EX",
+ "source": "docs/ordo-academicum-2026-27.md (December 2026)",
+ "feast": "S. Bibianæ VM",
+ "rank": "sd.",
+ "feast_gloss": "St Bibiana, Virgin and Martyr, semidouble",
+ "commemorations": [],
+ "marks": [
+  "mark"
+ ],
+ "marks_display": [
+  "Episcopus"
+ ],
+ "strip": "EX",
+ "notes": [],
+ "day_type": "Examina",
+ "horarium": "B. Horarium in Feria IV (EX weekday on Wednesday), slots labelled exam; no classes",
+ "horarium_times": "same as A through 12:40 Prandium, then 1:00 Recreatio (until 7:25 PM) · 7:30 Cœna · 8:00 Recreatio · 9:00 Magnum Silentium · 9:30 in cubiculis · 10:00 lights out. No Vespers or Compline listed.",
+ "classes_today": [],
+ "classes_rule": "No classes: EX day (Examina, Mon 30 Nov – Wed 2 Dec), last day of the exam period.",
+ "exam_today": [
+  {
+   "time": "2:00 PM",
+   "exam": "Lingua Latina III",
+   "magister": "Fliess"
+  }
+ ],
+ "house_sheet_slot": "Feria Quarta, Die 2ª Decembris: De Deo Trino (morning) · Theologia Moralis II, Lingua Latina I, II, III, IV (afternoon)",
+ "milestones_next": [
+  {
+   "date": "2026-12-03",
+   "event": "Classes resume (day 53)",
+   "days_until": 1
+  },
+  {
+   "date": "2026-12-08",
+   "event": "Immaculate Conception; dies ferialis",
+   "days_until": 6
+  },
+  {
+   "date": "2026-12-22",
+   "event": "Dies feriales (Tue 22 – Fri 25 Dec)",
+   "days_until": 20
+  }
+ ],
+ "counters": {
+  "year_instructional_day": 52,
+  "year_total": 147,
+  "year_pct": 35,
+  "trimester": "Trimestre I ended Fri 20 Nov at day 52; Trimestre II runs days 53–100 (3 Dec – 26 Feb)",
+  "next_instructional_day": "Thu 3 Dec = n53"
+ },
+ "tomorrow": {
+  "date": "2026-12-03",
+  "line_as_printed": "03 Thu | S. Francisci Xaverii C, dm. | | | n53",
+  "day_type": "Class day (Feria V)",
+  "horarium": "A. Horarium infra Hebdomadam",
+  "classes": [
+   {
+    "time": "9:00–9:50",
+    "course": "Philosophia Naturalis",
+    "magister": "Despósito",
+    "aula": "B"
+   },
+   {
+    "time": "11:00–11:50",
+    "course": "Acta Magisterii",
+    "magister": "Sanborn",
+    "aula": "B"
+   },
+   {
+    "time": "15:00–15:50",
+    "course": "Lingua Latina III",
+    "magister": "Fliess",
+    "aula": "A"
+   }
+  ],
+  "note": "The house exam sheet puts De Virtutibus and De Novissimis exams (for other students) on Thu 3 Dec although the Ordo prints it as a class day."
+ },
+ "labores_sabbati": null,
+ "labores_sabbati_note": "Not a Friday or Saturday.",
+ "examina": {
+  "source": "docs/horarium-examinum-trimestre-i.md (emend. 17 Nov 2026; change of 19 Nov)",
+  "rows": [
+   {
+    "date": "2026-12-02",
+    "day": "Wed 2 Dec",
+    "time": "2:00 PM",
+    "exam": "Lingua Latina III",
+    "magister": "Fliess",
+    "days_left": 0
+   },
+   {
+    "date": "2026-12-04",
+    "day": "Fri 4 Dec",
+    "time": "3:00 PM (class time, per Daniel)",
+    "exam": "SS: Actus App. & Galat., quiz 1 of 2",
+    "magister": "Fliess",
+    "days_left": 2
+   },
+   {
+    "date": "2026-12-11",
+    "day": "Fri 11 Dec",
+    "time": "3:00 PM (class time, per Daniel)",
+    "exam": "SS: Actus App. & Galat., quiz 2 of 2",
+    "magister": "Fliess",
+    "days_left": 9
+   }
+  ],
+  "already_sat": [
+   "Logica, Wed 25 Nov 9:00 AM",
+   "Philosophia Naturalis, Mon 30 Nov 9:00 AM",
+   "Historia Ecclesiastica IV, Tue 1 Dec 9:00 AM",
+   "Acta Magisterii, Tue 1 Dec 2:00 PM"
+  ],
+  "caption_facts": "House sheet's other subjects: De Gratia, C.I.C. V, Theologia Moralis I and II, De Deo Trino, Lingua Latina I, II, IV, De Virtutibus, De Novissimis. Finance, Cantus and Pronuntiatio have no exam. Thu 3 Dec carries exams (De Virtutibus, De Novissimis) for others although the Ordo prints it as a class day.",
+  "today": [
+   {
+    "date": "2026-12-02",
+    "day": "Wed 2 Dec",
+    "time": "2:00 PM",
+    "exam": "Lingua Latina III",
+    "magister": "Fliess",
+    "days_left": 0
+   }
+  ],
+  "next_after_today": {
+   "date": "2026-12-04",
+   "day": "Fri 4 Dec",
+   "time": "3:00 PM (class time, per Daniel)",
+   "exam": "SS: Actus App. & Galat., quiz 1 of 2",
+   "magister": "Fliess",
+   "days_left": 2
+  },
+  "note": "Today is the last exam; after today only the two Acts quizzes remain."
+ },
+ "no_study_questions": true
+}
