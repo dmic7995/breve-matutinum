@@ -1,15 +1,15 @@
 # Gemini Assembly Instructions (`dmic7995/breve-matutinum`)
 
-> **Audience:** Gemini (via GitHub MCP Server in web/iPad chat, or locally via Antigravity CLI `agy`).  
-> **Role:** Assemble the daily **Breve Matutinum** web page, archive, and Fluxus feed from Claude's `data/daily/YYYY-MM-DD/*.json` snapshots plus live repository state from `dmic7995/Cursus` and `dmic7995/Token-Analytics`.
+> **Audience:** Gemini (locally via Antigravity CLI `agy` — automated at 08:10 AM ET via `tools/run_breve_agy.sh`).  
+> **Role:** Assemble the daily **Breve Matutinum** web page, archive, and Fluxus feed from `Memoria`'s `data/daily/YYYY-MM-DD/inbox_letters.json`, `energy-desk`'s `exports/breve/` (`markets.json`, `wire_news.json`, `desk_stocks.json`), `Cursus`, and `Token-Analytics`.
 
 ---
 
 ## 1. Pre-Flight Check
 
 1. Determine today's date in `America/New_York` (`YYYY-MM-DD`).
-2. Read `data/daily/YYYY-MM-DD/ready.json` from `dmic7995/breve-matutinum`.
-   - If `ready.json` is missing, report that Claude's 7:15 AM ET gather has not landed yet and stop without overwriting `index.html`.
+2. Run `python3 tools/sync_daily_inputs.py` (or read `data/daily/YYYY-MM-DD/` directly) to pull fresh `energy-desk` markets/wire data and refresh `digests` in `inbox_letters.json`.
+   - If an optional snapshot is missing, note it calmly in one line rather than halting the entire brief.
 3. Read all 8 JSON snapshots listed in `ready.json`, plus:
    - `dmic7995/Cursus` (`data/logica/lib.json`, `data/natural/lib.json`, or latest status summary) for **Tabula Laborum** progress.
    - `dmic7995/Token-Analytics` (`data/summary.json`) for optional AI usage telemetry in **Tabula Laborum** / **Hebdomada**.
@@ -20,7 +20,7 @@
 ## 2. Same brief, same look (Daniel, 29 Nov 2026)
 
 - **Content parity.** Today's page carries everything the old Claude scheduled task "Cursus morning brief" put in it: every section listed under *Section Order* below, built from all eight snapshots, with the same depth (the Missa section with its pencil picture, the full Tabula Mercatuum with its nine charts and trend columns, the letters subsection with its themes and To-write table, the bank and analyst tables, the Optiones with working `claude.ai/new?q=…` seeds). If a snapshot marks a source `not_reached`, say so in one calm line where that section would be; never fill the gap from memory.
-- **Same look as the artifact.** Start from yesterday's `index.html` on `main` (the page Daniel reads at https://dmic7995.github.io/breve-matutinum/; it carries the design of the former claude.ai artifact). Keep its `<head>` (the embedded base64 fonts and every `<style>`), the tab script, the Fluxus and Archivum code, the midnight *Paratur* logic and the pager byte for byte. Replace only the content blocks inside `<main>` and the `data-date`, `data-rh` and `data-rr` attributes. Never link a CDN, never restyle, never drop the tab script.
+- **Consistent Mensura design.** Start from yesterday's `index.html` on `main` (https://dmic7995.github.io/breve-matutinum/). Keep the Mensura visual system (`templates/mensura.css`, `templates/pager.js`, embedded fonts, tabs, Fluxus, Archivum, and PDF download link) intact, and you may fix layout/CSS/JS bugs cleanly when needed rather than bolting on post-deploy hacks. Keep daily content separated in `data/daily/YYYY-MM-DD/*.json` and `data/feed.json`.
 - **Today's PDF on the page.** The masthead ends with a download button for today's PDF, hidden in print and in the PDF itself. Add it exactly as `tools/add_pdf_link.py` does: the `<style id="pdf-dl-css">…</style>` and `<script id="pdf-dl-js">…</script>` blocks in `<head>` (the script only matters inside a claude.ai artifact; keep it as is) and, as the last child of `<div class="mast">`, `<p class="dl"><a href="pdf/YYYY-MM-DD.pdf" download="Breve Matutinum YYYY-MM-DD.pdf">Download today’s PDF</a></p>`. In the archive copy the href is `../../pdf/YYYY-MM-DD.pdf`. Copy both blocks from yesterday’s page.
 
 ## 3. Editorial & House Style Rules (Strict)
