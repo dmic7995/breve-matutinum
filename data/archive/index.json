@@ -2,6 +2,17 @@
  "note": "The archive begins with the brief of 13 Nov 2026; earlier mornings were not saved as files. Prices are the prior session's closes (gold, WTI and silver front-month futures; US 10y Treasury yield).",
  "briefs": [
   {
+   "date": "2026-12-04",
+   "feast": "S. Petri Chrysologi ECD (duplex)",
+   "href": "data/archive/2026-12-04.html",
+   "gold": 3770.9,
+   "wti": 84.36,
+   "silver": 45.926,
+   "spx": 7405.98,
+   "us10y": 5.076,
+   "pdf": "pdf/2026-12-04.pdf"
+  },
+  {
    "date": "2026-12-02",
    "feast": "S. Bibianæ VM (semiduplex)",
    "href": "data/archive/2026-12-02.html",
