@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-04",
+ "timezone": "America/New_York",
+ "gathered_at": "2026-12-04T07:24:00-05:00",
+ "gathered_by": "claude",
+ "files": [
+  "ordo.json",
+  "calendar.json",
+  "saint_mass.json",
+  "markets.json",
+  "inbox_letters.json",
+  "wire_news.json",
+  "work_status.json",
+  "task_runs.json"
+ ],
+ "headline_hint": "Acts quiz 1 at 3 PM; St Peter Chrysologus; Brent −2.5% to $92.94 after a US crude build",
+ "unreachable": [
+  "calendar (unattended cloud run)",
+  "X timelines (no browser in cloud run)",
+  "Cursus dashboard and trackers (not opened, token budget)",
+  "artifact list (not read, token budget)",
+  "recent chats (no tool)",
+  "Mac library (no device shell)",
+  "WCS (no OILPRICEAPI_KEY)",
+  "US 2y (Treasury 404; last stored 30 Nov)",
+  "8:00 AM pre-bell prints (gathered 07:19 ET)",
+  "analysts and 7 of 9 banks (not searched, 4-search budget)",
+  "S&P Global and McKinsey (nothing new since last brief)",
+  "Advent feria Collect (not located in Missal scan OCR)",
+  "coverage developments file (not opened, token budget)",
+  "list_triggers pages 3+ (older disabled tasks)"
+ ]
+}
