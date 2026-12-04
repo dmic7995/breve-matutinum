@@ -29,6 +29,11 @@ git -C "$HOME/energy-desk" pull --ff-only || true
 git -C "$HOME/breve-matutinum" pull --ff-only || true
 git -C "$HOME/Cursus" pull --ff-only || true
 
+# Pull fresh Fincept corporate fundamentals & news locally before syncing exports
+if [ -x "$HOME/energy-desk/.venv/bin/python" ]; then
+  (cd "$HOME/energy-desk" && "$HOME/energy-desk/.venv/bin/python" pipeline/fincept_tabula_sync.py && "$HOME/energy-desk/.venv/bin/python" pipeline/export_breve.py) || true
+fi
+
 "$PYTHON" "$HOME/breve-matutinum/tools/sync_daily_inputs.py"
 
 INBOX_STATUS="missing"
