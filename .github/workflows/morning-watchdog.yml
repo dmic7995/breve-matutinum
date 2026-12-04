@@ -1,0 +1,55 @@
+name: Morning Watchdog (iPad Alert if Missing)
+
+on:
+  schedule:
+    - cron: '30 12,13 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-brief:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check if today's brief landed by 08:30 AM ET
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          python3 - <<'PY'
+          import os, subprocess, sys
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+
+          now_et = datetime.now(ZoneInfo("America/New_York"))
+          if os.environ.get("EVENT_NAME") == "schedule" and not (now_et.hour == 8 and 20 <= now_et.minute <= 50):
+              print(f"Outside 08:30 ET window ({now_et.strftime('%H:%M ET')}); skipping.")
+              sys.exit(0)
+
+          today = now_et.strftime("%Y-%m-%d")
+          archive_path = f"data/archive/{today}.html"
+          if os.path.exists(archive_path):
+              print(f"OK: {archive_path} is present.")
+              sys.exit(0)
+
+          inbox_ok = os.path.exists(f"data/daily/{today}/inbox_letters.json")
+          msg = (
+              f"Breve Matutinum for {today} has NOT landed by 08:30 AM ET "
+              f"(Memoria inbox: {'present' if inbox_ok else 'missing'}). "
+              "Your Mac may have been asleep — wake it or trigger a manual run."
+          )
+          print(msg)
+          subprocess.run([
+              sys.executable, "tools/notify_ipad.py",
+              "--title", f"Breve Matutinum {today} Missing (08:30 ET)",
+              "--message", msg,
+              "--url", "https://dmic7995.github.io/breve-matutinum/",
+              "--priority", "high",
+              "--tags", "warning",
+          ], check=False)
+          PY
