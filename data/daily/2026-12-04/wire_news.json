@@ -1,0 +1,378 @@
+{
+ "window": {
+  "from": "2026-12-02T07:23-05:00",
+  "to": "2026-12-04T07:20-05:00",
+  "note": "since the last brief's gather (2 Dec); no gather ran on 3 Dec"
+ },
+ "source": "Energy coverage tracker (https://claude.ai/artifact/KjJWbE8sYvzEVbWARFAXHh), collection wire, queried ts >= 2026-12-01",
+ "wire_rows": [
+  {
+   "id": "f808",
+   "ts": "2026-12-03T21:45Z",
+   "tier": "Reuters",
+   "handle": "Reuters",
+   "kind": "Policy",
+   "tickers": [
+    "WMB",
+    "LNG"
+   ],
+   "summary": "President Trump signed the bipartisan permitting bill that passed the House on Monday, aiming to speed approvals for pipelines, power plants, transmission and data centres.",
+   "why": "Faster federal permitting lowers execution risk for WMB pipeline expansions and for new US LNG capacity, including Cheniere brownfield trains.",
+   "url": "https://www.reuters.com/legal/litigation/trump-signs-energy-infrastructure-permitting-bill-into-law-2026-12-03/"
+  },
+  {
+   "id": "f809",
+   "ts": "2026-12-03T21:27Z",
+   "tier": "Reuters",
+   "handle": "Reuters",
+   "kind": "Policy",
+   "tickers": [
+    "LNG"
+   ],
+   "summary": "US regulator FERC gave Delfin LNG until 2030 to finish the onshore facilities for its floating LNG export project off Louisiana.",
+   "why": "Another Gulf Coast competitor stays in the queue, but a 2030 deadline means little near-term pressure on Cheniere contracting.",
+   "url": "https://www.reuters.com/business/energy/us-ferc-grants-delfin-lng-extension-until-2030-louisiana-onshore-facilities-2026-12-03/"
+  },
+  {
+   "id": "f810",
+   "ts": "2026-12-03T21:10Z",
+   "tier": "Reuters",
+   "handle": "Reuters",
+   "kind": "Market",
+   "tickers": [],
+   "summary": "Brent settled roughly $2 a barrel lower on Thursday as a rise in US crude inventories and record domestic production outweighed worries over tanker attacks in the Gulf.",
+   "why": "A softer crude tape with elevated product cracks favours refiners over upstream names.",
+   "url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/"
+  },
+  {
+   "id": "f830",
+   "ts": "2026-12-03T20:19Z",
+   "tier": "Specialist",
+   "handle": "gCaptain",
+   "kind": "Policy",
+   "tickers": [
+    "FRO"
+   ],
+   "summary": "Talks at the IMO in London failed to agree a global shipping carbon price, with the net-zero framework now facing a major overhaul.",
+   "why": "Delay removes a near-term cost and fleet-renewal pressure for tanker owners such as FRO.",
+   "url": "https://gcaptain.com/global-shipping-carbon-tax-in-jeopardy-as-london-talks-stall/"
+  },
+  {
+   "id": "f821",
+   "ts": "2026-12-03T18:31Z",
+   "tier": "Specialist",
+   "handle": "OilPrice",
+   "kind": "Market",
+   "tickers": [
+    "PSX",
+    "VLO"
+   ],
+   "summary": "Dangote Group is in early talks with Egypt about a 700,000 b/d refinery and petrochemical complex, days after its record IPO; Morocco is also under consideration.",
+   "why": "More African capacity is a long-dated threat to US Gulf gasoline exports to West Africa, but years away.",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Eyes-Third-Megarefinery-as-European-Refiners-Retreat.html"
+  },
+  {
+   "id": "f829",
+   "ts": "2026-12-03T17:23Z",
+   "tier": "Specialist",
+   "handle": "gCaptain",
+   "kind": "Market",
+   "tickers": [
+    "FRO"
+   ],
+   "summary": "Lloyd's List Intelligence data show growing traffic on the Iranian-controlled northern route through Hormuz, suggesting owners are accepting Iran's toll system.",
+   "why": "Acceptance of the Iranian route could gradually restore Gulf flows, a risk to the FRO war-premium upside.",
+   "url": "https://gcaptain.com/people-are-willing-to-accept-the-iranian-traffic-system-lloyds-list-intelligence/"
+  },
+  {
+   "id": "f822",
+   "ts": "2026-12-03T17:00Z",
+   "tier": "Specialist",
+   "handle": "OilPrice",
+   "kind": "Market",
+   "tickers": [
+    "PSX",
+    "VLO",
+    "PARR"
+   ],
+   "summary": "The US average for regular gasoline fell from about $4.48 a gallon in late September to about $3.53 by Nov 28, with most of the drop in November.",
+   "why": "Weaker gasoline cracks into winter shift refiner earnings toward diesel and jet.",
+   "url": "https://oilprice.com/Energy/Energy-General/Why-US-Gasoline-Prices-Have-Plunged-by-Nearly-1-Per-Gallon.html"
+  },
+  {
+   "id": "f823",
+   "ts": "2026-12-03T16:00Z",
+   "tier": "Specialist",
+   "handle": "OilPrice",
+   "kind": "Policy",
+   "tickers": [
+    "PSX",
+    "VLO"
+   ],
+   "summary": "The diesel supply arrangement with Russia ended with no cargo delivered, after a Russian diesel tanker turned away from the US following a three-week standoff.",
+   "why": "No Russian diesel reaching the US keeps domestic distillate supply tight, supportive for PSX and VLO.",
+   "url": "https://oilprice.com/Energy/Gas-Prices/Trumps-Diesel-Deal-With-Putin-Ends-Without-a-Single-Delivery.html"
+  },
+  {
+   "id": "f828",
+   "ts": "2026-12-03T15:36Z",
+   "tier": "Specialist",
+   "handle": "gCaptain",
+   "kind": "Operations",
+   "tickers": [
+    "FRO"
+   ],
+   "summary": "The IMO has confirmed more than 150 incidents involving merchant ships around the Strait of Hormuz, with attacks rising sharply over the past two months.",
+   "why": "Rising incident counts keep war-risk premia and VLCC rates elevated, supportive for FRO.",
+   "url": "https://gcaptain.com/imo-confirms-more-than-150-ship-incidents-as-attacks-surge-around-strait-of-hormuz/"
+  },
+  {
+   "id": "f824",
+   "ts": "2026-12-03T15:30Z",
+   "tier": "Specialist",
+   "handle": "OilPrice",
+   "kind": "Market",
+   "tickers": [
+    "LNG"
+   ],
+   "summary": "Dutch TTF front-month fell about 4.5% to around EUR83 per MWh on Thursday, erasing Wednesday's gain, as Europe keeps a premium over Asia for US spot LNG.",
+   "why": "Even after the drop, European gas stays far above Henry Hub, keeping Cheniere export margins wide.",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Tumble-45-as-LNG-Flows-Rise.html"
+  },
+  {
+   "id": "f811",
+   "ts": "2026-12-03T15:10Z",
+   "tier": "Reuters",
+   "handle": "Reuters",
+   "kind": "Market",
+   "tickers": [
+    "PSX",
+    "VLO",
+    "PARR"
+   ],
+   "summary": "Queues have formed at filling stations in parts of Russia and several regions restricted fuel sales after Ukraine resumed drone attacks on Russian refineries.",
+   "why": "Lost Russian refining capacity keeps global product markets tight, supporting cracks for PSX, VLO and PARR.",
+   "url": "https://www.reuters.com/business/energy/russian-motorists-wait-line-gasoline-shortages-return-2026-12-03/"
+  },
+  {
+   "id": "f825",
+   "ts": "2026-12-03T15:00Z",
+   "tier": "Specialist",
+   "handle": "OilPrice",
+   "kind": "Policy",
+   "tickers": [
+    "LNG"
+   ],
+   "summary": "Tighter EU sanctions and Ukrainian attacks on infrastructure put Russia's LNG exports under growing pressure ahead of the EU import ban.",
+   "why": "Every lost Russian cargo to Europe is demand that US suppliers such as Cheniere can fill.",
+   "url": "https://oilprice.com/Energy/Energy-General/EU-Sanctions-and-Ukrainian-Strikes-Put-Russias-LNG-Trade-at-Risk.html"
+  },
+  {
+   "id": "f820",
+   "ts": "2026-12-03T14:00Z",
+   "tier": "Newswire",
+   "handle": "EIA",
+   "kind": "Market",
+   "tickers": [
+    "AR",
+    "RRC",
+    "EQT"
+   ],
+   "summary": "EIA said US natural gas generation hit a summer record in 2026 even as renewables gained market share.",
+   "why": "Rising power-sector gas demand underpins Appalachian gas volumes and pricing for AR, RRC and EQT.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564"
+  },
+  {
+   "id": "f826",
+   "ts": "2026-12-03T10:35Z",
+   "tier": "Specialist",
+   "handle": "Rigzone",
+   "kind": "Market",
+   "tickers": [],
+   "summary": "Analysts warn that tensions inside OPEC+, including Iraq's quota dispute, could erode the group's support for prices.",
+   "why": "A weaker OPEC+ floor adds downside risk for upstream names such as APA and AMPY.",
+   "url": "https://www.rigzone.com/news/opec_risks_could_weaken_oil_price_floor-03-dec-2026-185227-article/?rss=true"
+  },
+  {
+   "id": "f813",
+   "ts": "2026-12-03",
+   "tier": "Newswire",
+   "handle": "S&P Global",
+   "kind": "Market",
+   "tickers": [],
+   "summary": "Canadian waterborne crude exports reached a record 1.03 million b/d in November, up 20% on October, with China taking about 512,000 b/d as it replaces Venezuelan barrels.",
+   "why": "More Canadian heavy crude heading to Asia via TMX tightens heavy supply available to US Gulf refiners.",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/120326-canadas-crude-exports-to-china-hit-record-on-venezuela-supply-shift"
+  },
+  {
+   "id": "f817",
+   "ts": "2026-12-03",
+   "tier": "Newswire",
+   "handle": "Argus",
+   "kind": "Operations",
+   "tickers": [
+    "TTE"
+   ],
+   "summary": "TotalEnergies and partners took a final investment decision on the Teja and Pepulut gas fields in block SK408 offshore Sarawak, with 14 bcm of reserves and first gas expected in 2029.",
+   "why": "A low-cost tie-back adds to the gas and LNG growth pipeline the TTE thesis leans on.",
+   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2912313-totalenergies-reaches-fid-on-malaysian-gas-fields"
+  },
+  {
+   "id": "f819",
+   "ts": "2026-12-03",
+   "tier": "Newswire",
+   "handle": "Argus",
+   "kind": "Market",
+   "tickers": [
+    "LNG"
+   ],
+   "summary": "The Panama Canal Authority will cut the maximum Neopanamax draft to 14.94m from Dec 27, reversing November's return to full draft as El Nino drains Gatun Lake.",
+   "why": "Draft limits make the canal route harder for US Gulf LNG to Asia, tilting Cheniere cargoes further toward Europe.",
+   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2912701-panama-canal-to-cut-max-draft-on-el-nino-effects"
+  },
+  {
+   "id": "f818",
+   "ts": "2026-12-03",
+   "tier": "Newswire",
+   "handle": "Argus",
+   "kind": "Market",
+   "tickers": [
+    "FRO"
+   ],
+   "summary": "Crude exports through the Strait of Hormuz averaged 6.45 million b/d in the week to Dec 2, about 40% of pre-war levels, as attacks on the shuttle-tanker fleet intensify.",
+   "why": "Fewer Gulf barrels means longer-haul Atlantic replacement cargoes and higher risk premia, supportive for FRO VLCC earnings.",
+   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2912696-hormuz-crude-exports-continue-to-fall"
+  },
+  {
+   "id": "f812",
+   "ts": "2026-12-03",
+   "tier": "Newswire",
+   "handle": "S&P Global",
+   "kind": "Market",
+   "tickers": [
+    "PSX",
+    "VLO",
+    "PARR"
+   ],
+   "summary": "Goldman Sachs expects diesel and jet crack spreads to stay at $30-50 a barrel into 2027 in all its scenarios, even if the Middle East conflict eases, as refiners rebuild depleted stocks and China limits exports.",
+   "why": "Supports the refiner thesis that middle-distillate margins stay well above mid-cycle through 2027.",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/refined-products/120326-goldman-sachs-sees-diesel-jet-cracks-staying-elevated-into-2027-as-china-limits-exports"
+  },
+  {
+   "id": "f827",
+   "ts": "2026-12-02T12:33Z",
+   "tier": "Specialist",
+   "handle": "Rigzone",
+   "kind": "Deal",
+   "tickers": [
+    "TTE"
+   ],
+   "summary": "Shell completed the sale of its European onshore renewables business to TotalEnergies, including about 500 MW of solar and wind in operation or under construction, mainly in Italy and the Netherlands.",
+   "why": "Small bolt-on that adds to Integrated Power capex the thesis treats as a drag on near-term returns.",
+   "url": "https://www.rigzone.com/news/totalenergies_seals_acquisition_of_shell_portfolio_of_european_renewables-02-dec-2026-185217-article/?rss=true"
+  }
+ ],
+ "groups": {
+  "watchlist": [
+   "f810",
+   "f812",
+   "f811",
+   "f823",
+   "f822",
+   "f821",
+   "f817",
+   "f827",
+   "f808",
+   "f809",
+   "f819",
+   "f824",
+   "f825",
+   "f826"
+  ],
+  "tankers_hormuz": [
+   "f818",
+   "f828",
+   "f829",
+   "f830"
+  ],
+  "petroleum_engineering": {
+   "wire": [
+    "f813",
+    "f820"
+   ],
+   "letters": [
+    "AFE Leaks, 3 Dec: diesel is driving well costs (Arena Resources, via Reuters)",
+    "AFE Leaks, 3 Dec: 2027 budgets (Chevron capex)"
+   ],
+   "search": [
+    {
+     "title": "JPT December 2026 Issue",
+     "url": "https://jpt.spe.org/jpt-december-2026-issue",
+     "note": "headline only; not opened (budget)"
+    }
+   ]
+  },
+  "sp_global_mckinsey": {
+   "status": "nothing_new",
+   "note": "Domain search (spglobal.com, mckinsey.com) returned only pieces dated Dec 2025 – Mar 2026; nothing since the last brief. Not opened."
+  },
+  "banks": {
+   "rows": [
+    {
+     "bank": "Goldman Sachs",
+     "date": "2026-12-03",
+     "call": "Wire (Newswire tier): expects diesel and jet cracks of $30–50/bbl into 2027 in all its scenarios",
+     "source": "wire f812"
+    },
+    {
+     "bank": "Goldman Sachs",
+     "date": "2026-11-22",
+     "call": "Search headlines: sees Brent easing to $78 by late 2027 (Business Today, 22 Nov; OPIS; BOE Report 15 Nov)",
+     "url": "https://www.businesstoday.in/markets/story/goldman-sachs-sees-brent-easing-to-78-by-late-2027-despite-ongoing-west-asia-tensions-heres-why-568921-2026-11-22",
+     "note": "headline only; no newer public call found"
+    },
+    {
+     "bank": "Saxo Bank",
+     "date": "2026-11-27",
+     "call": "Latest Commodities weekly found: \"Metals rebound as the cash machine queue thins\" (Ole Hansen); not opened, so no figures",
+     "url": "https://www.home.saxo/content/articles/commodities/commodities-weekly-metals-rebound-as-the-cash-machine-queue-thins-27112026",
+     "note": "no 4 Dec weekly in the search results at 07:15 ET"
+    }
+   ],
+   "not_searched": [
+    "Morgan Stanley",
+    "J.P. Morgan",
+    "Bank of America",
+    "UBS",
+    "Citi",
+    "Barclays",
+    "Deutsche Bank"
+   ],
+   "reason": "4-search budget"
+  },
+  "analysts_institutes": {
+   "status": "not_searched",
+   "reason": "4-search budget",
+   "from_wire": [
+    "f826 (specialist: OPEC+ tensions, Iraq quota dispute)"
+   ],
+   "from_letters": [
+    "CGEP Columbia Energy Exchange (Bordoff with Spencer Dale and Rob West), letter of 3 Dec"
+   ]
+  }
+ },
+ "x_timelines": {
+  "status": "not_reached",
+  "reason": "no browser in an unattended cloud run"
+ },
+ "searches_used": [
+  "home.saxo Commodities weekly (extended)",
+  "spglobal.com / mckinsey.com oil gas LNG refining outlook",
+  "JPT SPE drilling completions",
+  "bank Brent forecasts 2027"
+ ],
+ "search_results_unused": [
+  "Oilprice: Brent drops below $90 as Wall Street splits on 2027 oil outlook (undated in result)",
+  "Goldman cuts 2027 Brent forecast on weaker fundamentals; still sees $90 for Q4 2026 (OPIS, undated in result)"
+ ]
+}

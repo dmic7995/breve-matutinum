@@ -1495,6 +1495,58 @@
    "duration_s": 429,
    "failure_reason": null,
    "next_run_at": "2026-12-02T14:34:00Z"
+  },
+  {
+   "date": "2026-12-04",
+   "task_id": "trig_01UtzjzMpo61tHKajwzAvMDH",
+   "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "cron": "CRON_TZ=America/New_York 55 7 * * *",
+   "enabled": true,
+   "status": "FAILED",
+   "fired_at": "2026-12-03T12:55:54.595505Z",
+   "finished_at": "2026-12-03T12:56:02.792344Z",
+   "duration_s": 8,
+   "failure_reason": "USAGE_LIMIT_REACHED",
+   "next_run_at": "2026-12-04T12:55:00Z"
+  },
+  {
+   "date": "2026-12-04",
+   "task_id": "trig_019qHwwwhg4Vtf1pwGF3Ty6c",
+   "name": "Memoria Litterarum: backlog (Sundays)",
+   "cron": "CRON_TZ=America/New_York 47 23 * * 0",
+   "enabled": true,
+   "status": "FAILED",
+   "fired_at": "2026-12-03T04:48:35.437458Z",
+   "finished_at": "2026-12-03T04:48:39.783275Z",
+   "duration_s": 4,
+   "failure_reason": "USAGE_LIMIT_REACHED",
+   "next_run_at": "2026-12-07T04:47:00Z"
+  },
+  {
+   "date": "2026-12-04",
+   "task_id": "trig_01PWprHiXnh1gpj97cJjKbWt",
+   "name": "Memoria Litterarum: read the inbox",
+   "cron": "CRON_TZ=America/New_York 54 21 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-04T02:54:25.865098Z",
+   "finished_at": "2026-12-04T03:03:31.502945Z",
+   "duration_s": 546,
+   "failure_reason": null,
+   "next_run_at": "2026-12-05T02:54:00Z"
+  },
+  {
+   "date": "2026-12-04",
+   "task_id": "trig_015k7okKfWTWMZ83vJk7GaYh",
+   "name": "Tabula Mercatuum: market watch",
+   "cron": "CRON_TZ=America/New_York 34 9,11,13,15,17 * * 1-5",
+   "enabled": false,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-03T22:34:34.845369Z",
+   "finished_at": "2026-12-03T22:45:08.184474Z",
+   "duration_s": 633,
+   "failure_reason": null,
+   "next_run_at": null
   }
  ],
  "versions": [
@@ -1730,6 +1782,13 @@
    "artifact": "Tabula Mercatuum",
    "label": "version 1796078694-2cbd",
    "updated": "2026-11-30",
+   "note": "version read with summary.json"
+  },
+  {
+   "date": "2026-12-04",
+   "artifact": "Tabula Mercatuum",
+   "label": "version 1796337890-08bd",
+   "updated": "2026-12-03",
    "note": "version read with summary.json"
   }
  ],
