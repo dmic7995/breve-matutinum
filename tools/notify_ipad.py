@@ -7,12 +7,26 @@ Reads the private ntfy topic from:
 """
 import argparse
 import os
+import ssl
 import sys
 import urllib.request
 from pathlib import Path
 
 TOPIC_FILE = Path.home() / ".breve-matutinum" / "ntfy_topic"
 NTFY_BASE = os.environ.get("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
+
+
+def _ssl_context() -> ssl.SSLContext:
+    """Use certifi or macOS system CA bundle so python.org 3.14 verifies TLS."""
+    try:
+        import certifi  # type: ignore
+        return ssl.create_default_context(cafile=certifi.where())
+    except Exception:
+        pass
+    for ca in ("/etc/ssl/cert.pem", "/etc/ssl/certs/ca-certificates.crt"):
+        if Path(ca).exists():
+            return ssl.create_default_context(cafile=ca)
+    return ssl.create_default_context()
 
 
 def load_topic() -> str:
@@ -51,7 +65,7 @@ def send(title: str, message: str, url: str = "", pdf_url: str = "", priority: s
         headers=headers,
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=15) as resp:
+    with urllib.request.urlopen(req, timeout=15, context=_ssl_context()) as resp:
         print(f"notify_ipad: sent ({resp.status}) -> {title}")
     return 0
 

@@ -48,7 +48,21 @@ PROMPT="You are running the automated 08:10 AM ET Breve Matutinum assembly for $
 4. Commit once with message 'chore(brief): assemble Breve Matutinum $TODAY' and push to origin main so GitHub Pages and build-pdf.yml deploy automatically."
 
 cd "$HOME/breve-matutinum"
-"$AGY" -p "$PROMPT" --model gemini-4-neon-high
+AGY_OUT="$(mktemp)"
+trap 'rm -f "$AGY_OUT"; on_error $LINENO' ERR
+"$AGY" -p "$PROMPT" \
+  --model gemini-4-neon-high \
+  --dangerously-skip-permissions \
+  --add-dir "$HOME/energy-desk" \
+  --add-dir "$HOME/Cursus" \
+  --add-dir "$HOME/Token-Analytics" \
+  2>&1 | tee "$AGY_OUT"
+if grep -qiE "no output produced|auto-denied" "$AGY_OUT"; then
+  rm -f "$AGY_OUT"
+  echo "ERROR: agy headless run reported denied/empty output." >&2
+  exit 1
+fi
+rm -f "$AGY_OUT"
 
 "$PYTHON" "$NOTIFY" \
   --title "Breve Matutinum $TODAY Ready" \
