@@ -1,30 +1,305 @@
 {
- "built": "2026-12-04T13:10Z",
- "from": "2026-11-28",
- "to": "2026-12-04",
+ "built": "2026-12-05T13:16Z",
+ "from": "2026-11-29",
+ "to": "2026-12-05",
  "sources": {
   "wire": {
-   "name": "Reuters + X feed",
-   "where": "Energy coverage tracker",
+   "name": "Energy Desk + Tracker wire",
+   "where": "Energy coverage tracker & energy-desk wire",
    "url": "https://claude.ai/artifact/KjJWbE8sYvzEVbWARFAXHh",
-   "read": 807,
-   "kept": 85
+   "read": 849,
+   "kept": 97
   },
   "letters": {
    "name": "Memoria Litterarum",
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
-   "last_run": "3 Dec 2026",
+   "last_run": "3 Dec 2026 (no 4–5 Dec snapshot reached)",
    "kept": 12
   }
  },
  "rules": [
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering (rigs, completions, refining, production), gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
-  "Ranked within each day: Reuters, then newswires, then letters, then analysts and others.",
-  "This morning added the wire’s 20 new rows (2–3 Dec) and three letter points of 2–3 Dec; no gather ran on 3 Dec; items before 28 Nov dropped out."
+  "Ranked within each day: Reuters, then newswires, then letters, then specialist outlets and analysts.",
+  "This morning added 16 filtered Friday (4 Dec) wire items from energy-desk (42 rows read for 4 Dec); items before 29 Nov dropped out; no fresh 4–5 Dec Memoria Litterarum snapshot reached the repo."
  ],
  "items": [
+  {
+   "id": "w20261204-01",
+   "d": "2026-12-04",
+   "t": "20:43",
+   "tier": "Newswire",
+   "src": "Rigzone, 4 Dec",
+   "url": "https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/?rss=true",
+   "h": "Oil ends week lower amid broader market selloff",
+   "s": "Crude fell alongside Friday’s broader equity slump as expectations of a 2027 supply surplus weighed against Middle East shipping risks.",
+   "why": "Softer benchmark crude (WTI 83.15, Brent 91.63) tests upstream realizations while lowering feedstock costs for refiners.",
+   "tk": [
+    "APA",
+    "AMPY",
+    "VLO"
+   ],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "w20261204-02",
+   "d": "2026-12-04",
+   "t": "18:14",
+   "tier": "Other",
+   "src": "gCaptain, 4 Dec",
+   "url": "https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists/",
+   "h": "U.S. destroys second Iranian mine-laying drone in Hormuz",
+   "s": "U.S. Central Command reported destroying a second Iranian mine-laying maritime drone as mining threats persist in the Strait of Hormuz.",
+   "why": "Ongoing naval-mine risk keeps war-risk insurance elevated and sustains longer-haul replacement tanker demand.",
+   "tk": [
+    "FRO"
+   ],
+   "topic": "tankers",
+   "also": []
+  },
+  {
+   "id": "w20261204-03",
+   "d": "2026-12-04",
+   "t": "09:40",
+   "tier": "Other",
+   "src": "gCaptain, 4 Dec",
+   "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/",
+   "h": "IRGC claims three oil tankers struck naval mines in Hormuz",
+   "s": "Iran’s Revolutionary Guards navy said three oil tankers hit naval mines in the Strait of Hormuz since Thursday night, halting their transit.",
+   "why": "Fresh vessel strikes complicate any quick restoration of Gulf export flows and lifted Frontline (+3.0%) on Friday.",
+   "tk": [
+    "FRO"
+   ],
+   "topic": "tankers",
+   "also": []
+  },
+  {
+   "id": "w20261204-04",
+   "d": "2026-12-04",
+   "t": "18:00",
+   "tier": "Other",
+   "src": "gCaptain, 4 Dec",
+   "url": "https://gcaptain.com/more-than-20-nations-agree-to-step-up-boardings-of-russias-shadow-fleet/",
+   "h": "More than 20 nations agree to step up shadow-fleet boardings",
+   "s": "France, the UK and over twenty partner countries meeting in Paris agreed to intensify boardings, inspections and sanctions enforcement against Russia’s shadow tanker fleet.",
+   "why": "Tighter enforcement on dark-fleet tonnage shifts seaborne barrels back toward compliant fleets.",
+   "tk": [
+    "FRO"
+   ],
+   "topic": "tankers",
+   "also": []
+  },
+  {
+   "id": "w20261204-05",
+   "d": "2026-12-04",
+   "t": "17:07",
+   "tier": "Other",
+   "src": "gCaptain, 4 Dec",
+   "url": "https://gcaptain.com/imo-pushes-global-shipping-emissions-deal-into-2027-as-net-zero-framework-remains-in-limbo/",
+   "h": "IMO pushes global shipping emissions deal into 2027",
+   "s": "International Maritime Organization talks again failed to finalize a global shipping decarbonization framework, deferring negotiations into 2027.",
+   "why": "Delays near-term compliance and carbon-levy costs for crude and product tanker operators.",
+   "tk": [
+    "FRO"
+   ],
+   "topic": "tankers",
+   "also": []
+  },
+  {
+   "id": "w20261204-06",
+   "d": "2026-12-04",
+   "t": "13:20",
+   "tier": "Other",
+   "src": "Rigzone, 4 Dec",
+   "url": "https://www.rigzone.com/news/gulf_coast_refinery_utilization_sets_new_record-04-dec-2026-185239-article/?rss=true",
+   "h": "Gulf Coast refinery utilization tops 100% for the first time",
+   "s": "PADD 3 (Gulf Coast) refinery utilization exceeded 100 percent of nameplate capacity for the first time on record, per GasBuddy’s Patrick De Haan.",
+   "why": "Maximum Gulf Coast runs maximize throughput volume for VLO and PSX while testing how long elevated diesel cracks hold (ULSD −3.6% Fri).",
+   "tk": [
+    "VLO",
+    "PSX",
+    "PARR",
+    "BDCO"
+   ],
+   "topic": "refining",
+   "also": []
+  },
+  {
+   "id": "w20261204-07",
+   "d": "2026-12-04",
+   "t": "20:00",
+   "tier": "Other",
+   "src": "Rigzone, 4 Dec",
+   "url": "https://www.rigzone.com/news/wire/ukraine_refinery_attacks_leave_russia_facing_record_fuel_bill-04-dec-2026-185246-article/?rss=true",
+   "h": "Ukraine refinery attacks leave Russia facing a record fuel bill",
+   "s": "Continued Ukrainian strikes on Russian refining assets are weighing on domestic product supply and Kremlin finances.",
+   "why": "Curtailed Russian refined-product output keeps global distillate balances tighter for Atlantic Basin refiners.",
+   "tk": [
+    "VLO",
+    "PSX",
+    "PARR"
+   ],
+   "topic": "refining",
+   "also": []
+  },
+  {
+   "id": "w20261204-08",
+   "d": "2026-12-04",
+   "t": "12:30",
+   "tier": "Other",
+   "src": "OilPrice, 4 Dec",
+   "url": "https://oilprice.com/Energy/Energy-General/Saudi-Arabias-Oil-Infrastructure-Faces-a-Growing-Houthi-Threat.html",
+   "h": "Two Houthi strikes hit Ras Tanura refinery and export terminal",
+   "s": "Despite intercepting most incoming fire, two Houthi strikes penetrated Saudi air defenses at Ras Tanura—hitting the kingdom’s largest refinery and export terminal.",
+   "why": "Direct hits on Middle East refining and export capacity underscore persistent tail risk to global product and crude supply.",
+   "tk": [
+    "VLO",
+    "PSX",
+    "FRO"
+   ],
+   "topic": "refining",
+   "also": []
+  },
+  {
+   "id": "w20261204-09",
+   "d": "2026-12-04",
+   "t": "12:30",
+   "tier": "Other",
+   "src": "OilPrice, 4 Dec",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Macquarie-Sees-3-Million-Bpd-Global-Oil-Surplus-in-2027.html",
+   "h": "Macquarie sees 3 million b/d global oil surplus in 2027",
+   "s": "Macquarie Group forecast global crude supply exceeding demand by roughly 3 million b/d next year, joining other banks pointing to softer 2027 balances.",
+   "why": "A large projected 2027 surplus sets the bear case for upstream producers and services budgets.",
+   "tk": [
+    "APA",
+    "AMPY",
+    "LBRT"
+   ],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "w20261204-10",
+   "d": "2026-12-04",
+   "t": "15:59",
+   "tier": "Other",
+   "src": "Rigzone, 4 Dec",
+   "url": "https://www.rigzone.com/news/wire/chinas_floating_stockpile_of_iranian_oil_comes_to_an_end-04-dec-2026-185245-article/?rss=true",
+   "h": "China’s floating stockpile of Iranian crude dwindles toward zero",
+   "s": "Floating storage of Iranian oil off Southeast Asia, a key feedstock cushion for Chinese refiners, has fallen close to zero after months of Persian Gulf conflict.",
+   "why": "Depletion of discounted Iranian floating barrels forces Chinese buyers into competing seaborne grades.",
+   "tk": [
+    "APA",
+    "FRO"
+   ],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "w20261204-11",
+   "d": "2026-12-04",
+   "t": "20:46",
+   "tier": "Other",
+   "src": "gCaptain, 4 Dec",
+   "url": "https://gcaptain.com/lng-producers-bet-on-floating-export-plants-in-rush-to-market/",
+   "h": "LNG producers bet on floating export plants in rush to market",
+   "s": "LNG developers are turning increasingly to offshore floating liquefaction plants to bring supply online faster into elevated global gas prices.",
+   "why": "Faster FLNG additions bear on medium-term liquefaction supply competition alongside Cheniere’s Gulf Coast expansions.",
+   "tk": [
+    "LNG"
+   ],
+   "topic": "gas",
+   "also": []
+  },
+  {
+   "id": "w20261204-12",
+   "d": "2026-12-04",
+   "t": "11:01",
+   "tier": "Other",
+   "src": "Zacks, 4 Dec",
+   "url": "https://finance.yahoo.com/energy/articles/williams-expands-power-business-2-110100203.html",
+   "h": "Williams expands power business with 2.5-gigawatt Texas project",
+   "s": "Williams Companies moved to expand its power-generation and gas-infrastructure footprint with a 2.5-GW project in Texas.",
+   "why": "Directly extends WMB’s behind-the-meter and power-demand growth thesis alongside pipeline expansions.",
+   "tk": [
+    "WMB"
+   ],
+   "topic": "power",
+   "also": []
+  },
+  {
+   "id": "w20261204-13",
+   "d": "2026-12-04",
+   "t": "18:32",
+   "tier": "Other",
+   "src": "OilPrice / Baker Hughes, 4 Dec",
+   "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Gas-Rig-Count-Still-Stuck-in-the-Mud.html",
+   "h": "U.S. oil and gas rig count holds flat at 607",
+   "s": "Baker Hughes reported total active U.S. drilling rigs unchanged for a second consecutive week at 607, up 58 from a year earlier.",
+   "why": "Flat rig counts point to steady, disciplined U.S. activity rather than a near-term ramp for oilfield services.",
+   "tk": [
+    "LBRT",
+    "KLXE",
+    "APA",
+    "AMPY"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
+  {
+   "id": "w20261204-14",
+   "d": "2026-12-04",
+   "t": "16:21",
+   "tier": "Other",
+   "src": "Rigzone, 4 Dec",
+   "url": "https://www.rigzone.com/news/chevron_to_raise_overseas_upstream_investment_curb_us_shale_spending-04-dec-2026-185242-article/?rss=true",
+   "h": "Chevron to curb U.S. shale spending while raising overseas investment",
+   "s": "Chevron plans to rely on capital efficiencies to hold down 2027 U.S. upstream spending while maintaining domestic output and shifting incremental capital abroad.",
+   "why": "Reinforces tight 2027 U.S. shale capex budgets affecting pressure pumpers, completion services and Permian land income.",
+   "tk": [
+    "LBRT",
+    "KLXE",
+    "EROK"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
+  {
+   "id": "w20261204-15",
+   "d": "2026-12-04",
+   "t": "13:38",
+   "tier": "Other",
+   "src": "Rigzone, 4 Dec",
+   "url": "https://www.rigzone.com/news/petronas_strikes_more_oil_offshore_suriname-04-dec-2026-185240-article/?rss=true",
+   "h": "Petronas strikes more oil offshore Suriname",
+   "s": "Petronas reported another oil discovery offshore Suriname citing strong productivity and low pressure drawdown in a high-quality reservoir.",
+   "why": "Further validates the Suriname deepwater basin where APA and TotalEnergies are developing neighboring Block 58.",
+   "tk": [
+    "APA",
+    "TTE"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
+  {
+   "id": "w20261204-16",
+   "d": "2026-12-04",
+   "t": "15:43",
+   "tier": "Other",
+   "src": "Rigzone, 4 Dec",
+   "url": "https://www.rigzone.com/news/shell_uses_water_injection_at_goa_asset_to_boost_recovery-04-dec-2026-185243-article/?rss=true",
+   "h": "Shell deploys water injection in Gulf of America to boost recovery",
+   "s": "Shell highlighted brownfield water-injection projects at its Gulf of America deepwater assets to raise ultimate recovery from already-developed fields.",
+   "why": "Sustained brownfield offshore work in the Gulf supports offshore service vessel utilization.",
+   "tk": [
+    "HOS",
+    "APA"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
   {
    "id": "f808",
    "d": "2026-12-03",
@@ -1481,68 +1756,6 @@
     "FRO"
    ],
    "topic": "tankers",
-   "also": []
-  },
-  {
-   "id": "f719",
-   "d": "2026-11-28",
-   "t": "22:00",
-   "tier": "Other",
-   "src": "OilPrice, 28 Nov",
-   "url": "https://oilprice.com/Energy/Energy-General/US-Builds-Just-10-of-Power-Lines-Needed-to-Meet-Demand.html",
-   "h": "Power lines lag the data-centre load",
-   "s": "Researchers at Carnegie Mellon warn US high-voltage transmission build-out is running at roughly 10% of what surging demand from AI data centres, industry and electrification requires.",
-   "why": "A transmission shortfall favours on-site and near-load gas generation, supporting demand for Williams' pipeline-fed power projects.",
-   "tk": [
-    "WMB"
-   ],
-   "topic": "power",
-   "also": []
-  },
-  {
-   "id": "f721",
-   "d": "2026-11-28",
-   "t": "15:12",
-   "tier": "Other",
-   "src": "gCaptain, 28 Nov",
-   "url": "https://gcaptain.com/armed-individuals-exit-ship-off-yemen-with-crew-safe/",
-   "h": "Hijackers leave a cargo ship off Yemen",
-   "s": "Armed individuals who had boarded and seized a cargo ship off Yemen have left the vessel and its crew is reported safe.",
-   "why": "Keeps war-risk premiums and rerouting elevated around Bab el-Mandeb, which supports tonne-miles for crude tankers.",
-   "tk": [],
-   "topic": "tankers",
-   "also": []
-  },
-  {
-   "id": "f720",
-   "d": "2026-11-28",
-   "t": "14:58",
-   "tier": "Other",
-   "src": "gCaptain, 28 Nov",
-   "url": "https://gcaptain.com/argentinas-bid-to-stop-uk-oil-activity-near-falklands-rejected-by-international-court/",
-   "h": "Falklands drilling cleared at the sea-law tribunal",
-   "s": "The International Tribunal for the Law of the Sea turned down Argentina's request to stop British-authorised oil drilling around the Falkland Islands, a setback for Buenos Aires' effort to curb activity in the disputed waters.",
-   "why": "Removes a legal overhang on a new non-OPEC supply source, marginally adding to the 2027 oversupply narrative.",
-   "tk": [],
-   "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "f722",
-   "d": "2026-11-28",
-   "t": "12:00",
-   "tier": "Other",
-   "src": "Rigzone, 28 Nov",
-   "url": "https://www.rigzone.com/news/wire/rystad_says_russian_refinery_runs_drop_to_lowest_in_decades-28-nov-2026-185187-article/?rss=true",
-   "h": "Russian refining at its lowest in two decades",
-   "s": "Rystad Energy estimates Russian crude runs at 2.6-2.7 million b/d, roughly half the level of late October, as Ukraine strikes refineries almost daily.",
-   "why": "Fewer Russian product exports tighten global diesel balances and support crack spreads for Phillips 66, Valero and Par Pacific.",
-   "tk": [
-    "PSX",
-    "VLO",
-    "PARR"
-   ],
-   "topic": "refining",
    "also": []
   }
  ]
