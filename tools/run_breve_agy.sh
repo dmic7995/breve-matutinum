@@ -53,9 +53,6 @@ trap 'rm -f "$AGY_OUT"; on_error $LINENO' ERR
 "$AGY" -p "$PROMPT" \
   --model gemini-4-neon-high \
   --dangerously-skip-permissions \
-  --add-dir "$HOME/energy-desk" \
-  --add-dir "$HOME/Cursus" \
-  --add-dir "$HOME/Token-Analytics" \
   2>&1 | tee "$AGY_OUT"
 if grep -qiE "no output produced|auto-denied" "$AGY_OUT"; then
   rm -f "$AGY_OUT"
