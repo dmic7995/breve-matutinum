@@ -41,6 +41,13 @@
   8. **Optiones:** 3–6 `.optio` boxes with imperative labels (≤5 words) and self-contained work-order seeds
   9. **Archivum:** Built client-side from `data/archive/index.json`
 
+## 3a. Citations, own words and charts (Daniel, 6 Dec 2026)
+
+- **Own words.** Facts in `inbox_letters.json` are already summaries; write the brief from them. Never paste sentences from a letter or article; at most one direct quote per item, under 15 words, taken from the fact's `quote` field.
+- **Cite every claim.** Each Nuntii, Mercatus and "week in your letters" claim gets a superscript number linking to the fact's `anchor` (else `cite.url`, else `web`). At the end of each section, a *Fontes* list: `n. Source, *Title*, D Mon YYYY, loc` (e.g. "1. AFE Leaks, *Morning Pulse*, 3 Dec 2026, ¶4"). Two sources that disagree are both cited.
+- **Charts.** Describe each chart in one sentence from `chart_note`, cite it (`cite.loc` such as "chart 2"), and add `<a class="chart-link" href="{chart_link}">view chart</a>`. Never embed, copy or re-host the image: `chart_link` points to the private memoria-litterarum repo and opens only for Daniel. A private copy with charts inline is built on his Mac after assembly.
+- Facts marked `by: "agy"` came from full articles; prefer them over the letter's teaser when both cover the same point.
+
 ---
 
 ## 4. Output Files to Commit (`main`)

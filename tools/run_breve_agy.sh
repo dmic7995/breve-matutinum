@@ -28,6 +28,7 @@ echo "=== Breve Matutinum agy run: $TODAY ($(date)) ==="
 git -C "$HOME/energy-desk" pull --ff-only || true
 git -C "$HOME/breve-matutinum" pull --ff-only || true
 git -C "$HOME/Cursus" pull --ff-only || true
+git -C "$HOME/memoria-litterarum" pull --ff-only || true
 
 # Pull fresh Fincept corporate fundamentals & news locally before syncing exports
 if [ -x "$HOME/energy-desk/.venv/bin/python" ]; then
@@ -44,7 +45,7 @@ MKTS_STATUS="missing"
 PROMPT="You are running the automated 08:10 AM ET Breve Matutinum assembly for $TODAY in /Users/danielmichael/breve-matutinum.
 1. Read GEMINI.md and all available JSON files in data/daily/$TODAY/ (especially inbox_letters.json from Memoria, markets.json, wire_news.json, desk_stocks.json from energy-desk, plus Cursus status from /Users/danielmichael/Cursus and Token-Analytics summary from /Users/danielmichael/Token-Analytics/data/summary.json).
 2. If any optional snapshot (e.g., calendar.json or saint_mass.json) is missing for $TODAY, do NOT stop—note it calmly in one line and assemble every available section (especially Domus, Mercatus/Tabula, Nuntii/Memoria letters, Fluxus, Tabula Laborum, Optiones, Archivum).
-3. Update index.html, data/archive/$TODAY.html, data/archive/index.json, and data/feed.json. Never commit email addresses, passwords, tokens, or Proton message IDs.
+3. Update index.html, data/archive/$TODAY.html, data/archive/index.json, and data/feed.json. Never commit email addresses, passwords, tokens, or Proton message IDs. Follow section 3a: own words, cite every claim, charts as 'view chart' links only.
 4. Commit once with message 'chore(brief): assemble Breve Matutinum $TODAY' and push to origin main so GitHub Pages and build-pdf.yml deploy automatically."
 
 cd "$HOME/breve-matutinum"
@@ -60,6 +61,9 @@ if grep -qiE "no output produced|auto-denied" "$AGY_OUT"; then
   exit 1
 fi
 rm -f "$AGY_OUT"
+
+# Private copy with charts inline (never committed)
+"$PYTHON" "$HOME/memoria-litterarum/tools/build_private_brief.py" --date "$TODAY" || true
 
 "$PYTHON" "$NOTIFY" \
   --title "Breve Matutinum $TODAY Ready" \
