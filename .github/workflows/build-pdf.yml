@@ -17,6 +17,8 @@ concurrency:
 jobs:
   render-pdf:
     runs-on: ubuntu-latest
+    env:
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -69,9 +71,7 @@ jobs:
           retention-days: 30
 
       - name: Notify iPad (ntfy.sh, if NTFY_TOPIC secret is set)
-        if: ${{ secrets.NTFY_TOPIC != '' }}
-        env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        if: ${{ env.NTFY_TOPIC != '' }}
         run: |
           D=$(grep -o 'data-date="[0-9-]*"' index.html | head -1 | cut -d'"' -f2)
           python3 tools/notify_ipad.py \
