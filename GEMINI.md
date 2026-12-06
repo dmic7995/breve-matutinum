@@ -64,3 +64,7 @@ Pushing `index.html` automatically triggers `.github/workflows/build-pdf.yml`, w
 ## 5. Offer the PDF
 
 When the assembly is pushed, give Daniel today's PDF: wait for `pdf/YYYY-MM-DD.pdf` to appear on `main` (check every minute, up to ten minutes), then reply with the link https://github.com/dmic7995/breve-matutinum/blob/main/pdf/YYYY-MM-DD.pdf (and attach the file if your interface can). If it hasn't appeared, say the build is still running and give the link anyway. Claude's 7:55 AM watchdog also sends the same PDF to Daniel's iPad. The repo is public and published at https://dmic7995.github.io/breve-matutinum/: never commit email addresses, passwords, tokens or Proton message ids.
+
+## Local models (agy)
+
+agy can call the `local-models` MCP server: GLM-OCR (`ocr`), Qwen3-Embedding (`semantic_rank`, `embed_file`) and FinBERT (`sentiment`), running locally on the Mac's CPU. Read **docs/local-models.md** before using them; its rules apply here.
