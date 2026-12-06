@@ -2,6 +2,17 @@
  "note": "The archive begins with the brief of 13 Nov 2026; earlier mornings were not saved as files. Prices are the prior session's closes (gold, WTI and silver front-month futures; US 10y Treasury yield).",
  "briefs": [
   {
+   "date": "2026-12-06",
+   "feast": "Dominica II Adventus (semiduplex IIæ classis)",
+   "href": "data/archive/2026-12-06.html",
+   "gold": 3783.3,
+   "wti": 83.15,
+   "silver": 45.683,
+   "spx": 7297.07,
+   "us10y": 5.022,
+   "pdf": "pdf/2026-12-06.pdf"
+  },
+  {
    "date": "2026-12-05",
    "feast": "De eo, Sabbato post Dom. I Adventus (simplex)",
    "href": "data/archive/2026-12-05.html",
