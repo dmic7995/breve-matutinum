@@ -34,7 +34,7 @@
   1. **Domus:** Masthead + Headline + SVG Terrain + 3 Acts + Calendarium + *Missa et Sanctus Diei* + Moduli cards
   2. **Tabula Laborum:** Work at a glance (Ordo day counter, Logica, Philosophia Naturalis, Library refs, Scheduled tasks, Artifacts, Library ping, Mercatus)
   3. **Quae te exspectant:** *Labores Sabbati* (Fri preview / Sat), *Quae te exspectant* (Needs you), *Perfecta* (Resolved/Done)
-  4. **Examina:** *Examina* (until 11 Dec 2026) + *Hebdomada* (Mondays, 3P format: Progress / Plans / Problems)
+  4. **Examina:** *Examina* (until 10 Dec 2026) + *Hebdomada* (Mondays, 3P format: Progress / Plans / Problems)
   5. **Mercatus:** *Tabula Mercatuum* (9 commodity charts, 5Y/1Y/1M/1W/1D sparklines, 8 AM ET pre-bell, Rates, Coverage & To-write stocks with `÷ Gold`)
   6. **Nuntii:** Opens with *The week in your letters* (4–6 themes + To-write table), then Watchlist, Petroleum Engineering, S&P Global & McKinsey, The Banks (3-row packed tables), Analysts & Institutes, Worth Reading
   7. **Fluxus:** Built client-side from `data/feed.json` (wire + Proton Mail letters merged, filtered by Topic/Source/Name)
