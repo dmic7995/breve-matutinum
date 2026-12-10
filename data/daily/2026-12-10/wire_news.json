@@ -1,0 +1,141 @@
+{
+ "built": "2026-12-10T07:35-05:00",
+ "sources": {
+  "wire": {
+   "name": "Energy coverage tracker wire",
+   "url": "https://claude.ai/artifact/97ac8676-a99e-4ca2-9542-41cd95972608",
+   "read": 830,
+   "newest_row": "2026-12-03T21:45Z",
+   "kept": 0,
+   "note": "No wire rows newer than 3 Dec; the Reuters + X feed task appears not to have run since."
+  },
+  "web_searches": {
+   "count": 4,
+   "queries": [
+    "Reuters oil prices December 9 2026",
+    "Reuters refining natural gas LNG December 2026",
+    "Rigzone JPT drilling completions news December 2026",
+    "Saxo Ole Hansen commodities crude oil December 2026 (home.saxo)"
+   ],
+   "note": "Search index returned little dated 8–9 Dec; items below are the newest confirmable, most from 1–3 Dec (before the last full brief of 4 Dec) — flag as background, not new."
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in unattended cloud run"
+  },
+  "sp_global_mckinsey": {
+   "status": "not_reached",
+   "reason": "token budget: 4-search cap used on wire gaps"
+  },
+  "banks_except_saxo": {
+   "status": "not_reached",
+   "reason": "token budget: 4-search cap"
+  },
+  "analysts_institutes": {
+   "status": "not_reached",
+   "reason": "token budget: 4-search cap"
+  },
+  "company_macro_outlooks": {
+   "status": "not_reached",
+   "reason": "token budget: 4-search cap"
+  }
+ },
+ "items": [
+  {
+   "id": "n1",
+   "d": "2026-12-07",
+   "tier": "Analyst",
+   "group": "The banks",
+   "src": "Saxo Bank (Ole Hansen), COT report",
+   "url": "https://www.home.saxo/en-mena/content/articles/commodities/cot-commodity-buying-resumes-metals-positioning-remains-defensive-and-dollar-appetite-fades-07122026",
+   "h": "Speculators rebuild Brent longs as metals stay defensive",
+   "s": "In the CFTC/ICE week to 1 Dec, the speculative net long in Brent rose 35% to 175k contracts, gold's net long was cut by 8k to 92.6k and silver's net short held at 2.7k; gas positioning was called particularly depressed (no figure given).",
+   "why": "Positioning backdrop for the refiners and producers; a crowded Brent long is fuel for sharper drops on peace headlines.",
+   "tk": [],
+   "topic": "crude",
+   "date_note": "date inferred from URL (ddmmyyyy)"
+  },
+  {
+   "id": "n2",
+   "d": "2026-12-01",
+   "tier": "Reuters",
+   "group": "Your watchlist",
+   "src": "Reuters via BOE Report (Curtis Williams)",
+   "url": "https://boereport.com/2026/12/01/us-lng-exports-reach-record-as-europe-draws-cargoes-from-asia/amp/",
+   "h": "US LNG exports set a monthly record in November",
+   "s": "US exports reached 12.06 million t in November (prior record 11.4 million t in March, LSEG data), with Europe taking 9.33 million t, about 77%, as TTF averaged $28.30 and JKM $29.50/mmBtu.",
+   "why": "Volume tailwind for Cheniere's Sabine Pass and the gas feed chain (LNG, WMB, EQT, AR, RRC).",
+   "tk": [
+    "LNG",
+    "WMB",
+    "EQT",
+    "AR",
+    "RRC"
+   ],
+   "topic": "gas",
+   "before_last_brief": true
+  },
+  {
+   "id": "n3",
+   "d": "2026-12-02",
+   "tier": "Reuters",
+   "group": "Your watchlist",
+   "src": "Clyde Russell, Reuters column via BOE Report",
+   "url": "https://boereport.com/2026/12/02/asias-lng-imports-set-for-2026-drop-as-iran-conflict-bites-russell/amp/",
+   "h": "Asia's LNG imports head for a yearly decline",
+   "s": "Asian arrivals were 240.43 million t in January–November, down 3.2% on the year, with Kpler seeing December at 19.64 million t against 26.33 million a year earlier; Hormuz LNG exports recovered to 2.81 million t in November from 60,000 t in April, and EU storage was about 65% full, some 18 points below the seasonal norm.",
+   "why": "Europe's storage gap keeps pulling US cargoes; Japan set to regain the top buyer spot (TTE, LNG).",
+   "tk": [
+    "LNG",
+    "TTE"
+   ],
+   "topic": "gas",
+   "before_last_brief": true
+  },
+  {
+   "id": "n4",
+   "d": "2026-12-04",
+   "tier": "Reuters",
+   "group": "Your watchlist",
+   "src": "Reuters via BOE Report (Florence Tan, Mohi Narayan)",
+   "url": "https://boereport.com/2026/12/03/oil-extends-decline-as-rising-us-supply-offsets-middle-east-disruptions/amp/",
+   "h": "Crude extends slide as US supply offsets Gulf risks",
+   "s": "Brent fell to $92.10 and WTI to $83.58 early on 4 Dec after drops of 2.5% and 3% the previous session; Gulf loadings were above 80% of pre-war levels in November (Vortexa) while Iranian attacks on Hormuz tankers continued.",
+   "why": "Sets up the week's further slide (Brent settled $89.70 on 9 Dec per Yahoo); refiners' crude cost eases (VLO, PSX, PARR, DINO, PBF).",
+   "tk": [
+    "VLO",
+    "PSX",
+    "PARR",
+    "DINO",
+    "PBF"
+   ],
+   "topic": "crude",
+   "before_last_brief": true
+  },
+  {
+   "id": "n5",
+   "d": "2026-12-01",
+   "tier": "Other",
+   "group": "Petroleum engineering",
+   "src": "Journal of Petroleum Technology",
+   "url": "https://jpt.spe.org/jpt-december-2026-issue",
+   "h": "JPT's December 2026 issue is out",
+   "s": "The SPE's journal published its December 2026 issue; contents not read this run (search result only).",
+   "why": "Reading for the petroleum-engineering studies.",
+   "tk": [],
+   "topic": "upstream",
+   "headline_only": true
+  }
+ ],
+ "market_moves_9dec": {
+  "source": "Yahoo Finance chart API, this run",
+  "Brent": "89.70 (−1.16%)",
+  "WTI": "82.01 (−0.34%)",
+  "HenryHub": "3.648 (+1.14%)",
+  "ULSD": "3.3687 (−1.05%)",
+  "Copper": "5.5785 (+1.38%)",
+  "Silver": "45.467 (+1.21%)",
+  "Gold": "3801.8 (+0.12%)"
+ },
+ "no_price_targets": true
+}

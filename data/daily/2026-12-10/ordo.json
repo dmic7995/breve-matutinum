@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-10",
+ "weekday": "Feria V",
+ "line_as_printed": "10 Thu | De die III infra Oct. Conceptionis Immaculatæ B.M.V., sd. | S. Melchiadis PM | | n57",
+ "source": "docs/ordo-academicum-2026-27.md (December 2026)",
+ "feast": "De die III infra Octavam Conceptionis Immaculatæ B.M.V.",
+ "rank": "sd.",
+ "feast_gloss": "Third day within the Octave of the Immaculate Conception of the B.V.M., semidouble",
+ "commemorations": [
+  "S. Melchiadis PM"
+ ],
+ "marks": [],
+ "marks_display": [],
+ "strip": "n57",
+ "notes": [],
+ "day_type": "Class day (Feria V); Dies lvii ex cxlvii",
+ "day_class": "HEAVY (three classes plus the Acts quiz, Part II, at 10:00 AM)",
+ "horarium": "A. Horarium infra Hebdomadam",
+ "horarium_times": "5:20 Surgunt omnes · 6:00 Prima · 6:30 Meditatio · 7:05 Missa lecta · 8:00 Jentaculum · 9:00, 10:00, 11:00 Cursus · 12:00 Sermo Asceticus · 12:40 Prandium · 2:00, 3:00, 4:00 Cursus · 5:00 Vesperæ/Rosarium · 6:00 Cœna · 7:00 Recreatio · 7:55 Magnum Silentium · 8:00 Completorium · 9:30 Omnes in cubiculis · 10:00 Extinctio lampadarum.",
+ "classes_today": [
+  {
+   "time": "9:00–9:50",
+   "course": "Philosophia Naturalis",
+   "magister": "Despósito",
+   "aula": "B",
+   "tracker": "Cursus dashboard, Natural Philosophy"
+  },
+  {
+   "time": "11:00–11:50",
+   "course": "Acta Magisterii",
+   "magister": "Sanborn",
+   "aula": "B",
+   "tracker": "Denzinger to Pius XII tracker"
+  },
+  {
+   "time": "15:00–15:50",
+   "course": "Lingua Latina III",
+   "magister": "Fliess",
+   "aula": "A",
+   "tracker": null
+  }
+ ],
+ "classes_rule": "Class day (strip n57): Thursday rows of the Horarium Academicum.",
+ "exam_today": [
+  {
+   "time": "10:00 AM",
+   "exam": "SS: Actus App. & Galat., quiz 2 of 2, Part II",
+   "magister": "Fliess",
+   "source": "docs/horarium-examinum-trimestre-i.md, change of 7 Dec 2026"
+  }
+ ],
+ "milestones_next": [
+  {
+   "date": "2026-12-22",
+   "event": "Dies feriales (Tue 22 – Fri 25 Dec)",
+   "days_until": 12
+  },
+  {
+   "date": "2026-12-26",
+   "event": "Feriæ incipiunt (Christmas vacation)",
+   "days_until": 16
+  },
+  {
+   "date": "2027-01-07",
+   "event": "Seminaristæ redeunt ante 16:00",
+   "days_until": 28
+  }
+ ],
+ "counters": {
+  "year_instructional_day": 57,
+  "year_total": 147,
+  "year_pct": 39,
+  "trimester": "Trimestre II, days 53–100 (3 Dec – 26 Feb): day 5 of 48",
+  "instructional_days_left_in_trimester": 43,
+  "trimester_end": "Fri 26 Feb 2027, Cessant cursus 2ⁱ trimestris (day 100/147)"
+ },
+ "tomorrow": {
+  "date": "2026-12-11",
+  "line_as_printed": "11 Fri | S. Damasi PC, sd. | | fish | n58 (39%)",
+  "day_type": "Class day (Feria VI), Abstinentia",
+  "horarium": "A. Horarium infra Hebdomadam",
+  "classes": [
+   "9:00 Cantus (Despósito, B)",
+   "10:00 Pronuntiatio L. Latinae (Despósito, B)",
+   "11:00 Historia Eccl. IV (Petrizzi, B)",
+   "15:00–16:50 SS: Actus App. & Galat. (Fliess, A) — normal class, no quiz (change of 7 Dec)"
+  ],
+  "labores_sabbati_preview": true
+ },
+ "labores_sabbati": {
+  "source": "docs/labores-sabbati.md",
+  "applies": "Saturday 12 Dec (Friday preview tomorrow)",
+  "note": "Not a Saturday; carried as tomorrow's preview flag only."
+ },
+ "examina": {
+  "source": "docs/horarium-examinum-trimestre-i.md (emend. 17 Nov 2026; changes of 19 Nov and 7 Dec)",
+  "rows": [
+   {
+    "date": "2026-12-10",
+    "day": "Thu 10 Dec",
+    "time": "10:00 AM",
+    "exam": "SS: Actus App. & Galat., quiz 2 of 2, Part II",
+    "magister": "Fliess",
+    "days_left": 0
+   }
+  ],
+  "already_sat": [
+   "Logica, Wed 25 Nov 9:00 AM",
+   "Philosophia Naturalis, Mon 30 Nov 9:00 AM",
+   "Historia Ecclesiastica IV, Tue 1 Dec 9:00 AM",
+   "Acta Magisterii, Tue 1 Dec 2:00 PM",
+   "Lingua Latina III, Wed 2 Dec 2:00 PM",
+   "Acts quiz 1 of 2, Fri 4 Dec 3:00 PM",
+   "Acts quiz 2 of 2 Part I, Wed 9 Dec 10:00 AM"
+  ],
+  "caption_facts": "Fri 11 Dec is a normal Acts class with no quiz (change of 7 Dec). Finance, Cantus and Pronuntiatio have no exam.",
+  "note": "Today's Part II is the last item on the sheet; the Examina section is dropped after 11 Dec."
+ },
+ "no_study_questions": true
+}

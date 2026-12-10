@@ -1547,6 +1547,45 @@
    "duration_s": 633,
    "failure_reason": null,
    "next_run_at": null
+  },
+  {
+   "date": "2026-12-10",
+   "task_id": "trig_01UtzjzMpo61tHKajwzAvMDH",
+   "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "cron": "CRON_TZ=America/New_York 55 7 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-04T12:55:47.126037Z",
+   "finished_at": "2026-12-04T13:02:35.084528Z",
+   "duration_s": 407,
+   "failure_reason": null,
+   "next_run_at": "2026-12-10T12:55:00Z"
+  },
+  {
+   "date": "2026-12-10",
+   "task_id": "trig_019qHwwwhg4Vtf1pwGF3Ty6c",
+   "name": "Memoria Litterarum: backlog (Sundays)",
+   "cron": "CRON_TZ=America/New_York 47 23 * * 0",
+   "enabled": false,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-07T04:47:45.940533Z",
+   "finished_at": "2026-12-07T04:55:34.167345Z",
+   "duration_s": 468,
+   "failure_reason": null,
+   "next_run_at": null
+  },
+  {
+   "date": "2026-12-10",
+   "task_id": "trig_01PWprHiXnh1gpj97cJjKbWt",
+   "name": "Memoria Litterarum: read the inbox",
+   "cron": "CRON_TZ=America/New_York 54 21 * * *",
+   "enabled": false,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-07T02:54:19.229582Z",
+   "finished_at": "2026-12-07T02:57:19.274043Z",
+   "duration_s": 180,
+   "failure_reason": null,
+   "next_run_at": null
   }
  ],
  "versions": [

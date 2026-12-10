@@ -1,0 +1,21 @@
+{
+ "status": "stale",
+ "reason": "Memoria Litterarum store last_run 3 Dec 2026 (more than two days old); the nightly inbox task has been disabled since 7 Dec and the repo's data/daily/2026-12-09/inbox_letters.json holds no facts",
+ "store": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
+ "cursor": {
+  "last_run": "3 Dec 2026",
+  "last_backlog": "6 Dec 2026",
+  "newest_done": "2026-12-03T21:48",
+  "read_total": 1389,
+  "unread_left": 4464
+ },
+ "fresh": false,
+ "window": {
+  "from": "2026-12-04",
+  "to": "2026-12-10"
+ },
+ "facts": [],
+ "digests": {},
+ "charts": [],
+ "brief_rule": "Per the skill: say in one line in Perfecta that the letters are stale (last read 3 Dec) and leave 'The week in your letters' out."
+}
