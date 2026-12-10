@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-10",
+ "timezone": "America/New_York",
+ "gathered_at": "2026-12-10T07:38:00-05:00",
+ "gathered_by": "claude",
+ "files": ["ordo.json","calendar.json","saint_mass.json","markets.json","inbox_letters.json","wire_news.json","work_status.json","task_runs.json"],
+ "headline_hint": "Acts quiz Part II at 10 AM; Octave of the Immaculate Conception; Brent −1.2% to $89.70",
+ "unreachable": [
+  "calendar (unattended cloud run)",
+  "Memoria Litterarum letters (stale: store last read 3 Dec)",
+  "Energy coverage tracker wire (no rows since 3 Dec)",
+  "X timelines (no browser in cloud run)",
+  "S&P Global, McKinsey, banks other than Saxo, analysts, company outlooks (4-search cap)",
+  "UK, JGB, EA and US 2y yields (stale stored values; no refresh source)",
+  "WCS (no OILPRICEAPI_KEY)",
+  "Cursus dashboard, trackers, artifact list, recent chats, library (token budget / no device)",
+  "list_triggers page 3 and artifact version labels (token budget)"
+ ]
+}
