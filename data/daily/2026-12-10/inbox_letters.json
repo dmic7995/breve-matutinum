@@ -1,21 +1,521 @@
 {
- "status": "stale",
- "reason": "Memoria Litterarum store last_run 3 Dec 2026 (more than two days old); the nightly inbox task has been disabled since 7 Dec and the repo's data/daily/2026-12-09/inbox_letters.json holds no facts",
- "store": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
- "cursor": {
-  "last_run": "3 Dec 2026",
-  "last_backlog": "6 Dec 2026",
-  "newest_done": "2026-12-03T21:48",
-  "read_total": 1389,
-  "unread_left": 4464
+ "generated_at": "2026-12-10T11:34-05:00",
+ "date": "2026-12-10",
+ "source": "dmic7995/memoria-litterarum",
+ "private": true,
+ "freshness": {
+  "last_run": "10 Dec 2026",
+  "last_backlog": "1 Dec 2026",
+  "newest_done": "2026-12-10T10:59",
+  "unread_left": 4579,
+  "read_total": 1367
  },
- "fresh": false,
- "window": {
-  "from": "2026-12-04",
-  "to": "2026-12-10"
+ "days": 7,
+ "digests": {
+  "base": {
+   "title": "Copper and base metals",
+   "updated": "2026-11-27",
+   "summary": "Copper snapped back: futures hit $5.6675 on 27 Nov, about 33 cents above Wednesday (Radomski), after a 22% fall from the 9 Sep record. The Merchant's News argues the slide hides tightness, with a record Chinese premium near $500/t (SMM) and about 90% of exchange stocks parked in the US ahead of a proposed, unsigned 15% refined-copper duty for 2027. Aluminium remains squeezed with LME stocks at a 1990 low.",
+   "points": [],
+   "watch": [
+    "Proposed 15% US refined-copper duty",
+    "Chinese copper premium",
+    "LME aluminium warrants"
+   ]
+  },
+  "brazil": {
+   "title": "Brazilian oil",
+   "updated": "2026-12-03",
+   "summary": "PRIO keeps delivering: about 193 kb/d in November with one day at 200 kb/d, a BB rating with stable outlook from S&P, and consent requests moving fast at Frade (Oil Investidor). Modec finished Shell's Gato do Mato FPSO hull early (Offshore Network). Variant Perception still sees Brazilian equities cheap versus the usual election-year path.",
+   "points": [],
+   "watch": [
+    "Arapuçá first oil",
+    "PRIO December output"
+   ]
+  },
+  "equities": {
+   "title": "Equities and AI",
+   "updated": "2026-12-03",
+   "summary": "Risk sold off on 3 Dec: S&P futures -0.9% and Nasdaq -1.0% early, Bitcoin below $51,000 (lowest since August 2024) on AI and quantum security fears (Bloomberg, Channelchek), as Huang faced bipartisan Senate grilling over chip diversion and Nvidia's general counsel contradicted him. McElligott (MacroVoices) warns government support only delays AI financing strains; Ceresna owns SMH and XLE with puts.",
+   "points": [],
+   "watch": [
+    "Huang testimony fallout",
+    "Crypto/encryption risk",
+    "Refiners"
+   ]
+  },
+  "europe": {
+   "title": "Europe and emerging markets",
+   "updated": "2026-12-03",
+   "summary": "Europe's labour market is cooling (unemployment 6.6% in October, ING) and headline inflation eased to 3.7% (Rabobank via GoldFix), while gas storage stays at record lows for the date. Spain's election returned a majority keeping its reactors, and a pro-market candidate is rising in France's presidential race (ING, Bloomberg).",
+   "points": [],
+   "watch": [
+    "ECB December decision",
+    "EU gas storage"
+   ]
+  },
+  "fx": {
+   "title": "Dollar and currencies",
+   "updated": "2026-12-03",
+   "summary": "The dollar is breaking out: the USD index closed on 1 Dec at its highest since March 2025 (Radomski) and Callum Thomas (Topdown) sees significant further upside from bearish sentiment and crowded shorts. Radomski wants confirmation; Crédit Agricole argues against buying the dollar, expecting a weaker USD into 2027 (via GoldFix).",
+   "points": [],
+   "watch": [
+    "DXY breakout confirmation",
+    "EUR/USD"
+   ]
+  },
+  "gas": {
+   "title": "Natural gas and LNG",
+   "updated": "2026-12-03",
+   "summary": "LNG supply is being sanctioned at pace: Argentina LNG (YPF, Eni, XRG) took FID on a 12 mtpa first phase and Cheniere on Sabine Pass Train 7, while DOE lifted Corpus Christi's export ceiling (AFE Leaks). January Henry Hub settled $3.552 on 2 Dec with storage 2.1% above the five-year average; Europe's storage stays at record lows for the date and an LNG tanker was hit leaving Hormuz.",
+   "points": [],
+   "watch": [
+    "EU storage record lows",
+    "Ras Laffan loadings",
+    "Jan Henry Hub",
+    "Hormuz LNG transits"
+   ]
+  },
+  "geo": {
+   "title": "Geopolitics and supply risk",
+   "updated": "2026-12-03",
+   "summary": "Hormuz remains contested: Iran claims more mined tankers and a tanker explosion on 3 Dec, an LNG carrier was hit by a projectile, and CENTCOM disputes the mine claims; empty tanker capacity into the Gulf is down 40% since August (AFE Leaks). In Washington, Democrats tied shutdown talks to limits on the Iran war (Bloomberg), and US agencies warned of AI-assisted cyber threats, with an Iran-backed group linked to attacks on European industry (Axios).",
+   "points": [],
+   "watch": [
+    "Hormuz",
+    "Government shutdown deadline",
+    "AI cyber threat"
+   ]
+  },
+  "macro": {
+   "title": "Macro data",
+   "updated": "2026-12-03",
+   "summary": "Credit stress and AI economics are in focus: United Fidelity Bank's 27 Nov failure (~$5.9B assets, apartment loans) was the seventh of 2026 (Lau Vegys via The Contrarian Capitalist), and eurozone unemployment rose to 6.6% (ING). ING puts 2026 AI server spending near $500B, while S&P's Wattret expects AI support to fade in 2027 into unspectacular growth. Buffett died at 96.",
+   "points": [],
+   "watch": [
+    "Regional bank stress",
+    "Fed 9 Dec"
+   ]
+  },
+  "metals": {
+   "title": "Gold and silver",
+   "updated": "2026-12-03",
+   "summary": "Gold views are split by the dollar: Topdown's Callum Thomas and Radomski see the DXY at its highest since March 2025, a headwind, though Radomski says the breakout is unconfirmed and miners keep rising (he took ~22% in GDXJ). Bulls point to Crédit Agricole's $4,500 then $5,000 by end-2027, 13D's $10,000-by-2030 case, and China shifting surplus into gold (GoldFix). Forecast mine silver supply was cut since April.",
+   "points": [],
+   "watch": [
+    "Dollar breakout confirmation",
+    "Silver buyers into December"
+   ]
+  },
+  "miners": {
+   "title": "Mining companies",
+   "updated": "2026-11-14",
+   "summary": "Press releases from juniors in the inbox: Copper One drilling at Majuba Hill; Denarius Q3 results.",
+   "points": [],
+   "watch": []
+  },
+  "oil": {
+   "title": "Crude oil",
+   "updated": "2026-12-03",
+   "summary": "Crude rebounded early in December: Brent settled $95.33 and WTI $86.99 on 2 Dec after a near-5% jump on 1 Dec on new Hormuz attack reports, then eased as EIA showed a 3.3 MMbbl build, record 14.09 MMb/d output and the SPR at its lowest since 1982 (AFE Leaks). Kpler argues recovering Gulf supply and a forecast surplus outweigh the war premium, while CGEP calls 2026 the largest supply disruption on record with lasting product tightness. MacroVoices' Ceresna holds XLE as an inflation hedge.",
+   "points": [],
+   "watch": [
+    "Hormuz incidents vs flows",
+    "SPR drawdown",
+    "EIA builds vs record output"
+   ]
+  },
+  "policy": {
+   "title": "Energy policy",
+   "updated": "2026-12-03",
+   "summary": "The permitting bill passed the House 249-176 and goes to the president, Iraq denied it is weighing an OPEC suspension, and OPEC+ meets next on 6 Jun 2027 (AFE Leaks). COP31 collapsed without fossil-fuel language, but Delve expects the climate coalition to press US projects through states, courts and the new House majority in 2027. Taiwan and Spain voted for nuclear in one weekend (The Merchant's News).",
+   "points": [],
+   "watch": [
+    "OPEC+ 6 Jun 2027",
+    "Permitting bill signature",
+    "Section 301 tariff list"
+   ]
+  },
+  "products": {
+   "title": "Refining and products",
+   "updated": "2026-11-30",
+   "summary": "US refining margins fell about 44% in seven weeks (The Merchant's News): diesel's margin is still ~$84/bbl, over twice its five-year norm, while gasoline's has collapsed to ~$12 after refiners ran at 97.5% to chase diesel. Pump gasoline is $3.64/gal, diesel $5.70 (+49% y/y). Refiners' shares are down 17-31% since 21 Oct; Prandelli thinks the shortage is not over (Russian runs at half January's level) but is not buying yet. Europe's VLSFO remains very tight (S&P Global).",
+   "points": [],
+   "watch": [
+    "Diesel vs gasoline cracks",
+    "Refiner share entry point"
+   ]
+  },
+  "rates": {
+   "title": "Rates and the Fed",
+   "updated": "2026-11-30",
+   "summary": "December hikes remain the base case: the 10-year Treasury approached 5% on 30 Nov ahead of the Fed (Channelchek), and S&P Global's flash PMIs show firms citing higher borrowing costs. Topdown's Callum Thomas argues fed funds should be near 5% vs 4%, and ING expects a 25 bp Fed hike on 9 Dec. In Europe, German CPI eased to 2.6% and Italian core fell to 1.8% even as headline held at 5.5%, which softens the case for ECB tightening at the margin.",
+   "points": [],
+   "watch": [
+    "Fed 9 Dec",
+    "10-year at 5%",
+    "ECB December decision"
+   ]
+  },
+  "upstream": {
+   "title": "Rigs, drilling and services",
+   "updated": "2026-12-03",
+   "summary": "2027 budgets confirm a shift abroad and lower US spending: Chevron cuts US upstream by about $2B (shale -15%) while lifting international to $10.1-10.5B, Exxon guides ~5 MMboe/d with $20B buybacks, Devon trims to ~$5.3B (AFE Leaks). Diesel-driven service costs are rising (frac diesel ~$450k a well vs $240k in January; Chord sees high-single-digit inflation), and gas-fired fleets are sold out. Halliburton names Shannon Slocum CEO from February.",
+   "points": [],
+   "watch": [
+    "2027 budgets",
+    "Oilfield cost inflation",
+    "Baker Hughes count 4 Dec"
+   ]
+  },
+  "uranium": {
+   "title": "Uranium and power",
+   "updated": "2026-12-03",
+   "summary": "Nuclear politics are turning: Taiwan voted to restart nuclear and Spain elected a majority to keep its reactors in one weekend, with 82 reactors under construction (The Merchant's News). Justin Huhn (Uranium Insider) argues equities lag the term price, with demand upside from life extensions, China and India, while mine financing remains hard. CGEP's Vogtle study still frames build costs.",
+   "points": [],
+   "watch": [
+    "Term uranium price",
+    "Reactor restarts"
+   ]
+  }
  },
- "facts": [],
- "digests": {},
+ "facts": [
+  {
+   "date": "2026-12-10",
+   "src": "ING Economics",
+   "cat": "Bank research",
+   "topics": [
+    "macro",
+    "europe",
+    "gas"
+   ],
+   "tickers": [],
+   "kind": "data",
+   "text": "ING says Romanian industry is in a fourth straight year of contraction: Jan-Sep 2026 output was about 15% below the same months of 2018, and manufacturing fell to 13.2% of GDP in 2025 (Eurostat). It sees a possible turn from 2027 helped by Neptun Deep Black Sea gas, battery storage, motorways and defence investment.",
+   "subj": "Romania's industrial decline: what's changed and what could turn it around",
+   "by": "claude",
+   "cite": {
+    "source": "ING Economics",
+    "author": "",
+    "title": "Romania's industrial decline: what's changed and what could turn it around",
+    "published": "2026-12-10",
+    "url": "",
+    "loc": "¶3, ¶5; chart 1"
+   },
+   "links": [],
+   "web": "",
+   "chart_note": "A Eurostat chart indexes real industrial production to 2018=100, with Poland about 40% higher and Romania about 15% lower by September 2026."
+  },
+  {
+   "date": "2026-12-10",
+   "src": "AFE Leaks",
+   "cat": "Private analyst",
+   "topics": [
+    "gas",
+    "upstream"
+   ],
+   "tickers": [],
+   "kind": "data",
+   "text": "Mewbourne's Bullet Bob and Roger Dodger Woodford wells in Winkler County cost $22.4M and $22.1M (about $2,160 and $2,135 per completed foot), the costliest of 22 Permian Barnett/Woodford wells spud since Jan 2025 in AFE Leaks data; first-12-month output was 2.9 and 2.7 Bcf of gas with 115,000 and 158,000 bbl of condensate.",
+   "subj": "Actual costs for Mewbourne's first two Winkler Woodford wells are now in AFE Leaks",
+   "by": "claude",
+   "cite": {
+    "source": "AFE Leaks",
+    "author": "",
+    "title": "Actual costs for Mewbourne's first two Winkler Woodford wells are now in AFE Leaks",
+    "published": "2026-12-10",
+    "url": "",
+    "loc": "¶5"
+   },
+   "links": [],
+   "web": ""
+  },
+  {
+   "date": "2026-12-10",
+   "src": "The Contrarian Capitalist",
+   "cat": "Private analyst",
+   "topics": [
+    "uranium",
+    "equities"
+   ],
+   "tickers": [
+    "SYH",
+    "SYHBF"
+   ],
+   "kind": "view",
+   "text": "A paid marketing piece for Skyharbour Resources, which holds interests in 49 Athabasca Basin uranium projects over about 736,000 hectares, led by Moore Lake and Russell Lake; the author argues uranium equities have lagged long-term uranium prices and holds no shares.",
+   "subj": "6 Reasons to Watch Skyharbour Resources (TSXV: SYH | OTCQX: SYHBF)",
+   "by": "claude",
+   "cite": {
+    "source": "The Contrarian Capitalist",
+    "author": "",
+    "title": "6 Reasons to Watch Skyharbour Resources (TSXV: SYH | OTCQX: SYHBF)",
+    "published": "2026-12-10",
+    "url": "",
+    "loc": "¶3, ¶6"
+   },
+   "links": [],
+   "web": ""
+  },
+  {
+   "date": "2026-12-10",
+   "src": "ING Economics",
+   "cat": "Bank research",
+   "topics": [
+    "macro",
+    "rates",
+    "oil"
+   ],
+   "tickers": [],
+   "kind": "data",
+   "text": "November US CPI fell 0.1% m/m on lower energy prices while core rose 0.2% (3.7% and 2.9% y/y). ING expects headline prices to drop again in December and thinks soft wages and falling commodities will let 2027 inflation surprise the Fed on the low side.",
+   "subj": "Energy price plunge offsets sticky core US inflation",
+   "by": "claude",
+   "cite": {
+    "source": "ING Economics",
+    "author": "",
+    "title": "Energy price plunge offsets sticky core US inflation",
+    "published": "2026-12-10",
+    "url": "",
+    "loc": "¶2, ¶5; chart 1"
+   },
+   "links": [],
+   "web": "",
+   "chart_note": "A Macrobond/ING chart shows monthly percentage changes in core CPI measures."
+  },
+  {
+   "date": "2026-12-10",
+   "src": "J.P. Morgan (In Context)",
+   "cat": "Bank research",
+   "topics": [
+    "macro",
+    "equities"
+   ],
+   "tickers": [],
+   "kind": "forecast",
+   "text": "J.P. Morgan's 2027 outlook stays constructive on risk assets, expecting above-potential growth as business spending broadens beyond tech, and expects M&A momentum to continue after a record year for mega-deals despite valuation gaps, financing costs and regulatory scrutiny.",
+   "subj": "Resilient Markets",
+   "by": "claude",
+   "cite": {
+    "source": "J.P. Morgan (In Context)",
+    "author": "",
+    "title": "Resilient Markets",
+    "published": "2026-12-10",
+    "url": "",
+    "loc": "¶1, ¶2"
+   },
+   "links": [],
+   "web": ""
+  },
+  {
+   "date": "2026-12-10",
+   "src": "Delve (Energy Team)",
+   "cat": "Private analyst",
+   "topics": [
+    "policy"
+   ],
+   "tickers": [],
+   "kind": "view",
+   "text": "Delve says the Bipartisan American Affordability and Jobs Act, signed last week, starts a 180-day rulemaking window and opposition groups are already preparing court challenges, so federal permitting reform is not yet practical permission to build.",
+   "subj": "Permit Pending",
+   "by": "claude",
+   "cite": {
+    "source": "Delve (Energy Team)",
+    "author": "",
+    "title": "Permit Pending",
+    "published": "2026-12-10",
+    "url": "",
+    "loc": "¶3, ¶4"
+   },
+   "links": [],
+   "web": ""
+  },
+  {
+   "date": "2026-12-10",
+   "src": "S&P Global",
+   "cat": "Market intelligence",
+   "topics": [
+    "policy",
+    "macro"
+   ],
+   "tickers": [],
+   "kind": "data",
+   "text": "S&P Global and Arctal data show green capex pipelines in carbon-intensive sectors run into the trillions, yet of about 25,000 companies tracked only 685 have both disclosed green capex and issued labeled debt.",
+   "subj": "Daily Update: Underfunded Green Capex; 2026 Holiday Shopping; and AI at Scale",
+   "by": "claude",
+   "cite": {
+    "source": "S&P Global",
+    "author": "",
+    "title": "Daily Update: Underfunded Green Capex; 2026 Holiday Shopping; and AI at Scale",
+    "published": "2026-12-10",
+    "url": "",
+    "loc": "¶4, ¶5"
+   },
+   "links": [],
+   "web": ""
+  },
+  {
+   "date": "2026-12-10",
+   "src": "ING Economics",
+   "cat": "Bank research",
+   "topics": [
+    "oil",
+    "rates",
+    "macro",
+    "europe"
+   ],
+   "tickers": [],
+   "kind": "forecast",
+   "text": "ING's monthly expects energy prices to fall in 2027 as supply recovers, with the Persian Gulf the main risk, and now pencils in one more Fed hike in 2027; it calls US growth robust but tech-concentrated and the eurozone in a soft patch.",
+   "subj": "ING Monthly: Dear Santa, seven wishes for the global economy in 2027",
+   "by": "claude",
+   "cite": {
+    "source": "ING Economics",
+    "author": "",
+    "title": "ING Monthly: Dear Santa, seven wishes for the global economy in 2027",
+    "published": "2026-12-10",
+    "url": "",
+    "loc": "¶6, ¶8–10"
+   },
+   "links": [],
+   "web": ""
+  },
+  {
+   "date": "2026-12-10",
+   "src": "Oil Investidor - Gabriel Bitencourt",
+   "cat": "Private analyst",
+   "topics": [
+    "brazil",
+    "upstream",
+    "oil"
+   ],
+   "tickers": [
+    "PRIO3"
+   ],
+   "kind": "event",
+   "text": "The free preview says Brazil's ANP has advanced approval of the decommissioning guarantees for Peregrino, a prerequisite for PRIO taking the remaining 20%; the detail is behind the paywall.",
+   "subj": "Descomissionamento PEREGRINO: garantias de Prio Forte e Prio Tigris avançam na ANP!",
+   "by": "claude",
+   "cite": {
+    "source": "Oil Investidor - Gabriel Bitencourt",
+    "author": "",
+    "title": "Descomissionamento PEREGRINO: garantias de Prio Forte e Prio Tigris avançam na ANP!",
+    "published": "2026-12-10",
+    "url": "",
+    "loc": "¶6–7"
+   },
+   "links": [],
+   "web": ""
+  },
+  {
+   "date": "2026-12-09",
+   "src": "Oil Investidor - Gabriel Bitencourt",
+   "cat": "Private analyst",
+   "topics": [
+    "brazil",
+    "equities",
+    "oil"
+   ],
+   "tickers": [
+    "PRIO3"
+   ],
+   "kind": "event",
+   "text": "The free preview says PRIO bought back more than 1.6 million of its shares in November; the detail is behind the paywall.",
+   "subj": "PRIO recompra mais de 1.6M ações em NOVEMBRO!",
+   "by": "claude",
+   "cite": {
+    "source": "Oil Investidor - Gabriel Bitencourt",
+    "author": "",
+    "title": "PRIO recompra mais de 1.6M ações em NOVEMBRO!",
+    "published": "2026-12-09",
+    "url": "",
+    "loc": "¶2"
+   },
+   "links": [],
+   "web": ""
+  },
+  {
+   "date": "2026-12-09",
+   "src": "ING Economics",
+   "cat": "Bank research",
+   "topics": [
+    "rates",
+    "macro"
+   ],
+   "tickers": [],
+   "kind": "event",
+   "text": "The FOMC unanimously raised rates 25bp to 4.00-4.25%, and its projections imply two or three more hikes next year; ING still expects inflation to surprise lower so the Fed need not be as aggressive.",
+   "subj": "Fed leans hawkishly as it delivers higher rates",
+   "by": "claude",
+   "cite": {
+    "source": "ING Economics",
+    "author": "",
+    "title": "Fed leans hawkishly as it delivers higher rates",
+    "published": "2026-12-09",
+    "url": "",
+    "loc": "¶2, ¶4"
+   },
+   "links": [],
+   "web": ""
+  },
+  {
+   "date": "2026-12-09",
+   "src": "Center on Global Energy Policy",
+   "cat": "Think tank",
+   "topics": [
+    "policy",
+    "gas",
+    "oil",
+    "europe",
+    "geo"
+   ],
+   "tickers": [],
+   "kind": "view",
+   "text": "Richard Nephew argues US efforts to force a Russia-Ukraine energy ceasefire have failed because Washington weakened its leverage, its credibility in using it and its assurances to the conceding side, making such a ceasefire unlikely.",
+   "subj": "New Commentary | Trump's Attempts to Coerce a Russia-Ukraine Energy Ceasefire Show Limits of Approach",
+   "by": "claude",
+   "cite": {
+    "source": "Center on Global Energy Policy",
+    "author": "",
+    "title": "New Commentary | Trump's Attempts to Coerce a Russia-Ukraine Energy Ceasefire Show Limits of Approach",
+    "published": "2026-12-09",
+    "url": "",
+    "loc": "¶2, ¶4"
+   },
+   "links": [],
+   "web": ""
+  },
+  {
+   "date": "2026-12-09",
+   "src": "AFE Leaks",
+   "cat": "Private analyst",
+   "topics": [
+    "oil",
+    "gas",
+    "geo"
+   ],
+   "tickers": [
+    "BKV",
+    "CL",
+    "BZ"
+   ],
+   "kind": "price",
+   "text": "Brent settled at $90.75 (+$0.86) and WTI at $82.29 (+$0.70) on Tue 8 Dec after Monday's lowest closes since 23 Nov; Houthi attacks hit a Saudi gas facility and Riyadh, the US added Iran-oil shipping sanctions, and API estimated a 2.23M bbl crude build for the week to 4 Dec. BKV also pulled its stock sale.",
+   "subj": "AFE Leaks Pulse",
+   "by": "claude",
+   "cite": {
+    "source": "AFE Leaks",
+    "author": "",
+    "title": "AFE Leaks Pulse",
+    "published": "2026-12-09",
+    "url": "",
+    "loc": "¶2, ¶6–7; Table 1"
+   },
+   "links": [],
+   "web": "",
+   "chart_note": "A futures-strip table lists WTI, Brent and Henry Hub front-month prices and daily changes for 9 Dec."
+  }
+ ],
  "charts": [],
- "brief_rule": "Per the skill: say in one line in Perfecta that the letters are stale (last read 3 Dec) and leave 'The week in your letters' out."
+ "rules": "Summarize in your own words; cite every claim with cite.loc and link anchor or url; charts: describe with chart_note and link chart_link as 'view chart' (private, never embed)."
 }
