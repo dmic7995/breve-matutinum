@@ -1586,6 +1586,16 @@
    "duration_s": 180,
    "failure_reason": null,
    "next_run_at": null
+  },
+  {
+   "date": "2026-12-10",
+   "task_id": "trig_01JLHwErYKJggWwc7Qgsd2Yz",
+   "fired_at": "2026-12-10T16:07:42Z",
+   "status": "SUCCEEDED",
+   "finished_at": null,
+   "duration_s": null,
+   "failure_reason": null,
+   "note": "manual run; 2026-12-10 snapshots already gathered and pushed at 07:38 ET, left unchanged"
   }
  ],
  "versions": [
