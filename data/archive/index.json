@@ -2,6 +2,17 @@
  "note": "The archive begins with the brief of 13 Nov 2026; earlier mornings were not saved as files. Prices are the prior session's closes (gold, WTI and silver front-month futures; US 10y Treasury yield).",
  "briefs": [
   {
+   "date": "2026-12-11",
+   "feast": "S. Damasi PC (semiduplex); Comm. Oct. Concep. Immac. et Feriæ (ex Missali)",
+   "href": "data/archive/2026-12-11.html",
+   "gold": 3745.8,
+   "wti": 81.91,
+   "silver": 43.903,
+   "spx": 7046.57,
+   "us10y": 4.929,
+   "pdf": "pdf/2026-12-11.pdf"
+  },
+  {
    "date": "2026-12-10",
    "feast": "De die III infra Oct. Conceptionis Immaculatæ B.M.V. (semiduplex); Comm. S. Melchiadis PM",
    "href": "data/archive/2026-12-10.html",

@@ -1,6 +1,6 @@
 {
- "built": "2026-12-10T13:10Z",
- "from": "2026-12-04",
+ "built": "2026-12-11T13:20Z",
+ "from": "2026-12-05",
  "to": "2026-12-10",
  "sources": {
   "wire": {
@@ -8,23 +8,163 @@
    "where": "Energy coverage tracker, Reuters + X feed",
    "url": "https://claude.ai/artifact/97ac8676-a99e-4ca2-9542-41cd95972608",
    "read": 830,
-   "kept": 0
+   "kept": 1
   },
   "letters": {
    "name": "Memoria Litterarum",
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
-   "last_run": "3 Dec 2026",
-   "kept": 0
+   "last_run": "10 Dec 2026",
+   "kept": 8
   }
  },
  "rules": [
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Thin window (fallback by Claude, 10 Dec): the tracker wire has no rows after 3 Dec and the letters store was last read on 3 Dec (more than two days old), so this feed is built from the gather’s web searches alone; items dated 4–9 Dec only."
+  "Fallback by Claude, 11 Dec: the tracker wire has no rows after 3 Dec, so wire items come from the gather's web searches; the letters store was read on 10 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
+  {
+   "id": "l20261210-afe",
+   "d": "2026-12-10",
+   "t": "",
+   "tier": "Letter",
+   "src": "AFE Leaks letter, 10 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream",
+   "h": "Two Woodford wells top the Permian cost table",
+   "s": "Mewbourne's two Winkler County Woodford wells cost $22.4M and $22.1M, about $2,160 and $2,135 per completed foot, the costliest of 22 Permian Barnett/Woodford wells since Jan 2025 in AFE Leaks data (single source).",
+   "why": "Deep, costly gas wells bear on service demand per well.",
+   "tk": [
+    "LBRT",
+    "KLXE"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
+  {
+   "id": "l20261210-cpi",
+   "d": "2026-12-10",
+   "t": "",
+   "tier": "Letter",
+   "src": "ING Economics letter, 10 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro",
+   "h": "Energy drags November CPI lower",
+   "s": "November US CPI fell 0.1% m/m on lower energy prices while core rose 0.2%; ING expects the headline to fall again in December.",
+   "why": "Falling energy inflation against a hiking Fed sets the rate backdrop.",
+   "tk": [
+    "CPK",
+    "MPLX"
+   ],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "l20261210-ingm",
+   "d": "2026-12-10",
+   "t": "",
+   "tier": "Letter",
+   "src": "ING Economics letter, 10 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+   "h": "ING sees energy prices falling in 2027",
+   "s": "ING's monthly expects energy prices to fall in 2027 as supply recovers, with the Persian Gulf the main risk, and pencils in one more Fed hike in 2027 (single source).",
+   "why": "A lower 2027 barrel falls hardest on the producers.",
+   "tk": [
+    "APA",
+    "AMPY"
+   ],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "l20261210-delve",
+   "d": "2026-12-10",
+   "t": "",
+   "tier": "Letter",
+   "src": "Delve letter, 10 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#policy",
+   "h": "Permitting reform starts a 180-day clock",
+   "s": "Delve reads the newly signed permitting law as the start of a 180-day rulemaking window, with court challenges already in preparation.",
+   "why": "Pipeline and terminal projects wait on the rules.",
+   "tk": [
+    "WMB",
+    "LNG"
+   ],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "l20261210-jpm",
+   "d": "2026-12-10",
+   "t": "",
+   "tier": "Letter",
+   "src": "J.P. Morgan letter, 10 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro",
+   "h": "J.P. Morgan stays constructive for 2027",
+   "s": "J.P. Morgan's 2027 outlook expects above-potential growth and continued M&A after a record year for mega-deals.",
+   "why": "Backdrop for equity risk appetite.",
+   "tk": [],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "w20261209-n1",
+   "d": "2026-12-09",
+   "t": "",
+   "tier": "Reuters",
+   "src": "Reuters via New Straits Times, 9 Dec",
+   "url": "https://www.nst.com.my/amp/business/economy/2026/12/1595311/oil-edges-lower-us-crude-and-fuel-inventories-rise",
+   "h": "Inventory builds lean on crude as Hormuz risk lingers",
+   "s": "API data showed US crude stocks up 2.23 million barrels in the week to 4 Dec against a poll of about 1.3 million, with gasoline up 5.15 million and distillates up 5.06 million; Brent traded at $90.53 early on 9 Dec.",
+   "why": "Product builds of that size weigh on refining margins.",
+   "tk": [
+    "PSX",
+    "VLO",
+    "PARR"
+   ],
+   "topic": "crude",
+   "also": [
+    {
+     "src": "AFE Leaks letter, 9 Dec",
+     "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+     "text": "Brent settled at $90.75 and WTI at $82.29 on 8 Dec after Monday's lowest closes since 23 Nov, on Houthi strikes on a Saudi gas facility and new US sanctions on Iran-oil shipping."
+    }
+   ]
+  },
+  {
+   "id": "l20261209-fed",
+   "d": "2026-12-09",
+   "t": "",
+   "tier": "Letter",
+   "src": "ING Economics letter, 9 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
+   "h": "Fed raises rates to 4.00–4.25%",
+   "s": "The FOMC raised rates 25bp to 4.00–4.25% unanimously, with projections implying two or three more hikes next year; ING expects inflation to surprise lower.",
+   "why": "Rate-sensitive names feel the tightening.",
+   "tk": [
+    "CPK",
+    "MPLX"
+   ],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "l20261209-cgep",
+   "d": "2026-12-09",
+   "t": "",
+   "tier": "Letter",
+   "src": "Center on Global Energy Policy letter, 9 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#policy",
+   "h": "A Russia-Ukraine energy ceasefire looks unlikely",
+   "s": "Richard Nephew argues US efforts to force a Russia-Ukraine energy ceasefire have failed as Washington's leverage weakened.",
+   "why": "Keeps European gas tight.",
+   "tk": [
+    "TTE",
+    "LNG"
+   ],
+   "topic": "gas",
+   "also": []
+  },
   {
    "id": "w20261207-n1",
    "d": "2026-12-07",
@@ -36,26 +176,6 @@
    "s": "In the CFTC/ICE week to 1 Dec, the speculative net long in Brent rose 35% to 175k contracts, gold's net long was cut by 8k to 92.6k and silver's net short held at 2.7k; gas positioning was called particularly depressed (no figure given).",
    "why": "Positioning backdrop for the refiners and producers; a crowded Brent long is fuel for sharper drops on peace headlines.",
    "tk": [],
-   "topic": "crude",
-   "also": []
-  },
-  {
-   "id": "w20261204-n4",
-   "d": "2026-12-04",
-   "t": "",
-   "tier": "Reuters",
-   "src": "Reuters via BOE Report, 4 Dec",
-   "url": "https://boereport.com/2026/12/03/oil-extends-decline-as-rising-us-supply-offsets-middle-east-disruptions/amp/",
-   "h": "Crude extends slide as US supply offsets Gulf risks",
-   "s": "Brent fell to $92.10 and WTI to $83.58 early on 4 Dec after drops of 2.5% and 3% the previous session; Gulf loadings were above 80% of pre-war levels in November (Vortexa) while Iranian attacks on Hormuz tankers continued.",
-   "why": "Sets up the week's further slide (Brent settled $89.70 on 9 Dec per Yahoo); refiners' crude cost eases (VLO, PSX, PARR, DINO, PBF).",
-   "tk": [
-    "VLO",
-    "PSX",
-    "PARR",
-    "DINO",
-    "PBF"
-   ],
    "topic": "crude",
    "also": []
   }
