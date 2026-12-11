@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-10T13:50-05:00",
+ "generated_at": "2026-12-10T21:59-05:00",
  "date": "2026-12-10",
  "source": "dmic7995/memoria-litterarum",
  "private": true,
  "freshness": {
   "last_run": "10 Dec 2026",
   "last_backlog": "1 Dec 2026",
-  "newest_done": "2026-12-10T10:59",
-  "unread_left": 4579,
-  "read_total": 1367
+  "newest_done": "2026-12-10T20:33",
+  "unread_left": 4580,
+  "read_total": 1374
  },
  "days": 7,
  "digests": {
@@ -408,6 +408,198 @@
    "web": ""
   },
   {
+   "date": "2026-12-10",
+   "src": "ING Economics",
+   "cat": "Bank research",
+   "topics": [
+    "macro",
+    "europe",
+    "rates"
+   ],
+   "tickers": [],
+   "kind": "forecast",
+   "text": "ING expects the Czech National Bank to hold its base rate at 4% on 17 Dec. It forecasts Czech headline inflation rising to 3.2% in 2027 on regulated and food prices (regulated prices about +3.5% m/m in January, 5.1% average for 2027), with core inflation stuck near 3%; it sees 4% as sufficient unless January brings an upside surprise.",
+   "subj": "CNB preview: Conditions are strict enough",
+   "by": "claude",
+   "cite": {
+    "source": "ING Economics",
+    "author": "",
+    "title": "CNB preview: Conditions are strict enough",
+    "published": "2026-12-10",
+    "url": "https://economics.ingthink.com/optiext/optiextension.dll?ID=9jEAyRv1b63so0dIAiEhbRh0trTbQdo3f27yIXfiXDJepYcgr7YrzrjlgAuRl5_uzjmoc_JQs2r8UbVgey0",
+    "loc": "¶7, ¶12, ¶15, ¶18"
+   },
+   "links": [],
+   "web": "https://economics.ingthink.com/optiext/optiextension.dll?ID=9jEAyRv1b63so0dIAiEhbRh0trTbQdo3f27yIXfiXDJepYcgr7YrzrjlgAuRl5_uzjmoc_JQs2r8UbVgey0",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "src": "Bloomberg",
+   "cat": "News",
+   "topics": [
+    "markets",
+    "macro",
+    "oil",
+    "ai"
+   ],
+   "tickers": [
+    "NVDA"
+   ],
+   "kind": "price",
+   "text": "Bloomberg reports the S&P 500 and Nasdaq 100 each fell about 3% on 10 Dec on AI-bubble fears and a Fed seen still hiking; Nvidia dropped 5.5% and big bank stocks entered a bear market. BLS data showed November gasoline prices down 8.6% on the month but still over 20% above a year earlier, while groceries rose 3.1% y/y, the most since mid-2023.",
+   "subj": "‘Sell first, ask questions later’",
+   "by": "claude",
+   "cite": {
+    "source": "Bloomberg",
+    "author": "Michaela Kwoka-Coleman",
+    "title": "‘Sell first, ask questions later’",
+    "published": "2026-12-10",
+    "url": "https://links.message.bloomberg.com/a/sc/BSqvzTknoZfSRu7qifDnm4XMzJz-_vvVKpiPipmhSyQhpmbs5jtGAS5Vvcf3oAyx16pHCFZ7zOmYCvbAc3mPmToxWoYWtQCrt084DRgVGOpMzp8R-pNdjxW6dsoc7m9ztg2tqzRwh4pPVGm0HvB7brIIFS8eGVhVWZTGfH7G9letN2UqiCy6P3E05ryEiL-wyD8viNbc4q_tFk-lSqyldetAMvq_-ntjzHKYHznbqJ6y5iXjeHA5EE0ckxvs0lGOqTAUIWVLJAtAjZdbF3mGzDalCSUNuSW_j77MHb0x3_qDvSdYpzbUlv8KXQVmvwKkRLWecaIsH-MyC3KYW4KBxG3skVCUmDQuvRgdTuAnTiI5YEI_gd9mP-46IuONNfofZiByxN6FW3Ll_Iwz97eRlVoog7dMwaANx5sIPtSe7K0WSbDZgZRnPw92NhGSmD7q6yAcD5JSo0mzVI58H3BPQASVspaFjZ9ixhdNjJwI6zQFamT502Td_sjXgF6TCYNGHA51Qp8Kv7jSrYMv6OVBFT6bims/2pGavFBi0WneWIdB1z3_Xh8otM-Ac3vB/27",
+    "loc": "¶2–3, ¶18"
+   },
+   "links": [],
+   "web": "https://links.message.bloomberg.com/a/sc/BSqvzTknoZfSRu7qifDnm4XMzJz-_vvVKpiPipmhSyQhpmbs5jtGAS5Vvcf3oAyx16pHCFZ7zOmYCvbAc3mPmToxWoYWtQCrt084DRgVGOpMzp8R-pNdjxW6dsoc7m9ztg2tqzRwh4pPVGm0HvB7brIIFS8eGVhVWZTGfH7G9letN2UqiCy6P3E05ryEiL-wyD8viNbc4q_tFk-lSqyldetAMvq_-ntjzHKYHznbqJ6y5iXjeHA5EE0ckxvs0lGOqTAUIWVLJAtAjZdbF3mGzDalCSUNuSW_j77MHb0x3_qDvSdYpzbUlv8KXQVmvwKkRLWecaIsH-MyC3KYW4KBxG3skVCUmDQuvRgdTuAnTiI5YEI_gd9mP-46IuONNfofZiByxN6FW3Ll_Iwz97eRlVoog7dMwaANx5sIPtSe7K0WSbDZgZRnPw92NhGSmD7q6yAcD5JSo0mzVI58H3BPQASVspaFjZ9ixhdNjJwI6zQFamT502Td_sjXgF6TCYNGHA51Qp8Kv7jSrYMv6OVBFT6bims/2pGavFBi0WneWIdB1z3_Xh8otM-Ac3vB/27",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "src": "MacroVoices",
+   "cat": "Podcast",
+   "topics": [
+    "macro",
+    "gold",
+    "rates",
+    "ai"
+   ],
+   "tickers": [
+    "GLD"
+   ],
+   "kind": "view",
+   "text": "Episode 562 has Jim Bianco on the Fed's rate path, whether AI demand can justify the capex boom, cybersecurity risk to digital assets and France's debt troubles. Bianco's view is that gold has put in a bottom after a substantial correction, though it may stay range-bound while the base forms; Patrick Ceresna frames that thesis with a limited-risk options structure on GLD.",
+   "subj": "MacroVoices #562 Jim Bianco: Where The Risks Are: FOMC, Encryption, Gold and France",
+   "by": "claude",
+   "cite": {
+    "source": "MacroVoices",
+    "author": "Erik Townsend, Patrick Ceresna",
+    "title": "MacroVoices #562 Jim Bianco: Where The Risks Are: FOMC, Encryption, Gold and France",
+    "published": "2026-12-10",
+    "url": "https://mailchi.mp/fe9ea3f10561/macrovoices-546-darius-dale-darius-dale-for-potus-13788570?e=f2507f19ae",
+    "loc": "¶4–5, ¶9"
+   },
+   "links": [],
+   "web": "https://mailchi.mp/fe9ea3f10561/macrovoices-546-darius-dale-darius-dale-for-potus-13788570?e=f2507f19ae",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "src": "GoldFix",
+   "cat": "Private analyst",
+   "topics": [
+    "gold",
+    "macro",
+    "geopolitics"
+   ],
+   "tickers": [],
+   "kind": "view",
+   "text": "GoldFix's evening roundup flags GATA reporting increased BIS activity, frames the coming CPI release as the last chance for a dovish Fed, and carries a Rabobank piece arguing a US chip bill forces Europe to choose between Washington and Beijing.",
+   "subj": "GoldFix PM:",
+   "by": "claude",
+   "cite": {
+    "source": "GoldFix",
+    "author": "VBL",
+    "title": "GoldFix PM:",
+    "published": "2026-12-10",
+    "url": "https://open.substack.com/pub/vblgoldfix/p/goldfix-pm-e28",
+    "loc": "¶7, ¶11, ¶15"
+   },
+   "links": [],
+   "web": "https://open.substack.com/pub/vblgoldfix/p/goldfix-pm-e28",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "src": "Channelchek",
+   "cat": "Broker research",
+   "topics": [
+    "markets",
+    "housing",
+    "defense"
+   ],
+   "tickers": [
+    "BMY",
+    "KTOS"
+   ],
+   "kind": "event",
+   "text": "Bristol Myers Squibb agreed to buy private Halia Therapeutics for $1.8 billion in cash at closing plus potential further payments. US mortgage rates edged up and remain above 7.2%, weighing on housing affordability. Kratos won a single-award air defense production contract worth about $70 million.",
+   "subj": "Bristol Myers Squibb to Acquire Halia Therapeutics & Mortgage Rates Remain Above 7% - Today's Tidbits",
+   "by": "claude",
+   "cite": {
+    "source": "Channelchek",
+    "author": "Noble Capital Markets",
+    "title": "Bristol Myers Squibb to Acquire Halia Therapeutics & Mortgage Rates Remain Above 7% - Today's Tidbits",
+    "published": "2026-12-10",
+    "url": "",
+    "loc": "¶1–2, ¶7–8, ¶11–12"
+   },
+   "links": [],
+   "web": "",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "src": "Western Copper and Gold",
+   "cat": "Company release",
+   "topics": [
+    "copper",
+    "gold",
+    "mining"
+   ],
+   "tickers": [
+    "WRN"
+   ],
+   "kind": "event",
+   "text": "Western Copper and Gold's Casino roadmap targets major Yukon licences by 2030, construction from 2031, first gold in 2033 and first concentrate in 2035, with a YESAB sufficiency call expected H1/27 and an updated feasibility study in Q1/28. It held about C$120M in cash and investments at 30 Sep 2026; the 2022 study averaged about 74kt copper and 259koz gold a year.",
+   "subj": "Western Copper and Gold Sets Out First Detailed Casino Development Roadmap; Targets Major Licences by 2030",
+   "by": "claude",
+   "cite": {
+    "source": "Western Copper and Gold",
+    "author": "",
+    "title": "Western Copper and Gold Sets Out First Detailed Casino Development Roadmap; Targets Major Licences by 2030",
+    "published": "2026-12-10",
+    "url": "https://email.newsfilewire.com/c/eJw0jj1uxCAUBk8DpfV-MJiCIo2vEbHwrEXCxsJWUG4f7Sbp55tvUtvPeHx_lhyQndU5-G1e4qwloPPWszOW9TOQB8ew-cfMW84ms0SbkLOwQPQu6RIIyCIhEKIzMKUZfPKWnMEHyJKVgUPGtZUqo3SZUtt1Dc_7Pi_FH4pWResYY_qHUuvnC1K0dqkSL1G0Mi2EpGjVtVz3u3oh1j3keBSp017SM0oFh8rA2dvdjj2W-j77s7xGvxr9FegnAAD__7euTgU",
+    "loc": "¶2–3, ¶5, ¶9, ¶22"
+   },
+   "links": [],
+   "web": "https://email.newsfilewire.com/c/eJw0jj1uxCAUBk8DpfV-MJiCIo2vEbHwrEXCxsJWUG4f7Sbp55tvUtvPeHx_lhyQndU5-G1e4qwloPPWszOW9TOQB8ew-cfMW84ms0SbkLOwQPQu6RIIyCIhEKIzMKUZfPKWnMEHyJKVgUPGtZUqo3SZUtt1Dc_7Pi_FH4pWResYY_qHUuvnC1K0dqkSL1G0Mi2EpGjVtVz3u3oh1j3keBSp017SM0oFh8rA2dvdjj2W-j77s7xGvxr9FegnAAD__7euTgU",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "src": "GoldPriceForecast.com",
+   "cat": "Private analyst",
+   "topics": [
+    "gold",
+    "silver"
+   ],
+   "tickers": [],
+   "kind": "view",
+   "text": "Radomski notes gold held up after the hawkish Fed projections and rallied to a three-week high within hours, and argues its rebound now tracks the 2013 pattern almost to the percent. A companion note says mainland China exported a record 162 million oz of silver bullion last year but sent far less this autumn, under half as much in October.",
+   "subj": "Gold's Rebound Now Matches 2013's, Almost to the Percent",
+   "by": "claude",
+   "cite": {
+    "source": "GoldPriceForecast.com",
+    "author": "Przemysław K. Radomski",
+    "title": "Gold's Rebound Now Matches 2013's, Almost to the Percent",
+    "published": "2026-12-10",
+    "url": "",
+    "loc": "¶4, ¶12–13, ¶16"
+   },
+   "links": [],
+   "web": "",
+   "chart_note": ""
+  },
+  {
    "date": "2026-12-09",
    "src": "Oil Investidor - Gabriel Bitencourt",
    "cat": "Private analyst",
@@ -514,6 +706,389 @@
    "links": [],
    "web": "",
    "chart_note": "A futures-strip table lists WTI, Brent and Henry Hub front-month prices and daily changes for 9 Dec."
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Private analyst",
+   "kind": "price",
+   "links": [
+    "https://afeleaks.substack.com/p/afe-leaks-pulse-fbd"
+   ],
+   "src": "AFE Leaks",
+   "subj": "AFE Leaks Pulse",
+   "text": "Brent settled $95.33 (+54c) and WTI $86.99 (+58c) on 2 Dec after a nearly 5% jump on 1 Dec; WTI was near $85.50 early 3 Dec. EIA (week to 27 Nov): crude +3.3 MMbbl to 422.2 MMbbl vs +0.36 expected, Cushing -0.59, gasoline +1.1, distillates +1.2; output a sixth weekly record at 14.09 MMb/d; SPR -3 MMbbl to 270.5 MMbbl, lowest since Aug 1982 and 145 MMbbl below March.",
+   "tickers": [
+    "CL",
+    "BZ"
+   ],
+   "topics": [
+    "oil"
+   ],
+   "web": "https://open.substack.com/pub/afeleaks/p/afe-leaks-pulse-fbd"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Private analyst",
+   "kind": "event",
+   "links": [
+    "https://afeleaks.substack.com/p/afe-leaks-pulse-fbd"
+   ],
+   "src": "AFE Leaks",
+   "subj": "AFE Leaks Pulse",
+   "text": "Hormuz: Iran's Revolutionary Guards claimed five tankers hit mines and another exploded on 3 Dec; UKMTO reported an LNG tanker (named by India as the Glasgow) hit by a projectile; CENTCOM says main lanes are clear. Reuters has empty tanker capacity heading into the Gulf down 40% since late August. Kpler's Alex Booth argues recovering Gulf supply and a forecast surplus outweigh the war premium.",
+   "tickers": [],
+   "topics": [
+    "geo",
+    "oil",
+    "gas"
+   ],
+   "web": "https://open.substack.com/pub/afeleaks/p/afe-leaks-pulse-fbd"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Private analyst",
+   "kind": "forecast",
+   "links": [
+    "https://afeleaks.substack.com/p/afe-leaks-pulse-fbd"
+   ],
+   "src": "AFE Leaks",
+   "subj": "AFE Leaks Pulse",
+   "text": "2027 budgets (AFE Leaks): Chevron capex $18.5-19.5B with US upstream cut about $2B to $6.9-7.1B (Permian/DJ/Bakken -15% to ~$5.0B, Permian held near 1 MMb/d) and international up to $10.1-10.5B from $8.1B; Exxon ~5 MMboe/d incl ~2 MMboe/d Permian, capex $28-30B, $20B buybacks, assuming Hormuz open all year; Devon ~$5.3B; Suncor C$5.8-6.0B with C$12B buybacks at $70 WTI. Halliburton names Shannon Slocum CEO from 10 Feb 2027.",
+   "tickers": [
+    "CVX",
+    "XOM",
+    "SU",
+    "DVN",
+    "HAL"
+   ],
+   "topics": [
+    "upstream"
+   ],
+   "web": "https://open.substack.com/pub/afeleaks/p/afe-leaks-pulse-fbd"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Private analyst",
+   "kind": "data",
+   "links": [
+    "https://afeleaks.substack.com/p/afe-leaks-pulse-fbd"
+   ],
+   "src": "AFE Leaks",
+   "subj": "AFE Leaks Pulse",
+   "text": "Diesel is driving well costs: Arena Resources told Reuters diesel to frac one well costs about $450k vs $240k in January; Chord expects high-single-digit cost inflation in 2027; ProPetro says high-spec fleets are sold out and new gas-fired units take a year; Patterson-UTI puts savings from a gas-fuelled frac fleet at about $25M a year. Tenaris plans a $580M Bay City pipe-mill expansion (2029).",
+   "tickers": [
+    "CHRD",
+    "PUMP",
+    "PTEN",
+    "TS"
+   ],
+   "topics": [
+    "upstream",
+    "products"
+   ],
+   "web": "https://open.substack.com/pub/afeleaks/p/afe-leaks-pulse-fbd"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Private analyst",
+   "kind": "event",
+   "links": [
+    "https://afeleaks.substack.com/p/afe-leaks-pulse-fbd"
+   ],
+   "src": "AFE Leaks",
+   "subj": "AFE Leaks Pulse",
+   "text": "LNG: YPF (36%), Eni and ADNOC's XRG (32% each) took FID on Argentina LNG phase one, 12 mtpa from two FLNG units, first gas 2030; Cheniere took FID on Sabine Pass Train 7 (+6.5-7.0 mtpa, $3.25B term loan); DOE approved up to 0.69 Bcf/d more from Corpus Christi. January Henry Hub settled $3.552 (+1.9%) on 2 Dec; storage 3,858 Bcf, 2.1% above the five-year average.",
+   "tickers": [
+    "LNG",
+    "YPF",
+    "E"
+   ],
+   "topics": [
+    "gas"
+   ],
+   "web": "https://open.substack.com/pub/afeleaks/p/afe-leaks-pulse-fbd"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Private analyst",
+   "kind": "event",
+   "links": [
+    "https://afeleaks.substack.com/p/afe-leaks-pulse-fbd"
+   ],
+   "src": "AFE Leaks",
+   "subj": "AFE Leaks Pulse",
+   "text": "The House passed the bipartisan permitting bill 249-176 and sent it to the president; Iraq's oil ministry denied Reuters' report that it is weighing an OPEC suspension; a Texas RRC study lists 91,526 wells reporting H2S of 100 ppm or more within five miles of homes. Next: Baker Hughes count 4 Dec (last 607: 470 oil, 127 gas), OPEC+ ministerial 6 Jun 2027.",
+   "tickers": [],
+   "topics": [
+    "policy"
+   ],
+   "web": "https://open.substack.com/pub/afeleaks/p/afe-leaks-pulse-fbd"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Policy research",
+   "kind": "view",
+   "links": [],
+   "src": "Energy Team @ Delve",
+   "subj": "COP Collapse?",
+   "text": "Delve: COP31 in Turkey ended without a deal after fossil-fuel language was removed; Delve argues the climate coalition is regrouping in US states, courts and a new Democratic House majority, and will press energy projects, permits and capital directly in 2027.",
+   "tickers": [],
+   "topics": [
+    "policy"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Think tank",
+   "kind": "view",
+   "links": [],
+   "src": "Center on Global Energy Policy",
+   "subj": "🎧 Columbia Energy Exchange | Spencer Dale and Rob West on the Costs of Energy Security",
+   "text": "CGEP's Columbia Energy Exchange (Bordoff with Spencer Dale and Rob West) frames 2026 as the largest oil supply disruption on record: crude prices rose less than feared and flows largely recovered, but refined-fuel shortages lifted diesel and attacks on energy infrastructure look like a lasting feature, while AI-driven power demand tests grids.",
+   "tickers": [],
+   "topics": [
+    "oil",
+    "products",
+    "geo",
+    "policy"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Podcast",
+   "kind": "view",
+   "links": [],
+   "src": "MacroVoices",
+   "subj": "MacroVoices #561 Charlie McElligott: When Does The Trump-Jensen Put Expire?",
+   "text": "MacroVoices #561: Charlie McElligott warns government support for the AI rally may only delay financing and growth strains; Patrick Ceresna expresses his semis-and-energy barbell as long SMH and XLE with puts, arguing energy gains from resurgent commodity prices and inflation.",
+   "tickers": [
+    "SMH",
+    "XLE"
+   ],
+   "topics": [
+    "equities",
+    "oil"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Private analyst",
+   "kind": "view",
+   "links": [],
+   "src": "The Contrarian Capitalist",
+   "subj": "Around the World in Uranium | Uranium Insider",
+   "text": "Justin Huhn (Uranium Insider), on The Contrarian Capitalist, explains why uranium equities lag long-term prices, stresses the term price over spot, and sees demand upside from reactor life extensions, China's build-out and India's supply push, with mine financing the hurdle.",
+   "tickers": [],
+   "topics": [
+    "uranium"
+   ],
+   "web": "https://open.substack.com/pub/contrariancapitalist/p/around-the-world-in-uranium-uranium"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Private analyst",
+   "kind": "event",
+   "links": [],
+   "src": "The Contrarian Capitalist",
+   "subj": "A Bank Failed on Black Friday. It Won't Be the Last",
+   "text": "Lau Vegys (cross-posted): regulators closed United Fidelity Bank of Evansville, IN on 27 Nov, about $5.9B assets and $5.4B deposits, the largest US failure since 2024; roughly 90% of loans were to apartment owners and 70% had stopped paying; FDIC cost estimate $1.83B; seventh failure of 2026 vs two in each of 2025 and 2024. First Citizens took the deposits.",
+   "tickers": [
+    "FCNCA"
+   ],
+   "topics": [
+    "macro",
+    "rates"
+   ],
+   "web": "https://open.substack.com/pub/lauvegys/p/a-bank-failed-on-black-friday-it"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Private analyst",
+   "kind": "view",
+   "links": [],
+   "src": "GoldPriceForecast.com",
+   "subj": "What Japan's Yen Interventions Did to Gold and the Miners",
+   "text": "Przemysław Radomski says his service took profits on 3 Dec of about 22% in GDXJ and 18% in FCX from 20 Nov entries; the Silver Engineer notes forecasters now expect less mined silver this year than in April.",
+   "tickers": [
+    "GDXJ",
+    "FCX"
+   ],
+   "topics": [
+    "metals",
+    "miners"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Private analyst",
+   "kind": "view",
+   "links": [],
+   "src": "GoldPriceForecast.com",
+   "subj": "Gold Holds Up as the Dollar's Breakout Waits for Confirmation",
+   "text": "Radomski: the USD index closed on 1 Dec at its highest since March 2025 while miners still rose; he says one close is not a confirmed breakout, noting gold fell 16% after his 1 Sep confirmed-breakout call.",
+   "tickers": [
+    "DXY",
+    "GDXJ"
+   ],
+   "topics": [
+    "fx",
+    "metals"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Private analyst",
+   "kind": "data",
+   "links": [],
+   "src": "GoldFix",
+   "subj": "Chinese Plumbing and Gold",
+   "text": "VBL (GoldFix) says China is redirecting its surplus: mainland foreign-currency deposits rose from about $800B in 2023 to $1.2T while reported US Treasury holdings fell from about $800B to $500B, with Hong Kong channels letting commodity suppliers turn yuan into gold (rest paywalled).",
+   "tickers": [],
+   "topics": [
+    "metals",
+    "fx",
+    "geo"
+   ],
+   "web": "https://open.substack.com/pub/vblgoldfix/p/chinese-plumbing"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Private analyst",
+   "kind": "forecast",
+   "links": [],
+   "src": "GoldFix",
+   "subj": "CA: “Buy the USD at Your Own Risk”",
+   "text": "GoldFix relays Crédit Agricole's forecast of gold at $4,500 before the Fed cuts and $5,000 by end-2027, with a weaker dollar only part of the driver.",
+   "tickers": [],
+   "topics": [
+    "metals",
+    "fx"
+   ],
+   "web": "https://open.substack.com/pub/vblgoldfix/p/ca-buy-the-usd-at-your-own-risk"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Private analyst",
+   "kind": "data",
+   "links": [],
+   "src": "GoldFix",
+   "subj": "Will The Dems Shut Down The Gov't?",
+   "text": "GoldFix rundown relays Rabobank: eurozone inflation slowed to 3.7% and Trump called for a US government stake in Nvidia; Brent rose 4.8% on 2 Dec on reports of new Persian Gulf attacks.",
+   "tickers": [
+    "NVDA"
+   ],
+   "topics": [
+    "europe",
+    "oil",
+    "equities"
+   ],
+   "web": "https://open.substack.com/pub/vblgoldfix/p/will-the-dems-shut-down-the-govt"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "News outlet",
+   "kind": "price",
+   "links": [],
+   "src": "Bloomberg",
+   "subj": "He said, he said",
+   "text": "Bloomberg at 06:51 ET on 3 Dec: S&P 500 futures 7,347.25 (-0.9%), Nasdaq 100 futures 27,144.50 (-1.0%), Bitcoin about $52,807 (-11%). CISA said AI companies disclosed discoveries affecting some cryptography in use, and tech giants backed an encryption overhaul.",
+   "tickers": [
+    "ES",
+    "NQ",
+    "BTC"
+   ],
+   "topics": [
+    "equities"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "News outlet",
+   "kind": "event",
+   "links": [],
+   "src": "Bloomberg",
+   "subj": "‘You sold us out’",
+   "text": "Bloomberg: Jensen Huang faced three hours of bipartisan questioning at the Senate Banking Committee on 3 Dec over chips diverted to China and his tie to an alleged Chinese agent; lawmakers doubted his account. Nvidia is valued above $3.5T.",
+   "tickers": [
+    "NVDA"
+   ],
+   "topics": [
+    "equities",
+    "geo"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Broker research (Noble Capital Markets)",
+   "kind": "price",
+   "links": [],
+   "src": "Channelchek",
+   "subj": "Bitcoin Crashes to Two-Year Low & A $2B Industrial Infrastructure Acquisition - Today's Tidbits",
+   "text": "Channelchek: Bitcoin fell below $51,000 on 3 Dec, its lowest since August 2024, on AI and quantum-computing security fears; Core & Main agreed to buy Harrington Process Solutions from Bain for $2.05B cash.",
+   "tickers": [
+    "BTC",
+    "CNM"
+   ],
+   "topics": [
+    "equities"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Bank",
+   "kind": "data",
+   "links": [],
+   "src": "ING Economics",
+   "subj": "The year of AI: smarter, bigger, riskier – and about to break the locks of the internet?",
+   "text": "ING: spending on AI servers and storage should reach about $500B in 2026, over 60% more than 2025; Gartner sees almost $1.5T on AI infrastructure and $2.7T on AI overall. ING expects 2027 to test the economics of the boom.",
+   "tickers": [],
+   "topics": [
+    "macro",
+    "equities"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Market intelligence",
+   "kind": "forecast",
+   "links": [],
+   "src": "S&P Global",
+   "subj": "Daily Update: Concentrated Growth in 2027; UK Bulk Annuities Impact Private Markets; and EU Hydrogen Uncertainty — December 3, 2026",
+   "text": "Ken Wattret (S&P Global Market Intelligence) expects AI support to fade through 2027, leaving steady but unspectacular global growth after resilience to repeated shocks.",
+   "tickers": [],
+   "topics": [
+    "macro"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Private analyst",
+   "kind": "data",
+   "links": [],
+   "src": "Oil Investidor - Gabriel Bitencourt",
+   "subj": "PRIO produz 192.991 barris em NOVEMBRO! MÁQUINA DE IMPRIMIR DINHEIRO 💴",
+   "text": "Oil Investidor: PRIO produced about 193 kb/d in November (192,991 b/d), touching 200 kb/d on one day; Bitencourt calls it the second-best month for oil sales.",
+   "tickers": [
+    "PRIO3"
+   ],
+   "topics": [
+    "brazil"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "Private analyst",
+   "kind": "event",
+   "links": [],
+   "src": "Oil Investidor - Gabriel Bitencourt",
+   "subj": "S&P divulga avaliação de crédito da PRIO3!",
+   "text": "Oil Investidor: S&P Global assigned PRIO a BB credit rating with a stable outlook on the evening of 2 Dec.",
+   "tickers": [
+    "PRIO3"
+   ],
+   "topics": [
+    "brazil"
+   ]
   }
  ],
  "charts": [],
