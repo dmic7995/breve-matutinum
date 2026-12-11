@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-11",
+ "timezone": "America/New_York",
+ "gathered_at": "2026-12-11T07:21:16-05:00",
+ "gathered_by": "claude",
+ "files": [
+  "ordo.json",
+  "calendar.json",
+  "saint_mass.json",
+  "markets.json",
+  "inbox_letters.json",
+  "wire_news.json",
+  "work_status.json",
+  "task_runs.json"
+ ],
+ "headline_hint": "St Damasus; Friday classes, Acts at 3; crude −6% overnight, WTI ~$77 pre-bell; S&P −2.9% Thu",
+ "unreachable": [
+  "calendar (unattended cloud run)",
+  "Energy coverage tracker wire (no rows since 3 Dec)",
+  "X timelines (no browser in cloud run)",
+  "S&P Global, McKinsey, banks, analysts, company outlooks (4-search cap)",
+  "cause of overnight crude drop (no source found)",
+  "UK, JGB, EA and US 2y yields (stale stored values)",
+  "WCS (no OILPRICEAPI_KEY)",
+  "Cursus dashboard, trackers, artifact list, recent chats, library (token budget / no device)",
+  "list_triggers later pages and artifact version labels (token budget)",
+  "Breviary second-nocturn lessons for St Damasus"
+ ]
+}
