@@ -1,0 +1,192 @@
+{
+ "date": "2026-12-11",
+ "scheduled_tasks": {
+  "source": "list_triggers page 1 read this run",
+  "enabled": 6,
+  "enabled_names": [
+   "Breve Matutinum: Gather (Claude)",
+   "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "Morning brief",
+   "Heartbeat",
+   "Memoria Litterarum: read the inbox",
+   "Memoria Litterarum: backlog (nightly)"
+  ],
+  "failed_last_run": [
+   {
+    "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+    "fired_at": "2026-12-10T12:55:26Z",
+    "reason": "usage limit reached"
+   }
+  ],
+  "attention": [
+   "Watchdog & Fallback failed on 10 Dec after 7 s (usage limit reached); next run 11 Dec 12:55Z.",
+   "Energy coverage tracker wire: newest row 3 Dec 21:45Z; no feed rows since.",
+   "Tabula Mercatuum summary.json last updated 2026-12-03T22:41:12Z; this run refreshed prices from Yahoo instead.",
+   "One-shot reminder 'Finish NC coal deflator in energy-desk' due 11 Dec 14:17Z on Daniel's MacBook Pro."
+  ],
+  "succeeded_since_last_brief": [
+   "Memoria Litterarum: read the inbox (11 Dec 02:54Z, 6 min)",
+   "Memoria Litterarum: backlog (11 Dec 04:48Z, 9 min)",
+   "Heartbeat (11 Dec 01:16Z)",
+   "Morning brief (11 Dec 07:46Z)"
+  ],
+  "tasks": [
+   {
+    "date": "2026-12-11",
+    "task_id": "trig_01JLHwErYKJggWwc7Qgsd2Yz",
+    "name": "Breve Matutinum: Gather (Claude)",
+    "cron": "CRON_TZ=America/New_York 15 7 * * *",
+    "enabled": true,
+    "status": "PENDING (this run)",
+    "fired_at": "2026-12-11T12:15:31.382126Z",
+    "finished_at": null,
+    "duration_s": null,
+    "failure_reason": null,
+    "next_run_at": "2026-12-12T12:15:00Z"
+   },
+   {
+    "date": "2026-12-11",
+    "task_id": "trig_01UtzjzMpo61tHKajwzAvMDH",
+    "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+    "cron": "CRON_TZ=America/New_York 55 7 * * *",
+    "enabled": true,
+    "status": "FAILED",
+    "fired_at": "2026-12-10T12:55:26.310286Z",
+    "finished_at": "2026-12-10T12:55:33.807629Z",
+    "duration_s": 7,
+    "failure_reason": "USAGE_LIMIT_REACHED",
+    "next_run_at": "2026-12-11T12:55:00Z"
+   },
+   {
+    "date": "2026-12-11",
+    "task_id": "trig_014N8aZBYDWyNU2XGqQuvXy4",
+    "name": "Morning brief",
+    "cron": "46 13 * * *",
+    "enabled": true,
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-11T07:46:24.821218Z",
+    "finished_at": "2026-12-11T07:55:21.976438Z",
+    "duration_s": 537,
+    "failure_reason": null,
+    "next_run_at": "2026-12-11T13:46:00Z"
+   },
+   {
+    "date": "2026-12-11",
+    "task_id": "trig_01K1cFzZpoSZeYXWVqg3Rd93",
+    "name": "Heartbeat",
+    "cron": "16 1,13,19 * * *",
+    "enabled": true,
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-11T01:16:17.535662Z",
+    "finished_at": "2026-12-11T01:19:07.761384Z",
+    "duration_s": 170,
+    "failure_reason": null,
+    "next_run_at": "2026-12-11T13:16:00Z"
+   },
+   {
+    "date": "2026-12-11",
+    "task_id": "trig_019TReW7jaoas2AR4FEd6QaG",
+    "name": "Memoria Litterarum: read the inbox",
+    "cron": "CRON_TZ=America/New_York 54 21 * * *",
+    "enabled": true,
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-11T02:54:22.090243Z",
+    "finished_at": "2026-12-11T03:00:29.002874Z",
+    "duration_s": 367,
+    "failure_reason": null,
+    "next_run_at": "2026-12-12T02:54:00Z"
+   },
+   {
+    "date": "2026-12-11",
+    "task_id": "trig_019qHwwwhg4Vtf1pwGF3Ty6c",
+    "name": "Memoria Litterarum: backlog (nightly)",
+    "cron": "CRON_TZ=America/New_York 47 23 * * *",
+    "enabled": true,
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-11T04:48:10.427247Z",
+    "finished_at": "2026-12-11T04:57:15.679521Z",
+    "duration_s": 545,
+    "failure_reason": null,
+    "next_run_at": "2026-12-12T04:47:53.770914Z"
+   },
+   {
+    "date": "2026-12-11",
+    "task_id": "trig_01PWprHiXnh1gpj97cJjKbWt",
+    "name": "Memoria Litterarum: read the inbox (old, disabled)",
+    "cron": "CRON_TZ=America/New_York 54 21 * * *",
+    "enabled": false,
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-10T16:07:51.343350Z",
+    "finished_at": "2026-12-10T16:10:56.279584Z",
+    "duration_s": 185,
+    "failure_reason": null,
+    "next_run_at": null
+   },
+   {
+    "date": "2026-12-11",
+    "task_id": "trig_01FLSAEZy4dicYR2ym3MWziF",
+    "name": "Energy write-ups: filings + newsletters + petroleum notes (on demand)",
+    "cron": "",
+    "enabled": false,
+    "status": "NEVER_RUN_RECORDED",
+    "fired_at": null,
+    "finished_at": null,
+    "duration_s": null,
+    "failure_reason": null,
+    "next_run_at": null
+   },
+   {
+    "date": "2026-12-11",
+    "task_id": "trig_01PeQ2cqqfGkLedxSsdLKpPy",
+    "name": "Recognitio Ordinis 2027 — daily proofreading",
+    "cron": "CRON_TZ=America/New_York 47 5 21-26 11 *",
+    "enabled": false,
+    "status": "SUCCEEDED",
+    "fired_at": "2026-11-26T15:55:07.689887Z",
+    "finished_at": "2026-11-26T16:02:36.785558Z",
+    "duration_s": 449,
+    "failure_reason": null,
+    "next_run_at": null
+   },
+   {
+    "date": "2026-12-11",
+    "task_id": "trig_01685rKApwS3LNnihhkrSXza",
+    "name": "Tabula Mercatuum: market watch (half past)",
+    "cron": "CRON_TZ=America/New_York 4 7-17 * * *",
+    "enabled": false,
+    "status": "SUCCEEDED",
+    "fired_at": "2026-11-20T14:05:35.665703Z",
+    "finished_at": "2026-11-20T14:06:06.518874Z",
+    "duration_s": 31,
+    "failure_reason": null,
+    "next_run_at": null
+   }
+  ]
+ },
+ "inbox_store": {
+  "last_run": "10 Dec 2026",
+  "newest_done": "2026-12-10T10:59",
+  "fresh": true,
+  "source": "data/daily/2026-12-11/inbox_letters.json (written by the inbox run)"
+ },
+ "cursus_dashboard": {
+  "status": "not_reached",
+  "reason": "token budget (gather run reads only the markets summary and wire)"
+ },
+ "artifacts": {
+  "status": "not_reached",
+  "reason": "token budget"
+ },
+ "trackers": {
+  "status": "not_reached",
+  "reason": "token budget"
+ },
+ "recent_chats": {
+  "status": "not_reached",
+  "reason": "no recent_chats tool in this cloud run"
+ },
+ "library": {
+  "status": "not_reached",
+  "reason": "no device bridge in unattended cloud run"
+ }
+}

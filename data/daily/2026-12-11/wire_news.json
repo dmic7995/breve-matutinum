@@ -1,0 +1,124 @@
+{
+ "built": "2026-12-11T07:20:59-05:00",
+ "sources": {
+  "wire": {
+   "name": "Energy coverage tracker wire",
+   "url": "https://claude.ai/artifact/97ac8676-a99e-4ca2-9542-41cd95972608",
+   "read": 830,
+   "newest_row": "2026-12-03T21:45Z",
+   "kept": 0,
+   "note": "No wire rows newer than 3 Dec; the Reuters + X feed task has not added rows since."
+  },
+  "developments_challenges": {
+   "status": "not_reached",
+   "reason": "not read: token budget"
+  },
+  "web_searches": {
+   "count": 4,
+   "queries": [
+    "oil prices fall December 11 2026 Reuters",
+    "Reuters natural gas LNG refining news December 10 2026",
+    "stocks tumble December 10 2026 S&P 500 energy shares WSJ",
+    "drilling completions rig count JPT Rigzone World Oil December 2026"
+   ],
+   "note": "No search result explained the overnight crude drop (CL=F about −5.9% and BZ=F about −7.7% by 07:08 ET in Yahoo 5-minute bars, markets.json); the newest dated wire copy reached was Reuters of 9 Dec. Pages opened with curl only for the items below."
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in unattended cloud run"
+  },
+  "sp_global_mckinsey": {
+   "status": "not_reached",
+   "reason": "token budget: 4-search cap used on wire gaps"
+  },
+  "banks": {
+   "status": "not_reached",
+   "reason": "token budget: 4-search cap"
+  },
+  "analysts_institutes": {
+   "status": "not_reached",
+   "reason": "token budget: 4-search cap"
+  },
+  "company_macro_outlooks": {
+   "status": "not_reached",
+   "reason": "token budget: 4-search cap"
+  }
+ },
+ "market_note": {
+  "text": "Crude fell steadily through the night: by 07:08 ET WTI January futures traded at 77.08 (−5.9% from the 10 Dec settlement 81.91) and Brent at 83.23 (−7.7% from 90.18). No source reached this run gave a cause.",
+  "source": "Yahoo Finance chart API, CL=F and BZ=F, 5-minute bars (markets.json)"
+ },
+ "items": [
+  {
+   "id": "n1",
+   "d": "2026-12-09",
+   "tier": "Reuters",
+   "src": "Reuters via New Straits Times",
+   "url": "https://www.nst.com.my/amp/business/economy/2026/12/1595311/oil-edges-lower-us-crude-and-fuel-inventories-rise",
+   "topic": "crude",
+   "h": "Inventory builds lean on crude as Hormuz risk lingers",
+   "s": "API data showed US crude stocks up 2.23 million barrels in the week to 4 Dec against a Reuters poll of about 1.3 million, with gasoline up 5.15 million and distillates up 5.06 million; Brent traded at $90.53 and WTI at $82.03 early on 9 Dec.",
+   "why": "Product builds of that size weigh on refining margins for PSX, VLO and PARR.",
+   "tk": [
+    "PSX",
+    "VLO",
+    "PARR"
+   ],
+   "also": "Same report: a Houthi drone struck a gas facility at Khamis Mushait, Saudi Arabia, on 8 Dec."
+  },
+  {
+   "id": "n2",
+   "d": "2026-12-03",
+   "tier": "Reuters",
+   "src": "Reuters via New Straits Times",
+   "url": "https://www.nst.com.my/amp/business/economy/2026/12/1591947/oil-settles-us2-barrel-lower-market-weighs-mounting-supply-and",
+   "topic": "crude",
+   "h": "Record US output and SPR at 1982 low frame the supply picture",
+   "s": "Brent settled at $92.94 (−$2.39) and WTI at $84.36 (−$2.63) on 3 Dec; EIA showed US crude output at a record for a sixth straight week, and SPR stocks fell to 270.5 million barrels, the lowest since August 1982.",
+   "why": "Background, older than the last brief: supply growth versus Gulf disruption is the axis for APA, AMPY, AR and RRC.",
+   "tk": [
+    "APA",
+    "AMPY",
+    "AR",
+    "RRC"
+   ],
+   "background": true
+  },
+  {
+   "id": "n3",
+   "d": "2026-12-04",
+   "tier": "Newswire",
+   "src": "RBN Energy / BOE Report (headlines only)",
+   "url": "https://rbnenergy.com/daily-posts/analyst-insight/us-rig-count-unchanged-second-straight-week-606-all-other-dip-offsets",
+   "topic": "upstream",
+   "h": "US rig count flat at 606 for a second week",
+   "s": "Baker Hughes left the total US rig count unchanged for a second week, at 606 per RBN's headline (4 Dec).",
+   "why": "A flat count with record output points to efficiency gains, relevant to LBRT, KLXE and NESR service demand.",
+   "tk": [
+    "LBRT",
+    "KLXE",
+    "NESR"
+   ],
+   "headline_only": true,
+   "background": true
+  },
+  {
+   "id": "n4",
+   "d": "2026-12",
+   "tier": "Other",
+   "src": "Pipeline & Gas Journal (headline only)",
+   "url": "https://pgjonline.com/news/2026/december/27mmbtu-asia-spot-lng-prices-slip-as-supply-rises-eu-storage-at-decade-low",
+   "topic": "gas",
+   "h": "Asian spot LNG near $27 as EU storage sits at a decade low",
+   "s": "Headline: Asia spot LNG prices slipped to about $27/MMBtu as supply rose, with EU storage at a decade low (December 2026; day not read).",
+   "why": "Wide Asia–Henry Hub spread (HH settled 3.974 on 10 Dec, +8.94%) supports LNG and FRO-adjacent shipping.",
+   "tk": [
+    "LNG",
+    "TTE"
+   ],
+   "headline_only": true
+  }
+ ],
+ "petroleum_engineering_note": "AFE Leaks letter (10 Dec, inbox_letters.json) reports two Mewbourne Winkler County wells at about $22 million each; carried in the letters snapshot.",
+ "no_study_questions": true
+}

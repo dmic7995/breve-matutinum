@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-11",
+ "weekday": "Feria VI",
+ "line_as_printed": "11 Fri | S. Damasi PC, sd. | | fish | n58 (39%)",
+ "source": "docs/ordo-academicum-2026-27.md (December 2026)",
+ "feast": "S. Damasi Papæ Confessoris",
+ "rank": "sd.",
+ "feast_gloss": "St Damasus, Pope and Confessor, semidouble",
+ "commemorations": [],
+ "commemorations_note": "None printed in the Ordo line; the 1922 Missale Romanum (Die 11 Decembris) directs a commemoration of the Octave of the Immaculate Conception and then of the Advent feria at Mass.",
+ "marks": [
+  "fish"
+ ],
+ "marks_display": [
+  "Abstinentia"
+ ],
+ "strip": "n58",
+ "notes": [],
+ "day_type": "Class day (Feria VI); Dies lviii ex cxlvii; Abstinentia",
+ "day_class": "HEAVY (Friday: Cantus, Pronuntiatio, Historia Eccl. IV and the two-hour Acts class)",
+ "horarium": "A. Horarium infra Hebdomadam",
+ "horarium_times": "5:20 Surgunt omnes · 6:00 Prima · 6:30 Meditatio · 7:05 Missa lecta · 8:00 Jentaculum · 9:00, 10:00, 11:00 Cursus · 12:00 Sermo Asceticus · 12:40 Prandium · 2:00, 3:00, 4:00 Cursus · 5:00 Vesperæ/Rosarium · 6:00 Cœna · 7:00 Recreatio · 7:55 Magnum Silentium · 8:00 Completorium · 9:30 Omnes in cubiculis · 10:00 Extinctio lampadarum.",
+ "classes_today": [
+  {
+   "time": "9:00–9:50",
+   "course": "Cantus",
+   "magister": "Despósito",
+   "aula": "B",
+   "tracker": null
+  },
+  {
+   "time": "10:00–10:50",
+   "course": "Pronuntiatio L. Latinae",
+   "magister": "Despósito",
+   "aula": "B",
+   "tracker": null
+  },
+  {
+   "time": "11:00–11:50",
+   "course": "Historia Eccl. IV",
+   "magister": "Petrizzi",
+   "aula": "B",
+   "tracker": "Darras Church History Tracker"
+  },
+  {
+   "time": "15:00–16:50",
+   "course": "SS: Actus App. & Galat.",
+   "magister": "Fliess",
+   "aula": "A",
+   "tracker": "Acts of the Apostles Tracker"
+  }
+ ],
+ "classes_rule": "Class day (strip n58): Friday rows of the Horarium Academicum (16 h/week).",
+ "exam_today": [],
+ "exam_note": "docs/horarium-examinum-trimestre-i.md, change of 7 Dec 2026: Fri 11 Dec is a normal Acts class (15:00–16:50) with no quiz.",
+ "milestones_next": [
+  {
+   "date": "2026-12-22",
+   "event": "Dies feriales (Tue 22 – Fri 25 Dec)",
+   "days_until": 11
+  },
+  {
+   "date": "2026-12-26",
+   "event": "Feriæ incipiunt (Christmas vacation)",
+   "days_until": 15
+  },
+  {
+   "date": "2027-01-07",
+   "event": "Seminaristæ redeunt ante 16:00",
+   "days_until": 27
+  }
+ ],
+ "counters": {
+  "year_instructional_day": 58,
+  "year_total": 147,
+  "year_pct": 39,
+  "trimester": "Trimestre II, days 53–100 (3 Dec – 26 Feb): day 6 of 48",
+  "instructional_days_left_in_trimester": 42,
+  "trimester_end": "Fri 26 Feb 2027, Cessant cursus 2ⁱ trimestris (day 100/147)"
+ },
+ "tomorrow": {
+  "date": "2026-12-12",
+  "line_as_printed": "12 Sat | De die V infra Oct. Concep. Immac., sd. | | |",
+  "day_type": "Saturday (no strip)",
+  "horarium": "C. Horarium in Diebus Festivis et Sabbatis",
+  "labores_sabbati": true
+ },
+ "labores_sabbati": {
+  "source": "docs/labores-sabbati.md (Permanent Assignments, as printed)",
+  "applies": "Saturday 12 Dec 2026 (Friday preview)",
+  "role": "Michael (Daniel): Overseer/Helper over all four tasks",
+  "tasks": [
+   {
+    "task": "A. Cars & Amenities",
+    "team": "He, Morejon",
+    "duties": [
+     "Clean assigned vehicles (Mission Vehicles compulsory)",
+     "Arrange & clean (mop if needed) Rec Room & Pantry",
+     "Clean & restock restrooms and relevant amenities"
+    ]
+   },
+   {
+    "task": "B. Hallways & Classrooms",
+    "team": "Halbe",
+    "duties": [
+     "Dust relics and pictures/picture frames",
+     "Vacuum hallways and clean stairs (mop if needed)",
+     "Vacuum classrooms and clean boards (IT Room)"
+    ]
+   },
+   {
+    "task": "C. Refectory & Lounge",
+    "team": "Brockman, Goldbach",
+    "duties": [
+     "Dust & arrange lounge & refectory (clean toasters, cabinets, etc.)",
+     "Mop and sweep lounge & refectory",
+     "Collect and dispose of building trash"
+    ]
+   },
+   {
+    "task": "D. Supply, Laundry, and Tool Rooms",
+    "team": "Cicala",
+    "duties": [
+     "Tally and replace supply requirements and stocks",
+     "Mop/sweep laundry room & clean laundry appliances",
+     "Clean and organize tool room"
+    ]
+   },
+   {
+    "task": "Any task, once finished",
+    "team": "whoever finishes",
+    "duties": [
+     "Check building perimeter OR tidy and set up guest rooms OR collect and dispose of building trash"
+    ]
+   }
+  ],
+  "protocol": [
+   "Report to chores latest by 9:45 am, as soon as breakfast chores end.",
+   "Finish your chores first before helping others.",
+   "Chores pause at 12:15 pm for lunch; unfinished chores are completed in the afternoon (1:00–4:55 recreation)."
+  ],
+  "standing_roles": "Sacristy: Halm (Lead), Fisher, Walsh · Saturday Lunch Cook: Pawlowski (Lead), Mastroianni (Assistant) · Library: Soo (Lead) · Kitchen: Tirona (Lead)"
+ },
+ "examina": {
+  "status": "dropped",
+  "reason": "Last item on the sheet (Acts quiz 2, Part II) was Thu 10 Dec; per docs/horarium-examinum-trimestre-i.md the Examina section is dropped after 10 Dec.",
+  "rows": []
+ },
+ "no_study_questions": true
+}
