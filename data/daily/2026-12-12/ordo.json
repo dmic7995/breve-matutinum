@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-12",
+ "weekday": "Sabbato",
+ "line_as_printed": "12 Sat | De die V infra Oct. Concep. Immac., sd. | | |",
+ "source": "docs/ordo-academicum-2026-27.md (December 2026)",
+ "feast": "De die V infra Octavam Conceptionis Immaculatæ B.M.V.",
+ "rank": "sd.",
+ "feast_gloss": "Fifth day within the Octave of the Immaculate Conception, semidouble",
+ "commemorations": [],
+ "commemorations_note": "None printed in the Ordo line.",
+ "marks": [],
+ "marks_display": [],
+ "strip": null,
+ "notes": [],
+ "day_type": "Saturday (no strip); Labores Sabbati",
+ "day_class": "NORMAL (Saturday with house chores 9:45–12:15, Daniel overseeing; not OPEN per skill rule)",
+ "horarium": "C. Horarium in Diebus Festivis et Sabbatis",
+ "horarium_times": "6:20 Surgunt · 7:00 Prima · 7:30 Meditatio · 8:05 Missa lecta · 9:00 Jentaculum · 12:40 Prandium · 1:00 Recreatio (until 4:55 PM) · 5:00 Vesperæ/Rosarium* · 6:00 Cœna · 7:00 Recreatio · 7:55 Magnum Silentium · 8:00 Completorium · 9:30 in cubiculis · 10:00 lights out. *No Rosary on Saturdays except at I Vespers of feasts of the first class. N.B. no recreation before Prandium on Saturdays and feast days.",
+ "rosary_tonight": false,
+ "rosary_note": "Tomorrow (Dom. III Adventus) is sd. IIæ cl., not first class, so no Rosary at Vespers per horarium C.",
+ "classes_today": [],
+ "classes_rule": "No strip counter: no classes (Saturday).",
+ "exam_today": [],
+ "exam_note": "Examina section ended after Fri 11 Dec 2026 per skill; no exams remain in docs/horarium-examinum-trimestre-i.md.",
+ "milestones_next": [
+  {
+   "date": "2026-12-22",
+   "event": "Dies feriales (Tue 22 – Fri 25 Dec)",
+   "days_until": 10
+  },
+  {
+   "date": "2026-12-26",
+   "event": "Feriæ incipiunt (Christmas vacation)",
+   "days_until": 14
+  },
+  {
+   "date": "2027-01-07",
+   "event": "Seminaristæ redeunt ante 16:00",
+   "days_until": 26
+  }
+ ],
+ "counters": {
+  "year_instructional_day": 58,
+  "year_total": 147,
+  "year_pct": 39,
+  "note": "Last counter printed: Fri 11 Dec n58 (39%); next class day Mon 14 Dec n59.",
+  "trimester": "Trimestre II, days 53–100 (3 Dec – 26 Feb): 6 of 48 done",
+  "instructional_days_left_in_trimester": 42,
+  "class_days_before_dies_feriales": 6,
+  "trimester_end": "Fri 26 Feb 2027, Cessant cursus 2ⁱ trimestris (day 100/147)"
+ },
+ "tomorrow": {
+  "date": "2026-12-13",
+  "line_as_printed": "13 Sun † | Dom. III Adventus (Gaudete), sd. IIæ cl. | S. Luciæ VM | mark |",
+  "day_type": "Sunday",
+  "horarium": "Horarium in Dominicis"
+ },
+ "labores_sabbati": {
+  "source": "docs/labores-sabbati.md (Permanent Assignments, as printed)",
+  "applies": "Saturday 12 Dec 2026 (today)",
+  "role": "Michael (Daniel): Overseer/Helper over all four tasks",
+  "tasks": [
+   {
+    "task": "A. Cars & Amenities",
+    "team": "He, Morejon",
+    "duties": [
+     "Clean assigned vehicles (Mission Vehicles compulsory)",
+     "Arrange & clean (mop if needed) Rec Room & Pantry",
+     "Clean & restock restrooms and relevant amenities"
+    ]
+   },
+   {
+    "task": "B. Hallways & Classrooms",
+    "team": "Halbe",
+    "duties": [
+     "Dust relics and pictures/picture frames",
+     "Vacuum hallways and clean stairs (mop if needed)",
+     "Vacuum classrooms and clean boards (IT Room)"
+    ]
+   },
+   {
+    "task": "C. Refectory & Lounge",
+    "team": "Brockman, Goldbach",
+    "duties": [
+     "Dust & arrange lounge & refectory (clean toasters, cabinets, etc.)",
+     "Mop and sweep lounge & refectory",
+     "Collect and dispose of building trash"
+    ]
+   },
+   {
+    "task": "D. Supply, Laundry, and Tool Rooms",
+    "team": "Cicala",
+    "duties": [
+     "Tally and replace supply requirements and stocks",
+     "Mop/sweep laundry room & clean laundry appliances",
+     "Clean and organize tool room"
+    ]
+   },
+   {
+    "task": "Any task, once finished",
+    "team": "whoever finishes",
+    "duties": [
+     "Check building perimeter OR tidy and set up guest rooms OR collect and dispose of building trash"
+    ]
+   }
+  ],
+  "protocol": [
+   "Report to chores latest by 9:45 am, as soon as breakfast chores end.",
+   "Finish your chores first before helping others.",
+   "Chores pause at 12:15 pm for lunch; unfinished chores are completed in the afternoon (1:00–4:55 recreation)."
+  ],
+  "standing_roles": "Sacristy: Halm (Lead), Fisher, Walsh · Saturday Lunch Cook: Pawlowski (Lead), Mastroianni (Assistant) · Library: Soo (Lead) · Kitchen: Tirona (Lead)"
+ },
+ "examina": null,
+ "no_study_questions": true
+}

@@ -1,0 +1,141 @@
+{
+ "built": "2026-12-12T07:19:59-05:00",
+ "sources": {
+  "wire": {
+   "name": "Energy coverage tracker wire",
+   "url": "https://claude.ai/artifact/97ac8676-a99e-4ca2-9542-41cd95972608",
+   "read": 30,
+   "newest_row": "2026-12-03T21:45Z",
+   "kept": 0,
+   "note": "Newest 30 rows by ts read this run; none newer than 3 Dec."
+  },
+  "developments_challenges": {
+   "status": "not_reached",
+   "reason": "not read: token budget"
+  },
+  "web_searches": {
+   "count": 4,
+   "queries": [
+    "oil prices settle Friday December 11 2026 weekly loss Brent WTI",
+    "Baker Hughes rig count December 11 2026",
+    "KLX Energy Services KLXE shares December 2026",
+    "Ole Hansen commodities weekly December 2026 (home.saxo)"
+   ],
+   "note": "No dated 11 Dec Reuters settlement story and no 11 Dec Baker Hughes count were found; no news explaining KLXE's or TVK's 11 Dec moves was found. Settlement figures come from Yahoo (markets.json)."
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in unattended cloud run"
+  },
+  "sp_global_mckinsey": {
+   "status": "not_reached",
+   "reason": "token budget: 4-search cap"
+  },
+  "banks": {
+   "status": "partial",
+   "reached": [
+    "Saxo Bank (Ole Hansen, Commodities weekly, 11 Dec)"
+   ],
+   "reason": "other eight banks not searched: 4-search cap"
+  },
+  "analysts_institutes": {
+   "status": "not_reached",
+   "reason": "token budget: 4-search cap"
+  },
+  "company_macro_outlooks": {
+   "status": "not_reached",
+   "reason": "token budget: 4-search cap"
+  }
+ },
+ "market_note": {
+  "text": "Crude settled sharply lower on Friday 11 Dec: WTI 77.2 (-5.75% on the day, -7.16% on the week), Brent 84.77 (-6.0%, week -7.49%). Henry Hub 3.971 (week +10.8%).",
+  "source": "Yahoo Finance chart API, CL=F, BZ=F, NG=F daily bars (markets.json)"
+ },
+ "items": [
+  {
+   "id": "n1",
+   "d": "2026-12-11",
+   "tier": "Letter",
+   "src": "OilPrice Intel letter, 11 Dec (inbox_letters.json)",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+   "topic": "crude",
+   "h": "Peace hopes strip the war premium from crude",
+   "s": "The letter ties Brent's roughly 7% weekly fall to about $84 to Netanyahu's ouster and a House Iran vote easing war-risk premiums, and notes the IEA cut its 2027 surplus estimate to 2.5 MMb/d from 3.8 MMb/d (single source).",
+   "why": "A falling barrel with a smaller projected surplus is the question for producers APA and AMPY, which fell 8.3% and 8.4% on Friday (markets.json).",
+   "tk": [
+    "APA",
+    "AMPY",
+    "TTE"
+   ]
+  },
+  {
+   "id": "n2",
+   "d": "2026-12-11",
+   "tier": "Analyst",
+   "src": "Saxo Bank, Ole Hansen, Commodities weekly, 11 Dec",
+   "url": "https://www.home.saxo/en-mena/content/articles/commodities/commodities-weekly-hawkish-fed-thinning-liquidity-and-the-search-for-peak-dollar-11122026",
+   "topic": "products",
+   "h": "Diesel slides to a five-month low as US gas leads December",
+   "s": "Hansen writes that Brent fell below $85 on Friday to August lows, London gasoil touched a five-month low near $135 a barrel, almost 40% under its September peak, and US natural gas rose 15% in December, the month's best performer in his table, while European gas fell 12%.",
+   "why": "Cheaper diesel narrows the margin story for VLO, PSX and PARR; firmer Henry Hub bears on AR, RRC and LNG.",
+   "tk": [
+    "VLO",
+    "PSX",
+    "PARR",
+    "AR",
+    "RRC",
+    "LNG"
+   ]
+  },
+  {
+   "id": "n3",
+   "d": "2026-12-04",
+   "tier": "Newswire",
+   "src": "Newsquawk / RBN Energy, 4 Dec",
+   "url": "https://www.newsquawk.com/headlines/us-baker-hughes-total-rig-count-dec04-607-prev-607",
+   "topic": "upstream",
+   "h": "US rig count flat for a second week",
+   "s": "The latest Baker Hughes count found was for 4 Dec: total unchanged week on week, 607 per Newsquawk with 470 oil rigs, while RBN Energy's headline gives 606 (reports differ); the 11 Dec count was not found this run.",
+   "why": "A flat count with crude falling is the backdrop for services names KLXE and LBRT and for HOS offshore.",
+   "tk": [
+    "KLXE",
+    "LBRT",
+    "HOS"
+   ],
+   "also": [
+    {
+     "src": "RBN Energy, 4 Dec",
+     "url": "https://rbnenergy.com/daily-posts/analyst-insight/us-rig-count-unchanged-second-straight-week-606-all-other-dip-offsets",
+     "text": "Headline: US rig count unchanged second straight week at 606."
+    }
+   ]
+  }
+ ],
+ "movers_without_news": {
+  "note": "Largest Friday moves among covered and queued names (markets.json); no news found this run explaining them.",
+  "moves": [
+   {
+    "tk": "KLXE",
+    "chg_pct": -13.68
+   },
+   {
+    "tk": "TVK:CA",
+    "chg_pct": 10.88
+   },
+   {
+    "tk": "AMPY",
+    "chg_pct": -8.41
+   },
+   {
+    "tk": "APA",
+    "chg_pct": -8.26
+   },
+   {
+    "tk": "FRO",
+    "chg_pct": -6.48
+   }
+  ]
+ },
+ "petroleum_engineering_note": "No petroleum-engineering items found this run (no wire rows, no X timelines, 4-search cap).",
+ "no_study_questions": true
+}

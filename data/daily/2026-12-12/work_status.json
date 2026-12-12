@@ -1,0 +1,186 @@
+{
+ "date": "2026-12-12",
+ "scheduled_tasks": {
+  "source": "list_triggers page 1 read this run",
+  "enabled": 6,
+  "enabled_names": [
+   "Morning brief",
+   "Heartbeat",
+   "Memoria Litterarum: read the inbox",
+   "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "Breve Matutinum: Gather (Claude)",
+   "Memoria Litterarum: backlog (nightly)"
+  ],
+  "failed_last_run": [],
+  "attention": [
+   "Energy coverage tracker wire: newest row 3 Dec 21:45Z; no feed rows since.",
+   "Tabula Mercatuum summary.json last updated 2026-12-03T22:41:12Z (closes of 2-3 Dec); this run refreshed prices from Yahoo instead.",
+   "Wikimedia upload server rate-limited this machine (HTTP 429): portrait reused from 10 Dec render of the same painting."
+  ],
+  "succeeded_since_last_brief": [
+   "Breve Matutinum: Watchdog & Fallback (11 Dec 12:55Z, 7 min)",
+   "Memoria Litterarum: read the inbox (12 Dec 02:54Z, 7 min)",
+   "Memoria Litterarum: backlog (12 Dec 04:48Z, 8 min)",
+   "Heartbeat (12 Dec 01:16Z)",
+   "Morning brief (12 Dec 07:46Z, 6 min)"
+  ],
+  "tasks": [
+   {
+    "date": "2026-12-12",
+    "task_id": "trig_014N8aZBYDWyNU2XGqQuvXy4",
+    "name": "Morning brief",
+    "cron": "46 13 * * *",
+    "enabled": true,
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-12T07:46:35.306032Z",
+    "finished_at": "2026-12-12T07:52:39.086553Z",
+    "duration_s": 363,
+    "failure_reason": null,
+    "next_run_at": "2026-12-12T13:46:00Z"
+   },
+   {
+    "date": "2026-12-12",
+    "task_id": "trig_01K1cFzZpoSZeYXWVqg3Rd93",
+    "name": "Heartbeat",
+    "cron": "16 1,13,19 * * *",
+    "enabled": true,
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-12T01:16:33.886218Z",
+    "finished_at": "2026-12-12T01:18:06.843807Z",
+    "duration_s": 92,
+    "failure_reason": null,
+    "next_run_at": "2026-12-12T13:16:00Z"
+   },
+   {
+    "date": "2026-12-12",
+    "task_id": "trig_019TReW7jaoas2AR4FEd6QaG",
+    "name": "Memoria Litterarum: read the inbox",
+    "cron": "CRON_TZ=America/New_York 54 21 * * *",
+    "enabled": true,
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-12T02:54:32.796714Z",
+    "finished_at": "2026-12-12T03:01:12.000601Z",
+    "duration_s": 399,
+    "failure_reason": null,
+    "next_run_at": "2026-12-13T02:54:00Z"
+   },
+   {
+    "date": "2026-12-12",
+    "task_id": "trig_01UtzjzMpo61tHKajwzAvMDH",
+    "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+    "cron": "CRON_TZ=America/New_York 55 7 * * *",
+    "enabled": true,
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-11T12:55:32.856104Z",
+    "finished_at": "2026-12-11T13:02:35.987304Z",
+    "duration_s": 423,
+    "failure_reason": null,
+    "next_run_at": "2026-12-12T12:55:00Z"
+   },
+   {
+    "date": "2026-12-12",
+    "task_id": "trig_01JLHwErYKJggWwc7Qgsd2Yz",
+    "name": "Breve Matutinum: Gather (Claude)",
+    "cron": "CRON_TZ=America/New_York 15 7 * * *",
+    "enabled": true,
+    "status": "PENDING (this run)",
+    "fired_at": "2026-12-12T12:15:42.042592Z",
+    "finished_at": null,
+    "duration_s": null,
+    "failure_reason": null,
+    "next_run_at": "2026-12-13T12:15:00Z"
+   },
+   {
+    "date": "2026-12-12",
+    "task_id": "trig_01FLSAEZy4dicYR2ym3MWziF",
+    "name": "Energy write-ups: filings + newsletters + petroleum notes (on demand)",
+    "cron": "",
+    "enabled": false,
+    "status": null,
+    "fired_at": null,
+    "finished_at": null,
+    "duration_s": null,
+    "failure_reason": null,
+    "next_run_at": null
+   },
+   {
+    "date": "2026-12-12",
+    "task_id": "trig_01PeQ2cqqfGkLedxSsdLKpPy",
+    "name": "Recognitio Ordinis 2027 — daily proofreading",
+    "cron": "CRON_TZ=America/New_York 47 5 21-26 11 *",
+    "enabled": false,
+    "status": "SUCCEEDED",
+    "fired_at": "2026-11-26T15:55:07.689887Z",
+    "finished_at": "2026-11-26T16:02:36.785558Z",
+    "duration_s": 449,
+    "failure_reason": null,
+    "next_run_at": "2027-11-21T10:47:00Z"
+   },
+   {
+    "date": "2026-12-12",
+    "task_id": "trig_019qHwwwhg4Vtf1pwGF3Ty6c",
+    "name": "Memoria Litterarum: backlog (nightly)",
+    "cron": "CRON_TZ=America/New_York 47 23 * * *",
+    "enabled": true,
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-12T04:48:11.563439Z",
+    "finished_at": "2026-12-12T04:56:04.160960Z",
+    "duration_s": 472,
+    "failure_reason": null,
+    "next_run_at": "2026-12-13T04:47:53Z"
+   },
+   {
+    "date": "2026-12-12",
+    "task_id": "trig_01PWprHiXnh1gpj97cJjKbWt",
+    "name": "Memoria Litterarum: read the inbox (old, disabled)",
+    "cron": "CRON_TZ=America/New_York 54 21 * * *",
+    "enabled": false,
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-10T16:07:51.343350Z",
+    "finished_at": "2026-12-10T16:10:56.279584Z",
+    "duration_s": 184,
+    "failure_reason": null,
+    "next_run_at": "2026-12-11T02:54:00Z"
+   },
+   {
+    "date": "2026-12-12",
+    "task_id": "trig_01685rKApwS3LNnihhkrSXza",
+    "name": "Tabula Mercatuum: market watch (half past)",
+    "cron": "CRON_TZ=America/New_York 4 7-17 * * *",
+    "enabled": false,
+    "status": "SUCCEEDED",
+    "fired_at": "2026-11-20T14:05:35.665703Z",
+    "finished_at": "2026-11-20T14:06:06.518874Z",
+    "duration_s": 30,
+    "failure_reason": null,
+    "next_run_at": "2026-11-20T15:04:00Z"
+   }
+  ]
+ },
+ "inbox_store": {
+  "last_run": "11 Dec 2026",
+  "newest_done": "2026-12-11T18:45",
+  "fresh": true,
+  "source": "data/daily/2026-12-11/inbox_letters.json (generated 2026-12-11T23:28-05:00 by the memoria-litterarum feed), read this run"
+ },
+ "cursus_dashboard": {
+  "status": "not_reached",
+  "reason": "token budget (gather run)"
+ },
+ "artifacts": {
+  "status": "not_reached",
+  "reason": "token budget (gather run)"
+ },
+ "trackers": {
+  "status": "not_reached",
+  "reason": "token budget (gather run)"
+ },
+ "recent_chats": {
+  "status": "not_reached",
+  "reason": "no recent-chats tool in this cloud run"
+ },
+ "library": {
+  "status": "not_reached",
+  "reason": "no device bridge in unattended cloud run"
+ }
+}
