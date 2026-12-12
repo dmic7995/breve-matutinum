@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-12",
+ "timezone": "America/New_York",
+ "gathered_at": "2026-12-12T07:20:08-05:00",
+ "gathered_by": "claude",
+ "files": [
+  "ordo.json",
+  "calendar.json",
+  "saint_mass.json",
+  "markets.json",
+  "inbox_letters.json",
+  "wire_news.json",
+  "work_status.json",
+  "task_runs.json"
+ ],
+ "headline_hint": "Octave day V of the Immaculate Conception; you oversee chores 9:45–12:15; WTI −7.2% on the week",
+ "unreachable": [
+  "calendar (unattended cloud run)",
+  "Energy coverage tracker wire (no rows since 3 Dec)",
+  "X timelines (no browser in cloud run)",
+  "S&P Global, McKinsey, eight banks, analysts, company outlooks (4-search cap)",
+  "Baker Hughes count of 11 Dec (not found)",
+  "cause of KLXE and TVK moves (no source found)",
+  "UK, JGB, EA and US 2y yields (stale stored values)",
+  "WCS (no OILPRICEAPI_KEY)",
+  "Wikimedia portrait download (HTTP 429; 10 Dec sketch of same painting reused)",
+  "Cursus dashboard, trackers, artifact list, recent chats, library (token budget / no device)",
+  "list_triggers later pages and artifact version labels (token budget)",
+  "new inbox feed for 12 Dec (latest is 11 Dec 23:28 file)"
+ ]
+}
