@@ -1,30 +1,72 @@
 {
- "built": "2026-12-12T13:20Z",
- "from": "2026-12-05",
- "to": "2026-12-11",
+ "built": "2026-12-13T13:20Z",
+ "from": "2026-12-07",
+ "to": "2026-12-12",
  "sources": {
   "wire": {
    "name": "Energy coverage tracker wire",
    "where": "Energy coverage tracker, Reuters + X feed",
    "url": "https://claude.ai/artifact/97ac8676-a99e-4ca2-9542-41cd95972608",
    "read": 830,
-   "kept": 1
+   "kept": 0
   },
   "letters": {
    "name": "Memoria Litterarum",
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
-   "last_run": "11 Dec 2026",
-   "kept": 12
+   "last_run": "12 Dec 2026",
+   "kept": 14
   }
  },
  "rules": [
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Fallback by Claude, 12 Dec: the tracker wire has no rows after 3 Dec, so wire items come from the gather's web searches; the letters store was read on 11 Dec. A figure only one letter gives is marked (single source)."
+  "Fallback by Claude, 13 Dec: the tracker wire has no rows after 3 Dec, so wire items come from the gather's web searches (IEA, Oil & Gas Journal); the letters were read to 12 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
+  {
+   "id": "l20261212-weeklystack",
+   "d": "2026-12-12",
+   "t": "",
+   "tier": "Letter",
+   "src": "Substack Weekly Stack letter, 12 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+   "h": "Goldman sees a 2027 glut of about 2 million b/d",
+   "s": "An Oil Monitor post in the weekly digest relays Goldman’s view that supply will exceed demand by about 2 million b/d in 2027, with the IEA counting a 1.7 million b/d surplus this quarter (single source).",
+   "why": "The narrative turns from Gulf supply fear to oversupply.",
+   "tk": [
+    "APA",
+    "AMPY",
+    "TTE"
+   ],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "l20261212-contrarian",
+   "d": "2026-12-12",
+   "t": "",
+   "tier": "Letter",
+   "src": "Contrarian Capitalist letter, 12 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
+   "h": "November CPI at 3.7% on the year; more hikes in view",
+   "s": "The letter reads the median dot as 50 bp more in 2027 and puts November CPI at 3.7% on the year, core 2.9%, with the BoJ expected to hike on 18 Dec.",
+   "why": "Rates bear on the utility and midstream names.",
+   "tk": [
+    "CPK",
+    "WMB",
+    "MPLX"
+   ],
+   "topic": "macro",
+   "also": [
+    {
+     "src": "Felder Report letter, 12 Dec",
+     "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
+     "text": "The long-run dot rose nearly 40 bp over two plots, a record six-month revision."
+    }
+   ]
+  },
   {
    "id": "l20261211-oilprice",
    "d": "2026-12-11",
@@ -142,6 +184,45 @@
     "LNG"
    ],
    "topic": "refining",
+   "also": []
+  },
+  {
+   "id": "w20261211-iea-omr",
+   "d": "2026-12-11",
+   "t": "",
+   "tier": "Other",
+   "src": "IEA Oil Market Report, 11 Dec",
+   "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+   "h": "IEA sees surplus into 2027",
+   "s": "The IEA has 2027 demand rising 2.2 mb/d to 104.4 mb/d against supply up 5.6 mb/d to 106.9 mb/d, and OECD stocks up 13 mb in November despite a 20 mb government draw.",
+   "why": "A longer surplus bears on the producers and on tanker volumes.",
+   "tk": [
+    "APA",
+    "AMPY",
+    "AR",
+    "RRC",
+    "FRO"
+   ],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "w20261211-ogj-rigs",
+   "d": "2026-12-11",
+   "t": "",
+   "tier": "Other",
+   "src": "Oil & Gas Journal, 11 Dec",
+   "url": "https://www.ogj.com/drilling-production/news/55424710/canada-rig-count-up-us-numbers-flat",
+   "h": "US rigs hold at 607; Canada adds eight",
+   "s": "Baker Hughes counted 607 US rigs in the week to 11 Dec, unchanged, with 470 oil and 127 gas, and 237 in Canada, up 8.",
+   "why": "The activity backdrop for drillers and service names.",
+   "tk": [
+    "HP",
+    "LBRT",
+    "KLXE",
+    "NESR"
+   ],
+   "topic": "upstream",
    "also": []
   },
   {
