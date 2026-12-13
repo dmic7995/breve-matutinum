@@ -1,5 +1,5 @@
 {
- "built": "2026-12-13T13:20Z",
+ "built": "2026-12-13T13:15Z",
  "from": "2026-12-07",
  "to": "2026-12-12",
  "sources": {
@@ -15,32 +15,30 @@
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
    "last_run": "12 Dec 2026",
-   "kept": 14
+   "kept": 19
   }
  },
  "rules": [
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Fallback by Claude, 13 Dec: the tracker wire has no rows after 3 Dec, so wire items come from the gather's web searches (IEA, Oil & Gas Journal); the letters were read to 12 Dec. A figure only one letter gives is marked (single source)."
+  "Assembled locally via agy, 13 Dec: the tracker wire has no rows after 3 Dec, so non-letter items come from the gather's web searches (IEA, Oil & Gas Journal); the letters were read to 12 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
   {
-   "id": "l20261212-weeklystack",
+   "id": "l20261212-climate",
    "d": "2026-12-12",
    "t": "",
    "tier": "Letter",
-   "src": "Substack Weekly Stack letter, 12 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
-   "h": "Goldman sees a 2027 glut of about 2 million b/d",
-   "s": "An Oil Monitor post in the weekly digest relays Goldman’s view that supply will exceed demand by about 2 million b/d in 2027, with the IEA counting a 1.7 million b/d surplus this quarter (single source).",
-   "why": "The narrative turns from Gulf supply fear to oversupply.",
+   "src": "Climate Insiders letter, 12 Dec",
+   "url": "https://climateinsiders.substack.com/p/we-fund-r-and-d-china-scales-it",
+   "h": "French EPR buildouts underscore state-backed nuclear economics",
+   "s": "Yoann Berno notes France's six planned EPRs (about €100bn) rely 60% on state-backed Livret A loans and a 40-year €100/MWh contract, while Flamanville opened twelve years late at €13.2bn (about €23.7bn with financing, needing €138/MWh against a €70/MWh regulated price).",
+   "why": "Context on public financing and break-even power prices for nuclear developers.",
    "tk": [
-    "APA",
-    "AMPY",
-    "TTE"
+    "NUCL"
    ],
-   "topic": "crude",
+   "topic": "power",
    "also": []
   },
   {
@@ -68,6 +66,98 @@
    ]
   },
   {
+   "id": "l20261212-weeklystack",
+   "d": "2026-12-12",
+   "t": "",
+   "tier": "Letter",
+   "src": "Substack Weekly Stack letter, 12 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+   "h": "Goldman sees a 2027 glut of about 2 million b/d",
+   "s": "An Oil Monitor post in the weekly digest relays Goldman’s view that supply will exceed demand by about 2 million b/d in 2027, with the IEA counting a 1.7 million b/d surplus this quarter (single source).",
+   "why": "The narrative turns from Gulf supply fear to oversupply.",
+   "tk": [
+    "APA",
+    "AMPY",
+    "TTE"
+   ],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "l20261211-afe",
+   "d": "2026-12-11",
+   "t": "",
+   "tier": "Letter",
+   "src": "AFE Leaks letter, 11 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+   "h": "Chevron plans less onshore spending for 2027",
+   "s": "Chevron's 2027 plan puts about $5B in the Permian, DJ and Bakken, 15% less, within $18.5-19.5B of capex at $85 Brent; EOG paid $203M for Lee County Eagle Ford wells; January gas rose 8.9% to $3.974 (single source).",
+   "why": "Less major onshore spend bears on services and Permian land.",
+   "tk": [
+    "KLXE",
+    "LBRT",
+    "EROK",
+    "AR",
+    "RRC"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
+  {
+   "id": "l20261211-cgep",
+   "d": "2026-12-11",
+   "t": "",
+   "tier": "Letter",
+   "src": "CGEP letter, 11 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#policy",
+   "h": "Permitting law turns to who pays for large loads",
+   "s": "CGEP notes the BAAJA permitting overhaul was signed on 3 Dec and examines how grid operators will connect and charge data centres and other large loads.",
+   "why": "Bears on pipeline and power builders.",
+   "tk": [
+    "WMB",
+    "MPLX"
+   ],
+   "topic": "power",
+   "also": []
+  },
+  {
+   "id": "l20261211-contrarian",
+   "d": "2026-12-11",
+   "t": "",
+   "tier": "Letter",
+   "src": "Contrarian Capitalist letter, 11 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+   "h": "US crude output set a record in 2026",
+   "s": "Citing the EIA, US output averaged a record 13.9 MMb/d in 2026 with 14.3 MMb/d forecast for 2027 and a weekly peak of 14.215 MMb/d in early December.",
+   "why": "Record supply is the backdrop for producers and Gulf Coast refiners.",
+   "tk": [
+    "APA",
+    "AMPY",
+    "PSX",
+    "VLO"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
+  {
+   "id": "l20261211-merchant",
+   "d": "2026-12-11",
+   "t": "",
+   "tier": "Letter",
+   "src": "The Merchant's News letter, 11 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+   "h": "Asian buyers absorbed the war's lost barrels",
+   "s": "Prandelli argues the war removed up to 16 MMb/d and about 775 M bbl were never replaced, with world oil use down 2.6% in 2026, mostly naphtha in Korea, Taiwan and Japan; Goldman counts about 2 bn bbl of lost Gulf output March-October (single source).",
+   "why": "Demand that went missing may not return as tanker cargoes.",
+   "tk": [
+    "FRO",
+    "VLO",
+    "PSX"
+   ],
+   "topic": "crude",
+   "also": []
+  },
+  {
    "id": "l20261211-oilprice",
    "d": "2026-12-11",
    "t": "",
@@ -92,77 +182,21 @@
    ]
   },
   {
-   "id": "l20261211-afe",
+   "id": "l20261211-spglobal",
    "d": "2026-12-11",
    "t": "",
    "tier": "Letter",
-   "src": "AFE Leaks letter, 11 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
-   "h": "Chevron plans less onshore spending for 2027",
-   "s": "Chevron's 2027 plan puts about $5B in the Permian, DJ and Bakken, 15% less, within $18.5-19.5B of capex at $85 Brent; EOG paid $203M for Lee County Eagle Ford wells; January gas rose 8.9% to $3.974 (single source).",
-   "why": "Less major onshore spend bears on services and Permian land.",
-   "tk": [
-    "KLXE",
-    "LBRT",
-    "EROK",
-    "AR",
-    "RRC"
-   ],
-   "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "l20261211-merchant",
-   "d": "2026-12-11",
-   "t": "",
-   "tier": "Letter",
-   "src": "The Merchant's News letter, 11 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
-   "h": "Asian buyers absorbed the war's lost barrels",
-   "s": "Prandelli argues the war removed up to 16 MMb/d and about 775 M bbl were never replaced, with world oil use down 2.6% in 2026, mostly naphtha in Korea, Taiwan and Japan; Goldman counts about 2 bn bbl of lost Gulf output March-October (single source).",
-   "why": "Demand that went missing may not return as tanker cargoes.",
+   "src": "S&P Global letter, 11 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#policy",
+   "h": "India eases Chinese tanker charter limits; infrastructure debt heads for a record",
+   "s": "S&P Global reports India loosened charter restrictions on Chinese vessels for state refiners, infrastructure-debt fundraising is heading for a record after Ares's $7.2 billion fund VI close on 7 Dec, COP31 in Turkey ended without a formal pact, and bank stocks fell on the Fed's 25 bp hike.",
+   "why": "Vessel charter rules bear on crude tanker tonnage; infrastructure debt bears on midstream financing.",
    "tk": [
     "FRO",
-    "VLO",
-    "PSX"
-   ],
-   "topic": "crude",
-   "also": []
-  },
-  {
-   "id": "l20261211-contrarian",
-   "d": "2026-12-11",
-   "t": "",
-   "tier": "Letter",
-   "src": "Contrarian Capitalist letter, 11 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
-   "h": "US crude output set a record in 2026",
-   "s": "Citing the EIA, US output averaged a record 13.9 MMb/d in 2026 with 14.3 MMb/d forecast for 2027 and a weekly peak of 14.215 MMb/d in early December.",
-   "why": "Record supply is the backdrop for producers and Gulf Coast refiners.",
-   "tk": [
-    "APA",
-    "AMPY",
-    "PSX",
-    "VLO"
-   ],
-   "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "l20261211-cgep",
-   "d": "2026-12-11",
-   "t": "",
-   "tier": "Letter",
-   "src": "CGEP letter, 11 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#policy",
-   "h": "Permitting law turns to who pays for large loads",
-   "s": "CGEP notes the BAAJA permitting overhaul was signed on 3 Dec and examines how grid operators will connect and charge data centres and other large loads.",
-   "why": "Bears on pipeline and power builders.",
-   "tk": [
     "WMB",
     "MPLX"
    ],
-   "topic": "power",
+   "topic": "tankers",
    "also": []
   },
   {
@@ -260,23 +294,6 @@
    "also": []
   },
   {
-   "id": "l20261210-ingm",
-   "d": "2026-12-10",
-   "t": "",
-   "tier": "Letter",
-   "src": "ING Economics letter, 10 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
-   "h": "ING sees energy prices falling in 2027",
-   "s": "ING's monthly expects energy prices to fall in 2027 as supply recovers, with the Persian Gulf the main risk, and pencils in one more Fed hike in 2027 (single source).",
-   "why": "A lower 2027 barrel falls hardest on the producers.",
-   "tk": [
-    "APA",
-    "AMPY"
-   ],
-   "topic": "crude",
-   "also": []
-  },
-  {
    "id": "l20261210-delve",
    "d": "2026-12-10",
    "t": "",
@@ -291,6 +308,23 @@
     "LNG"
    ],
    "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "l20261210-ingm",
+   "d": "2026-12-10",
+   "t": "",
+   "tier": "Letter",
+   "src": "ING Economics letter, 10 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+   "h": "ING sees energy prices falling in 2027",
+   "s": "ING's monthly expects energy prices to fall in 2027 as supply recovers, with the Persian Gulf the main risk, and pencils in one more Fed hike in 2027 (single source).",
+   "why": "A lower 2027 barrel falls hardest on the producers.",
+   "tk": [
+    "APA",
+    "AMPY"
+   ],
+   "topic": "crude",
    "also": []
   },
   {
@@ -332,23 +366,6 @@
    ]
   },
   {
-   "id": "l20261209-fed",
-   "d": "2026-12-09",
-   "t": "",
-   "tier": "Letter",
-   "src": "ING Economics letter, 9 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
-   "h": "Fed raises rates to 4.00–4.25%",
-   "s": "The FOMC raised rates 25bp to 4.00–4.25% unanimously, with projections implying two or three more hikes next year; ING expects inflation to surprise lower.",
-   "why": "Rate-sensitive names feel the tightening.",
-   "tk": [
-    "CPK",
-    "MPLX"
-   ],
-   "topic": "macro",
-   "also": []
-  },
-  {
    "id": "l20261209-cgep",
    "d": "2026-12-09",
    "t": "",
@@ -363,6 +380,23 @@
     "LNG"
    ],
    "topic": "gas",
+   "also": []
+  },
+  {
+   "id": "l20261209-fed",
+   "d": "2026-12-09",
+   "t": "",
+   "tier": "Letter",
+   "src": "ING Economics letter, 9 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
+   "h": "Fed raises rates to 4.00–4.25%",
+   "s": "The FOMC raised rates 25bp to 4.00–4.25% unanimously, with projections implying two or three more hikes next year; ING expects inflation to surprise lower.",
+   "why": "Rate-sensitive names feel the tightening.",
+   "tk": [
+    "CPK",
+    "MPLX"
+   ],
+   "topic": "macro",
    "also": []
   },
   {
