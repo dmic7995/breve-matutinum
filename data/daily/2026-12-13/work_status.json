@@ -1,0 +1,135 @@
+{
+ "date": "2026-12-13",
+ "scheduled_tasks": {
+  "source": "list_triggers page 1 read this run (has_more: later pages not read)",
+  "enabled": 6,
+  "enabled_names": [
+   "Morning brief",
+   "Heartbeat",
+   "Memoria Litterarum: read the inbox",
+   "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "Breve Matutinum: Gather (Claude)",
+   "Memoria Litterarum: backlog (nightly)"
+  ],
+  "failed_last_run": [],
+  "attention": [
+   "Energy coverage tracker wire: no rows dated since 4 Dec (newest 3 Dec).",
+   "Tabula Mercatuum summary.json last updated 2026-12-03T22:41:12Z (closes of 2–3 Dec); prices refreshed from Yahoo this run.",
+   "Memoria Litterarum artifact state/cursor still shows last_run 3 Dec; the repo feed is current to 12 Dec.",
+   "Wikimedia upload server rate-limited this machine again (HTTP 429); portrait from the Met instead."
+  ],
+  "succeeded_since_last_brief": [
+   "Breve Matutinum: Watchdog & Fallback (12 Dec 12:55Z, 6 min)",
+   "Memoria Litterarum: read the inbox (13 Dec 02:54Z, 4 min)",
+   "Memoria Litterarum: backlog (13 Dec 04:48Z, 9 min)",
+   "Heartbeat (13 Dec 01:16Z)",
+   "Morning brief (13 Dec 07:46Z, 5 min)"
+  ],
+  "tasks": [
+   {
+    "date": "2026-12-13",
+    "task_id": "trig_014N8aZBYDWyNU2XGqQuvXy4",
+    "name": "Morning brief",
+    "cron": "46 13 * * *",
+    "enabled": true,
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-13T07:46:41.714079Z",
+    "finished_at": "2026-12-13T07:51:55.104856Z",
+    "duration_s": 313,
+    "failure_reason": null,
+    "next_run_at": "2026-12-13T13:46:00Z"
+   },
+   {
+    "date": "2026-12-13",
+    "task_id": "trig_01K1cFzZpoSZeYXWVqg3Rd93",
+    "name": "Heartbeat",
+    "cron": "16 1,13,19 * * *",
+    "enabled": true,
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-13T01:16:22.676311Z",
+    "finished_at": "2026-12-13T01:18:47.340797Z",
+    "duration_s": 145,
+    "failure_reason": null,
+    "next_run_at": "2026-12-13T13:16:00Z"
+   },
+   {
+    "date": "2026-12-13",
+    "task_id": "trig_019TReW7jaoas2AR4FEd6QaG",
+    "name": "Memoria Litterarum: read the inbox",
+    "cron": "CRON_TZ=America/New_York 54 21 * * *",
+    "enabled": true,
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-13T02:54:20.949344Z",
+    "finished_at": "2026-12-13T02:58:34.603671Z",
+    "duration_s": 254,
+    "failure_reason": null,
+    "next_run_at": "2026-12-14T02:54:00Z"
+   },
+   {
+    "date": "2026-12-13",
+    "task_id": "trig_01UtzjzMpo61tHKajwzAvMDH",
+    "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+    "cron": "CRON_TZ=America/New_York 55 7 * * *",
+    "enabled": true,
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-12T12:55:38.025890Z",
+    "finished_at": "2026-12-12T13:02:02.889222Z",
+    "duration_s": 385,
+    "failure_reason": null,
+    "next_run_at": "2026-12-13T12:55:00Z"
+   },
+   {
+    "date": "2026-12-13",
+    "task_id": "trig_019qHwwwhg4Vtf1pwGF3Ty6c",
+    "name": "Memoria Litterarum: backlog (nightly)",
+    "cron": "CRON_TZ=America/New_York 47 23 * * *",
+    "enabled": true,
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-13T04:48:13.378180Z",
+    "finished_at": "2026-12-13T04:57:20.042240Z",
+    "duration_s": 547,
+    "failure_reason": null,
+    "next_run_at": "2026-12-14T04:47:53.770914Z"
+   },
+   {
+    "date": "2026-12-13",
+    "task_id": "trig_01JLHwErYKJggWwc7Qgsd2Yz",
+    "name": "Breve Matutinum: Gather (Claude)",
+    "cron": "CRON_TZ=America/New_York 15 7 * * *",
+    "enabled": true,
+    "status": "PENDING",
+    "fired_at": "2026-12-13T12:15:27.933153Z",
+    "finished_at": null,
+    "duration_s": null,
+    "failure_reason": null,
+    "next_run_at": "2026-12-14T12:15:00Z",
+    "note": "this run"
+   }
+  ]
+ },
+ "inbox_store": {
+  "artifact_last_run": "3 Dec 2026",
+  "repo_feed_newest_done": "2026-12-12T15:39",
+  "repo_feed_last_run": "12 Dec 2026"
+ },
+ "cursus_dashboard": {
+  "status": "not_reached",
+  "reason": "token budget"
+ },
+ "artifacts": {
+  "status": "not_reached",
+  "reason": "token budget"
+ },
+ "trackers": {
+  "status": "not_reached",
+  "reason": "token budget"
+ },
+ "recent_chats": {
+  "status": "not_reached",
+  "reason": "no recent_chats tool in this run"
+ },
+ "library": {
+  "status": "not_reached",
+  "reason": "no device in cloud run"
+ }
+}

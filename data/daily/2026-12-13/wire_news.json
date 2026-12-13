@@ -1,0 +1,112 @@
+{
+ "built": "2026-12-13T07:25-05:00",
+ "sources": {
+  "wire": {
+   "name": "Energy coverage tracker wire",
+   "url": "https://claude.ai/artifact/97ac8676-a99e-4ca2-9542-41cd95972608",
+   "read": "query ts >= 2026-12-04",
+   "kept": 0,
+   "newest_row": "2026-12-03T21:45Z (per 12 Dec snapshot)",
+   "note": "No wire rows dated since 4 Dec."
+  },
+  "developments_challenges": {
+   "status": "not_reached",
+   "reason": "not read: token budget"
+  },
+  "web_searches": {
+   "count": 4,
+   "queries": [
+    "oil prices week Brent OPEC IEA report December 12 2026",
+    "Baker Hughes rig count December 11 2026",
+    "refining margins LNG natural gas news December 2026 Reuters",
+    "JPT SPE drilling completions technology December 2026"
+   ]
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in cloud run"
+  },
+  "spglobal_mckinsey": {
+   "status": "not_reached",
+   "reason": "4-search cap"
+  },
+  "banks": {
+   "status": "not_reached",
+   "reason": "4-search cap"
+  },
+  "analysts_institutes": {
+   "status": "not_reached",
+   "reason": "4-search cap"
+  },
+  "company_outlooks": {
+   "status": "not_reached",
+   "reason": "4-search cap"
+  }
+ },
+ "market_note": "No US session since Fri 11 Dec; closes in markets.json are those of 11 Dec (WTI 77.20, week −7.16%; Brent 83.04, week −9.37%).",
+ "items": [
+  {
+   "id": "n1",
+   "d": "2026-12-11",
+   "tier": "Other",
+   "src": "IEA Oil Market Report, December 2026",
+   "url": "https://www.iea.org/reports/oil-market-report-december-2026?language=de",
+   "topic": "crude",
+   "h": "IEA sees surplus through 4Q26 and into 2027",
+   "s": "The IEA puts 2026 demand down 2.7 mb/d and supply down 5 mb/d, with 2027 demand rebounding 2.2 mb/d to 104.4 mb/d and supply 5.6 mb/d to 106.9 mb/d, and says the market looks set for surplus in 4Q26 and 2027.",
+   "why": "A projected 2027 surplus bears on producers APA, AMPY, AR, RRC and on tanker owners FRO, DHT, STNG through volumes on the water.",
+   "tk": [
+    "APA",
+    "AMPY",
+    "AR",
+    "RRC",
+    "FRO"
+   ],
+   "also": [
+    {
+     "src": "IEA OMR, Dec 2026",
+     "text": "OECD stocks rose 13 mb in November despite a 20 mb government draw; Dated Brent averaged $95/bbl in November, down $30."
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "d": "2026-12-11",
+   "tier": "Other",
+   "src": "Oil & Gas Journal, 11 Dec",
+   "url": "https://www.ogj.com/drilling-production/news/55424710/canada-rig-count-up-us-numbers-flat",
+   "topic": "upstream",
+   "h": "US rig count flat at 607; Canada adds eight",
+   "s": "Baker Hughes counted 607 US rigs in the week to 11 Dec, unchanged (oil 470, gas 127, offshore 12, down 2), and 237 in Canada, up 8; the US total is 58 above a year ago.",
+   "why": "A flat US count is the activity backdrop for drillers and service names HP, LBRT, KLXE, NESR.",
+   "tk": [
+    "HP",
+    "LBRT",
+    "KLXE",
+    "NESR"
+   ]
+  },
+  {
+   "id": "n3",
+   "d": "2026-12-01",
+   "tier": "Other",
+   "src": "Oil & Gas Journal, 1 Dec (Morningstar DBRS report)",
+   "url": "https://www.ogj.com/general-interest/economics-markets/news/55422138/north-american-refiners-benefit-from-strong-margins-as-distillate-markets-remain-tight",
+   "topic": "refining",
+   "h": "Tight distillates keep North American refining margins strong",
+   "s": "Citing Morningstar DBRS, OGJ reports US distillate stocks at their lowest since 2021 per the EIA, and a Gulf Coast 3:2:1 crack down about 30% in November from October but about 40% above November 2025.",
+   "why": "Context, older than the last brief: crack spreads drive VLO, PSX, PARR, DINO, PBF.",
+   "tk": [
+    "VLO",
+    "PSX",
+    "PARR",
+    "DINO",
+    "PBF"
+   ],
+   "older_than_last_brief": true
+  }
+ ],
+ "movers_without_news": "Not searched this run (cap).",
+ "petroleum_engineering_note": "JPT December 2026 issue page found (https://jpt.spe.org/jpt-december-2026-issue) but its contents could not be read this run.",
+ "no_study_questions": true
+}
