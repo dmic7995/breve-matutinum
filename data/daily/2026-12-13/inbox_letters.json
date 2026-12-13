@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T07:25-05:00",
+ "generated_at": "2026-12-13T13:21-05:00",
  "date": "2026-12-13",
  "source": "dmic7995/memoria-litterarum",
  "private": true,
@@ -1619,18 +1619,5 @@
   }
  ],
  "charts": [],
- "rules": "Summarize in your own words; cite every claim with cite.loc and link anchor or url; charts: describe with chart_note and link chart_link as 'view chart' (private, never embed).",
- "window": {
-  "from": "2026-12-07",
-  "to": "2026-12-13"
- },
- "carried_from": "data/daily/2026-12-12/inbox_letters.json (memoria-litterarum feed, last updated 2026-12-13T03:13Z); no 13 Dec feed file existed at gather time",
- "artifact_store": {
-  "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
-  "state_cursor_last_run": "3 Dec 2026",
-  "last_backlog": "12 Dec 2026",
-  "newest_done": "2026-12-03T21:48",
-  "note": "The artifact's state/cursor still shows the 3 Dec evening run; the evening inbox now writes to the memoria-litterarum repo, whose feed (freshness above) is the current source."
- },
- "facts_kept": 55
+ "rules": "Summarize in your own words; cite every claim with cite.loc and link anchor or url; charts: describe with chart_note and link chart_link as 'view chart' (private, never embed)."
 }
