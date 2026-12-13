@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-13",
+ "timezone": "America/New_York",
+ "gathered_at": "2026-12-13T07:25:45-05:00",
+ "gathered_by": "claude",
+ "files": [
+  "ordo.json",
+  "calendar.json",
+  "saint_mass.json",
+  "markets.json",
+  "inbox_letters.json",
+  "wire_news.json",
+  "work_status.json",
+  "task_runs.json"
+ ],
+ "headline_hint": "Gaudete Sunday, comm. St Lucy; no classes; IEA sees 2027 surplus; WTI −7.2% on the week",
+ "unreachable": [
+  "calendar (unattended cloud run)",
+  "Energy coverage tracker wire (no rows since 3 Dec)",
+  "Energy tracker developments/Challenges (token budget)",
+  "X timelines (no browser in cloud run)",
+  "S&P Global, McKinsey, banks, analysts, company outlooks (4-search cap)",
+  "JPT December issue contents (page not readable)",
+  "UK, JGB, EA and US 2y yields (stale stored values)",
+  "WCS (no OILPRICEAPI_KEY)",
+  "Wikimedia portrait download (HTTP 429; Met open-access image used)",
+  "Breviary second-nocturn lessons for St Lucy (not reached; life from Catholic Encyclopedia 1910)",
+  "Cursus dashboard, trackers, artifact list, recent chats, library (token budget / no device)",
+  "list_triggers later pages and artifact version labels (token budget)",
+  "Memoria Litterarum 13 Dec feed (latest is 12 Dec file, updated 03:13Z)"
+ ]
+}
