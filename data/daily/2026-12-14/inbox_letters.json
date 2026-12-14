@@ -1,8 +1,6 @@
 {
+ "generated_at": "2026-12-14T14:56-05:00",
  "date": "2026-12-14",
- "carried_from": "data/daily/2026-12-13/inbox_letters.json (Memoria Litterarum feed, generated 2026-12-13T21:59-05:00)",
- "note": "No 2026-12-14 file had been pushed by the Memoria Litterarum feed at gather time; the newest export (last 7 days, last_run 13 Dec) is carried here unchanged.",
- "generated_at": "2026-12-13T21:59-05:00",
  "source": "dmic7995/memoria-litterarum",
  "private": true,
  "freshness": {
