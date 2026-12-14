@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T13:20Z",
+ "built": "2026-12-14T13:15Z",
  "from": "2026-12-08",
  "to": "2026-12-14",
  "sources": {
@@ -15,7 +15,7 @@
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
    "last_run": "13 Dec 2026",
-   "kept": 18
+   "kept": 21
   }
  },
  "rules": [
@@ -74,6 +74,22 @@
    "also": []
   },
   {
+   "id": "l20261213-ing-belgium",
+   "d": "2026-12-13",
+   "t": "",
+   "tier": "Letter",
+   "src": "ING Economics letter, 13 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro",
+   "h": "Belgium caretaker government pauses Engie nuclear talks",
+   "s": "ING reports Prime Minister Bart De Wever's resignation leaves a caretaker government, puts Belgian fiscal repair at risk, and pauses negotiations with Engie over taking over the nuclear fleet.",
+   "why": "European nuclear policy and sovereign risk stay sensitive to coalition politics.",
+   "tk": [
+    "NUCL"
+   ],
+   "topic": "power",
+   "also": []
+  },
+  {
    "id": "l20261212-climate",
    "d": "2026-12-12",
    "t": "",
@@ -129,6 +145,38 @@
     "TTE"
    ],
    "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "l20261212-felder-rstar",
+   "d": "2026-12-12",
+   "t": "",
+   "tier": "Letter",
+   "src": "The Felder Report letter, 12 Dec",
+   "url": "https://mailchi.mp/thefelderreport/era-of-big-supply-shocks",
+   "h": "Fed long-run dot rises nearly 40 bp over two plots",
+   "s": "Jesse Felder notes the Fed's long-run dot rose nearly 40 bp in six months—a record revision—arguing central banks are adapting to secular inflation and leaving equities exposed to higher yields.",
+   "why": "Higher structural real rates bear on utility valuations and midstream financing costs.",
+   "tk": [
+    "CPK",
+    "WMB",
+    "MPLX"
+   ],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "l20261212-hartnett",
+   "d": "2026-12-12",
+   "t": "",
+   "tier": "Letter",
+   "src": "GoldFix letter, 12 Dec",
+   "url": "https://vblgoldfix.substack.com/p/hartnett-everyone-is-hiding-on-cloud",
+   "h": "BofA Flow Show flags crowded complacency and hard-landing risk",
+   "s": "GoldFix previews Michael Hartnett's Flow Show note arguing investors are crowded into complacency with hard-landing risk underpriced.",
+   "why": "Positioning and recession tail risk frame broader energy demand sensitivity.",
+   "tk": [],
+   "topic": "macro",
    "also": []
   },
   {
