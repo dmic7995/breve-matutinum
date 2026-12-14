@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-14",
+ "timezone": "America/New_York",
+ "gathered_at": "2026-12-14T07:19:52-05:00",
+ "gathered_by": "claude",
+ "files": [
+  "ordo.json",
+  "calendar.json",
+  "saint_mass.json",
+  "markets.json",
+  "inbox_letters.json",
+  "wire_news.json",
+  "work_status.json",
+  "task_runs.json"
+ ],
+ "headline_hint": "Octave day VII, Logica 9 AM; Brent fell 6% Friday to $84.77; funds' crude length at 5-month low",
+ "unreachable": [
+  "calendar (unattended cloud run)",
+  "Energy coverage tracker wire (no rows since 3 Dec)",
+  "Energy tracker developments/Challenges (token budget)",
+  "X timelines (no browser in cloud run)",
+  "S&P Global, McKinsey, eight banks other than Saxo, analysts, company outlooks (4-search cap)",
+  "Dated oil/gas/petroleum-engineering news since last brief (searches found none)",
+  "UK, JGB, EA and US 2y yields (stale stored values)",
+  "WCS (no OILPRICEAPI_KEY)",
+  "Tabula Mercatuum summary.json stale (3 Dec); markets refreshed from Yahoo",
+  "Portrait not re-downloaded (sketch of 10 Dec reused, same Mass)",
+  "Cursus dashboard, trackers, artifact list, recent chats, library (token budget / no device)",
+  "list_triggers later pages and artifact version labels (token budget)",
+  "Memoria Litterarum 14 Dec feed (newest export generated 13 Dec 21:59 ET carried)"
+ ]
+}
