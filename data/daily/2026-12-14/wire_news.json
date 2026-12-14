@@ -1,0 +1,97 @@
+{
+ "built": "2026-12-14T07:19:37-05:00",
+ "sources": {
+  "wire": {
+   "name": "Energy coverage tracker wire",
+   "url": "https://claude.ai/artifact/97ac8676-a99e-4ca2-9542-41cd95972608",
+   "read": "query ts >= 2026-12-12",
+   "kept": 0,
+   "note": "No wire rows dated since 12 Dec (none since 3 Dec per earlier snapshots)."
+  },
+  "developments_challenges": {
+   "status": "not_reached",
+   "reason": "not read: token budget"
+  },
+  "web_searches": {
+   "count": 4,
+   "queries": [
+    "oil prices Brent WTI December 14 2026",
+    "natural gas LNG refinery news December 13 2026",
+    "Ole Hansen commodities weekly COT crude gold December 2026 (home.saxo)",
+    "drilling completions reservoir technology December 2026 JPT Rigzone World Oil"
+   ],
+   "note": "Oil and gas searches returned no dated item since the last brief (results were Dec 3/9 or 2025); petroleum-engineering search returned only JPT index pages."
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in cloud run"
+  },
+  "spglobal_mckinsey": {
+   "status": "not_reached",
+   "reason": "4-search cap"
+  },
+  "banks": {
+   "status": "partial",
+   "reason": "Saxo only (4-search cap); other eight banks not searched"
+  },
+  "analysts_institutes": {
+   "status": "not_reached",
+   "reason": "4-search cap"
+  },
+  "company_outlooks": {
+   "status": "not_reached",
+   "reason": "4-search cap"
+  }
+ },
+ "market_note": "Friday 11 Dec (Yahoo, this run): WTI settled 77.20 (−5.75%), Brent 84.77 (−6.00%); every Coverage stock fell on the day, APA −8.26%, AMPY −8.41%, FRO −6.48%, AR −6.18%; TVK:CA +10.88%, KLXE −13.68%. Overnight futures at gather time: WTI 77.95, Brent 85.65 (see markets.json prebell).",
+ "items": [
+  {
+   "id": "n1",
+   "d": "2026-12-14",
+   "tier": "Analyst",
+   "src": "Saxo Bank, Ole Hansen, COT report (week to 8 Dec)",
+   "url": "https://www.home.saxo/content/articles/commodities/cot-commodity-exposure-hits-14-month-low-as-steady-dollar-positioning-masks-significant-rotations-14122026",
+   "topic": "crude",
+   "h": "Funds cut crude length to a five-month low; gas short nears record",
+   "s": "In the week to 8 Dec managed money cut its combined WTI and Brent net long by 55,600 contracts to 185,000, a five-month low, while the US natural gas net short rose to 289,000 contracts, close to the 2020 record of 310,000; copper net long rose 32% to 24,000, silver flipped to a 4,839-contract net short, and the dollar net long held at USD 28 billion.",
+   "why": "Thin crude length leaves less selling to come for producers APA, AMPY and refiners' feedstock; a near-record gas short is the setup for AR, RRC, EQT and LNG if weather or LNG feedgas turns.",
+   "tk": [
+    "APA",
+    "AMPY",
+    "AR",
+    "RRC",
+    "LNG"
+   ],
+   "group": "The banks",
+   "also": []
+  },
+  {
+   "id": "n2",
+   "d": "2026-12-11",
+   "tier": "Analyst",
+   "src": "Saxo Bank, Ole Hansen, Commodities weekly",
+   "url": "https://www.home.saxo/en-ch/content/articles/commodities/commodities-weekly-hawkish-fed-thinning-liquidity-and-the-search-for-peak-dollar-11122026",
+   "topic": "macro",
+   "h": "Hawkish Fed, firm dollar; diesel at five-month low",
+   "s": "Hansen writes that the Fed raised rates 25 bp and projected two more quarter-point hikes in 2027, the Bloomberg dollar index reached a 20-month high, Brent fell below $85 to August lows, London gasoil hit a five-month low near $135/bbl (almost 40% below the September peak), and US gas rose about 15% in December while European gas fell 12%.",
+   "why": "Falling diesel cracks bear on refiners VLO, PSX, PARR, DINO, PBF; firmer US gas helps AR, RRC, EQT.",
+   "tk": [
+    "VLO",
+    "PSX",
+    "PARR",
+    "AR",
+    "RRC"
+   ],
+   "group": "Worth reading",
+   "also": [
+    {
+     "src": "Saxo weekly",
+     "text": "Cites Deutsche Bank's warning that the dollar could fall faster than after the dot-com bust if confidence in the AI boom falters (attributed to Deutsche Bank)."
+    }
+   ]
+  }
+ ],
+ "movers_without_news": "No wire or web item found this run explaining Friday's falls in APA, AMPY, FRO, AR, KLXE or the rise in TVK:CA.",
+ "petroleum_engineering_note": "No dated petroleum-engineering item since the last brief was found (JPT December 2026 issue index only: https://jpt.spe.org/jpt-december-2026-issue).",
+ "no_study_questions": true
+}

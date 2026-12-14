@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-14",
+ "weekday": "Feria II",
+ "line_as_printed": "14 Mon | De die VII infra Oct. Concep. Immac., sd. | | | n59",
+ "source": "docs/ordo-academicum-2026-27.md (December 2026)",
+ "feast": "De die VII infra Octavam Conceptionis Immaculatæ B.M.V.",
+ "rank": "sd.",
+ "feast_gloss": "Seventh day within the Octave of the Immaculate Conception; semidouble",
+ "commemorations": [],
+ "commemorations_note": "None printed in the Ordo line. The Missale Romanum 1922 (Die 8 Dec.) prescribes 'Et fit Commemoratio Feriæ' in Advent: see saint_mass.json.",
+ "marks": [],
+ "marks_display": [],
+ "strip": "n59",
+ "notes": [],
+ "day_type": "class day (n59)",
+ "day_class": "NORMAL (three classes, 3 h)",
+ "horarium": "A. Horarium infra Hebdomadam",
+ "horarium_times": "5:20 Surgunt omnes · 6:00 Prima · 6:30 Meditatio · 7:05 Missa lecta · 8:00 Jentaculum · 9:00, 10:00, 11:00 Cursus · 12:00 Sermo Asceticus · 12:40 Prandium · 2:00, 3:00, 4:00 Cursus · 5:00 Vesperæ/Rosarium · 6:00 Cœna · 7:00 Recreatio · 7:55 Magnum Silentium · 8:00 Completorium · 9:30 Omnes in cubiculis · 10:00 Extinctio luminum.",
+ "rosary_tonight": true,
+ "rosary_note": "Horarium A lists Vesperæ/Rosarium at 5:00.",
+ "classes_today": [
+  {
+   "time": "9:00–9:50",
+   "course": "Logica",
+   "magister": "Despósito",
+   "aula": "B",
+   "tracker": "Cursus dashboard, Logic"
+  },
+  {
+   "time": "11:00–11:50",
+   "course": "Historia Eccl. IV",
+   "magister": "Petrizzi",
+   "aula": "B",
+   "tracker": "Darras Church History Tracker"
+  },
+  {
+   "time": "15:00–15:50",
+   "course": "Lingua Latina III",
+   "magister": "Fliess",
+   "aula": "A",
+   "tracker": null
+  }
+ ],
+ "classes_rule": "Strip counter n59: class day; Monday table from the skill's Horarium Academicum.",
+ "tracker_next_items": {
+  "status": "not_reached",
+  "reason": "Cursus dashboard and Darras tracker not read (token budget)"
+ },
+ "exam_today": [],
+ "exam_note": "Examina section ended after Fri 11 Dec 2026; no exams remain in docs/horarium-examinum-trimestre-i.md for this trimester.",
+ "labores_sabbati": null,
+ "milestones_next": [
+  {
+   "date": "2026-12-22",
+   "event": "Dies feriales (Tue 22 – Fri 25 Dec)",
+   "days_until": 8,
+   "class_days_left_before": 6
+  },
+  {
+   "date": "2026-12-26",
+   "event": "Feriæ incipiunt (Christmas vacation)",
+   "days_until": 12
+  },
+  {
+   "date": "2027-01-07",
+   "event": "Seminaristæ redeunt ante 16:00",
+   "days_until": 24
+  }
+ ],
+ "counters": {
+  "year_instructional_day": 59,
+  "year_total": 147,
+  "year_pct": 40,
+  "note": "Counter printed n59 today (percentages are printed only on Fridays; 59/147 = 40%).",
+  "trimester": "Trimestre II, days 53–100 (3 Dec – 26 Feb): today is day 7 of 48",
+  "instructional_days_left_in_trimester": 41,
+  "instructional_days_left_note": "after today",
+  "class_days_before_dies_feriales": 6,
+  "class_days_before_dies_feriales_note": "Mon 14 – Fri 18, Mon 21 Dec, today included",
+  "trimester_end": "Fri 26 Feb 2027, Cessant cursus 2ⁱ trimestris (day 100/147)"
+ },
+ "week_ahead_marks": "Tue 15 Dec In Octava Conc. Immac. B.M.V., dm.; Quatuor Tempora Wed 16 (S. Eusebii EM), Fri 18, Sat 19 Dec (QT, fish printed; mark on 16, 17, 18, 19); Sun 20 Dom. IV Adventus; Mon 21 S. Thomæ Ap., d. IIæ cl. (n64).",
+ "tomorrow": {
+  "date": "2026-12-15",
+  "line_as_printed": "15 Tue | In Octava Conc. Immac. B.M.V., dm. | | | n60",
+  "day_type": "class day (n60)",
+  "horarium": "A. Horarium infra Hebdomadam",
+  "classes": [
+   {
+    "time": "9:00–9:50",
+    "course": "Philosophia Naturalis",
+    "magister": "Despósito",
+    "aula": "B"
+   },
+   {
+    "time": "11:00–11:50",
+    "course": "Acta Magisterii",
+    "magister": "Sanborn",
+    "aula": "B"
+   },
+   {
+    "time": "15:00–15:50",
+    "course": "Lingua Latina III",
+    "magister": "Fliess",
+    "aula": "A"
+   }
+  ]
+ },
+ "hebdomada_monday": true
+}
