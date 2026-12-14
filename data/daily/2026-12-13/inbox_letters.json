@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-13T21:38-05:00",
+ "generated_at": "2026-12-13T21:59-05:00",
  "date": "2026-12-13",
  "source": "dmic7995/memoria-litterarum",
  "private": true,
  "freshness": {
-  "last_run": "12 Dec 2026",
+  "last_run": "13 Dec 2026",
   "last_backlog": "1 Dec 2026",
-  "newest_done": "2026-12-12T15:39",
-  "unread_left": 4453,
-  "read_total": 1409
+  "newest_done": "2026-12-13T11:17",
+  "unread_left": 4377,
+  "read_total": 1429
  },
  "days": 7,
  "digests": {
@@ -180,6 +180,111 @@
   }
  },
  "facts": [
+  {
+   "date": "2026-12-13",
+   "src": "Callum Thomas (Weekly S&P500 ChartStorm)",
+   "cat": "Private analyst",
+   "topics": [
+    "equities",
+    "macro"
+   ],
+   "tickers": [],
+   "kind": "view",
+   "text": "In the final ChartStorm edition (the letter closes 15 Dec), Thomas says the S&P 500 is leaning on major support near 7,000 with the 200-day average now acting as resistance, while fund-manager and retail sentiment stays very bullish and long-term earnings-growth estimates roll over from records. He ties the correction to a hawkish Fed after the Iran war, an inflation rebound and AI capex squeezing free cash flow.",
+   "subj": "Weekly S&P500 ChartStorm - 13 December 2026",
+   "by": "claude",
+   "cite": {
+    "source": "Callum Thomas (Weekly S&P500 ChartStorm)",
+    "author": "Callum Thomas",
+    "title": "Weekly S&P500 ChartStorm - 13 December 2026",
+    "published": "2026-12-13",
+    "url": "",
+    "loc": "¶7–¶11, ¶15, ¶23–¶26"
+   },
+   "links": [],
+   "web": "",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-13",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "topics": [
+    "macro",
+    "rates"
+   ],
+   "tickers": [],
+   "kind": "event",
+   "text": "ING says PM Bart De Wever's resignation leaves a caretaker government and raises the odds of a spring snap election, putting Belgium's fiscal repair at risk; talks with Engie on taking over the nuclear fleet are already paused. Its base case is a few weeks of talks on a renewed coalition or a minority government able to pass a 2027 budget.",
+   "subj": "Belgium’s political crisis puts fiscal reform at risk",
+   "by": "claude",
+   "cite": {
+    "source": "ING Economics",
+    "author": "",
+    "title": "Belgium’s political crisis puts fiscal reform at risk",
+    "published": "2026-12-13",
+    "url": "",
+    "loc": "¶3, ¶5–¶6, ¶8–¶13"
+   },
+   "links": [],
+   "web": "",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-13",
+   "src": "GoldFix",
+   "cat": "Private analyst",
+   "topics": [
+    "gold",
+    "silver"
+   ],
+   "tickers": [],
+   "kind": "forecast",
+   "text": "GoldFix relays ING's 2027 outlook: gold averaging $4,500 and silver $54 in 4Q 2027, with the metals' recovery starting well before the Fed turns to cuts. The rest of the post is behind the Substack app or paywall.",
+   "subj": "ING: Gold recovery to build through 2027",
+   "by": "claude",
+   "cite": {
+    "source": "GoldFix",
+    "author": "VBL",
+    "title": "ING: Gold recovery to build through 2027",
+    "published": "2026-12-13",
+    "url": "https://vblgoldfix.substack.com/p/ing-gold-recovery-to-build-through",
+    "loc": "¶6"
+   },
+   "links": [],
+   "web": "https://vblgoldfix.substack.com/p/ing-gold-recovery-to-build-through",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-13",
+   "src": "GRIT (Austin Hankwitz)",
+   "cat": "Private analyst",
+   "topics": [
+    "equities",
+    "macro"
+   ],
+   "tickers": [
+    "AVGO",
+    "ADBE",
+    "COST",
+    "TSLA"
+   ],
+   "kind": "event",
+   "text": "GRIT's week in review: Broadcom lifted its fiscal 2027 AI chip revenue outlook, Adobe guided recurring revenue growth down to about 3%, and Costco's Executive membership hit a record 43.5 million. It also notes Tesla and SpaceX dropped merger talks, the Fed hiked 25 bp and signalled two more hikes in 2027, and consumer prices fell for the first time since June.",
+   "subj": "👉 Costco Surpasses 43.5M Executive Members",
+   "by": "claude",
+   "cite": {
+    "source": "GRIT (Austin Hankwitz)",
+    "author": "Austin Hankwitz",
+    "title": "👉 Costco Surpasses 43.5M Executive Members",
+    "published": "2026-12-13",
+    "url": "",
+    "loc": "¶9–¶18"
+   },
+   "links": [],
+   "web": "",
+   "chart_note": ""
+  },
   {
    "date": "2026-12-12",
    "src": "GoldFix",
@@ -1510,6 +1615,232 @@
    "chart_note": ""
   },
   {
+   "date": "2026-12-10",
+   "src": "GoldFix",
+   "cat": "Private analyst",
+   "topics": [
+    "gold",
+    "macro"
+   ],
+   "tickers": [],
+   "kind": "data",
+   "text": "GoldFix's rundown cites a GATA estimate that BIS gold swaps rose 23% in November, and GATA's question of whether that metal replaced gold leaving the three largest US gold ETFs. It also flags a Reuters item that the UK cannot intervene in Venezuela's bid to recover 31 tonnes of gold held at the BOE.",
+   "subj": "GATA Sees Increased BIS Activity",
+   "by": "claude",
+   "cite": {
+    "source": "GoldFix",
+    "author": "VBL",
+    "title": "GATA Sees Increased BIS Activity",
+    "published": "2026-12-10",
+    "url": "https://vblgoldfix.substack.com/p/gata-sees-increased-bis-activity",
+    "loc": "¶14–¶16"
+   },
+   "links": [],
+   "web": "https://vblgoldfix.substack.com/p/gata-sees-increased-bis-activity",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "src": "GoldFix",
+   "cat": "Private analyst",
+   "topics": [
+    "macro",
+    "rates"
+   ],
+   "tickers": [],
+   "kind": "forecast",
+   "text": "GoldFix previews US November CPI, noting Goldman expects core inflation to slow to 0.16% m/m, framed as the last chance for a dovish Fed signal. The rest is behind the app or paywall.",
+   "subj": "CPI: Last Chance For a Dovish Fed",
+   "by": "claude",
+   "cite": {
+    "source": "GoldFix",
+    "author": "VBL",
+    "title": "CPI: Last Chance For a Dovish Fed",
+    "published": "2026-12-10",
+    "url": "https://vblgoldfix.substack.com/p/cpi-last-chance-for-a-dovish-fed",
+    "loc": "¶9"
+   },
+   "links": [],
+   "web": "https://vblgoldfix.substack.com/p/cpi-last-chance-for-a-dovish-fed",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "topics": [
+    "macro",
+    "rates"
+   ],
+   "tickers": [],
+   "kind": "forecast",
+   "text": "ING expects Norges Bank to hold at 4.5% on 17 Dec. Norway's headline CPI slowed from 3.6% to 3.3% in November, but core (CPI-ATE) bounced to 3.0%, a hawkish surprise; mainland GDP grew only 0.1% q/q in 3Q, pointing to about 1.0% growth in 2026.",
+   "subj": "Norges Bank preview: Core inflation bump to delay dovish turn",
+   "by": "claude",
+   "cite": {
+    "source": "ING Economics",
+    "author": "",
+    "title": "Norges Bank preview: Core inflation bump to delay dovish turn",
+    "published": "2026-12-10",
+    "url": "",
+    "loc": "¶3, ¶6, ¶8"
+   },
+   "links": [],
+   "web": "",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "topics": [
+    "macro",
+    "rates"
+   ],
+   "tickers": [],
+   "kind": "event",
+   "text": "The SNB held its policy rate at 0% in December with a slightly more cautious inflation tone, mentioning second-round effects. ING still sees no hike ahead, as Swiss inflation remains very low next to other developed economies despite the energy shock.",
+   "subj": "Swiss National Bank is more cautious, but still no rate hike in sight",
+   "by": "claude",
+   "cite": {
+    "source": "ING Economics",
+    "author": "",
+    "title": "Swiss National Bank is more cautious, but still no rate hike in sight",
+    "published": "2026-12-10",
+    "url": "",
+    "loc": "¶3, ¶6–¶9"
+   },
+   "links": [],
+   "web": "",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "topics": [
+    "macro",
+    "rates"
+   ],
+   "tickers": [],
+   "kind": "event",
+   "text": "Turkey's central bank kept the one-week repo rate at 36%. ING reads a guidance change as making the timing of cuts more important than their size, and urges caution given reserve losses and FX pressure, though November data showed easing underlying inflation with the annual rate back above 30%.",
+   "subj": "Turkish central bank holds rates, with timing key to future cuts",
+   "by": "claude",
+   "cite": {
+    "source": "ING Economics",
+    "author": "",
+    "title": "Turkish central bank holds rates, with timing key to future cuts",
+    "published": "2026-12-10",
+    "url": "",
+    "loc": "¶3–¶6"
+   },
+   "links": [],
+   "web": "",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "topics": [
+    "macro",
+    "rates"
+   ],
+   "tickers": [],
+   "kind": "forecast",
+   "text": "ING sees a cut by the National Bank of Hungary on 15 Dec as very unlikely. Domestic inflation is moderate and fuel prices have fallen, but external risks dominate after November's split vote, which unsettled the forint before officials clarified the message.",
+   "subj": "National Bank of Hungary preview: A Christmas miracle needed for a December cut",
+   "by": "claude",
+   "cite": {
+    "source": "ING Economics",
+    "author": "",
+    "title": "National Bank of Hungary preview: A Christmas miracle needed for a December cut",
+    "published": "2026-12-10",
+    "url": "",
+    "loc": "¶3, ¶6–¶8"
+   },
+   "links": [],
+   "web": "",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "src": "Bloomberg",
+   "cat": "News outlet",
+   "topics": [
+    "equities",
+    "ai"
+   ],
+   "tickers": [
+    "NVDA"
+   ],
+   "kind": "event",
+   "text": "Bloomberg's morning letter says AI funding worries hit tech again after Blue Owl reportedly shelved a sale of Stack's Asia-Pacific data centers valued at up to $25 billion. S&P 500 futures were about 7,221 (-0.6%) and Nasdaq 100 futures -0.9% early on 10 Dec; Jensen Huang faced House Intelligence committee questions.",
+   "subj": "AI funding fears return",
+   "by": "claude",
+   "cite": {
+    "source": "Bloomberg",
+    "author": "Angela Cullen",
+    "title": "AI funding fears return",
+    "published": "2026-12-10",
+    "url": "",
+    "loc": "¶5–¶7, ¶10–¶11"
+   },
+   "links": [],
+   "web": "",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "topics": [
+    "macro"
+   ],
+   "tickers": [],
+   "kind": "view",
+   "text": "In its Pitch Book series (a counterpoint to the Draghi report), ING argues Europe outperforms the US on non-monetary well-being: happiness scores (Cantril ladder, led by Northern Europe), life expectancy, homicide and road-death rates, with US health spending rising much faster.",
+   "subj": "Europe's Pitch Book: How Europe is winning on the things money can't buy",
+   "by": "claude",
+   "cite": {
+    "source": "ING Economics",
+    "author": "",
+    "title": "Europe's Pitch Book: How Europe is winning on the things money can't buy",
+    "published": "2026-12-10",
+    "url": "",
+    "loc": "¶3–¶8"
+   },
+   "links": [],
+   "web": "",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "src": "Mises Institute",
+   "cat": "Think tank",
+   "topics": [
+    "macro",
+    "rates"
+   ],
+   "tickers": [],
+   "kind": "view",
+   "text": "Mark Thornton argues that the US federal debt, now above $40 trillion, destroys capital and pressures the Fed to inflate, rejecting Keynesian reassurance and calling for the debt to be confronted directly.",
+   "subj": "Thornton: The National Debt and What To Do about It",
+   "by": "claude",
+   "cite": {
+    "source": "Mises Institute",
+    "author": "Mark Thornton",
+    "title": "Thornton: The National Debt and What To Do about It",
+    "published": "2026-12-10",
+    "url": "",
+    "loc": "¶2–¶4"
+   },
+   "links": [],
+   "web": "",
+   "chart_note": ""
+  },
+  {
    "date": "2026-12-09",
    "src": "Oil Investidor - Gabriel Bitencourt",
    "cat": "Private analyst",
@@ -1616,6 +1947,185 @@
    "links": [],
    "web": "",
    "chart_note": "A futures-strip table lists WTI, Brent and Henry Hub front-month prices and daily changes for 9 Dec."
+  },
+  {
+   "date": "2026-12-09",
+   "src": "Bloomberg",
+   "cat": "News outlet",
+   "topics": [
+    "ai",
+    "rates"
+   ],
+   "tickers": [
+    "JPM"
+   ],
+   "kind": "event",
+   "text": "Bloomberg reports JPMorgan's new AI Market Lab, led by NYU professor Xi Chen, is building foundation models trained on market data to compete with quant trading firms. The letter also notes the Fed voted unanimously on 9 Dec for a quarter-point hike.",
+   "subj": "Wall Street is building its own AI",
+   "by": "claude",
+   "cite": {
+    "source": "Bloomberg",
+    "author": "David E. Rovella",
+    "title": "Wall Street is building its own AI",
+    "published": "2026-12-09",
+    "url": "",
+    "loc": "¶2–¶3, ¶6–¶7"
+   },
+   "links": [],
+   "web": "",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-09",
+   "src": "GoldPriceForecast.com (P. Radomski)",
+   "cat": "Private analyst",
+   "topics": [
+    "gold",
+    "rates"
+   ],
+   "tickers": [],
+   "kind": "view",
+   "text": "Before the 9 Dec Fed decision, Radomski argued a 25 bp hike was priced in and gold's reaction would hinge on the dot plot, as in September, when gold fell 2.2% within three hours after the dots surprised.",
+   "subj": "Gold Before the Fed: The Surprise Matters, Not the Hike",
+   "by": "claude",
+   "cite": {
+    "source": "GoldPriceForecast.com (P. Radomski)",
+    "author": "Przemysław K. Radomski",
+    "title": "Gold Before the Fed: The Surprise Matters, Not the Hike",
+    "published": "2026-12-09",
+    "url": "",
+    "loc": "¶3–¶4, ¶12"
+   },
+   "links": [],
+   "web": "",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-09",
+   "src": "The Contrarian Capitalist",
+   "cat": "Private analyst",
+   "topics": [
+    "gold",
+    "silver",
+    "fx"
+   ],
+   "tickers": [],
+   "kind": "view",
+   "text": "The Contrarian Capitalist expects gold and silver could rally into year-end, but warns a hawkish Fed and firmer dollar could pressure that bounce in 2027.",
+   "subj": "Fed Rate Hike: What It Means for Gold, Silver and the Dollar",
+   "by": "claude",
+   "cite": {
+    "source": "The Contrarian Capitalist",
+    "author": "",
+    "title": "Fed Rate Hike: What It Means for Gold, Silver and the Dollar",
+    "published": "2026-12-09",
+    "url": "https://contrariancapitalist.substack.com/p/fed-rate-hike-what-it-means-for-gold",
+    "loc": "¶4"
+   },
+   "links": [],
+   "web": "https://contrariancapitalist.substack.com/p/fed-rate-hike-what-it-means-for-gold",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-09",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "topics": [
+    "macro",
+    "trade"
+   ],
+   "tickers": [],
+   "kind": "event",
+   "text": "ING reviews the European Commission's new economic security package, which aims to diversify critical supply chains (DiversifyEU) and add powers against economic coercion, including a ReadyEU 'kill switch'. It sees the push as useful but warns it comes with trade-offs.",
+   "subj": "Europe's latest push for strategic autonomy comes with a catch",
+   "by": "claude",
+   "cite": {
+    "source": "ING Economics",
+    "author": "Carsten Brzeski",
+    "title": "Europe's latest push for strategic autonomy comes with a catch",
+    "published": "2026-12-09",
+    "url": "",
+    "loc": "¶3, ¶5–¶7"
+   },
+   "links": [],
+   "web": "",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-09",
+   "src": "GoldFix",
+   "cat": "Private analyst",
+   "topics": [
+    "gold",
+    "rates"
+   ],
+   "tickers": [],
+   "kind": "view",
+   "text": "GoldFix, citing TS Lombard, argues the Fed will stop short of forcing inflation back to 2% if that requires higher unemployment, since recession is politically unacceptable, and treats that as a reason to hold gold. Most of the post is for paid subscribers.",
+   "subj": "Own Gold: Why The Fed Will Blink Before It Gets to 2%",
+   "by": "claude",
+   "cite": {
+    "source": "GoldFix",
+    "author": "VBL",
+    "title": "Own Gold: Why The Fed Will Blink Before It Gets to 2%",
+    "published": "2026-12-09",
+    "url": "https://vblgoldfix.substack.com/p/own-gold-why-the-fed-will-blink-before",
+    "loc": "¶7, ¶12–¶13"
+   },
+   "links": [],
+   "web": "https://vblgoldfix.substack.com/p/own-gold-why-the-fed-will-blink-before",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-09",
+   "src": "ING Economics",
+   "cat": "Bank",
+   "topics": [
+    "macro",
+    "rates",
+    "oil"
+   ],
+   "tickers": [],
+   "kind": "forecast",
+   "text": "ING expects the ECB to hike again at its December meeting, as signalled in October, with headline and core inflation still too high, though oil has fallen below September levels. It suggests that if energy inflation keeps easing this could be the last hike.",
+   "subj": "ECB set to hike rates (one more time)",
+   "by": "claude",
+   "cite": {
+    "source": "ING Economics",
+    "author": "Carsten Brzeski",
+    "title": "ECB set to hike rates (one more time)",
+    "published": "2026-12-09",
+    "url": "",
+    "loc": "¶3, ¶5–¶6"
+   },
+   "links": [],
+   "web": "",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-09",
+   "src": "The Merchant's News",
+   "cat": "Private analyst",
+   "topics": [
+    "oil",
+    "commodities"
+   ],
+   "tickers": [],
+   "kind": "data",
+   "text": "Trafigura reported $8.3 billion profit for the year to September versus $2.7 billion a year earlier and will pay out $8.05 billion to its roughly 1,400 employee shareholders. The letter also notes the US military was meeting oil traders, Gulf producers and shippers in London on keeping Middle East flows moving.",
+   "subj": "Trafigura Made $8.3 Billion, Which Stocks Got A Share?",
+   "by": "claude",
+   "cite": {
+    "source": "The Merchant's News",
+    "author": "Giacomo Prandelli",
+    "title": "Trafigura Made $8.3 Billion, Which Stocks Got A Share?",
+    "published": "2026-12-09",
+    "url": "https://themerchantsnews.substack.com/p/trafigura-made-83-billion-which-stocks",
+    "loc": "¶9–¶13"
+   },
+   "links": [],
+   "web": "https://themerchantsnews.substack.com/p/trafigura-made-83-billion-which-stocks",
+   "chart_note": ""
   }
  ],
  "charts": [],
