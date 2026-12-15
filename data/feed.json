@@ -1,7 +1,7 @@
 {
- "built": "2026-12-14T13:15Z",
- "from": "2026-12-08",
- "to": "2026-12-14",
+ "built": "2026-12-15T13:20Z",
+ "from": "2026-12-09",
+ "to": "2026-12-15",
  "sources": {
   "wire": {
    "name": "Energy coverage tracker wire",
@@ -14,17 +14,102 @@
    "name": "Memoria Litterarum",
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
-   "last_run": "13 Dec 2026",
-   "kept": 21
+   "last_run": "14 Dec 2026",
+   "kept": 26
   }
  },
  "rules": [
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Assembled locally via agy, 13 Dec: the tracker wire has no rows after 3 Dec, so non-letter items come from the gather's web searches (IEA, Oil & Gas Journal); the letters were read to 12 Dec. A figure only one letter gives is marked (single source)."
+  "Assembled by Claude’s 7:55 fallback, 15 Dec: the tracker wire has no rows after 3 Dec, so non-letter items come from the gather’s searches (Reuters via BOE Report, Oilprice, Saxo); the letters were read to 14 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
+  {
+   "id": "l20261214-rabobank",
+   "d": "2026-12-14",
+   "t": "",
+   "tier": "Letter",
+   "src": "GoldFix letter, 14 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+   "h": "Rabobank: the war premium is out of crude",
+   "s": "GoldFix’s evening digest relays a Rabobank note that oil fell as markets removed the war premium and began to price a 2027 slowdown.",
+   "why": "A lower floor for the barrel bears most on the producers.",
+   "tk": [
+    "APA",
+    "AMPY",
+    "TTE"
+   ],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "l20261214-sp-fed-india",
+   "d": "2026-12-14",
+   "t": "",
+   "tier": "Letter",
+   "src": "S&P Global letter, 14 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
+   "h": "S&P: the Fed’s hike is not the last; India’s power demand at a record",
+   "s": "S&P Global Ratings says core PCE momentum is still inconsistent with 2%, and India’s power demand rose 10.9% on the year to 499 TWh in July–September, with a record 270 GW peak.",
+   "why": "Tighter money weighs on the small leveraged names; Indian demand bears on LNG buyers.",
+   "tk": [
+    "LNG",
+    "TTE"
+   ],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "l20261214-ing-boe",
+   "d": "2026-12-14",
+   "t": "",
+   "tier": "Letter",
+   "src": "ING Economics letter, 14 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
+   "h": "ING expects a last Bank of England hike on 17 Dec",
+   "s": "ING sees a 25 bp hike to 4.25% on a 6–3 vote, and expects it to be the last of the cycle.",
+   "why": "Rates abroad set the dollar, which bears on TVK:CA in translation and on the commodity complex.",
+   "tk": [
+    "TVK:CA"
+   ],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "l20261214-dollar",
+   "d": "2026-12-14",
+   "t": "",
+   "tier": "Letter",
+   "src": "Hedgeye letter, 14 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#fx",
+   "h": "The dollar at a cycle high, gold down 14% in three months",
+   "s": "Hedgeye has the dollar index up 0.6% on the week and 6.6% over three months, with EUR/USD down 7.2% and gold down 14.2%; Radomski puts the index at 105.84, its highest since March 2025.",
+   "why": "A strong dollar weighs on dollar-priced commodities and on Canadian earnings in translation.",
+   "tk": [
+    "TVK:CA"
+   ],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "l20261214-datacentres",
+   "d": "2026-12-14",
+   "t": "",
+   "tier": "Letter",
+   "src": "Reuters Events letter, 14 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#power",
+   "h": "Data-centre builders move to the Midwest for power",
+   "s": "Reuters Events reports developers moving to the Midwest for land and faster grid connections, and investors saying AI demand helps small reactors only if build risk becomes clearer.",
+   "why": "Large new loads bear on gas-fired power and pipelines, and on reactor plans.",
+   "tk": [
+    "WMB",
+    "CPK",
+    "NUCL"
+   ],
+   "topic": "power",
+   "also": []
+  },
   {
    "id": "a20261214-saxo-cot",
    "d": "2026-12-14",
@@ -177,6 +262,26 @@
    "why": "Positioning and recession tail risk frame broader energy demand sensitivity.",
    "tk": [],
    "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "rig-2026-12-11",
+   "d": "2026-12-11",
+   "t": "12:19",
+   "tier": "Reuters",
+   "src": "Reuters (Scott DiSavino), via BOE Report",
+   "url": "https://boereport.com/2026/12/11/us-energy-firms-add-rigs-for-first-time-in-three-weeks-baker-hughes-says/",
+   "h": "US rig count edges up to 608, most since April 2024",
+   "s": "Baker Hughes counted 608 oil and gas rigs in the week to 11 Dec, up 1 on the week and 60 (11%) above a year earlier; oil rigs rose 2 to 472, gas rigs fell 1 to 126.",
+   "why": "Drilling still creeping up as crude falls bears on the services names (LBRT, KLXE, HP, NESR) and on gas supply for AR, RRC, EQT.",
+   "tk": [
+    "LBRT",
+    "KLXE",
+    "NESR",
+    "AR",
+    "RRC"
+   ],
+   "topic": "upstream",
    "also": []
   },
   {
@@ -351,6 +456,23 @@
     "LBRT",
     "KLXE",
     "NESR"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
+  {
+   "id": "frac-2026-12-11",
+   "d": "2026-12-11",
+   "t": "12:14",
+   "tier": "Other",
+   "src": "Oilprice.com (Julianne Geiger)",
+   "url": "https://oilprice.com/Energy/Energy-General/U.S.-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html",
+   "h": "Permian holds at 278 rigs; frac spreads slip to 185",
+   "s": "Permian rigs were unchanged at 278 (29 above a year ago) and the Primary Vision frac spread count fell 4 to 185 (12 above a year ago); EIA weekly crude output was 14.215 million bpd for the week to 4 Dec.",
+   "why": "Completion activity is the more direct read for LBRT and KLXE than the rig count.",
+   "tk": [
+    "LBRT",
+    "KLXE"
    ],
    "topic": "upstream",
    "also": []
