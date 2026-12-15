@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T13:20Z",
+ "built": "2026-12-15T13:15Z",
  "from": "2026-12-09",
  "to": "2026-12-15",
  "sources": {
@@ -15,14 +15,14 @@
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
    "last_run": "14 Dec 2026",
-   "kept": 26
+   "kept": 30
   }
  },
  "rules": [
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Assembled by Claude’s 7:55 fallback, 15 Dec: the tracker wire has no rows after 3 Dec, so non-letter items come from the gather’s searches (Reuters via BOE Report, Oilprice, Saxo); the letters were read to 14 Dec. A figure only one letter gives is marked (single source)."
+  "Assembled locally via agy at 08:10 AM ET, 15 Dec: the tracker wire has no rows after 3 Dec, so non-letter items come from the gather’s searches (Reuters via BOE Report, Oilprice, Saxo); the letters were read to 14 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
   {
@@ -41,6 +41,76 @@
     "TTE"
    ],
    "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "l20261214-eu-gas-lng",
+   "d": "2026-12-14",
+   "t": "",
+   "tier": "Letter",
+   "src": "The Merchant's News, 14 Dec",
+   "url": "https://themerchantsnews.substack.com/p/europes-gas-fell-18-and-americas",
+   "h": "US LNG exports hit 12.06 Mt as EU storage falls to a seasonal low",
+   "s": "EU gas storage stands near 58% full (Germany ~45%), the lowest seasonal level since 2011, ahead of the 1 January Russian LNG ban, yet January TTF eased from €90.78 on 13 Nov to €74.67 on 11 Dec while Henry Hub climbed from $3.61 to $3.97 and US LNG exports hit a record 12.06 Mt in November, 9.33 Mt to Europe (single source).",
+   "why": "Record Atlantic LNG pull and firmer Henry Hub bear directly on US liquefaction, feedgas pipelines and gas producers.",
+   "tk": [
+    "LNG",
+    "AR",
+    "RRC",
+    "WMB",
+    "CPK",
+    "TTE"
+   ],
+   "topic": "gas",
+   "also": []
+  },
+  {
+   "id": "l20261214-variant",
+   "d": "2026-12-14",
+   "t": "",
+   "tier": "Letter",
+   "src": "Variant Perception, 14 Dec",
+   "url": "https://vperception.substack.com/p/a-liquidity-problem-not-a-growth",
+   "h": "Variant Perception: liquidity squeeze, not a growth slowdown",
+   "s": "Its US leading indicator points to above 2% annualized real growth in 1H 2027, ruling out a quick Fed pivot, with headline CPI leading indicator at 4.1% and core at 2.7% as China stops exporting disinflation (single source).",
+   "why": "Higher-for-longer real rates weigh on leveraged small-cap energy names and utility financing.",
+   "tk": [
+    "KLXE",
+    "BDCO",
+    "CPK",
+    "WMB"
+   ],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "l20261214-silver-gold",
+   "d": "2026-12-14",
+   "t": "",
+   "tier": "Letter",
+   "src": "GoldFix, 14 Dec",
+   "url": "https://vblgoldfix.substack.com/p/founders-silver-backwardation-discussion",
+   "h": "Bullion-bank arbitrage explains paper silver drop amid physical tightness",
+   "s": "GoldFix explains that moving metal between New York and London lets bullion banks profit while paper prices fall, so the duration of backwardation matters more than its first appearance; a companion piece relays a SocGen study on gold’s 10-for-10 year-end seasonal and warns of crowding.",
+   "why": "Context for the metals selloff and the gold denominator in Tabula IV’s ÷ Gold column.",
+   "tk": [],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "l20261214-prio",
+   "d": "2026-12-14",
+   "t": "",
+   "tier": "Letter",
+   "src": "Oil Investidor, 14 Dec",
+   "url": "https://oilinvestidor.substack.com/p/prio-finaliza-perfuracao-e-ja-inicia",
+   "h": "Brazilian producer PRIO completes a well and starts the next",
+   "s": "Oil Investidor reports that Brazilian offshore producer PRIO finished drilling a well and immediately began drilling another (details behind paywall).",
+   "why": "Offshore Brazilian development activity alongside Atlantic basin crude supply.",
+   "tk": [
+    "PRIO3"
+   ],
+   "topic": "upstream",
    "also": []
   },
   {
