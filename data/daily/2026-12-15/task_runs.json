@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-15",
+ "appended_to": "data/task-runs.json",
+ "source": "list_triggers page 1 read this run; later pages not read: token budget",
+ "new_records": [
+  {
+   "date": "2026-12-15",
+   "task_id": "trig_014N8aZBYDWyNU2XGqQuvXy4",
+   "name": "Morning brief",
+   "cron": "46 13 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-15T07:46:20.141715Z",
+   "finished_at": "2026-12-15T07:51:54.065768Z",
+   "duration_s": 334,
+   "failure_reason": null,
+   "next_run_at": "2026-12-15T13:46:00Z"
+  },
+  {
+   "date": "2026-12-15",
+   "task_id": "trig_01K1cFzZpoSZeYXWVqg3Rd93",
+   "name": "Heartbeat",
+   "cron": "16 1,13,19 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-15T01:16:32.960221Z",
+   "finished_at": "2026-12-15T01:18:51.532314Z",
+   "duration_s": 139,
+   "failure_reason": null,
+   "next_run_at": "2026-12-15T13:16:00Z"
+  },
+  {
+   "date": "2026-12-15",
+   "task_id": "trig_019TReW7jaoas2AR4FEd6QaG",
+   "name": "Memoria Litterarum: read the inbox",
+   "cron": "CRON_TZ=America/New_York 54 21 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-15T02:54:34.272679Z",
+   "finished_at": "2026-12-15T03:01:36.769954Z",
+   "duration_s": 422,
+   "failure_reason": null,
+   "next_run_at": "2026-12-16T02:54:00Z"
+  },
+  {
+   "date": "2026-12-15",
+   "task_id": "trig_01UtzjzMpo61tHKajwzAvMDH",
+   "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "cron": "CRON_TZ=America/New_York 55 7 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-14T12:55:26.650430Z",
+   "finished_at": "2026-12-14T13:03:52.621132Z",
+   "duration_s": 506,
+   "failure_reason": null,
+   "next_run_at": "2026-12-15T12:55:00Z"
+  },
+  {
+   "date": "2026-12-15",
+   "task_id": "trig_01JLHwErYKJggWwc7Qgsd2Yz",
+   "name": "Breve Matutinum: Gather (Claude)",
+   "cron": "CRON_TZ=America/New_York 15 7 * * *",
+   "enabled": true,
+   "status": "PENDING",
+   "fired_at": "2026-12-15T12:15:25.307954Z",
+   "finished_at": null,
+   "duration_s": null,
+   "failure_reason": null,
+   "next_run_at": "2026-12-16T12:15:00Z",
+   "note": "this run"
+  },
+  {
+   "date": "2026-12-15",
+   "task_id": "trig_019qHwwwhg4Vtf1pwGF3Ty6c",
+   "name": "Memoria Litterarum: backlog (nightly)",
+   "cron": "CRON_TZ=America/New_York 47 23 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-15T04:48:14.837094Z",
+   "finished_at": "2026-12-15T04:57:29.460650Z",
+   "duration_s": 555,
+   "failure_reason": null,
+   "next_run_at": "2026-12-16T04:47:53.770914Z"
+  }
+ ],
+ "current_state": [
+  {
+   "task_id": "trig_014N8aZBYDWyNU2XGqQuvXy4",
+   "name": "Morning brief",
+   "enabled": true,
+   "last_status": "SUCCEEDED",
+   "last_fired_at": "2026-12-15T07:46:20.141715Z",
+   "next_run_at": "2026-12-15T13:46:00Z"
+  },
+  {
+   "task_id": "trig_01K1cFzZpoSZeYXWVqg3Rd93",
+   "name": "Heartbeat",
+   "enabled": true,
+   "last_status": "SUCCEEDED",
+   "last_fired_at": "2026-12-15T01:16:32.960221Z",
+   "next_run_at": "2026-12-15T13:16:00Z"
+  },
+  {
+   "task_id": "trig_019TReW7jaoas2AR4FEd6QaG",
+   "name": "Memoria Litterarum: read the inbox",
+   "enabled": true,
+   "last_status": "SUCCEEDED",
+   "last_fired_at": "2026-12-15T02:54:34.272679Z",
+   "next_run_at": "2026-12-16T02:54:00Z"
+  },
+  {
+   "task_id": "trig_01UtzjzMpo61tHKajwzAvMDH",
+   "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "enabled": true,
+   "last_status": "SUCCEEDED",
+   "last_fired_at": "2026-12-14T12:55:26.650430Z",
+   "next_run_at": "2026-12-15T12:55:00Z"
+  },
+  {
+   "task_id": "trig_01JLHwErYKJggWwc7Qgsd2Yz",
+   "name": "Breve Matutinum: Gather (Claude)",
+   "enabled": true,
+   "last_status": "PENDING",
+   "last_fired_at": "2026-12-15T12:15:25.307954Z",
+   "next_run_at": "2026-12-16T12:15:00Z"
+  },
+  {
+   "task_id": "trig_019qHwwwhg4Vtf1pwGF3Ty6c",
+   "name": "Memoria Litterarum: backlog (nightly)",
+   "enabled": true,
+   "last_status": "SUCCEEDED",
+   "last_fired_at": "2026-12-15T04:48:14.837094Z",
+   "next_run_at": "2026-12-16T04:47:53.770914Z"
+  }
+ ],
+ "disabled_on_page_1": [
+  "Energy write-ups (on demand)",
+  "Recognitio Ordinis 2027 — daily proofreading",
+  "Memoria Litterarum: read the inbox (old, trig_01PWprHiXnh1gpj97cJjKbWt)",
+  "Tabula Mercatuum: market watch (half past)"
+ ],
+ "artifact_versions": {
+  "status": "not_reached",
+  "reason": "token budget"
+ },
+ "history_total": 154
+}

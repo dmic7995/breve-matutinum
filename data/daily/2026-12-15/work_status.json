@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-15",
+ "scheduled_tasks": {
+  "source": "list_triggers page 1, read this run",
+  "enabled": 6,
+  "enabled_names": [
+   "Morning brief",
+   "Heartbeat",
+   "Memoria Litterarum: read the inbox",
+   "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "Breve Matutinum: Gather (Claude)",
+   "Memoria Litterarum: backlog (nightly)"
+  ],
+  "failed_last_run": [],
+  "attention": [
+   "Tabula Mercatuum data/summary.json last updated 2026-12-03T22:41Z: both market-watch tasks are disabled, so the stored database lags; this run refreshed markets from Yahoo.",
+   "Energy coverage tracker wire has no rows since 3 Dec: the feed that fills it appears not to be running."
+  ],
+  "succeeded_since_last_brief": [
+   "Morning brief (2026-12-15 07:46Z, 5.6 min)",
+   "Heartbeat (2026-12-15 01:16Z, 2.3 min)",
+   "Memoria Litterarum: read the inbox (2026-12-15 02:54Z, 7.0 min)",
+   "Breve Matutinum: Watchdog & Fallback (Claude) (2026-12-14 12:55Z, 8.4 min)",
+   "Memoria Litterarum: backlog (nightly) (2026-12-15 04:48Z, 9.2 min)"
+  ],
+  "tasks": [
+   {
+    "name": "Morning brief",
+    "cron": "46 13 * * *",
+    "last": "SUCCEEDED",
+    "fired_at": "2026-12-15T07:46:20.141715Z",
+    "next_run_at": "2026-12-15T13:46:00Z"
+   },
+   {
+    "name": "Heartbeat",
+    "cron": "16 1,13,19 * * *",
+    "last": "SUCCEEDED",
+    "fired_at": "2026-12-15T01:16:32.960221Z",
+    "next_run_at": "2026-12-15T13:16:00Z"
+   },
+   {
+    "name": "Memoria Litterarum: read the inbox",
+    "cron": "CRON_TZ=America/New_York 54 21 * * *",
+    "last": "SUCCEEDED",
+    "fired_at": "2026-12-15T02:54:34.272679Z",
+    "next_run_at": "2026-12-16T02:54:00Z"
+   },
+   {
+    "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+    "cron": "CRON_TZ=America/New_York 55 7 * * *",
+    "last": "SUCCEEDED",
+    "fired_at": "2026-12-14T12:55:26.650430Z",
+    "next_run_at": "2026-12-15T12:55:00Z"
+   },
+   {
+    "name": "Breve Matutinum: Gather (Claude)",
+    "cron": "CRON_TZ=America/New_York 15 7 * * *",
+    "last": "PENDING",
+    "fired_at": "2026-12-15T12:15:25.307954Z",
+    "next_run_at": "2026-12-16T12:15:00Z"
+   },
+   {
+    "name": "Memoria Litterarum: backlog (nightly)",
+    "cron": "CRON_TZ=America/New_York 47 23 * * *",
+    "last": "SUCCEEDED",
+    "fired_at": "2026-12-15T04:48:14.837094Z",
+    "next_run_at": "2026-12-16T04:47:53.770914Z"
+   }
+  ]
+ },
+ "inbox_store": {
+  "file": "data/daily/2026-12-15/inbox_letters.json (written by the Memoria Litterarum feed)",
+  "generated_at": "2026-12-15T03:54-05:00",
+  "freshness": {
+   "last_run": "14 Dec 2026",
+   "last_backlog": "1 Dec 2026",
+   "newest_done": "2026-12-14T18:01",
+   "unread_left": 4317,
+   "read_total": 1454
+  }
+ },
+ "markets_store": {
+  "summary_updated_at": "2026-12-03T22:41:12Z",
+  "artifact_version": "1796337890-08bd",
+  "stale": true
+ },
+ "cursus_dashboard": {
+  "status": "not_reached",
+  "reason": "token budget"
+ },
+ "artifacts": {
+  "status": "not_reached",
+  "reason": "token budget"
+ },
+ "trackers": {
+  "status": "not_reached",
+  "reason": "token budget"
+ },
+ "recent_chats": {
+  "status": "not_reached",
+  "reason": "no recent-chats tool in unattended cloud run"
+ },
+ "library": {
+  "status": "not_reached",
+  "reason": "no device bridge in cloud run"
+ }
+}

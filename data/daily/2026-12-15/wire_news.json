@@ -1,0 +1,109 @@
+{
+ "built": "2026-12-15T07:30-05:00",
+ "sources": {
+  "wire": {
+   "name": "Energy coverage tracker wire",
+   "url": "https://claude.ai/artifact/97ac8676-a99e-4ca2-9542-41cd95972608",
+   "read": "query ts >= 2026-12-04",
+   "kept": 0,
+   "note": "No wire rows dated after 3 Dec."
+  },
+  "developments_challenges": {
+   "status": "not_reached",
+   "reason": "not read: token budget"
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in unattended cloud run"
+  },
+  "web_searches": {
+   "count": 4,
+   "queries": [
+    "Reuters oil prices December 15 2026",
+    "natural gas LNG news December 14 2026",
+    "drilling completions rig count Hart Energy Rigzone December 2026",
+    "Saxo Ole Hansen commodities crude oil COT December 2026 (home.saxo, extended)"
+   ],
+   "note": "Oil-price and gas/LNG searches returned no dated item since the last brief; the rig-count search found the Baker Hughes count of 11 Dec (not in yesterday's snapshot); Saxo's newest COT (14 Dec) was already in yesterday's snapshot."
+  },
+  "web_fetches": [
+   "https://boereport.com/2026/12/11/us-energy-firms-add-rigs-for-first-time-in-three-weeks-baker-hughes-says/",
+   "https://oilprice.com/Energy/Energy-General/U.S.-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html"
+  ],
+  "sp_global_mckinsey": {
+   "status": "not_reached",
+   "reason": "4-search cap"
+  },
+  "banks_other_than_saxo": {
+   "status": "not_reached",
+   "reason": "4-search cap"
+  },
+  "analysts_institutes": {
+   "status": "not_reached",
+   "reason": "4-search cap"
+  },
+  "company_outlooks": {
+   "status": "not_reached",
+   "reason": "4-search cap"
+  }
+ },
+ "market_note": "Monday 14 Dec (Yahoo, this run): WTI settled 77.52 (+0.41%), Brent 84.78 (+0.01%), Henry Hub 3.939 (-0.81%); gold -1.45%, silver -3.61%. S&P 500 -1.15%. Coverage movers: FRO −7.11%, LBRT −6.77%, HOS −3.95%; EROK +3.18%, AMPY +2.85%, LNG +1.55%. Overnight futures at gather time: Brent 82.48 (-2.71% vs settle), WTI 76.9 (-0.8%).",
+ "items": [
+  {
+   "id": "rig-2026-12-11",
+   "d": "2026-12-11",
+   "t": "12:19",
+   "tier": "Reuters",
+   "src": "Reuters (Scott DiSavino), via BOE Report",
+   "url": "https://boereport.com/2026/12/11/us-energy-firms-add-rigs-for-first-time-in-three-weeks-baker-hughes-says/",
+   "h": "US rig count edges up to 608, most since April 2024",
+   "s": "Baker Hughes counted 608 oil and gas rigs in the week to 11 Dec, up 1 on the week and 60 (11%) above a year earlier; oil rigs rose 2 to 472, gas rigs fell 1 to 126.",
+   "why": "Drilling still creeping up as crude falls bears on the services names (LBRT, KLXE, HP, NESR) and on gas supply for AR, RRC, EQT.",
+   "tk": [
+    "LBRT",
+    "KLXE",
+    "NESR",
+    "AR",
+    "RRC"
+   ],
+   "topic": "upstream",
+   "figures_source": "BOE Report reprint of the Reuters story"
+  },
+  {
+   "id": "frac-2026-12-11",
+   "d": "2026-12-11",
+   "t": "12:14",
+   "tier": "Other",
+   "src": "Oilprice.com (Julianne Geiger)",
+   "url": "https://oilprice.com/Energy/Energy-General/U.S.-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html",
+   "h": "Permian holds at 278 rigs; frac spreads slip to 185",
+   "s": "Permian rigs were unchanged at 278 (29 above a year ago) and the Primary Vision frac spread count fell 4 to 185 (12 above a year ago); EIA weekly crude output was 14.215 million bpd for the week to 4 Dec.",
+   "why": "Completion activity is the more direct read for LBRT and KLXE than the rig count.",
+   "tk": [
+    "LBRT",
+    "KLXE"
+   ],
+   "topic": "upstream",
+   "single_source": "frac spread count and Permian count: single source (Oilprice, lower tier)"
+  },
+  {
+   "id": "saxo-cot-2026-12-14",
+   "d": "2026-12-14",
+   "tier": "Analyst",
+   "src": "Saxo Bank, Ole Hansen, COT report",
+   "url": "https://www.home.saxo/content/articles/commodities/cot-commodity-exposure-hits-14-month-low-as-steady-dollar-positioning-masks-significant-rotations-14122026",
+   "h": "Speculative commodity exposure at a 14-month low",
+   "s": "Saxo's Monday COT note (headline as published, read only through search this run) reports commodity exposure at a 14-month low; details were summarized in yesterday's snapshot.",
+   "why": "Carried for context; no newer Saxo piece found.",
+   "tk": [],
+   "topic": "macro",
+   "carried": true
+  }
+ ],
+ "movers_without_news": [
+  "FRO −7.11% on 14 Dec, no item found",
+  "LBRT −6.77% on 14 Dec beyond the rig and frac counts, no company item found"
+ ],
+ "petroleum_engineering_note": "Rig and frac counts of 11 Dec are the only petroleum-engineering items found; no JPT, Rigzone, World Oil or Hart Energy item since the last brief surfaced in the one search allowed.",
+ "no_study_questions": true
+}
