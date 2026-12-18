@@ -1,0 +1,40 @@
+repo: dmic7995/breve-matutinum
+default_session_cap: 4
+shared_from_hub:
+  - name: axe-accessibility
+    source: dmic7995/ai-skills-library/.agents/skills/axe-accessibility/SKILL.md
+    models: [claude, gemini]
+
+skills:
+  - name: breve-daily-assemble
+    source: local
+    models: [claude, gemini]
+    triggers_files:
+      - BREVE_MATUTINUM_ARCHITECTURE.md
+      - tools/sync_daily_inputs.py
+      - tools/run_breve_agy.sh
+      - tools/render_pdf.mjs
+      - tools/add_desk_links.py
+      - tools/add_pdf_link.py
+    description: "Sync daily inputs, assemble Breve HTML/PDF (sync_daily_inputs.py, render_pdf.mjs), and link Energy Desk briefs. Do not use for deep equity memos or email scanning."
+    char_count: 163
+
+  - name: breve-theme-verify
+    source: local
+    models: [claude, gemini]
+    triggers_files:
+      - index.html
+      - tools/breve_comfort_theme.js
+      - tools/breve_energy_desk_bridge.js
+      - tools/desk_brief_links.js
+    description: "Fix Breve Marian Nocturne layout, table price alignment, iPad density, or run axe checks on index.html. Do not use for Cursus UI, gathering news, or Energy Desk data."
+    char_count: 166
+
+  - name: newsletter-review
+    source: dmic7995/ai-skills-library/.agents/skills/newsletter-review/SKILL.md
+    models: [claude, gemini, colibri]
+    triggers_files:
+      - data/
+      - CLAUDE_INSTRUCTIONS_BREVE_MATUTINUM.md
+    description: "Fact-check draft morning briefs or market notes against raw source snapshots before publishing. Do not use for generating new copy, PDF rendering, or citation formatting."
+    char_count: 170
