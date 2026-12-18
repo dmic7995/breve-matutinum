@@ -2,6 +2,17 @@
  "note": "The archive begins with the brief of 13 Nov 2026; earlier mornings were not saved as files. Prices are the prior session's closes (gold, WTI and silver front-month futures; US 10y Treasury yield).",
  "briefs": [
   {
+   "date": "2026-12-18",
+   "feast": "De ea, sp. (Feria VI Quatuor Temporum Adventus)",
+   "href": "data/archive/2026-12-18.html",
+   "gold": 3734.6,
+   "wti": 81.51,
+   "silver": 43.322,
+   "spx": 7196.6,
+   "us10y": 4.971,
+   "pdf": "pdf/2026-12-18.pdf"
+  },
+  {
    "date": "2026-12-15",
    "feast": "In Octava Conc. Immac. B.M.V., dm.; Comm. Feriæ",
    "href": "data/archive/2026-12-15.html",

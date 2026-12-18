@@ -1,30 +1,189 @@
 {
- "built": "2026-12-15T13:15Z",
- "from": "2026-12-09",
- "to": "2026-12-15",
+ "built": "2026-12-18T13:20Z",
+ "from": "2026-12-12",
+ "to": "2026-12-18",
  "sources": {
   "wire": {
    "name": "Energy coverage tracker wire",
    "where": "Energy coverage tracker, Reuters + X feed",
    "url": "https://claude.ai/artifact/97ac8676-a99e-4ca2-9542-41cd95972608",
-   "read": 830,
+   "read": 40,
    "kept": 0
   },
   "letters": {
    "name": "Memoria Litterarum",
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
-   "last_run": "14 Dec 2026",
-   "kept": 30
+   "last_run": "17 Dec 2026",
+   "kept": 9
   }
  },
  "rules": [
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Assembled locally via agy at 08:10 AM ET, 15 Dec: the tracker wire has no rows after 3 Dec, so non-letter items come from the gather’s searches (Reuters via BOE Report, Oilprice, Saxo); the letters were read to 14 Dec. A figure only one letter gives is marked (single source)."
+  "Built by Claude’s 7:55 fallback on 18 Dec: the tracker wire has no rows after 3 Dec, so the Reuters items come from the gather’s searches; the letters were read to 17 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
+  {
+   "id": "l20261217-nog",
+   "d": "2026-12-17",
+   "t": "",
+   "tier": "Letter",
+   "src": "AFE Leaks letter, 17 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream",
+   "h": "NOG swaps Texas barrels for New Mexico",
+   "s": "AFE Leaks has Northern Oil and Gas selling Reeves and Ward assets (about 6,600 b/d in 2027) for $406 million and buying New Mexico properties (about 2,750 b/d) for $194 million, with WTI above $80.",
+   "why": "Delaware Basin dealmaking bears on Permian land and services.",
+   "tk": [
+    "EROK",
+    "LBRT"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
+  {
+   "id": "l20261217-nrc",
+   "d": "2026-12-17",
+   "t": "",
+   "tier": "Letter",
+   "src": "Center on Global Energy Policy letter, 17 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#uranium",
+   "h": "Reactors stall on cost, not licences",
+   "s": "A CGEP review of 43 new-reactor applications since 2000 finds nearly all approved or withdrawn for economic reasons.",
+   "why": "The barrier for small reactors may be cost rather than the NRC.",
+   "tk": [
+    "NUCL"
+   ],
+   "topic": "power",
+   "also": []
+  },
+  {
+   "id": "l20261217-boe",
+   "d": "2026-12-17",
+   "t": "",
+   "tier": "Letter",
+   "src": "ING Economics letter, 17 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
+   "h": "ECB hikes, Bank of England holds",
+   "s": "The ECB raised its deposit rate 25 bp to 2.75%; the Bank of England held at 4% citing much lower energy prices.",
+   "why": "Tighter money into cheaper energy weighs on the smaller, indebted names.",
+   "tk": [
+    "CPK",
+    "BDCO"
+   ],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "oil-2026-12-16-eia",
+   "d": "2026-12-16",
+   "t": "12:55 ET",
+   "tier": "Reuters",
+   "src": "Reuters (New York), via The Korea Times",
+   "url": "https://koreatimes.co.kr/world/20261217/oil-climbs-over-3-on-surprise-us-crude-draw-middle-east-tanker-attacks",
+   "h": "Surprise US stock draw and Gulf tanker strikes lift crude 3%",
+   "s": "EIA counted a 2.1 million-barrel fall in US crude stocks to 422.5 million in the week to 11 Dec, against an expected 860,000-barrel rise; by midday Brent was up $3.06 (3.7%) at $86.23 and WTI up $2.38 (3.1%) at $78.46 (intraday, not settlements).",
+   "why": "Tanker attacks near Basra and in the Gulf bear on FRO's rates; the draw and the bounce off four-month lows bear on the refiners' feedstock (VLO, PSX, PARR) and the producers (APA, AMPY).",
+   "tk": [
+    "FRO",
+    "VLO",
+    "PSX",
+    "PARR",
+    "APA",
+    "AMPY"
+   ],
+   "topic": "crude",
+   "also": [
+    {
+     "src": "Reuters (Beijing/Singapore), via BOE Report, 16 Dec",
+     "url": "https://boereport.com/2026/12/16/oil-rebounds-on-us-inventory-draw-shipping-tensions/amp/",
+     "text": "Earlier on the 16th the API had reported a 1.43 million-barrel crude draw (gasoline +495,000 bbl, distillates +255,000 bbl), and Iraq's oil ministry confirmed a drone strike on a tanker loading near Basra; analysts cited China's lower November refinery throughput as a cap on the rebound."
+    },
+    {
+     "src": "The Merchant's News letter, 16 Dec",
+     "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+     "text": "Reading the G20 energy session, the letter says renewed tanker attacks this month are slowing the Hormuz flows that had returned in the autumn."
+    }
+   ]
+  },
+  {
+   "id": "oil-2026-12-16-iea-surplus",
+   "d": "2026-12-16",
+   "t": "12:55 ET",
+   "tier": "Reuters",
+   "src": "Reuters (New York), via The Korea Times",
+   "url": "https://koreatimes.co.kr/world/20261217/oil-climbs-over-3-on-surprise-us-crude-draw-middle-east-tanker-attacks",
+   "h": "IEA trims its 2026 surplus estimate to 2.5 million bpd",
+   "s": "The same report says the IEA now sees a 2026 surplus of 2.5 million barrels a day, down from 3.8 million, while India's November crude imports fell about 16% from October.",
+   "why": "A smaller glut is the counterweight to this week's four-month lows for the producers and tanker owners in the coverage (APA, AMPY, TTE, FRO).",
+   "tk": [
+    "APA",
+    "AMPY",
+    "TTE",
+    "FRO"
+   ],
+   "topic": "crude",
+   "also": [
+    {
+     "src": "OilPrice Intel letter, 15 Dec",
+     "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+     "text": "Oil had extended its losing streak on fears of a 2027 glut; Iraq has led recent Hormuz transits."
+    }
+   ]
+  },
+  {
+   "id": "l20261216-dallasfed",
+   "d": "2026-12-16",
+   "t": "",
+   "tier": "Letter",
+   "src": "AFE Leaks letter, 16 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream",
+   "h": "Producers plan 2027 on $73 WTI",
+   "s": "AFE Leaks reads the Dallas Fed Q4 survey: the average 2027 planning price is $73 WTI, $14 above 2026 budgets.",
+   "why": "A higher planning price is where rigs and crews would come back first.",
+   "tk": [
+    "LBRT",
+    "KLXE"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
+  {
+   "id": "l20261216-cera",
+   "d": "2026-12-16",
+   "t": "",
+   "tier": "Letter",
+   "src": "S&P Global letter, 16 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#policy",
+   "h": "CERA models a US power surplus",
+   "s": "S&P Global Energy CERA models slower data-center demand through 2035 after two years of heavy utility investment.",
+   "why": "It bears on gas-for-power demand.",
+   "tk": [
+    "WMB",
+    "CPK",
+    "LNG"
+   ],
+   "topic": "power",
+   "also": []
+  },
+  {
+   "id": "l20261215-socar",
+   "d": "2026-12-15",
+   "t": "",
+   "tier": "Letter",
+   "src": "AFE Leaks letter, 15 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream",
+   "h": "SOCAR buys into Haynesville; Expro takes Baker Hughes subsea",
+   "s": "SOCAR closed its $1.65 billion purchase of Comstock non-operated Haynesville interests on 12 Dec; Baker Hughes is selling its subsea business to Expro.",
+   "why": "Foreign capital in US gas bears on the gas producers.",
+   "tk": [
+    "AR",
+    "RRC"
+   ],
+   "topic": "gas",
+   "also": []
+  },
   {
    "id": "l20261214-rabobank",
    "d": "2026-12-14",
@@ -33,7 +192,7 @@
    "src": "GoldFix letter, 14 Dec",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
    "h": "Rabobank: the war premium is out of crude",
-   "s": "GoldFix’s evening digest relays a Rabobank note that oil fell as markets removed the war premium and began to price a 2027 slowdown.",
+   "s": "GoldFix relays a Rabobank note that oil fell as markets removed the war premium and priced a 2027 slowdown.",
    "why": "A lower floor for the barrel bears most on the producers.",
    "tk": [
     "APA",
@@ -41,650 +200,6 @@
     "TTE"
    ],
    "topic": "crude",
-   "also": []
-  },
-  {
-   "id": "l20261214-eu-gas-lng",
-   "d": "2026-12-14",
-   "t": "",
-   "tier": "Letter",
-   "src": "The Merchant's News, 14 Dec",
-   "url": "https://themerchantsnews.substack.com/p/europes-gas-fell-18-and-americas",
-   "h": "US LNG exports hit 12.06 Mt as EU storage falls to a seasonal low",
-   "s": "EU gas storage stands near 58% full (Germany ~45%), the lowest seasonal level since 2011, ahead of the 1 January Russian LNG ban, yet January TTF eased from €90.78 on 13 Nov to €74.67 on 11 Dec while Henry Hub climbed from $3.61 to $3.97 and US LNG exports hit a record 12.06 Mt in November, 9.33 Mt to Europe (single source).",
-   "why": "Record Atlantic LNG pull and firmer Henry Hub bear directly on US liquefaction, feedgas pipelines and gas producers.",
-   "tk": [
-    "LNG",
-    "AR",
-    "RRC",
-    "WMB",
-    "CPK",
-    "TTE"
-   ],
-   "topic": "gas",
-   "also": []
-  },
-  {
-   "id": "l20261214-variant",
-   "d": "2026-12-14",
-   "t": "",
-   "tier": "Letter",
-   "src": "Variant Perception, 14 Dec",
-   "url": "https://vperception.substack.com/p/a-liquidity-problem-not-a-growth",
-   "h": "Variant Perception: liquidity squeeze, not a growth slowdown",
-   "s": "Its US leading indicator points to above 2% annualized real growth in 1H 2027, ruling out a quick Fed pivot, with headline CPI leading indicator at 4.1% and core at 2.7% as China stops exporting disinflation (single source).",
-   "why": "Higher-for-longer real rates weigh on leveraged small-cap energy names and utility financing.",
-   "tk": [
-    "KLXE",
-    "BDCO",
-    "CPK",
-    "WMB"
-   ],
-   "topic": "macro",
-   "also": []
-  },
-  {
-   "id": "l20261214-silver-gold",
-   "d": "2026-12-14",
-   "t": "",
-   "tier": "Letter",
-   "src": "GoldFix, 14 Dec",
-   "url": "https://vblgoldfix.substack.com/p/founders-silver-backwardation-discussion",
-   "h": "Bullion-bank arbitrage explains paper silver drop amid physical tightness",
-   "s": "GoldFix explains that moving metal between New York and London lets bullion banks profit while paper prices fall, so the duration of backwardation matters more than its first appearance; a companion piece relays a SocGen study on gold’s 10-for-10 year-end seasonal and warns of crowding.",
-   "why": "Context for the metals selloff and the gold denominator in Tabula IV’s ÷ Gold column.",
-   "tk": [],
-   "topic": "macro",
-   "also": []
-  },
-  {
-   "id": "l20261214-prio",
-   "d": "2026-12-14",
-   "t": "",
-   "tier": "Letter",
-   "src": "Oil Investidor, 14 Dec",
-   "url": "https://oilinvestidor.substack.com/p/prio-finaliza-perfuracao-e-ja-inicia",
-   "h": "Brazilian producer PRIO completes a well and starts the next",
-   "s": "Oil Investidor reports that Brazilian offshore producer PRIO finished drilling a well and immediately began drilling another (details behind paywall).",
-   "why": "Offshore Brazilian development activity alongside Atlantic basin crude supply.",
-   "tk": [
-    "PRIO3"
-   ],
-   "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "l20261214-sp-fed-india",
-   "d": "2026-12-14",
-   "t": "",
-   "tier": "Letter",
-   "src": "S&P Global letter, 14 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
-   "h": "S&P: the Fed’s hike is not the last; India’s power demand at a record",
-   "s": "S&P Global Ratings says core PCE momentum is still inconsistent with 2%, and India’s power demand rose 10.9% on the year to 499 TWh in July–September, with a record 270 GW peak.",
-   "why": "Tighter money weighs on the small leveraged names; Indian demand bears on LNG buyers.",
-   "tk": [
-    "LNG",
-    "TTE"
-   ],
-   "topic": "macro",
-   "also": []
-  },
-  {
-   "id": "l20261214-ing-boe",
-   "d": "2026-12-14",
-   "t": "",
-   "tier": "Letter",
-   "src": "ING Economics letter, 14 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
-   "h": "ING expects a last Bank of England hike on 17 Dec",
-   "s": "ING sees a 25 bp hike to 4.25% on a 6–3 vote, and expects it to be the last of the cycle.",
-   "why": "Rates abroad set the dollar, which bears on TVK:CA in translation and on the commodity complex.",
-   "tk": [
-    "TVK:CA"
-   ],
-   "topic": "macro",
-   "also": []
-  },
-  {
-   "id": "l20261214-dollar",
-   "d": "2026-12-14",
-   "t": "",
-   "tier": "Letter",
-   "src": "Hedgeye letter, 14 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#fx",
-   "h": "The dollar at a cycle high, gold down 14% in three months",
-   "s": "Hedgeye has the dollar index up 0.6% on the week and 6.6% over three months, with EUR/USD down 7.2% and gold down 14.2%; Radomski puts the index at 105.84, its highest since March 2025.",
-   "why": "A strong dollar weighs on dollar-priced commodities and on Canadian earnings in translation.",
-   "tk": [
-    "TVK:CA"
-   ],
-   "topic": "macro",
-   "also": []
-  },
-  {
-   "id": "l20261214-datacentres",
-   "d": "2026-12-14",
-   "t": "",
-   "tier": "Letter",
-   "src": "Reuters Events letter, 14 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#power",
-   "h": "Data-centre builders move to the Midwest for power",
-   "s": "Reuters Events reports developers moving to the Midwest for land and faster grid connections, and investors saying AI demand helps small reactors only if build risk becomes clearer.",
-   "why": "Large new loads bear on gas-fired power and pipelines, and on reactor plans.",
-   "tk": [
-    "WMB",
-    "CPK",
-    "NUCL"
-   ],
-   "topic": "power",
-   "also": []
-  },
-  {
-   "id": "a20261214-saxo-cot",
-   "d": "2026-12-14",
-   "t": "",
-   "tier": "Analyst",
-   "src": "Saxo Bank, Ole Hansen",
-   "url": "https://www.home.saxo/content/articles/commodities/cot-commodity-exposure-hits-14-month-low-as-steady-dollar-positioning-masks-significant-rotations-14122026",
-   "h": "Funds hold the thinnest crude length in five months",
-   "s": "In the week to 8 Dec managed money trimmed its combined WTI and Brent net long by 55,600 contracts to 185,000, while its US gas net short grew to 289,000 contracts, near the 2020 record of 310,000.",
-   "why": "Little speculative crude length is left to sell for the producers; a crowded gas short bears on AR, RRC and LNG if weather or feedgas turns.",
-   "tk": [
-    "APA",
-    "AMPY",
-    "AR",
-    "RRC",
-    "LNG"
-   ],
-   "topic": "crude",
-   "also": []
-  },
-  {
-   "id": "l20261213-goldfix-ing",
-   "d": "2026-12-13",
-   "t": "",
-   "tier": "Letter",
-   "src": "GoldFix letter, 13 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#metals",
-   "h": "ING sees gold recovering through 2027",
-   "s": "GoldFix relays ING’s 2027 outlook, with gold averaging $4,500 and silver $54 in the fourth quarter of 2027 and the recovery starting before the Fed turns to cuts (single source).",
-   "why": "Sets the denominator of the ÷ Gold column against a rising path.",
-   "tk": [],
-   "topic": "macro",
-   "also": []
-  },
-  {
-   "id": "l20261213-chartstorm",
-   "d": "2026-12-13",
-   "t": "",
-   "tier": "Letter",
-   "src": "Weekly S&P500 ChartStorm letter, 13 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#equities",
-   "h": "S&P 500 leans on support near 7,000",
-   "s": "In the letter’s final edition Callum Thomas reads the index as resting on major support near 7,000, with the 200-day average turned to resistance while sentiment stays very bullish.",
-   "why": "The broad tape the energy names trade against after Thursday’s sell-off.",
-   "tk": [],
-   "topic": "macro",
-   "also": []
-  },
-  {
-   "id": "l20261213-ing-belgium",
-   "d": "2026-12-13",
-   "t": "",
-   "tier": "Letter",
-   "src": "ING Economics letter, 13 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro",
-   "h": "Belgium caretaker government pauses Engie nuclear talks",
-   "s": "ING reports Prime Minister Bart De Wever's resignation leaves a caretaker government, puts Belgian fiscal repair at risk, and pauses negotiations with Engie over taking over the nuclear fleet.",
-   "why": "European nuclear policy and sovereign risk stay sensitive to coalition politics.",
-   "tk": [
-    "NUCL"
-   ],
-   "topic": "power",
-   "also": []
-  },
-  {
-   "id": "l20261212-climate",
-   "d": "2026-12-12",
-   "t": "",
-   "tier": "Letter",
-   "src": "Climate Insiders letter, 12 Dec",
-   "url": "https://climateinsiders.substack.com/p/we-fund-r-and-d-china-scales-it",
-   "h": "French EPR buildouts underscore state-backed nuclear economics",
-   "s": "Yoann Berno notes France's six planned EPRs (about €100bn) rely 60% on state-backed Livret A loans and a 40-year €100/MWh contract, while Flamanville opened twelve years late at €13.2bn (about €23.7bn with financing, needing €138/MWh against a €70/MWh regulated price).",
-   "why": "Context on public financing and break-even power prices for nuclear developers.",
-   "tk": [
-    "NUCL"
-   ],
-   "topic": "power",
-   "also": []
-  },
-  {
-   "id": "l20261212-contrarian",
-   "d": "2026-12-12",
-   "t": "",
-   "tier": "Letter",
-   "src": "Contrarian Capitalist letter, 12 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
-   "h": "November CPI at 3.7% on the year; more hikes in view",
-   "s": "The letter reads the median dot as 50 bp more in 2027 and puts November CPI at 3.7% on the year, core 2.9%, with the BoJ expected to hike on 18 Dec.",
-   "why": "Rates bear on the utility and midstream names.",
-   "tk": [
-    "CPK",
-    "WMB",
-    "MPLX"
-   ],
-   "topic": "macro",
-   "also": [
-    {
-     "src": "Felder Report letter, 12 Dec",
-     "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
-     "text": "The long-run dot rose nearly 40 bp over two plots, a record six-month revision."
-    }
-   ]
-  },
-  {
-   "id": "l20261212-weeklystack",
-   "d": "2026-12-12",
-   "t": "",
-   "tier": "Letter",
-   "src": "Substack Weekly Stack letter, 12 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
-   "h": "Goldman sees a 2027 glut of about 2 million b/d",
-   "s": "An Oil Monitor post in the weekly digest relays Goldman’s view that supply will exceed demand by about 2 million b/d in 2027, with the IEA counting a 1.7 million b/d surplus this quarter (single source).",
-   "why": "The narrative turns from Gulf supply fear to oversupply.",
-   "tk": [
-    "APA",
-    "AMPY",
-    "TTE"
-   ],
-   "topic": "crude",
-   "also": []
-  },
-  {
-   "id": "l20261212-felder-rstar",
-   "d": "2026-12-12",
-   "t": "",
-   "tier": "Letter",
-   "src": "The Felder Report letter, 12 Dec",
-   "url": "https://mailchi.mp/thefelderreport/era-of-big-supply-shocks",
-   "h": "Fed long-run dot rises nearly 40 bp over two plots",
-   "s": "Jesse Felder notes the Fed's long-run dot rose nearly 40 bp in six months—a record revision—arguing central banks are adapting to secular inflation and leaving equities exposed to higher yields.",
-   "why": "Higher structural real rates bear on utility valuations and midstream financing costs.",
-   "tk": [
-    "CPK",
-    "WMB",
-    "MPLX"
-   ],
-   "topic": "macro",
-   "also": []
-  },
-  {
-   "id": "l20261212-hartnett",
-   "d": "2026-12-12",
-   "t": "",
-   "tier": "Letter",
-   "src": "GoldFix letter, 12 Dec",
-   "url": "https://vblgoldfix.substack.com/p/hartnett-everyone-is-hiding-on-cloud",
-   "h": "BofA Flow Show flags crowded complacency and hard-landing risk",
-   "s": "GoldFix previews Michael Hartnett's Flow Show note arguing investors are crowded into complacency with hard-landing risk underpriced.",
-   "why": "Positioning and recession tail risk frame broader energy demand sensitivity.",
-   "tk": [],
-   "topic": "macro",
-   "also": []
-  },
-  {
-   "id": "rig-2026-12-11",
-   "d": "2026-12-11",
-   "t": "12:19",
-   "tier": "Reuters",
-   "src": "Reuters (Scott DiSavino), via BOE Report",
-   "url": "https://boereport.com/2026/12/11/us-energy-firms-add-rigs-for-first-time-in-three-weeks-baker-hughes-says/",
-   "h": "US rig count edges up to 608, most since April 2024",
-   "s": "Baker Hughes counted 608 oil and gas rigs in the week to 11 Dec, up 1 on the week and 60 (11%) above a year earlier; oil rigs rose 2 to 472, gas rigs fell 1 to 126.",
-   "why": "Drilling still creeping up as crude falls bears on the services names (LBRT, KLXE, HP, NESR) and on gas supply for AR, RRC, EQT.",
-   "tk": [
-    "LBRT",
-    "KLXE",
-    "NESR",
-    "AR",
-    "RRC"
-   ],
-   "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "l20261211-afe",
-   "d": "2026-12-11",
-   "t": "",
-   "tier": "Letter",
-   "src": "AFE Leaks letter, 11 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
-   "h": "Chevron plans less onshore spending for 2027",
-   "s": "Chevron's 2027 plan puts about $5B in the Permian, DJ and Bakken, 15% less, within $18.5-19.5B of capex at $85 Brent; EOG paid $203M for Lee County Eagle Ford wells; January gas rose 8.9% to $3.974 (single source).",
-   "why": "Less major onshore spend bears on services and Permian land.",
-   "tk": [
-    "KLXE",
-    "LBRT",
-    "EROK",
-    "AR",
-    "RRC"
-   ],
-   "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "l20261211-cgep",
-   "d": "2026-12-11",
-   "t": "",
-   "tier": "Letter",
-   "src": "CGEP letter, 11 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#policy",
-   "h": "Permitting law turns to who pays for large loads",
-   "s": "CGEP notes the BAAJA permitting overhaul was signed on 3 Dec and examines how grid operators will connect and charge data centres and other large loads.",
-   "why": "Bears on pipeline and power builders.",
-   "tk": [
-    "WMB",
-    "MPLX"
-   ],
-   "topic": "power",
-   "also": []
-  },
-  {
-   "id": "l20261211-contrarian",
-   "d": "2026-12-11",
-   "t": "",
-   "tier": "Letter",
-   "src": "Contrarian Capitalist letter, 11 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
-   "h": "US crude output set a record in 2026",
-   "s": "Citing the EIA, US output averaged a record 13.9 MMb/d in 2026 with 14.3 MMb/d forecast for 2027 and a weekly peak of 14.215 MMb/d in early December.",
-   "why": "Record supply is the backdrop for producers and Gulf Coast refiners.",
-   "tk": [
-    "APA",
-    "AMPY",
-    "PSX",
-    "VLO"
-   ],
-   "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "l20261211-merchant",
-   "d": "2026-12-11",
-   "t": "",
-   "tier": "Letter",
-   "src": "The Merchant's News letter, 11 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
-   "h": "Asian buyers absorbed the war's lost barrels",
-   "s": "Prandelli argues the war removed up to 16 MMb/d and about 775 M bbl were never replaced, with world oil use down 2.6% in 2026, mostly naphtha in Korea, Taiwan and Japan; Goldman counts about 2 bn bbl of lost Gulf output March-October (single source).",
-   "why": "Demand that went missing may not return as tanker cargoes.",
-   "tk": [
-    "FRO",
-    "VLO",
-    "PSX"
-   ],
-   "topic": "crude",
-   "also": []
-  },
-  {
-   "id": "l20261211-oilprice",
-   "d": "2026-12-11",
-   "t": "",
-   "tier": "Letter",
-   "src": "OilPrice letter, 11 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
-   "h": "Peace hopes take the war premium out of crude",
-   "s": "OilPrice ties Brent's fall of about 7% on the week, to near $84, to Netanyahu's ouster and a House Iran vote, and notes the IEA's 2027 surplus estimate cut to 2.5 MMb/d from 3.8 MMb/d (single source).",
-   "why": "Producers carry the price directly.",
-   "tk": [
-    "APA",
-    "AMPY",
-    "TTE"
-   ],
-   "topic": "crude",
-   "also": [
-    {
-     "src": "AFE Leaks letter, 11 Dec",
-     "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
-     "text": "IEA cut 2027 supply by 1.3 MMb/d to 106.9 MMb/d; EIA showed a 2.4 MMbbl crude build to 424.6 MMbbl."
-    }
-   ]
-  },
-  {
-   "id": "l20261211-spglobal",
-   "d": "2026-12-11",
-   "t": "",
-   "tier": "Letter",
-   "src": "S&P Global letter, 11 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#policy",
-   "h": "India eases Chinese tanker charter limits; infrastructure debt heads for a record",
-   "s": "S&P Global reports India loosened charter restrictions on Chinese vessels for state refiners, infrastructure-debt fundraising is heading for a record after Ares's $7.2 billion fund VI close on 7 Dec, COP31 in Turkey ended without a formal pact, and bank stocks fell on the Fed's 25 bp hike.",
-   "why": "Vessel charter rules bear on crude tanker tonnage; infrastructure debt bears on midstream financing.",
-   "tk": [
-    "FRO",
-    "WMB",
-    "MPLX"
-   ],
-   "topic": "tankers",
-   "also": []
-  },
-  {
-   "id": "a20261211-saxo",
-   "d": "2026-12-11",
-   "t": "",
-   "tier": "Analyst",
-   "src": "Saxo Bank, 11 Dec",
-   "url": "https://www.home.saxo/en-mena/content/articles/commodities/commodities-weekly-hawkish-fed-thinning-liquidity-and-the-search-for-peak-dollar-11122026",
-   "h": "Diesel slides to a five-month low as US gas leads December",
-   "s": "Ole Hansen has Brent below $85 at August lows, London gasoil near $135 a barrel, almost 40% under its September peak, and US natural gas up 15% in December while European gas fell 12%.",
-   "why": "Cheaper diesel narrows refiners' margins; firmer Henry Hub bears on the gas producers.",
-   "tk": [
-    "VLO",
-    "PSX",
-    "PARR",
-    "AR",
-    "RRC",
-    "LNG"
-   ],
-   "topic": "refining",
-   "also": []
-  },
-  {
-   "id": "w20261211-iea-omr",
-   "d": "2026-12-11",
-   "t": "",
-   "tier": "Other",
-   "src": "IEA Oil Market Report, 11 Dec",
-   "url": "https://www.iea.org/reports/oil-market-report-december-2026",
-   "h": "IEA sees surplus into 2027",
-   "s": "The IEA has 2027 demand rising 2.2 mb/d to 104.4 mb/d against supply up 5.6 mb/d to 106.9 mb/d, and OECD stocks up 13 mb in November despite a 20 mb government draw.",
-   "why": "A longer surplus bears on the producers and on tanker volumes.",
-   "tk": [
-    "APA",
-    "AMPY",
-    "AR",
-    "RRC",
-    "FRO"
-   ],
-   "topic": "crude",
-   "also": []
-  },
-  {
-   "id": "w20261211-ogj-rigs",
-   "d": "2026-12-11",
-   "t": "",
-   "tier": "Other",
-   "src": "Oil & Gas Journal, 11 Dec",
-   "url": "https://www.ogj.com/drilling-production/news/55424710/canada-rig-count-up-us-numbers-flat",
-   "h": "US rigs hold at 607; Canada adds eight",
-   "s": "Baker Hughes counted 607 US rigs in the week to 11 Dec, unchanged, with 470 oil and 127 gas, and 237 in Canada, up 8.",
-   "why": "The activity backdrop for drillers and service names.",
-   "tk": [
-    "HP",
-    "LBRT",
-    "KLXE",
-    "NESR"
-   ],
-   "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "frac-2026-12-11",
-   "d": "2026-12-11",
-   "t": "12:14",
-   "tier": "Other",
-   "src": "Oilprice.com (Julianne Geiger)",
-   "url": "https://oilprice.com/Energy/Energy-General/U.S.-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html",
-   "h": "Permian holds at 278 rigs; frac spreads slip to 185",
-   "s": "Permian rigs were unchanged at 278 (29 above a year ago) and the Primary Vision frac spread count fell 4 to 185 (12 above a year ago); EIA weekly crude output was 14.215 million bpd for the week to 4 Dec.",
-   "why": "Completion activity is the more direct read for LBRT and KLXE than the rig count.",
-   "tk": [
-    "LBRT",
-    "KLXE"
-   ],
-   "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "l20261210-afe",
-   "d": "2026-12-10",
-   "t": "",
-   "tier": "Letter",
-   "src": "AFE Leaks letter, 10 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream",
-   "h": "Two Woodford wells top the Permian cost table",
-   "s": "Mewbourne's two Winkler County Woodford wells cost $22.4M and $22.1M, about $2,160 and $2,135 per completed foot, the costliest of 22 Permian Barnett/Woodford wells since Jan 2025 in AFE Leaks data (single source).",
-   "why": "Deep, costly gas wells bear on service demand per well.",
-   "tk": [
-    "LBRT",
-    "KLXE"
-   ],
-   "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "l20261210-cpi",
-   "d": "2026-12-10",
-   "t": "",
-   "tier": "Letter",
-   "src": "ING Economics letter, 10 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro",
-   "h": "Energy drags November CPI lower",
-   "s": "November US CPI fell 0.1% m/m on lower energy prices while core rose 0.2%; ING expects the headline to fall again in December.",
-   "why": "Falling energy inflation against a hiking Fed sets the rate backdrop.",
-   "tk": [
-    "CPK",
-    "MPLX"
-   ],
-   "topic": "macro",
-   "also": []
-  },
-  {
-   "id": "l20261210-delve",
-   "d": "2026-12-10",
-   "t": "",
-   "tier": "Letter",
-   "src": "Delve letter, 10 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#policy",
-   "h": "Permitting reform starts a 180-day clock",
-   "s": "Delve reads the newly signed permitting law as the start of a 180-day rulemaking window, with court challenges already in preparation.",
-   "why": "Pipeline and terminal projects wait on the rules.",
-   "tk": [
-    "WMB",
-    "LNG"
-   ],
-   "topic": "macro",
-   "also": []
-  },
-  {
-   "id": "l20261210-ingm",
-   "d": "2026-12-10",
-   "t": "",
-   "tier": "Letter",
-   "src": "ING Economics letter, 10 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
-   "h": "ING sees energy prices falling in 2027",
-   "s": "ING's monthly expects energy prices to fall in 2027 as supply recovers, with the Persian Gulf the main risk, and pencils in one more Fed hike in 2027 (single source).",
-   "why": "A lower 2027 barrel falls hardest on the producers.",
-   "tk": [
-    "APA",
-    "AMPY"
-   ],
-   "topic": "crude",
-   "also": []
-  },
-  {
-   "id": "l20261210-jpm",
-   "d": "2026-12-10",
-   "t": "",
-   "tier": "Letter",
-   "src": "J.P. Morgan letter, 10 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro",
-   "h": "J.P. Morgan stays constructive for 2027",
-   "s": "J.P. Morgan's 2027 outlook expects above-potential growth and continued M&A after a record year for mega-deals.",
-   "why": "Backdrop for equity risk appetite.",
-   "tk": [],
-   "topic": "macro",
-   "also": []
-  },
-  {
-   "id": "w20261209-n1",
-   "d": "2026-12-09",
-   "t": "",
-   "tier": "Reuters",
-   "src": "Reuters via New Straits Times, 9 Dec",
-   "url": "https://www.nst.com.my/amp/business/economy/2026/12/1595311/oil-edges-lower-us-crude-and-fuel-inventories-rise",
-   "h": "Inventory builds lean on crude as Hormuz risk lingers",
-   "s": "API data showed US crude stocks up 2.23 million barrels in the week to 4 Dec against a poll of about 1.3 million, with gasoline up 5.15 million and distillates up 5.06 million; Brent traded at $90.53 early on 9 Dec.",
-   "why": "Product builds of that size weigh on refining margins.",
-   "tk": [
-    "PSX",
-    "VLO",
-    "PARR"
-   ],
-   "topic": "crude",
-   "also": [
-    {
-     "src": "AFE Leaks letter, 9 Dec",
-     "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
-     "text": "Brent settled at $90.75 and WTI at $82.29 on 8 Dec after Monday's lowest closes since 23 Nov, on Houthi strikes on a Saudi gas facility and new US sanctions on Iran-oil shipping."
-    }
-   ]
-  },
-  {
-   "id": "l20261209-cgep",
-   "d": "2026-12-09",
-   "t": "",
-   "tier": "Letter",
-   "src": "Center on Global Energy Policy letter, 9 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#policy",
-   "h": "A Russia-Ukraine energy ceasefire looks unlikely",
-   "s": "Richard Nephew argues US efforts to force a Russia-Ukraine energy ceasefire have failed as Washington's leverage weakened.",
-   "why": "Keeps European gas tight.",
-   "tk": [
-    "TTE",
-    "LNG"
-   ],
-   "topic": "gas",
-   "also": []
-  },
-  {
-   "id": "l20261209-fed",
-   "d": "2026-12-09",
-   "t": "",
-   "tier": "Letter",
-   "src": "ING Economics letter, 9 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
-   "h": "Fed raises rates to 4.00–4.25%",
-   "s": "The FOMC raised rates 25bp to 4.00–4.25% unanimously, with projections implying two or three more hikes next year; ING expects inflation to surprise lower.",
-   "why": "Rate-sensitive names feel the tightening.",
-   "tk": [
-    "CPK",
-    "MPLX"
-   ],
-   "topic": "macro",
    "also": []
   }
  ]
