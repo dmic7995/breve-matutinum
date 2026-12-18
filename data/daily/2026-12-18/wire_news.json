@@ -1,0 +1,108 @@
+{
+ "built": "2026-12-18T07:30-05:00",
+ "sources": {
+  "wire": {
+   "name": "Energy coverage tracker wire",
+   "url": "https://claude.ai/artifact/97ac8676-a99e-4ca2-9542-41cd95972608",
+   "read": "newest 40 rows by ts",
+   "kept": 0,
+   "note": "Newest wire row is dated 2026-12-03T21:45Z; nothing since the last brief."
+  },
+  "developments_challenges": {
+   "status": "not_reached",
+   "reason": "not read: token budget"
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in unattended cloud run"
+  },
+  "web_searches": {
+   "count": 4,
+   "queries": [
+    "Reuters oil prices December 17 2026",
+    "natural gas LNG news December 17 2026",
+    "refinery drilling rig count completions news December 2026",
+    "oil prices jump stocks rally Thursday December 17 2026"
+   ],
+   "note": "Cap of 4 used; none left for Saxo, banks, analysts, S&P Global or McKinsey. Gas/LNG and rig-count searches turned up nothing dated since the last brief that could be confirmed without further fetches."
+  },
+  "web_fetches": [
+   "https://boereport.com/2026/12/16/oil-rebounds-on-us-inventory-draw-shipping-tensions/amp/",
+   "https://koreatimes.co.kr/world/20261217/oil-climbs-over-3-on-surprise-us-crude-draw-middle-east-tanker-attacks"
+  ],
+  "sp_global_mckinsey": {
+   "status": "not_reached",
+   "reason": "search cap"
+  },
+  "banks_other_than_saxo": {
+   "status": "not_reached",
+   "reason": "search cap"
+  },
+  "saxo": {
+   "status": "not_reached",
+   "reason": "search cap"
+  },
+  "analysts_institutes": {
+   "status": "not_reached",
+   "reason": "search cap"
+  },
+  "company_outlooks": {
+   "status": "not_reached",
+   "reason": "search cap"
+  }
+ },
+ "items": [
+  {
+   "id": "oil-2026-12-16-eia",
+   "d": "2026-12-16",
+   "t": "12:55 ET",
+   "tier": "Reuters",
+   "src": "Reuters (New York), via The Korea Times",
+   "url": "https://koreatimes.co.kr/world/20261217/oil-climbs-over-3-on-surprise-us-crude-draw-middle-east-tanker-attacks",
+   "h": "Surprise US stock draw and Gulf tanker strikes lift crude 3%",
+   "s": "EIA counted a 2.1 million-barrel fall in US crude stocks to 422.5 million in the week to 11 Dec, against an expected 860,000-barrel rise; by midday Brent was up $3.06 (3.7%) at $86.23 and WTI up $2.38 (3.1%) at $78.46 (intraday, not settlements).",
+   "why": "Tanker attacks near Basra and in the Gulf bear on FRO's rates; the draw and the bounce off four-month lows bear on the refiners' feedstock (VLO, PSX, PARR) and the producers (APA, AMPY).",
+   "tk": [
+    "FRO",
+    "VLO",
+    "PSX",
+    "PARR",
+    "APA",
+    "AMPY"
+   ],
+   "topic": "crude",
+   "also": [
+    {
+     "src": "Reuters (Beijing/Singapore), via BOE Report, 16 Dec",
+     "url": "https://boereport.com/2026/12/16/oil-rebounds-on-us-inventory-draw-shipping-tensions/amp/",
+     "text": "Earlier on the 16th the API had reported a 1.43 million-barrel crude draw (gasoline +495,000 bbl, distillates +255,000 bbl), and Iraq's oil ministry confirmed a drone strike on a tanker loading near Basra; analysts cited China's lower November refinery throughput as a cap on the rebound."
+    }
+   ]
+  },
+  {
+   "id": "oil-2026-12-16-iea-surplus",
+   "d": "2026-12-16",
+   "t": "12:55 ET",
+   "tier": "Reuters",
+   "src": "Reuters (New York), via The Korea Times",
+   "url": "https://koreatimes.co.kr/world/20261217/oil-climbs-over-3-on-surprise-us-crude-draw-middle-east-tanker-attacks",
+   "h": "IEA trims its 2026 surplus estimate to 2.5 million bpd",
+   "s": "The same report says the IEA now sees a 2026 surplus of 2.5 million barrels a day, down from 3.8 million, while India's November crude imports fell about 16% from October.",
+   "why": "A smaller glut is the counterweight to this week's four-month lows for the producers and tanker owners in the coverage (APA, AMPY, TTE, FRO).",
+   "tk": [
+    "APA",
+    "AMPY",
+    "TTE",
+    "FRO"
+   ],
+   "topic": "crude",
+   "also": []
+  }
+ ],
+ "market_note": "Yahoo daily bars (markets.json) show WTI +4.05% to 81.51 and Brent +4.04% to 89.66 on 17 Dec, with the S&P 500 +3.19% and gold +2.63%; this run found no dated report explaining the 17 Dec session. Before the bell (07:07 ET) WTI 80.08 (−1.75%) and Brent 87.08 (−2.88%).",
+ "movers_without_news": [
+  "17 Dec rally in crude (WTI +4.05%, Brent +4.04%), the S&P 500 (+3.19%) and gold (+2.63%): no confirmed report found within the search cap; a headline 'US stocks jump to their best day in 2 months on hopes for a deal to get crude flowing globally again' (wdef.com, undated in the result) was seen but not opened."
+ ],
+ "petroleum_engineering_note": "No new rig-count or completions item since the 11 Dec Baker Hughes count (608) already reported; next Baker Hughes count due today.",
+ "no_study_questions": true
+}

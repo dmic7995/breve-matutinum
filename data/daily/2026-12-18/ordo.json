@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-18",
+ "weekday": "Feria VI",
+ "line_as_printed": "18 Fri | De ea, sp. | | QT mark fish | n63 (43%)",
+ "source": "docs/ordo-academicum-2026-27.md (December 2026), read this run",
+ "feast": "De ea (Feria VI Quatuor Temporum Adventus)",
+ "rank": "sp.",
+ "feast_gloss": "Ember Friday of Advent; simple. The Missale Romanum 1922 gives the day its own Mass (Prope es tu), station at the Twelve Apostles: see saint_mass.json.",
+ "commemorations": [],
+ "commemorations_note": "None printed in the Ordo line. The Missal's rubric for the day: 'Orationes pro diversitate Temporum assignatae, ut in Dominica I Adventus'.",
+ "marks": [
+  "QT",
+  "mark",
+  "fish"
+ ],
+ "marks_display": [
+  "Quatuor Tempora",
+  "Episcopus",
+  "Abstinentia"
+ ],
+ "strip": "n63",
+ "notes": [],
+ "day_type": "class day (n63); Ember Friday, abstinence",
+ "day_class": "HEAVY (four classes, 5 h: Cantus, Pronuntiatio, Historia Eccl. IV, and the two-hour SS: Actus App. & Galat.)",
+ "horarium": "A. Horarium infra Hebdomadam",
+ "horarium_times": "5:20 Surgunt omnes · 6:00 Prima · 6:30 Meditatio · 7:05 Missa lecta · 8:00 Jentaculum · 9:00, 10:00, 11:00 Cursus · 12:00 Sermo Asceticus · 12:40 Prandium · 2:00, 3:00, 4:00 Cursus · 5:00 Vesperæ/Rosarium · 6:00 Cœna · 7:00 Recreatio · 7:55 Magnum Silentium · 8:00 Completorium · 9:30 Omnes in cubiculis · 10:00 Extinctio lampadarum.",
+ "rosary_tonight": true,
+ "rosary_note": "Horarium A lists Vesperæ/Rosarium at 5:00.",
+ "classes_today": [
+  {
+   "time": "9:00–9:50",
+   "course": "Cantus",
+   "magister": "Despósito",
+   "aula": "B",
+   "tracker": null
+  },
+  {
+   "time": "10:00–10:50",
+   "course": "Pronuntiatio L. Latinae",
+   "magister": "Despósito",
+   "aula": "B",
+   "tracker": null
+  },
+  {
+   "time": "11:00–11:50",
+   "course": "Historia Eccl. IV",
+   "magister": "Petrizzi",
+   "aula": "B",
+   "tracker": "Darras Church History Tracker"
+  },
+  {
+   "time": "15:00–16:50",
+   "course": "SS: Actus App. & Galat.",
+   "magister": "Fliess",
+   "aula": "A",
+   "tracker": "Acts of the Apostles Tracker"
+  }
+ ],
+ "classes_rule": "Strip counter n63: class day; Friday table from the skill's Horarium Academicum.",
+ "tracker_next_items": {
+  "status": "not_reached",
+  "reason": "Darras and Acts trackers not read (token budget)"
+ },
+ "exam_today": [],
+ "exam_note": "Examina section ended after Fri 11 Dec 2026.",
+ "labores_sabbati": {
+  "applies": "Sat 19 Dec 2026 (tomorrow; not VAC or RET). Friday preview.",
+  "source": "docs/labores-sabbati.md, read this run",
+  "role": "Overseer/Helper (Lead), over all four tasks (listed as Michael)",
+  "window": "report by 9:45 at the latest; pause at 12:15 for lunch; unfinished chores in the 1:00–4:55 recreation",
+  "teams": {
+   "A. Cars & Amenities": "He, Morejon",
+   "B. Hallways & Classrooms": "Halbe",
+   "C. Refectory & Lounge": "Brockman, Goldbach",
+   "D. Supply, Laundry, and Tool Rooms": "Cicala"
+  },
+  "duties": {
+   "A": [
+    "Clean assigned vehicles (Mission Vehicles compulsory)",
+    "Arrange & clean (mop if needed) Rec Room & Pantry",
+    "Clean & restock restrooms and relevant amenities"
+   ],
+   "B": [
+    "Dust relics and pictures/picture frames",
+    "Vacuum hallways and clean stairs (mop if needed)",
+    "Vacuum classrooms and clean boards (IT Room)"
+   ],
+   "C": [
+    "Dust & arrange lounge & refectory (clean toasters, cabinets, etc.)",
+    "Mop and sweep lounge & refectory",
+    "Collect and dispose of building trash"
+   ],
+   "D": [
+    "Tally and replace supply requirements and stocks",
+    "Mop/sweep laundry room & clean laundry appliances",
+    "Clean and organize tool room"
+   ]
+  },
+  "floating": "Any task, once finished: check building perimeter OR tidy and set up guest rooms OR collect and dispose of building trash",
+  "protocol": [
+   "Chores begin as soon as breakfast chores end (report latest by 9:45 am).",
+   "Finish your chores first before helping others.",
+   "Chores pause at 12:15 pm; complete any remaining in the afternoon."
+  ],
+  "standing_roles": "Sacristy: Halm (Lead), Fisher, Walsh · Saturday Lunch Cook: Pawlowski (Lead), Mastroianni · Library: Soo (Lead) · Kitchen: Tirona (Lead)",
+  "tomorrow_marks": "Ember Saturday (QT), mark, fish; comm. In Vigilia S. Thomæ Ap. antic."
+ },
+ "milestones_next": [
+  {
+   "date": "2026-12-22",
+   "event": "Dies feriales (Tue 22 – Fri 25 Dec)",
+   "days_until": 4,
+   "class_days_left_before": 1,
+   "class_days_note": "Mon 21 Dec (n64), after today"
+  },
+  {
+   "date": "2026-12-26",
+   "event": "Feriæ incipiunt (Christmas vacation)",
+   "days_until": 8
+  },
+  {
+   "date": "2027-01-07",
+   "event": "Seminaristæ redeunt ante 16:00",
+   "days_until": 20
+  }
+ ],
+ "counters": {
+  "year_instructional_day": 63,
+  "year_total": 147,
+  "year_pct": 43,
+  "note": "Printed today as n63 (43%).",
+  "trimester": "Trimestre II, days 53–100 (3 Dec – 26 Feb): today is day 11 of 48",
+  "instructional_days_left_in_trimester": 37,
+  "instructional_days_left_note": "after today",
+  "trimester_end": "Fri 26 Feb 2027, Cessant cursus 2ⁱ trimestris (day 100/147)",
+  "classes_resume_after_vacation": "Fri 8 Jan 2027 (day 65)"
+ },
+ "tomorrow": {
+  "date": "2026-12-19",
+  "line_as_printed": "19 Sat | De eo, sp. | In Vigilia S. Thomæ Ap. antic. | QT mark fish |",
+  "day_type": "Saturday; Ember Saturday, abstinence",
+  "horarium": "C. Horarium in Diebus Festivis et Sabbatis (no Rosary on Saturdays except at I Vespers of first-class feasts)",
+  "classes": [],
+  "chores": "Labores Sabbati 9:45–12:15 (see labores_sabbati)"
+ },
+ "week_ahead_marks": "Sat 19 QT mark fish (comm. Vigil of St Thomas, anticipated); Sun 20 Dom. IV Adventus (mark); Mon 21 S. Thomæ Ap., d. IIæ cl. (n64 (44%)); Tue 22 S. Franciscæ Xaveriæ Cabrini, FER; Wed 23 FER; Thu 24 Vigil of the Nativity (mark fish), FER; Fri 25 Nativity, FER.",
+ "hebdomada_monday": false
+}
