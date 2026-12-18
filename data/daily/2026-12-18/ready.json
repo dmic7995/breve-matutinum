@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-18",
+ "timezone": "America/New_York",
+ "gathered_at": "2026-12-18T07:20:48-05:00",
+ "gathered_by": "claude",
+ "files": ["ordo.json","calendar.json","saint_mass.json","markets.json","inbox_letters.json","wire_news.json","work_status.json","task_runs.json"],
+ "headline_hint": "Ember Friday, four classes; crude +4% on 17 Dec (WTI 81.51), lower before the bell",
+ "unreachable": [
+  "calendar (unattended cloud run)",
+  "Energy coverage tracker wire (no rows since 3 Dec)",
+  "Energy tracker developments/Challenges (token budget)",
+  "X timelines (no browser in cloud run)",
+  "S&P Global, McKinsey, Saxo and the other banks, analysts, company outlooks (4-search cap)",
+  "Dated report on the 17 Dec oil/stock rally (not found within search cap)",
+  "US 2y, UK, JGB and EA yields (stale stored values)",
+  "WCS (no OILPRICEAPI_KEY)",
+  "Tabula Mercatuum summary.json stale (3 Dec); markets refreshed from Yahoo",
+  "Cursus dashboard, Darras and Acts trackers, artifact list, recent chats, library (token budget / no device)",
+  "list_triggers later pages and artifact version labels (token budget)"
+ ]
+}
