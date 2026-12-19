@@ -1,0 +1,113 @@
+{
+ "built": "2026-12-19T07:19:40-05:00",
+ "sources": {
+  "wire": {
+   "name": "Energy coverage tracker wire",
+   "url": "https://claude.ai/artifact/97ac8676-a99e-4ca2-9542-41cd95972608",
+   "read": "newest 30 rows by ts",
+   "kept": 0,
+   "note": "Newest row 2026-12-03T21:45Z: no rows since the last brief."
+  },
+  "developments_challenges": {
+   "status": "not_reached",
+   "reason": "not read: token budget"
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in unattended cloud run"
+  },
+  "web_searches": {
+   "count": 4,
+   "queries": [
+    "oil prices settle Friday December 18 2026 Brent WTI",
+    "Baker Hughes rig count December 18 2026",
+    "natural gas LNG prices news December 18 2026",
+    "Ole Hansen commodities weekly December 2026 (home.saxo, extended)"
+   ]
+  },
+  "web_fetches": [
+   "https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/",
+   "https://rbnenergy.com/daily-posts/analyst-insight/us-rig-count-edges-one-607-anadarko-leads-gain",
+   "https://pgjonline.com/news/2026/december/27mmbtu-asia-spot-lng-prices-slip-as-supply-rises-eu-storage-at-decade-low",
+   "https://www.home.saxo/content/articles/commodities/commodity-outlook-2027-16122026",
+   "https://www.home.saxo/content/articles/commodities/cot-commodity-exposure-hits-14-month-low-as-steady-dollar-positioning-masks-significant-rotations-14122026"
+  ],
+  "sp_global_mckinsey": {
+   "status": "not_reached",
+   "reason": "search cap"
+  },
+  "banks_other_than_saxo": {
+   "status": "not_reached",
+   "reason": "search cap"
+  },
+  "analysts_institutes": {
+   "status": "not_reached",
+   "reason": "search cap"
+  },
+  "company_outlooks": {
+   "status": "not_reached",
+   "reason": "search cap"
+  }
+ },
+ "items": [
+  {
+   "id": "saxo-outlook-2027",
+   "d": "2026-12-16",
+   "tier": "Analyst",
+   "src": "Saxo Bank (Ole Hansen), Commodity outlook 2027",
+   "url": "https://www.home.saxo/content/articles/commodities/commodity-outlook-2027-16122026",
+   "h": "Saxo's 2027 outlook sees Brent easing into a $70–90 band",
+   "s": "Hansen expects Brent to drift into a USD 70–90 range, still above pre-war levels, citing the IEA's cut of its 2027 surplus forecast to about 2.5 mb/d; he sees TTF downside from a curve near EUR 60/MWh this summer, gold possibly back to USD 4,000 early in 2027, and prefers copper among industrial metals.",
+   "why": "Frames the barrel and gas price deck behind the refiners, producers and LNG names in the coverage; a view, not a forecast of this brief.",
+   "tk": [
+    "LNG",
+    "TTE",
+    "APA",
+    "AR",
+    "RRC"
+   ],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "saxo-cot-2026-12-08",
+   "d": "2026-12-14",
+   "tier": "Analyst",
+   "src": "Saxo Bank (Ole Hansen), COT report (week to 8 Dec)",
+   "url": "https://www.home.saxo/content/articles/commodities/cot-commodity-exposure-hits-14-month-low-as-steady-dollar-positioning-masks-significant-rotations-14122026",
+   "h": "Speculators cut crude longs to a five-month low",
+   "s": "In the week to 8 Dec the combined Brent and WTI net long fell by 55,600 contracts to 185,000, while the natural gas net short rose to 289,000, near the 2020 record of 310,000; gold net longs rose 10%.",
+   "why": "A crowded gas short bears on AR, RRC and LNG if weather or LNG demand turns; light crude length leaves room either way for the producers.",
+   "tk": [
+    "AR",
+    "RRC",
+    "LNG"
+   ],
+   "topic": "gas",
+   "also": []
+  },
+  {
+   "id": "rigs-2026-12-11",
+   "d": "2026-12-11",
+   "tier": "Other",
+   "src": "RBN Energy, from Baker Hughes data",
+   "url": "https://rbnenergy.com/daily-posts/analyst-insight/us-rig-count-edges-one-607-anadarko-leads-gain",
+   "h": "US rig count edges up one to 607",
+   "s": "For the week to 11 Dec, oil rigs rose 2 to 472 and gas rigs fell 1 to 126, with gains in the Anadarko (+2), Eagle Ford and Niobrara and a loss in the Haynesville.",
+   "why": "Flat activity for the service names (LBRT, KLXE, NESR); the 18 Dec count was not found within the search cap.",
+   "tk": [
+    "LBRT",
+    "KLXE",
+    "NESR"
+   ],
+   "topic": "upstream",
+   "also": []
+  }
+ ],
+ "market_note": "Yahoo daily bars (markets.json) show WTI −0.32% to 81.25 and Brent +0.40% to 90.02 on Fri 18 Dec; WTI +5.25% on the week. S&P 500 +1.46% to 7,301.33; gold −1.52% to 3,677.90. No dated report on the 18 Dec session was found within the search cap.",
+ "movers_without_news": [
+  "NESR +6.25%, FRO +5.72%, NC +5.02%, LBRT +4.94%, NUCL −3.98% on 18 Dec: no company news looked up (search cap)."
+ ],
+ "petroleum_engineering_note": "Newest rig count found: Baker Hughes week to 11 Dec (607); the 18 Dec count was not found within the 4-search cap.",
+ "no_study_questions": true
+}

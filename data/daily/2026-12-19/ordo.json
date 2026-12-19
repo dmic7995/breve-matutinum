@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-19",
+ "weekday": "Sabbatum",
+ "line_as_printed": "19 Sat | De eo, sp. | In Vigilia S. Thomæ Ap. antic. | QT mark fish |",
+ "source": "docs/ordo-academicum-2026-27.md (December 2026, line 186), read this run",
+ "feast": "De eo (Sabbatum Quatuor Temporum Adventus)",
+ "rank": "sp.",
+ "feast_gloss": "Ember Saturday of Advent; simple. The Missale Romanum 1922 gives the day its own Mass (Veni, et ostende nobis), station at St Peter's: see saint_mass.json.",
+ "commemorations": [
+  "In Vigilia S. Thomæ Ap. antic."
+ ],
+ "commemorations_note": "The vigil of St Thomas (21 Dec) is anticipated to today, since tomorrow is Sunday; printed in italics in the Ordo.",
+ "marks": [
+  "QT",
+  "mark",
+  "fish"
+ ],
+ "marks_display": [
+  "Quatuor Tempora",
+  "Episcopus",
+  "Abstinentia"
+ ],
+ "strip": null,
+ "notes": [],
+ "day_type": "Saturday (no strip printed): Ember Saturday, abstinence",
+ "day_class": "NORMAL (Saturday with Labores Sabbati; no classes)",
+ "horarium": "C. Horarium in Diebus Festivis et Sabbatis",
+ "horarium_times": "6:20 Surgunt · 7:00 Prima · 7:30 Meditatio · 8:05 Missa lecta · 9:00 Jentaculum · 12:40 Prandium · 1:00 Recreatio (until 4:55 PM) · 5:00 Vesperæ · 6:00 Cœna · 7:00 Recreatio · 7:55 Magnum Silentium · 8:00 Completorium · 9:30 in cubiculis · 10:00 lights out. No recreation before Prandium on Saturdays.",
+ "horarium_source": "docs/ordo-academicum-2026-27.md line 79",
+ "rosary_tonight": false,
+ "rosary_note": "No Rosary on Saturdays except at I Vespers of first-class feasts; tomorrow is Dom. IV Adventus, sd. IIæ cl.",
+ "classes_today": [],
+ "classes_rule": "No strip counter: Saturday, no classes.",
+ "tracker_next_items": {
+  "status": "not_applicable",
+  "reason": "no classes today"
+ },
+ "exam_today": [],
+ "exam_note": "Examina section ended after Fri 11 Dec 2026.",
+ "labores_sabbati": {
+  "applies": "Today, Sat 19 Dec 2026 (not VAC or RET)",
+  "source": "docs/labores-sabbati.md, read this run",
+  "role": "Overseer/Helper (Lead), over all four tasks (listed as Michael)",
+  "window": "report by 9:45 at the latest; pause at 12:15 for lunch; unfinished chores in the 1:00–4:55 recreation",
+  "teams": {
+   "A. Cars & Amenities": "He, Morejon",
+   "B. Hallways & Classrooms": "Halbe",
+   "C. Refectory & Lounge": "Brockman, Goldbach",
+   "D. Supply, Laundry, and Tool Rooms": "Cicala"
+  },
+  "duties": {
+   "A": [
+    "Clean assigned vehicles (Mission Vehicles compulsory)",
+    "Arrange & clean (mop if needed) Rec Room & Pantry",
+    "Clean & restock restrooms and relevant amenities"
+   ],
+   "B": [
+    "Dust relics and pictures/picture frames",
+    "Vacuum hallways and clean stairs (mop if needed)",
+    "Vacuum classrooms and clean boards (IT Room)"
+   ],
+   "C": [
+    "Dust & arrange lounge & refectory (clean toasters, cabinets, etc.)",
+    "Mop and sweep lounge & refectory",
+    "Collect and dispose of building trash"
+   ],
+   "D": [
+    "Tally and replace supply requirements and stocks",
+    "Mop/sweep laundry room & clean laundry appliances",
+    "Clean and organize tool room"
+   ]
+  },
+  "floating": "Any task, once finished: check building perimeter OR tidy and set up guest rooms OR collect and dispose of building trash",
+  "protocol": [
+   "Chores begin as soon as breakfast chores end (report latest by 9:45 am).",
+   "Finish your chores first before helping others.",
+   "Chores pause at 12:15 pm for lunch; complete any remaining in the afternoon."
+  ],
+  "standing_roles": "Sacristy: Halm (Lead), Fisher, Walsh · Saturday Lunch Cook: Pawlowski (Lead), Mastroianni (Assistant) · Library: Soo (Lead) · Kitchen: Tirona (Lead)",
+  "last_saturday_report": {
+   "status": "none",
+   "reason": "no report from Daniel about 12 Dec found in this run"
+  },
+  "next_saturday": "Sat 26 Dec is VAC (Feriæ incipiunt): no chores; next chores Sat 9 Jan 2027."
+ },
+ "milestones_next": [
+  {
+   "date": "2026-12-22",
+   "event": "Dies feriales (Tue 22 – Fri 25 Dec)",
+   "days_until": 3,
+   "class_days_left_before": 1,
+   "class_days_note": "Mon 21 Dec (n64), S. Thomæ Ap."
+  },
+  {
+   "date": "2026-12-26",
+   "event": "Feriæ incipiunt (Christmas vacation)",
+   "days_until": 7
+  },
+  {
+   "date": "2027-01-07",
+   "event": "Seminaristæ redeunt ante 16:00",
+   "days_until": 19
+  }
+ ],
+ "counters": {
+  "year_instructional_day": 63,
+  "year_total": 147,
+  "year_pct": 43,
+  "note": "Last printed counter: Fri 18 Dec, n63 (43%). Saturday prints none.",
+  "trimester": "Trimestre II, days 53–100 (3 Dec – 26 Feb): 11 of 48 days done",
+  "instructional_days_left_in_trimester": 37,
+  "trimester_end": "Fri 26 Feb 2027, Cessant cursus 2ⁱ trimestris (day 100/147)",
+  "classes_resume_after_vacation": "Fri 8 Jan 2027 (day 65)"
+ },
+ "tomorrow": {
+  "date": "2026-12-20",
+  "line_as_printed": "20 Sun † | Dom. IV Adventus, sd. IIæ cl. | | mark |",
+  "day_type": "Sunday",
+  "horarium": "B. Horarium in Dominicis",
+  "classes": []
+ },
+ "week_ahead_marks": "Sun 20 Dom. IV Adventus (mark); Mon 21 S. Thomæ Ap., d. IIæ cl. (n64 (44%)), the last class day of 2026; Tue 22 S. Franciscæ Xaveriæ Cabrini, FER; Wed 23 FER (mark); Thu 24 Vigil of the Nativity (mark fish), FER; Fri 25 Nativity (comm. S. Anastasiæ), FER; Sat 26 S. Stephani, VAC · Feriæ incipiunt.",
+ "hebdomada_monday": false
+}
