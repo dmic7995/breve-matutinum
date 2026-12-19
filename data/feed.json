@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T13:20Z",
+ "built": "2026-12-19T08:05-05:00",
  "from": "2026-12-12",
  "to": "2026-12-18",
  "sources": {
@@ -14,17 +14,59 @@
    "name": "Memoria Litterarum",
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
-   "last_run": "17 Dec 2026",
-   "kept": 9
+   "last_run": "18 Dec 2026",
+   "kept": 10
   }
  },
  "rules": [
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Built by Claude’s 7:55 fallback on 18 Dec: the tracker wire has no rows after 3 Dec, so the Reuters items come from the gather’s searches; the letters were read to 17 Dec. A figure only one letter gives is marked (single source)."
+  "Built by Claude’s 7:55 fallback on 19 Dec: the tracker wire has no rows after 3 Dec, so analyst and rig items come from the gather’s searches; the letters were read to 18 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
+  {
+   "id": "l20261218-brent90",
+   "d": "2026-12-18",
+   "t": "",
+   "tier": "Letter",
+   "src": "OilPrice Intel letter, 18 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+   "h": "Brent back at $90 as Gulf attacks continue",
+   "s": "OilPrice Intel has ICE Brent recovering a $7 mid-week drop to $90/bbl, while VLCC earnings on the Gulf of Oman–China route fell to a three-month low of $274,000/day (Baltic Exchange).",
+   "why": "Price and tanker rates part ways for the producers and FRO.",
+   "tk": [
+    "FRO",
+    "APA",
+    "TTE"
+   ],
+   "topic": "crude",
+   "also": [
+    {
+     "src": "The Merchant's News letter, 18 Dec",
+     "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+     "text": "Attacks rose to about one a day while a Gulf–China supertanker earned about $260,000/day, 67% below October; the figures differ from OilPrice's."
+    }
+   ]
+  },
+  {
+   "id": "l20261218-spgi-upstream",
+   "d": "2026-12-18",
+   "t": "",
+   "tier": "Letter",
+   "src": "S&P Global letter, 18 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream",
+   "h": "Volatility to steer 2027 upstream capital",
+   "s": "S&P Global's daily update says price volatility will drive where upstream capital goes in 2027 and that Hormuz disruption also threatens Gulf fertilizer supply.",
+   "why": "Bears on producers' and services names' 2027 budgets.",
+   "tk": [
+    "APA",
+    "TTE",
+    "NESR"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
   {
    "id": "l20261217-nog",
    "d": "2026-12-17",
@@ -168,6 +210,42 @@
    "also": []
   },
   {
+   "id": "l20261216-offshore",
+   "d": "2026-12-16",
+   "t": "",
+   "tier": "Letter",
+   "src": "Offshore Network letter, 16 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream",
+   "h": "Electric interval control valve installed subsea at Búzios",
+   "s": "SLB and Petrobras made the first subsea installation of an electric interval control valve; Halliburton and Aramco set goals for look-ahead resistivity; Saipem's subsea drone at Njord extended to 2034.",
+   "why": "Reservoir control and LWD technology for petroleum-engineering study.",
+   "tk": [
+    "NESR"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
+  {
+   "id": "saxo-outlook-2027",
+   "d": "2026-12-16",
+   "tier": "Analyst",
+   "src": "Saxo Bank (Ole Hansen), Commodity outlook 2027",
+   "url": "https://www.home.saxo/content/articles/commodities/commodity-outlook-2027-16122026",
+   "h": "Saxo's 2027 outlook sees Brent easing into a $70–90 band",
+   "s": "Hansen expects Brent to drift into a USD 70–90 range, still above pre-war levels, citing the IEA's cut of its 2027 surplus forecast to about 2.5 mb/d; he sees TTF downside from a curve near EUR 60/MWh this summer, gold possibly back to USD 4,000 early in 2027, and prefers copper among industrial metals.",
+   "why": "Frames the barrel and gas price deck behind the refiners, producers and LNG names in the coverage; a view, not a forecast of this brief.",
+   "tk": [
+    "LNG",
+    "TTE",
+    "APA",
+    "AR",
+    "RRC"
+   ],
+   "topic": "crude",
+   "also": [],
+   "t": ""
+  },
+  {
    "id": "l20261215-socar",
    "d": "2026-12-15",
    "t": "",
@@ -201,6 +279,42 @@
    ],
    "topic": "crude",
    "also": []
+  },
+  {
+   "id": "saxo-cot-2026-12-08",
+   "d": "2026-12-14",
+   "tier": "Analyst",
+   "src": "Saxo Bank (Ole Hansen), COT report (week to 8 Dec)",
+   "url": "https://www.home.saxo/content/articles/commodities/cot-commodity-exposure-hits-14-month-low-as-steady-dollar-positioning-masks-significant-rotations-14122026",
+   "h": "Speculators cut crude longs to a five-month low",
+   "s": "In the week to 8 Dec the combined Brent and WTI net long fell by 55,600 contracts to 185,000, while the natural gas net short rose to 289,000, near the 2020 record of 310,000; gold net longs rose 10%.",
+   "why": "A crowded gas short bears on AR, RRC and LNG if weather or LNG demand turns; light crude length leaves room either way for the producers.",
+   "tk": [
+    "AR",
+    "RRC",
+    "LNG"
+   ],
+   "topic": "gas",
+   "also": [],
+   "t": ""
+  },
+  {
+   "id": "rigs-2026-12-11",
+   "d": "2026-12-11",
+   "tier": "Other",
+   "src": "RBN Energy, from Baker Hughes data",
+   "url": "https://rbnenergy.com/daily-posts/analyst-insight/us-rig-count-edges-one-607-anadarko-leads-gain",
+   "h": "US rig count edges up one to 607",
+   "s": "For the week to 11 Dec, oil rigs rose 2 to 472 and gas rigs fell 1 to 126, with gains in the Anadarko (+2), Eagle Ford and Niobrara and a loss in the Haynesville.",
+   "why": "Flat activity for the service names (LBRT, KLXE, NESR); the 18 Dec count was not found within the search cap.",
+   "tk": [
+    "LBRT",
+    "KLXE",
+    "NESR"
+   ],
+   "topic": "upstream",
+   "also": [],
+   "t": ""
   }
  ]
 }
