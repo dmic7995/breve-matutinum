@@ -1,7 +1,7 @@
 {
- "built": "2026-12-20T08:10-05:00",
+ "built": "2026-12-20T13:15Z",
  "from": "2026-12-13",
- "to": "2026-12-19",
+ "to": "2026-12-20",
  "sources": {
   "wire": {
    "name": "Energy coverage tracker wire",
@@ -15,16 +15,54 @@
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
    "last_run": "19 Dec 2026",
-   "kept": 12
+   "kept": 24
   }
  },
  "rules": [
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Built by Claude’s 7:55 fallback on 20 Dec: the tracker wire has no rows after 3 Dec, so the Reuters, newswire and rig items come from the gather’s searches; the letters were read to 19 Dec. A figure only one letter gives is marked (single source)."
+  "Assembled locally via agy at 08:10 AM ET, 20 Dec: the tracker wire has no rows after 3 Dec, so the Reuters, newswire, analyst and rig items come from the gather’s searches; the letters were read to 19 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
+  {
+   "id": "l20261219-afe-brent",
+   "d": "2026-12-19",
+   "t": "",
+   "tier": "Letter",
+   "src": "AFE Leaks letter, 19 Dec",
+   "url": "https://afeleaks.substack.com/p/afe-leaks-pulse-abd",
+   "h": "February Brent settles at $90.02 in crude’s best week in two months",
+   "s": "February Brent closed Friday up 36 cents at $90.02 and February WTI at $80.69 as Iran widened tanker attacks, while Baker Hughes added four US oil rigs to reach 612 total.",
+   "why": "Explains the gap between February Brent ($90.02) and Yahoo’s rolled March contract ($87.80) and frames producer and oilfield-service sentiment.",
+   "tk": [
+    "APA",
+    "AMPY",
+    "TTE",
+    "LBRT",
+    "NESR",
+    "KLXE"
+   ],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "l20261219-felder-capex",
+   "d": "2026-12-19",
+   "t": "",
+   "tier": "Letter",
+   "src": "The Felder Report, 19 Dec",
+   "url": "https://mailchi.mp/thefelderreport/profitability-on-steroids",
+   "h": "Felder likens hyperscaler AI capex surge to the 2007–14 shale boom",
+   "s": "Hyperscaler capital spending is projected to crest near 67% of revenue next year, roughly double early-year estimates; because investment outpaces depreciation, reported earnings sit above trend.",
+   "why": "Macro parallel to the shale cycle and context for power-demand assumptions behind utility and nuclear valuations.",
+   "tk": [
+    "NUCL",
+    "CPK"
+   ],
+   "topic": "macro",
+   "also": []
+  },
   {
    "id": "l20261219-rg6",
    "d": "2026-12-19",
@@ -57,6 +95,25 @@
    "also": []
   },
   {
+   "id": "russia-runs-1218",
+   "d": "2026-12-18",
+   "tier": "Reuters",
+   "src": "Reuters via BOE Report, 18 Dec",
+   "url": "https://boereport.com/2026/12/18/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium/amp/",
+   "h": "Russian refinery runs near post-Soviet lows after drone attacks",
+   "s": "Runs averaged about 450,000 t (about 3.3 mb) a day in early December, and the IEA put Russian output almost 9% lower in November than in October.",
+   "why": "Less Russian product export supports diesel cracks for the refiners VLO, PSX, PARR and MPLX's sponsor.",
+   "tk": [
+    "VLO",
+    "PSX",
+    "PARR",
+    "MPLX"
+   ],
+   "topic": "refining",
+   "t": "",
+   "also": []
+  },
+  {
    "id": "tanker-strikes-1218",
    "d": "2026-12-18",
    "tier": "Reuters",
@@ -73,25 +130,6 @@
     "TTE"
    ],
    "topic": "crude",
-   "t": "",
-   "also": []
-  },
-  {
-   "id": "russia-runs-1218",
-   "d": "2026-12-18",
-   "tier": "Reuters",
-   "src": "Reuters via BOE Report, 18 Dec",
-   "url": "https://boereport.com/2026/12/18/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium/amp/",
-   "h": "Russian refinery runs near post-Soviet lows after drone attacks",
-   "s": "Runs averaged about 450,000 t (about 3.3 mb) a day in early December, and the IEA put Russian output almost 9% lower in November than in October.",
-   "why": "Less Russian product export supports diesel cracks for the refiners VLO, PSX, PARR and MPLX's sponsor.",
-   "tk": [
-    "VLO",
-    "PSX",
-    "PARR",
-    "MPLX"
-   ],
-   "topic": "refining",
    "t": "",
    "also": []
   },
@@ -140,6 +178,38 @@
    ]
   },
   {
+   "id": "l20261218-goldfix-rba",
+   "d": "2026-12-18",
+   "t": "",
+   "tier": "Letter",
+   "src": "GoldFix letter, 18 Dec",
+   "url": "https://open.substack.com/pub/vblgoldfix/p/oil-priced-in-dollars-paid-for-in",
+   "h": "RBA sells 36 tonnes of gold; CFTC shows bullion banks shorter",
+   "s": "GoldFix covered the Reserve Bank of Australia’s sale of 36 tonnes (nearly half its gold reserves), CFTC data showing bullion banks increasing shorts while hedge funds add gold longs, and reports of Iranian oil settlement in gold.",
+   "why": "Context for gold’s pullback and the ÷ Gold denominator in Tabula IV.",
+   "tk": [],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "l20261218-merchant-tankers",
+   "d": "2026-12-18",
+   "t": "",
+   "tier": "Letter",
+   "src": "The Merchant's News, 18 Dec",
+   "url": "https://open.substack.com/pub/themerchantsnews/p/a-ship-hit-every-day-tanker-pay-fell",
+   "h": "Daily Gulf ship attacks coincide with a 67% drop in VLCC pay",
+   "s": "Attacks on Gulf shipping climbed from roughly ten a month to about one a day, yet Gulf–China supertanker earnings fell to about $260,000/day on Thursday versus an October average near $799,000 (OilPrice/Baltic Exchange puts Oman–China at $274,000/day).",
+   "why": "Highlights the divergence between rising Hormuz security risk and falling spot VLCC earnings for tanker exposure.",
+   "tk": [
+    "FRO",
+    "DHT",
+    "STNG"
+   ],
+   "topic": "crude",
+   "also": []
+  },
+  {
    "id": "l20261218-spgi-upstream",
    "d": "2026-12-18",
    "t": "",
@@ -182,6 +252,23 @@
    ]
   },
   {
+   "id": "l20261217-boe",
+   "d": "2026-12-17",
+   "t": "",
+   "tier": "Letter",
+   "src": "ING Economics letter, 17 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
+   "h": "ECB hikes, Bank of England holds",
+   "s": "The ECB raised its deposit rate 25 bp to 2.75%; the Bank of England held at 4% citing much lower energy prices.",
+   "why": "Tighter money into cheaper energy weighs on the smaller, indebted names.",
+   "tk": [
+    "CPK",
+    "BDCO"
+   ],
+   "topic": "macro",
+   "also": []
+  },
+  {
    "id": "l20261217-nog",
    "d": "2026-12-17",
    "t": "",
@@ -212,23 +299,6 @@
     "NUCL"
    ],
    "topic": "power",
-   "also": []
-  },
-  {
-   "id": "l20261217-boe",
-   "d": "2026-12-17",
-   "t": "",
-   "tier": "Letter",
-   "src": "ING Economics letter, 17 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
-   "h": "ECB hikes, Bank of England holds",
-   "s": "The ECB raised its deposit rate 25 bp to 2.75%; the Bank of England held at 4% citing much lower energy prices.",
-   "why": "Tighter money into cheaper energy weighs on the smaller, indebted names.",
-   "tk": [
-    "CPK",
-    "BDCO"
-   ],
-   "topic": "macro",
    "also": []
   },
   {
@@ -289,6 +359,24 @@
    ]
   },
   {
+   "id": "l20261216-cera",
+   "d": "2026-12-16",
+   "t": "",
+   "tier": "Letter",
+   "src": "S&P Global letter, 16 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#policy",
+   "h": "CERA models a US power surplus",
+   "s": "S&P Global Energy CERA models slower data-center demand through 2035 after two years of heavy utility investment.",
+   "why": "It bears on gas-for-power demand.",
+   "tk": [
+    "WMB",
+    "CPK",
+    "LNG"
+   ],
+   "topic": "power",
+   "also": []
+  },
+  {
    "id": "l20261216-dallasfed",
    "d": "2026-12-16",
    "t": "",
@@ -306,21 +394,21 @@
    "also": []
   },
   {
-   "id": "l20261216-cera",
+   "id": "l20261216-merchant-g20",
    "d": "2026-12-16",
    "t": "",
    "tier": "Letter",
-   "src": "S&P Global letter, 16 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#policy",
-   "h": "CERA models a US power surplus",
-   "s": "S&P Global Energy CERA models slower data-center demand through 2035 after two years of heavy utility investment.",
-   "why": "It bears on gas-for-power demand.",
+   "src": "The Merchant's News, 16 Dec",
+   "url": "https://open.substack.com/pub/themerchantsnews/p/what-the-g20-just-told-us-about-energy",
+   "h": "G20 delegations name Hormuz disruption the energy event of 2026",
+   "s": "Reviewing 24 delegations at the G20 energy session, the letter notes Hormuz dominated the agenda: alternative routes restored much crude flow in autumn before December tanker attacks slowed transits again.",
+   "why": "Frames geopolitical supply risk across Atlantic and Middle East barrels and tanker routing.",
    "tk": [
-    "WMB",
-    "CPK",
-    "LNG"
+    "FRO",
+    "APA",
+    "TTE"
    ],
-   "topic": "power",
+   "topic": "crude",
    "also": []
   },
   {
@@ -360,6 +448,75 @@
    "t": ""
   },
   {
+   "id": "l20261215-afe-x2-prb",
+   "d": "2026-12-15",
+   "t": "",
+   "tier": "Letter",
+   "src": "AFE Leaks letter, 15 Dec",
+   "url": "https://open.substack.com/pub/afeleaks/p/x2s-powder-river-bet",
+   "h": "X2 Resources agrees to buy Sage Butte’s Powder River position",
+   "s": "The former XCL team agreed to acquire Sage Butte Energy’s producing and largely held-by-production Powder River Basin acreage for an undisclosed sum as a Wyoming acquisition platform.",
+   "why": "Signals private-equity appetite for Rockies oil acreage alongside US oilfield-service demand.",
+   "tk": [
+    "LBRT",
+    "KLXE"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
+  {
+   "id": "l20261215-channelchek-seacor",
+   "d": "2026-12-15",
+   "t": "",
+   "tier": "Letter",
+   "src": "Channelchek letter, 15 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream",
+   "h": "Britoil Offshore agrees to buy SEACOR Marine for ~$502M including debt",
+   "s": "Britoil Offshore reached an agreement to acquire offshore support-vessel operator SEACOR Marine in a transaction valued near $502 million including debt.",
+   "why": "Direct M&A valuation comp in offshore support vessels alongside HOS.",
+   "tk": [
+    "HOS"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
+  {
+   "id": "l20261215-ing-ppi",
+   "d": "2026-12-15",
+   "t": "",
+   "tier": "Letter",
+   "src": "ING Economics letter, 15 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
+   "h": "US November headline PPI dips on energy (-6.8%), but core runs +0.4%",
+   "s": "Headline US producer prices fell 0.1% m/m as energy dropped 6.8%, but core PPI rose 0.4% against 0.2% consensus, lifted by a 12.3% jump in electronic components tied to AI investment.",
+   "why": "Sticky core producer inflation keeps Treasury yields near 5%, weighing on regulated utilities and leveraged small caps.",
+   "tk": [
+    "CPK",
+    "KLXE",
+    "BDCO"
+   ],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "l20261215-oilprice-glut",
+   "d": "2026-12-15",
+   "t": "",
+   "tier": "Letter",
+   "src": "OilPrice Intel letter, 15 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+   "h": "2027 oversupply fears drive early-week crude slide",
+   "s": "Crude’s early-week losing streak reflected market concern over a 2027 surplus, while Iraq led recent Strait of Hormuz transit volumes.",
+   "why": "Counterweight to the late-week geopolitical rebound for upstream price decks.",
+   "tk": [
+    "APA",
+    "AMPY",
+    "TTE"
+   ],
+   "topic": "crude",
+   "also": []
+  },
+  {
    "id": "l20261215-socar",
    "d": "2026-12-15",
    "t": "",
@@ -372,6 +529,27 @@
    "tk": [
     "AR",
     "RRC"
+   ],
+   "topic": "gas",
+   "also": []
+  },
+  {
+   "id": "l20261214-merchant-gas-lng",
+   "d": "2026-12-14",
+   "t": "",
+   "tier": "Letter",
+   "src": "The Merchant's News, 14 Dec",
+   "url": "https://themerchantsnews.substack.com/p/europes-gas-fell-18-and-americas",
+   "h": "US LNG exports hit 12.06 Mt as EU storage falls to a 15-year seasonal low",
+   "s": "EU gas storage stands near 58% full (Germany ~45%), a seasonal low since 2011, ahead of the 1 January Russian LNG ban, yet January TTF eased to €74.67 while US LNG exports reached a record 12.06 Mt in November, 9.33 Mt to Europe (single source).",
+   "why": "Record Atlantic LNG pull bears directly on US liquefaction, feedgas pipelines and gas producers.",
+   "tk": [
+    "LNG",
+    "AR",
+    "RRC",
+    "WMB",
+    "CPK",
+    "TTE"
    ],
    "topic": "gas",
    "also": []
@@ -395,6 +573,25 @@
    "also": []
   },
   {
+   "id": "l20261214-variant-liquidity",
+   "d": "2026-12-14",
+   "t": "",
+   "tier": "Letter",
+   "src": "Variant Perception, 14 Dec",
+   "url": "https://vperception.substack.com/p/a-liquidity-problem-not-a-growth",
+   "h": "Variant Perception: liquidity squeeze, not a growth slowdown",
+   "s": "Its US leading indicator points to above 2% annualized real growth in 1H 2027, arguing against a quick Fed pivot, with headline CPI leading indicator at 4.1% and core at 2.7% (single source).",
+   "why": "Higher-for-longer real rates constrain financing for leveraged services, refining and regulated utilities.",
+   "tk": [
+    "KLXE",
+    "BDCO",
+    "CPK",
+    "WMB"
+   ],
+   "topic": "macro",
+   "also": []
+  },
+  {
    "id": "saxo-cot-2026-12-08",
    "d": "2026-12-14",
    "tier": "Analyst",
@@ -411,6 +608,20 @@
    "topic": "gas",
    "also": [],
    "t": ""
+  },
+  {
+   "id": "l20261213-goldfix-ing-metals",
+   "d": "2026-12-13",
+   "t": "",
+   "tier": "Letter",
+   "src": "GoldFix (ING) letter, 13 Dec",
+   "url": "https://vblgoldfix.substack.com/p/ing-gold-recovery-to-build-through",
+   "h": "ING projects gold averaging $4,500 and silver $54 in 4Q 2027",
+   "s": "GoldFix relays ING’s 2027 metals outlook calling for gold to average $4,500/oz and silver $54/oz in Q4 2027, with the recovery starting well before Fed rate cuts.",
+   "why": "Benchmarks gold expectations against Friday’s $3,677.90 close and UBS’s $5,000 call.",
+   "tk": [],
+   "topic": "macro",
+   "also": []
   }
  ]
 }
