@@ -1,0 +1,143 @@
+{
+ "built": "2026-12-20T07:19:54-05:00",
+ "sources": {
+  "wire": {
+   "name": "Energy coverage tracker wire",
+   "url": "https://claude.ai/artifact/97ac8676-a99e-4ca2-9542-41cd95972608",
+   "read": "newest 15 rows by ts, read this run",
+   "kept": 0,
+   "note": "Newest row 2026-12-03T21:45Z: no rows since the last brief."
+  },
+  "developments_challenges": {
+   "status": "not_reached",
+   "reason": "not read: token budget"
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in unattended cloud run"
+  },
+  "web_searches": {
+   "count": 4,
+   "queries": [
+    "oil prices Brent WTI weekly gain Friday December 18 2026",
+    "Baker Hughes rig count week December 18 2026 oil gas rigs",
+    "refining margins LNG natural gas news December 19 2026",
+    "Ole Hansen commodities weekly December 2026 (home.saxo, extended)"
+   ]
+  },
+  "web_fetches": [
+   "https://boereport.com/2026/12/18/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium/amp/",
+   "https://www.steelorbis.com/steel-news/latest-news/us-rig-count-increases-canada-decreases-week-51-2026-1499232.htm",
+   "https://www.home.saxo/en-mena/content/articles/commodities/commodities-weekly-hawkish-fed-thinning-liquidity-and-the-search-for-peak-dollar-11122026"
+  ],
+  "sp_global_mckinsey": {
+   "status": "not_reached",
+   "reason": "search cap (4)"
+  },
+  "banks_other_than_saxo": {
+   "status": "not_reached",
+   "reason": "search cap (4)"
+  },
+  "analysts_institutes": {
+   "status": "not_reached",
+   "reason": "search cap (4)"
+  },
+  "company_outlooks": {
+   "status": "not_reached",
+   "reason": "search cap (4)"
+  }
+ },
+ "items": [
+  {
+   "id": "tanker-strikes-1218",
+   "d": "2026-12-18",
+   "tier": "Reuters",
+   "src": "Reuters via BOE Report, 18 Dec",
+   "url": "https://boereport.com/2026/12/18/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium/amp/",
+   "h": "Tanker strikes put crude on course for a 5% week",
+   "s": "Iran hit at least eight tankers across the Middle East on Thursday, six of them carrying crude, including two loading fuel near Basra; Brent and WTI had gained about 3% Wednesday and 4% Thursday from four-month lows, and in Asian trade Friday stood at $89.49 and $81.30.",
+   "why": "The risk premium returned without a measured disruption of Hormuz flows (KCM Trade's Tim Waterer); it bears on the tankers FRO and on the producers' price deck.",
+   "tk": [
+    "FRO",
+    "APA",
+    "AR",
+    "RRC",
+    "TTE"
+   ],
+   "topic": "crude"
+  },
+  {
+   "id": "settle-1218",
+   "d": "2026-12-18",
+   "tier": "Newswire",
+   "src": "Newsquawk crude wrap, 18 Dec (headline)",
+   "url": "https://www.newsquawk.com/headlines/crude-wrap-wti-g7-settles-usd-022-lower-at-usd-8069bbl",
+   "h": "WTI settles at $80.69 Friday, a slip on the day",
+   "s": "The February WTI contract settled $0.22 lower at $80.69 and March Brent at $87.80, per the headline; Yahoo's front-month WTI series matches (80.69, −1.01% on its stored prior), and WTI still finished the week +4.5% on Yahoo's daily bars.",
+   "why": "Sets Friday's settlement for the price tables; Yahoo's Brent series shows the March contract after the roll, so its −2.07% day compares across contracts (reports differ).",
+   "tk": [],
+   "topic": "crude"
+  },
+  {
+   "id": "russia-runs-1218",
+   "d": "2026-12-18",
+   "tier": "Reuters",
+   "src": "Reuters via BOE Report, 18 Dec",
+   "url": "https://boereport.com/2026/12/18/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium/amp/",
+   "h": "Russian refinery runs near post-Soviet lows after drone attacks",
+   "s": "Runs averaged about 450,000 t (about 3.3 mb) a day in early December, and the IEA put Russian output almost 9% lower in November than in October.",
+   "why": "Less Russian product export supports diesel cracks for the refiners VLO, PSX, PARR and MPLX's sponsor.",
+   "tk": [
+    "VLO",
+    "PSX",
+    "PARR",
+    "MPLX"
+   ],
+   "topic": "refining"
+  },
+  {
+   "id": "rigs-1218",
+   "d": "2026-12-18",
+   "tier": "Other",
+   "src": "SteelOrbis on Baker Hughes, week 51; Newsquawk headlines",
+   "url": "https://www.steelorbis.com/steel-news/latest-news/us-rig-count-increases-canada-decreases-week-51-2026-1499232.htm",
+   "h": "US rigs up four to 612; Canada sheds 21",
+   "s": "Baker Hughes counted 612 US rigs in the week to 18 Dec (+4 on the week, +70 on the year), 476 for oil (+4; consensus 471 per Newsquawk) and 126 for gas (unchanged); Canada fell 21 to 223, still 38 above a year ago.",
+   "why": "Rising oil-directed activity is the read for the service names LBRT, NESR and KLXE; the Canadian drop is the usual holiday slowdown in the count.",
+   "tk": [
+    "LBRT",
+    "NESR",
+    "KLXE"
+   ],
+   "topic": "upstream"
+  },
+  {
+   "id": "saxo-weekly-1211",
+   "d": "2026-12-11",
+   "tier": "Analyst",
+   "src": "Saxo Bank (Ole Hansen), Commodities weekly, 11 Dec",
+   "url": "https://www.home.saxo/en-mena/content/articles/commodities/commodities-weekly-hawkish-fed-thinning-liquidity-and-the-search-for-peak-dollar-11122026",
+   "h": "Saxo's last weekly: gas leads December, gasoil slides",
+   "s": "Hansen noted Brent below $85 at August lows on 11 Dec, London gasoil near $135/bbl (almost 40% below its September peak), US natural gas up 15% in December and European gas down 12%; no newer weekly was found on home.saxo this run (the 2027 outlook of 16 Dec and the COT of 14 Dec were in yesterday's snapshot).",
+   "why": "Frames the gas names AR, RRC, LNG and WMB against weaker diesel for the refiners.",
+   "tk": [
+    "AR",
+    "RRC",
+    "LNG",
+    "WMB",
+    "VLO",
+    "PSX"
+   ],
+   "topic": "macro"
+  }
+ ],
+ "market_note": "Weekend: the last US session was Fri 18 Dec. On Yahoo's daily bars WTI 80.69 (−1.01% day, +4.52% week), Henry Hub 3.571 (−10.07% week), gold 3677.9 (−1.52% day), S&P 500 7301.33 (+1.46% day); see markets.json.",
+ "movers_without_news": [
+  "NESR +6.25%",
+  "FRO +5.72%",
+  "NC +5.02%",
+  "LBRT +4.94% (18 Dec, Yahoo); no company news searched under the 4-search cap"
+ ],
+ "petroleum_engineering_note": "Only the rig count this run; JPT/SPE, Rigzone, World Oil and Hart Energy were not searched (cap).",
+ "no_study_questions": true
+}
