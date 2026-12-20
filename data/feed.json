@@ -1,30 +1,120 @@
 {
- "built": "2026-12-19T08:05-05:00",
- "from": "2026-12-12",
- "to": "2026-12-18",
+ "built": "2026-12-20T08:10-05:00",
+ "from": "2026-12-13",
+ "to": "2026-12-19",
  "sources": {
   "wire": {
    "name": "Energy coverage tracker wire",
    "where": "Energy coverage tracker, Reuters + X feed",
    "url": "https://claude.ai/artifact/97ac8676-a99e-4ca2-9542-41cd95972608",
    "read": 40,
-   "kept": 0
+   "kept": 8
   },
   "letters": {
    "name": "Memoria Litterarum",
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
-   "last_run": "18 Dec 2026",
-   "kept": 10
+   "last_run": "19 Dec 2026",
+   "kept": 12
   }
  },
  "rules": [
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Built by Claude’s 7:55 fallback on 19 Dec: the tracker wire has no rows after 3 Dec, so analyst and rig items come from the gather’s searches; the letters were read to 18 Dec. A figure only one letter gives is marked (single source)."
+  "Built by Claude’s 7:55 fallback on 20 Dec: the tracker wire has no rows after 3 Dec, so the Reuters, newswire and rig items come from the gather’s searches; the letters were read to 19 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
+  {
+   "id": "l20261219-rg6",
+   "d": "2026-12-19",
+   "t": "",
+   "tier": "Letter",
+   "src": "AFE Leaks letter, 19 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#gas",
+   "h": "TotalEnergies takes Rio Grande Train 6 volumes",
+   "s": "A 20-year deal for 1.5 Mtpa from NextDecade’s proposed sixth train, with a 25% stake in each new train.",
+   "why": "More contracted US export capacity for TTE; more Gulf Coast competition for LNG.",
+   "tk": [
+    "TTE",
+    "LNG"
+   ],
+   "topic": "gas",
+   "also": []
+  },
+  {
+   "id": "l20261219-ubsgold",
+   "d": "2026-12-19",
+   "t": "",
+   "tier": "Letter",
+   "src": "GoldFix letter, 19 Dec",
+   "url": "https://vblgoldfix.substack.com/p/charts-making-the-case-for-5000-gold",
+   "h": "UBS sees gold able to regain $5,000 in 2027",
+   "s": "As relayed by GoldFix, UBS ties the call to a peak in global tightening, though no firm floor has formed (single source).",
+   "why": "Sets the ÷ Gold column against a higher denominator if it comes true.",
+   "tk": [],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "tanker-strikes-1218",
+   "d": "2026-12-18",
+   "tier": "Reuters",
+   "src": "Reuters via BOE Report, 18 Dec",
+   "url": "https://boereport.com/2026/12/18/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium/amp/",
+   "h": "Tanker strikes put crude on course for a 5% week",
+   "s": "Iran hit at least eight tankers across the Middle East on Thursday, six of them carrying crude, including two loading fuel near Basra; Brent and WTI had gained about 3% Wednesday and 4% Thursday from four-month lows, and in Asian trade Friday stood at $89.49 and $81.30.",
+   "why": "The risk premium returned without a measured disruption of Hormuz flows (KCM Trade's Tim Waterer); it bears on the tankers FRO and on the producers' price deck.",
+   "tk": [
+    "FRO",
+    "APA",
+    "AR",
+    "RRC",
+    "TTE"
+   ],
+   "topic": "crude",
+   "t": "",
+   "also": []
+  },
+  {
+   "id": "russia-runs-1218",
+   "d": "2026-12-18",
+   "tier": "Reuters",
+   "src": "Reuters via BOE Report, 18 Dec",
+   "url": "https://boereport.com/2026/12/18/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium/amp/",
+   "h": "Russian refinery runs near post-Soviet lows after drone attacks",
+   "s": "Runs averaged about 450,000 t (about 3.3 mb) a day in early December, and the IEA put Russian output almost 9% lower in November than in October.",
+   "why": "Less Russian product export supports diesel cracks for the refiners VLO, PSX, PARR and MPLX's sponsor.",
+   "tk": [
+    "VLO",
+    "PSX",
+    "PARR",
+    "MPLX"
+   ],
+   "topic": "refining",
+   "t": "",
+   "also": []
+  },
+  {
+   "id": "settle-1218",
+   "d": "2026-12-18",
+   "tier": "Newswire",
+   "src": "Newsquawk crude wrap, 18 Dec (headline)",
+   "url": "https://www.newsquawk.com/headlines/crude-wrap-wti-g7-settles-usd-022-lower-at-usd-8069bbl",
+   "h": "WTI settles at $80.69 Friday, a slip on the day",
+   "s": "The February WTI contract settled $0.22 lower at $80.69 and March Brent at $87.80, per the headline; Yahoo's front-month WTI series matches (80.69, −1.01% on its stored prior), and WTI still finished the week +4.5% on Yahoo's daily bars.",
+   "why": "Sets Friday's settlement for the price tables; Yahoo's Brent series shows the March contract after the roll, so its −2.07% day compares across contracts (reports differ).",
+   "tk": [],
+   "topic": "crude",
+   "t": "",
+   "also": [
+    {
+     "src": "AFE Leaks letter, 19 Dec",
+     "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+     "text": "February Brent settled at $90.02 (+36c), the biggest weekly gain in two months; the gap to March Brent’s $87.80 is the roll."
+    }
+   ]
+  },
   {
    "id": "l20261218-brent90",
    "d": "2026-12-18",
@@ -66,6 +156,30 @@
    ],
    "topic": "upstream",
    "also": []
+  },
+  {
+   "id": "rigs-1218",
+   "d": "2026-12-18",
+   "tier": "Other",
+   "src": "SteelOrbis on Baker Hughes, week 51; Newsquawk headlines",
+   "url": "https://www.steelorbis.com/steel-news/latest-news/us-rig-count-increases-canada-decreases-week-51-2026-1499232.htm",
+   "h": "US rigs up four to 612; Canada sheds 21",
+   "s": "Baker Hughes counted 612 US rigs in the week to 18 Dec (+4 on the week, +70 on the year), 476 for oil (+4; consensus 471 per Newsquawk) and 126 for gas (unchanged); Canada fell 21 to 223, still 38 above a year ago.",
+   "why": "Rising oil-directed activity is the read for the service names LBRT, NESR and KLXE; the Canadian drop is the usual holiday slowdown in the count.",
+   "tk": [
+    "LBRT",
+    "NESR",
+    "KLXE"
+   ],
+   "topic": "upstream",
+   "t": "",
+   "also": [
+    {
+     "src": "AFE Leaks letter, 19 Dec",
+     "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream",
+     "text": "Counts the same 612 US rigs, the gain all in oil."
+    }
+   ]
   },
   {
    "id": "l20261217-nog",
@@ -295,24 +409,6 @@
     "LNG"
    ],
    "topic": "gas",
-   "also": [],
-   "t": ""
-  },
-  {
-   "id": "rigs-2026-12-11",
-   "d": "2026-12-11",
-   "tier": "Other",
-   "src": "RBN Energy, from Baker Hughes data",
-   "url": "https://rbnenergy.com/daily-posts/analyst-insight/us-rig-count-edges-one-607-anadarko-leads-gain",
-   "h": "US rig count edges up one to 607",
-   "s": "For the week to 11 Dec, oil rigs rose 2 to 472 and gas rigs fell 1 to 126, with gains in the Anadarko (+2), Eagle Ford and Niobrara and a loss in the Haynesville.",
-   "why": "Flat activity for the service names (LBRT, KLXE, NESR); the 18 Dec count was not found within the search cap.",
-   "tk": [
-    "LBRT",
-    "KLXE",
-    "NESR"
-   ],
-   "topic": "upstream",
    "also": [],
    "t": ""
   }
