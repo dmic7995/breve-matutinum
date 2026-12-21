@@ -1,0 +1,195 @@
+{
+ "built": "2026-12-21T07:27:03-05:00",
+ "sources": {
+  "wire": {
+   "name": "Energy coverage tracker wire",
+   "url": "https://claude.ai/artifact/97ac8676-a99e-4ca2-9542-41cd95972608",
+   "read": "newest 15 rows by ts, read this run",
+   "kept": 0,
+   "note": "Same newest row as yesterday (f808, early December): no rows since the last brief."
+  },
+  "developments_challenges": {
+   "status": "not_reached",
+   "reason": "not read: token budget"
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in unattended cloud run"
+  },
+  "web_searches": {
+   "count": 4,
+   "queries": [
+    "oil prices Brent WTI Monday December 21 2026 Reuters",
+    "Reuters natural gas LNG refining energy company news December 20 21 2026",
+    "Saxo Bank Ole Hansen commodities weekly December 2026 COT report (home.saxo)",
+    "JPT SPE World Oil drilling completions reservoir technology December 2026"
+   ],
+   "note": "The gas/LNG/company search returned nothing new and dated. No Reuters article itself was reached for 21 Dec."
+  },
+  "web_fetches": [
+   "https://www.nationthailand.com/news/world/40074861",
+   "https://hdfcsky.com/news/brent-crude-oil-price-today-december-21-2026-brent-up-0-5percent-at-90-5-as-middle-east-attacks-stoke-supply-concerns",
+   "https://www.home.saxo/content/articles/commodities/commodity-outlook-2027-16122026",
+   "https://www.home.saxo/content/articles/commodities/cot-commodity-exposure-hits-14-month-low-as-steady-dollar-positioning-masks-significant-rotations-14122026",
+   "https://jpt.spe.org/jpt-december-2026-issue",
+   "https://jpt.spe.org/"
+  ],
+  "sp_global_mckinsey": {
+   "status": "not_reached",
+   "reason": "search cap (4)"
+  },
+  "banks_other_than_saxo": {
+   "status": "not_reached",
+   "reason": "search cap (4)"
+  },
+  "analysts_institutes": {
+   "status": "not_reached",
+   "reason": "search cap (4)"
+  },
+  "company_outlooks": {
+   "status": "not_reached",
+   "reason": "search cap (4)"
+  }
+ },
+ "items": [
+  {
+   "id": "brent-open-1221",
+   "d": "2026-12-21",
+   "tier": "Other",
+   "src": "The Nation (Thailand), 21 Dec",
+   "url": "https://www.nationthailand.com/news/world/40074861",
+   "h": "Brent opens the week above $90",
+   "s": "February Brent rose 0.6% to $90.57 and February WTI 0.5% to $81.09 by 7:37 AM Singapore time, after Brent closed Friday at $90.02, up 6.2% on the week; the January WTI contract expires today.",
+   "why": "The risk premium held through the weekend. By about 7:06 AM ET Yahoo's prints were lower than that Asian high; see markets.json pre_bell, like for like by contract.",
+   "tk": [
+    "FRO",
+    "APA",
+    "TTE"
+   ],
+   "topic": "crude"
+  },
+  {
+   "id": "tanker-sts-1221",
+   "d": "2026-12-21",
+   "tier": "Other",
+   "src": "The Nation (Thailand), 21 Dec",
+   "url": "https://www.nationthailand.com/news/world/40074861",
+   "h": "Iran widens attacks to ship-to-ship transfers",
+   "s": "Over the weekend Iran attacked tankers passing crude between ships outside the Persian Gulf, a practice that keeps Gulf oil moving; most Gulf producers still shipped near pre-war levels.",
+   "why": "Bears on tanker routes and rates (FRO) and on how durable the price premium is.",
+   "tk": [
+    "FRO"
+   ],
+   "topic": "tankers"
+  },
+  {
+   "id": "jazan-1221",
+   "d": "2026-12-21",
+   "tier": "Other",
+   "src": "The Nation (Thailand), 21 Dec; capacity from HDFC Sky, 21 Dec",
+   "url": "https://www.nationthailand.com/news/world/40074861",
+   "h": "Houthis strike the pier at Jazan",
+   "s": "The Saudi-led coalition said Houthi forces attacked a pier at the Red Sea port of Jazan, near the refinery there; HDFC Sky puts that refinery at 400,000 barrels a day (single source).",
+   "why": "A Red Sea refinery at risk bears on product supply for the refiners.",
+   "tk": [
+    "VLO",
+    "PSX",
+    "PARR"
+   ],
+   "topic": "refining"
+  },
+  {
+   "id": "funds-iea-1221",
+   "d": "2026-12-21",
+   "tier": "Other",
+   "src": "The Nation (Thailand), 21 Dec",
+   "url": "https://www.nationthailand.com/news/world/40074861",
+   "h": "Funds triple net crude longs as shorts also build",
+   "s": "Fund managers more than tripled combined net bets on higher Brent and WTI in the week to 15 Dec, while bets on lower prices reached a 19-week high; the IEA's December report still puts 2027 supply about 2.5 million b/d above demand.",
+   "why": "Positioning turned before the week's rally, against a surplus forecast for next year.",
+   "tk": [
+    "APA",
+    "TTE"
+   ],
+   "topic": "crude"
+  },
+  {
+   "id": "bp-portfolio-1220",
+   "d": "2026-12-20",
+   "tier": "Other",
+   "src": "JPT, 20 Dec",
+   "url": "https://jpt.spe.org/bp-reshaping-upstream-portfolio-around-higher-returns-deepwater-growth",
+   "h": "BP trims low-margin barrels for deepwater",
+   "s": "BP is selling assets that earn little per barrel while it advances major projects with higher expected returns, JPT reports (homepage summary read).",
+   "why": "A capital-allocation case to set beside TotalEnergies.",
+   "tk": [
+    "TTE"
+   ],
+   "topic": "upstream"
+  },
+  {
+   "id": "constellation-foresea-1218",
+   "d": "2026-12-18",
+   "tier": "Other",
+   "src": "JPT, 18 Dec",
+   "url": "https://jpt.spe.org/constellation-and-foresea-merge-to-create-worlds-third-largest-offshore-floater-drilling-company",
+   "h": "Constellation and Foresea plan a floater merger",
+   "s": "The merger, planned for 2027, would make the third-largest floater driller, with a $4 billion backlog and 12 owned rigs (homepage summary read).",
+   "why": "Consolidation in deepwater rigs is the backdrop for offshore vessel demand.",
+   "tk": [
+    "HOS"
+   ],
+   "topic": "upstream"
+  },
+  {
+   "id": "efrac-automation-1201",
+   "d": "2026-12-01",
+   "tier": "Other",
+   "src": "JPT, December 2026 issue",
+   "url": "https://jpt.spe.org/case-study-tailored-automation-delivers-higher-rates-in-less-pump-time-on-an-electric-frac-fleet",
+   "h": "Adaptive rate control lifts an electric frac fleet",
+   "s": "In an Evolution Well Services field test, adaptive rate control raised the average pumping rate by about 3.5% (vendor case study; an older piece, for study).",
+   "why": "Efficiency per fleet is the question for pressure pumpers.",
+   "tk": [
+    "LBRT",
+    "KLXE"
+   ],
+   "topic": "upstream"
+  }
+ ],
+ "banks": [
+  {
+   "bank": "Saxo Bank",
+   "date": "2026-12-16",
+   "call": "Ole Hansen's 2027 outlook cites the IEA's lowered 2027 surplus of about 2.5 million b/d, and expects elevated refining margins to keep diesel and other distillates above pre-war levels for much of the year.",
+   "url": "https://www.home.saxo/content/articles/commodities/commodity-outlook-2027-16122026"
+  },
+  {
+   "bank": "Saxo Bank (COT)",
+   "date": "2026-12-14",
+   "call": "Week to 8 Dec: combined WTI and Brent managed-money net long down 55,600 to 185,000 contracts, a five-month low; natural gas net short 289,000, near the 2020 record of 310,000; gold net long up 10%; copper net long up 32% to 24,000.",
+   "url": "https://www.home.saxo/content/articles/commodities/cot-commodity-exposure-hits-14-month-low-as-steady-dollar-positioning-masks-significant-rotations-14122026",
+   "note": "The report for the week to 15 Dec was not among the results; The Nation gives its direction for crude (item funds-iea-1221)."
+  }
+ ],
+ "worth_reading": [
+  {
+   "title": "Commodity outlook 2027: Between cyclical headwinds and structural tailwinds",
+   "source": "Saxo Bank, Ole Hansen",
+   "date": "2026-12-16",
+   "finding": "The TTF curve points to about EUR 60/MWh this summer, easing to about EUR 55/MWh in winter 2027/28.",
+   "why": "Bears on LNG and TTE, and on refiners through its view of distillate margins.",
+   "url": "https://www.home.saxo/content/articles/commodities/commodity-outlook-2027-16122026"
+  },
+  {
+   "title": "Case Study: Rethinking EOR in Unconventional Reservoirs",
+   "source": "JPT (Locus Bio-Energy authorship)",
+   "date": "2026-12-01",
+   "finding": "Biosurfactants that alter interfacial tension and wettability, designed in from day one rather than as a tertiary step.",
+   "why": "For his EOR and reservoir studies; a vendor case study.",
+   "url": "https://jpt.spe.org/case-study-rethinking-eor-in-unconventional-reservoirs-from-tertiary-recovery-to-day-one-design"
+  }
+ ],
+ "market_note": "Last US session: Fri 18 Dec. Yahoo's daily series now carries the expiring contracts for that day (WTI Jan 81.25, Brent Feb 90.02); yesterday's brief printed the next ones (WTI Feb 80.69, Brent Mar 87.80). See markets.json.",
+ "no_study_questions": true
+}

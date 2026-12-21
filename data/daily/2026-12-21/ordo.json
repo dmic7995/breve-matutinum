@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-21",
+ "weekday": "Feria II",
+ "line_as_printed": "21 Mon | S. Thomæ Ap., d. IIæ cl. | | | n64 (44%)",
+ "source": "docs/ordo-academicum-2026-27.md (December 2026), read this run",
+ "feast": "S. Thomæ Ap.",
+ "rank": "d. IIæ cl.",
+ "feast_gloss": "St Thomas, Apostle; double of the second class. Its own Mass 'Mihi autem nimis': see saint_mass.json.",
+ "commemorations": [],
+ "commemorations_note": "The Ordo prints no commemoration today; the Missal of 1922 prescribes one of the feria of Advent (see saint_mass.json).",
+ "marks": [],
+ "marks_display": [],
+ "strip": "n64",
+ "notes": [],
+ "day_type": "class day (the last of 2026)",
+ "day_class": "NORMAL (three classes, 3 h)",
+ "horarium": "A. Horarium infra Hebdomadam",
+ "horarium_times": "5:20 Surgunt omnes · 6:00 Prima · 6:30 Meditatio · 7:05 Missa lecta · 8:00 Jentaculum · 9:00, 10:00, 11:00 Cursus · 12:00 Sermo Asceticus · 12:40 Prandium · 2:00, 3:00, 4:00 Cursus · 5:00 Vesperæ/Rosarium · 6:00 Cœna · 7:00 Recreatio · 7:55 Magnum Silentium · 8:00 Completorium · 9:30 Omnes in cubiculis · 10:00 Extinctio lampadarum.",
+ "horarium_source": "docs/ordo-academicum-2026-27.md, Horarium A (rule 7: class day)",
+ "rosary_tonight": true,
+ "rosary_note": "Horarium A lists Vesperæ/Rosarium at 5:00.",
+ "classes_today": [
+  {
+   "time": "9:00–9:50",
+   "course": "Logica",
+   "magister": "Despósito",
+   "aula": "B",
+   "tracker": "Cursus dashboard, Logic"
+  },
+  {
+   "time": "11:00–11:50",
+   "course": "Historia Eccl. IV",
+   "magister": "Petrizzi",
+   "aula": "B",
+   "tracker": "Darras Church History Tracker"
+  },
+  {
+   "time": "15:00–15:50",
+   "course": "Lingua Latina III",
+   "magister": "Fliess",
+   "aula": "A",
+   "tracker": null
+  }
+ ],
+ "classes_rule": "Counter n64: class day, Monday table.",
+ "tracker_next_items": {
+  "status": "not_reached",
+  "reason": "Cursus dashboard and Darras tracker not read (token budget)"
+ },
+ "exam_today": [],
+ "exam_note": "Examina section ended after Fri 11 Dec 2026.",
+ "labores_sabbati": {
+  "applies": "no (Monday)"
+ },
+ "milestones_next": [
+  {
+   "date": "2026-12-22",
+   "event": "Dies feriales (Tue 22 – Fri 25 Dec)",
+   "days_until": 1,
+   "class_days_left_before": 1,
+   "class_days_note": "today is the last class day of 2026"
+  },
+  {
+   "date": "2026-12-26",
+   "event": "Feriæ incipiunt (Christmas vacation)",
+   "days_until": 5
+  },
+  {
+   "date": "2027-01-07",
+   "event": "Seminaristæ redeunt ante 16:00",
+   "days_until": 17
+  }
+ ],
+ "counters": {
+  "year_instructional_day": 64,
+  "year_total": 147,
+  "year_pct": 44,
+  "note": "Printed today as n64 (44%).",
+  "trimester": "Trimestre II, days 53–100 (3 Dec – 26 Feb): today is day 12 of 48",
+  "instructional_days_left_in_trimester": 36,
+  "instructional_days_left_note": "after today",
+  "trimester_end": "Fri 26 Feb 2027, Cessant cursus 2ⁱ trimestris (day 100/147)",
+  "classes_resume_after_vacation": "Fri 8 Jan 2027 (day 65)"
+ },
+ "tomorrow": {
+  "date": "2026-12-22",
+  "line_as_printed": "22 Tue | S. Franciscæ Xaveriæ Cabrini V, d. IIæ cl. | | | FER",
+  "day_type": "dies ferialis",
+  "horarium": "E. Horarium in Diebus Ferialibus",
+  "classes": []
+ },
+ "week_ahead_marks": "Tue 22 S. Franciscæ Xaveriæ Cabrini V, d. IIæ cl., FER; Wed 23 De ea, sp., FER (mark); Thu 24 Vigil of the Nativity, FER (mark, fish); Fri 25 † Nativity of Our Lord, d. Iæ cl., with S. Anastasiæ M commemorated, FER; Sat 26 S. Stephani, VAC, Feriæ incipiunt.",
+ "hebdomada_monday": true
+}
