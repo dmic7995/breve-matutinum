@@ -1,0 +1,30 @@
+# Saved UI, motion & interaction profile for dmic7995/breve-matutinum
+# Governed by ai-skills-library/.agents/skills/ui-motion-catalog/SKILL.md and DESIGN.md
+preset: custom
+add:
+  - U1  # Pulse to confirm on copy/setting actions
+  - U3  # Crossfade icons with scale + blur (Crucifix <-> Crowned Marian)
+  - T1  # Rolling/settling tabular numbers on Conspectus market metrics
+  - T2  # Capped 35ms staggering on Conspectus, Dispatches & Moduli cards
+  - T4  # Origin-aware popovers & Desk Brief modals
+  - T5  # Interruptible CSS/WAAPI transitions
+  - M6  # Cmd/Ctrl+K Command Palette (tabs, sections, Energy Desk tickers, archive, actions)
+  - L1  # Structured placeholders / calm progressive reveal
+  - L3  # Doherty threshold (<400ms immediate tactile press feedback)
+  - E1  # Fitts's law (>=44x44px touch targets on iPad/iPhone, safe-area insets)
+  - E2  # Von Restorff single primary CTA per view/dialog
+  - D1  # 3-tier Conspectus stat cards
+  - D2  # @media (hover: hover) gated subtle elevation
+  - D3  # Semantic directional trend indicators (up/down arrows + aria-label)
+exclude:
+  - M1  # Push-back 3D shell clashes with crimson double-rule frame
+  - M2  # Kebab dot morph unnecessary
+  - M3  # Gooey SVG filter clashes with classical manuscript aesthetic
+  - M4  # 3D fold-down menu clashes with printed-book dignity
+  - M5  # Button-to-panel FLIP not needed for top-right dock
+  - P2  # Squash-and-stretch too playful for liturgical/financial brief
+  - P3  # Rubber banding interferes with native iPad Safari scroll
+  - P4  # Anticipation overshoot slows daily glance
+  - P5  # Fling-to-dismiss sheets not used
+  - D5  # Full-page noise grain conflicts with clean print/parchment fidelity
+notes: "Screen-only (never affects @media print or ?paged=1 US Letter PDF). Strict prefers-reduced-motion and prefers-reduced-transparency fallbacks required."

@@ -1,13 +1,41 @@
 repo: dmic7995/breve-matutinum
 default_session_cap: 4
+
+design_authority: DESIGN.md
+motion_config: .agents/ui-motion.yml
+router: dmic7995/ai-skills-library/.agents/skills/skill-router/SKILL.md
+non_web_router: dmic7995/ai-skills-library/directives/00-ROUTER.md
+
 shared_from_hub:
+  - name: skill-router
+    source: dmic7995/ai-skills-library/.agents/skills/skill-router/SKILL.md
+    models: [claude, gemini]
+    role: router
+  - name: ui-motion-catalog
+    source: dmic7995/ai-skills-library/.agents/skills/ui-motion-catalog/SKILL.md
+    models: [claude, gemini]
+    role: motion-options
+  - name: impeccable
+    source: dmic7995/ai-skills-library/.agents/skills/impeccable/SKILL.md
+    models: [claude, gemini]
+    role: ui-lead
+  - name: apple-design
+    source: dmic7995/ai-skills-library/.agents/skills/apple-design/SKILL.md
+    models: [claude, gemini]
+    role: hig-audit
   - name: axe-accessibility
     source: dmic7995/ai-skills-library/.agents/skills/axe-accessibility/SKILL.md
     models: [claude, gemini]
+    role: a11y-gate
+  - name: newsletter-review
+    source: dmic7995/ai-skills-library/.agents/skills/newsletter-review/SKILL.md
+    models: [claude, gemini, colibri]
+    role: brief-qa
 
 skills:
   - name: breve-daily-assemble
     source: local
+    path: .agents/skills/breve-daily-assemble/SKILL.md
     models: [claude, gemini]
     triggers_files:
       - BREVE_MATUTINUM_ARCHITECTURE.md
@@ -21,14 +49,20 @@ skills:
 
   - name: breve-theme-verify
     source: local
+    path: .agents/skills/breve-theme-verify/SKILL.md
     models: [claude, gemini]
     triggers_files:
+      - DESIGN.md
       - index.html
+      - templates/mensura.css
       - tools/breve_comfort_theme.js
+      - tools/breve_ui_augment.js
+      - tools/domus_vivify.js
+      - tools/desk_links.js
       - tools/breve_energy_desk_bridge.js
       - tools/desk_brief_links.js
-    description: "Fix Breve Marian Nocturne layout, table price alignment, iPad density, or run axe checks on index.html. Do not use for Cursus UI, gathering news, or Energy Desk data."
-    char_count: 166
+    description: "Maintain Breve Mensura/Marian Nocturne themes, table price alignment, iPad comfort, screen-only motion, and axe WCAG 2.1 AA checks. Do not use for Cursus UI or Energy Desk data."
+    char_count: 182
 
   - name: newsletter-review
     source: dmic7995/ai-skills-library/.agents/skills/newsletter-review/SKILL.md

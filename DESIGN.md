@@ -1,0 +1,90 @@
+# Design System — `dmic7995/breve-matutinum`
+
+> **Authority:** This file is Layer 1 of the `breve-matutinum` skills hierarchy. It overrides every shared design, UI, and motion skill (`impeccable`, `apple-design`, `ui-motion-catalog`) on palette, typography, tone, timing tokens, and print/PDF invariants.
+
+---
+
+## 1. Product Identity & Surface Modes
+
+**Breve Matutinum** is Daniel's 30-second morning glance combining his seminary Ordo/Horarium/Examina, Cursus study progress, petroleum-engineering and watchlist news, Proton Mail digests (*Memoria Litterarum*), and market closes (*Tabula Mercatuum*), delivered as both a live tabbed web page and a US Letter PDF.
+
+| Surface / Tab | Mode | Design Priority |
+|---|---|---|
+| **Domus**, *Missa et Sanctus Diei*, **Nuntii** (*The week in your letters*) | **Read** | Comprehension, generous EB Garamond screen sizing, calm vertical rhythm, unobstructed manuscript typography |
+| **Tabula Laborum**, **Quae te exspectant**, **Examina**, **Mercatus**, **Fluxus**, **Optiones**, **Archivum** | **Operate** | Instant scanability, strict `tabular-nums lining-nums` price alignment, fast `⌘K` navigation, zero-jank tab switching |
+| **PDF (`?paged=1` / `@media print`)** | **Print** | Static US Letter (`8.5in × 11in`), pure Mensura parchment, zero floating chrome, zero screen animations |
+
+---
+
+## 2. Color Tokens & WCAG 2.1 AA Contrast Floor
+
+All text/background pairs must meet **WCAG 2.1 AA** (`≥4.5:1` for body/small text, `≥3.0:1` for large headings and UI boundaries).
+
+### Mensura (Light Mode — Default & Print)
+
+| Token | Hex | Role | Contrast on `--paper` |
+|---|---|---|---|
+| `--paper` | `#F7F0DE` | Warm archival parchment ground | — |
+| `--surface` | `#FDFAF2` | Elevated popover / modal / card surface | — |
+| `--tint` | `#F1E3CF` | Tinted *Exemplum* / dispatch / chip surface | — |
+| `--ink` | `#22190F` | Primary serif ink | `14.5:1` (AAA) |
+| `--soft` | `#5A4E3E` | Italic glosses, captions, secondary metadata | `7.1:1` (AAA) |
+| `--grey` | `#6E6250` | Roman numerals, subtle timestamps (upgraded for AA) | `5.3:1` (AA) |
+| `--hair` | `#D9CBAE` | Hairline rules, borders, dividers | UI accent |
+| `--red` | `#A11A1E` | Rubricated crimson: frame, headings, initials, primary CTA | `6.3:1` (AA) |
+| `--red-hover` | `#7F1418` | Crimson hover state | `8.5:1` (AAA) |
+| `--up` | `#1B6E41` | Positive market delta | `5.7:1` (AA) |
+| `--down` | `#A11A1E` | Negative market delta | `6.3:1` (AA) |
+
+### Marian Nocturne (Dark Mode — Screen Only)
+
+| Token | Hex | Role | Contrast on `--paper` |
+|---|---|---|---|
+| `--paper` | `#0B1528` | Deep night-sky sanctuary navy (+ `#182D52` top radial vignette) | — |
+| `--surface` | `#12213D` | Elevated card / modal / popover surface | — |
+| `--tint` | `#12213D` | Dispatch & chip surface | — |
+| `--ink` | `#EEF4FC` | Crisp ivory body ink | `16.4:1` (AAA) |
+| `--soft` | `#A8C0DC` | Secondary glosses, captions, labels | `9.6:1` (AAA) |
+| `--grey` | `#8CA7C9` | Muted numerals & timestamps | `7.1:1` (AAA) |
+| `--hair` | `#274470` | Hairline rules & dividers | UI accent |
+| `--red` / `--gold` | `#DFB668` | Burnished gold leaf: frame, headings, initials, active tab | `9.8:1` (AAA) |
+| `--azure` | `#56A8DC` | Marian sky-azure: inner frame rule, links, secondary border | `7.1:1` (AAA) |
+| `--cobalt` | `#1E4E8C` | Royal cobalt: primary active button fill | — |
+| `--up` | `#5FD394` | Positive market delta | `10.2:1` (AAA) |
+| `--down` | `#F08277` | Negative market delta | `6.9:1` (AA) |
+
+---
+
+## 3. Typography & Scale
+
+- **Display Masthead & Drop Cap:** `UnifrakturMaguntia` (blackletter — strictly reserved for the masthead `<h1>` and opening `.lead::first-letter` drop cap).
+- **Small Caps & UI Labels:** `IM FELL English SC` (tabs, column headers, `.cap b`, `.tk`, `.optio h3`, floating controls).
+- **Body & Tables:** `EB Garamond` (`oldstyle-nums` in running prose; strict `tabular-nums lining-nums` in all tables, prices, yields, and KPI metrics).
+- **Screen Compensation:** Because `EB Garamond` has a compact x-height, screen defaults scale up by device (`15.8pt` iPad landscape, `14.6pt` iPad portrait, `14.8pt` desktop, `13.5pt` phone) while keeping `?paged=1` PDF at `11.5pt` on US Letter.
+
+---
+
+## 4. Apple HIG & Liquid Glass Contract
+
+- **Liquid Glass Scope:** Restrict translucent blur (`backdrop-filter: saturate(180%) blur(18px)`) and specular top-edge catch strictly to the **floating functional layer**: the top-right dock (`Crucifix/Marian`, `⌘K`, `Aa`), the `Aa` Reading Comfort popover, the `⌘K` Command Palette, and the Energy Desk Brief modal. **Never** blur running prose, tables, or saint portraits.
+- **Hit Targets (`E1` Fitts's Law):** `≥44×44px` on coarse touch pointers (iPad/iPhone), `≥32px` on desktop. Respect `env(safe-area-inset-*)` and tuck floating controls cleanly inside the crimson/gold double-rule frame so they never cover the corner diamonds.
+- **Von Restorff (`E2`):** At most **one** high-contrast primary filled button per viewport/dialog; demote secondary actions to outline/ghost styles.
+- **Reduced Transparency & Motion:** Honor `@media (prefers-reduced-transparency: reduce)` (opaque surfaces) and `@media (prefers-reduced-motion: reduce)` (instant state changes, zero animations).
+
+---
+
+## 5. Motion & Interaction Profile (`.agents/ui-motion.yml`)
+
+Screen-only, vanilla CSS/JS/WAAPI, zero external frameworks, and completely disabled in `@media print` and `?paged=1`:
+- **Active IDs:** `U1` (pulse confirm), `U3` (scale+blur icon crossfade), `T1` (tabular rolling/settling numbers), `T2` (capped `35ms` stagger), `T4` (origin-aware popovers/modals), `T5` (interruptible transitions), `M6` (`⌘K` Command Palette), `L1` (structured placeholders), `L3` (`<400ms` Doherty responsiveness), `E1` (Fitts's law), `E2` (Von Restorff), `D1`/`D2`/`D3` (stat cards, hover-gated lift, semantic trend badges).
+- **Excluded IDs:** `M1–M5`, `P2–P5`, `D5` (incompatible with printed-book dignity and PDF output).
+
+---
+
+## 6. Accessibility Floor (`axe-accessibility`)
+
+- One `<h1>` per page; logical heading order; `<main>` and `<nav>` landmarks; auto-injected **Skip to main content** link.
+- Keyboard-trapped dialogs (`⌘K` palette, Energy Desk modal) with `Escape` to close and automatic focus restoration to the triggering control.
+- Visible `:focus-visible` outline (`2px solid var(--red)`, `outline-offset: 2px`) on every interactive element.
+- Polite `aria-live="polite"` announcer (`#bm-sr-live`) for theme switches, tab changes, comfort updates, and copied prompts.
+- Decorative SVGs carry `aria-hidden="true"`; icon-only controls carry descriptive `aria-label`s.
