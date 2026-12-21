@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T13:15Z",
+ "built": "2026-12-21T13:18Z",
  "from": "2026-12-14",
  "to": "2026-12-21",
  "sources": {
@@ -15,14 +15,14 @@
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
    "last_run": "20 Dec 2026",
-   "kept": 24
+   "kept": 31
   }
  },
  "rules": [
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Assembled by Claude’s fallback on 21 Dec: the tracker wire has no new rows since early December, so the Reuters, analyst and other items come from the daily gathers’ searches; the letters were read to 20 Dec. A figure only one letter gives is marked (single source)."
+  "Assembled locally via agy at 08:10 AM ET, 21 Dec: the tracker wire has no rows after 3 Dec, so the Reuters, newswire, analyst, JPT and rig items come from the gather’s searches; the letters were read to 20 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
   {
@@ -41,6 +41,41 @@
     "TTE"
    ],
    "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "funds-iea-1221",
+   "d": "2026-12-21",
+   "t": "",
+   "tier": "Other",
+   "src": "The Nation (Thailand), 21 Dec",
+   "url": "https://www.nationthailand.com/news/world/40074861",
+   "h": "Funds triple net crude longs as shorts also build",
+   "s": "Fund managers more than tripled combined net bets on higher Brent and WTI in the week to 15 Dec, while bets on lower prices reached a 19-week high; the IEA's December report still puts 2027 supply about 2.5 million b/d above demand.",
+   "why": "Positioning turned before the week's rally, against a surplus forecast for next year.",
+   "tk": [
+    "APA",
+    "TTE"
+   ],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "jazan-1221",
+   "d": "2026-12-21",
+   "t": "",
+   "tier": "Other",
+   "src": "The Nation (Thailand), 21 Dec; capacity from HDFC Sky, 21 Dec",
+   "url": "https://www.nationthailand.com/news/world/40074861",
+   "h": "Houthis strike the pier at Jazan",
+   "s": "The Saudi-led coalition said Houthi forces attacked a pier at the Red Sea port of Jazan, near the refinery there; HDFC Sky puts that refinery at 400,000 barrels a day (single source).",
+   "why": "A Red Sea refinery at risk bears on product supply for the refiners.",
+   "tk": [
+    "VLO",
+    "PSX",
+    "PARR"
+   ],
+   "topic": "refining",
    "also": []
   },
   {
@@ -66,38 +101,17 @@
    ]
   },
   {
-   "id": "jazan-1221",
-   "d": "2026-12-21",
+   "id": "l20261220-goldfix-hsbc",
+   "d": "2026-12-20",
    "t": "",
-   "tier": "Other",
-   "src": "The Nation (Thailand), 21 Dec; capacity from HDFC Sky, 21 Dec",
-   "url": "https://www.nationthailand.com/news/world/40074861",
-   "h": "Houthis strike the pier at Jazan",
-   "s": "The Saudi-led coalition said Houthi forces attacked a pier at the Red Sea port of Jazan, near the refinery there; HDFC Sky puts that refinery at 400,000 barrels a day (single source).",
-   "why": "A Red Sea refinery at risk bears on product supply for the refiners.",
-   "tk": [
-    "VLO",
-    "PSX",
-    "PARR"
-   ],
-   "topic": "refining",
-   "also": []
-  },
-  {
-   "id": "funds-iea-1221",
-   "d": "2026-12-21",
-   "t": "",
-   "tier": "Other",
-   "src": "The Nation (Thailand), 21 Dec",
-   "url": "https://www.nationthailand.com/news/world/40074861",
-   "h": "Funds triple net crude longs as shorts also build",
-   "s": "Fund managers more than tripled combined net bets on higher Brent and WTI in the week to 15 Dec, while bets on lower prices reached a 19-week high; the IEA's December report still puts 2027 supply about 2.5 million b/d above demand.",
-   "why": "Positioning turned before the week's rally, against a surplus forecast for next year.",
-   "tk": [
-    "APA",
-    "TTE"
-   ],
-   "topic": "crude",
+   "tier": "Letter",
+   "src": "GoldFix letter, 20 Dec",
+   "url": "https://open.substack.com/pub/vblgoldfix/p/hsbc-the-next-generation-of-gold",
+   "h": "JPMorgan, HSBC and StoneX complete live London pooled-gold trades",
+   "s": "JPMorgan, HSBC and StoneX settled live London bullion transactions in November using pooled gold interests; GoldFix previews HSBC’s account of how tokenized gold reaches buyers outside traditional ETFs.",
+   "why": "Market-structure backdrop for gold settlement and liquidity alongside the ÷ Gold valuation yardstick.",
+   "tk": [],
+   "topic": "macro",
    "also": []
   },
   {
@@ -300,6 +314,22 @@
    "also": []
   },
   {
+   "id": "l20261218-ing-review",
+   "d": "2026-12-18",
+   "t": "",
+   "tier": "Letter",
+   "src": "ING Economics letter, 18 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
+   "h": "ING doubts a March ECB hike as ex-energy inflation nears 2%",
+   "s": "ING notes eurozone headline inflation sits at 3.7% but roughly 2% excluding energy, making a March ECB follow-up hike less likely, while the effective US tariff rate fell from 10% to 7%.",
+   "why": "Refines the sovereign-rate path after the ECB’s 25 bp increase and frames funding costs for regulated utilities.",
+   "tk": [
+    "CPK"
+   ],
+   "topic": "macro",
+   "also": []
+  },
+  {
    "id": "l20261218-merchant-tankers",
    "d": "2026-12-18",
    "t": "",
@@ -336,6 +366,22 @@
    "also": []
   },
   {
+   "id": "constellation-foresea-1218",
+   "d": "2026-12-18",
+   "t": "",
+   "tier": "Other",
+   "src": "JPT, 18 Dec",
+   "url": "https://jpt.spe.org/constellation-and-foresea-merge-to-create-worlds-third-largest-offshore-floater-drilling-company",
+   "h": "Constellation and Foresea plan a floater merger",
+   "s": "The merger, planned for 2027, would make the third-largest floater driller, with a $4 billion backlog and 12 owned rigs (homepage summary read).",
+   "why": "Consolidation in deepwater rigs is the backdrop for offshore vessel demand.",
+   "tk": [
+    "HOS"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
+  {
    "id": "rigs-1218",
    "d": "2026-12-18",
    "tier": "Other",
@@ -360,22 +406,6 @@
    ]
   },
   {
-   "id": "constellation-foresea-1218",
-   "d": "2026-12-18",
-   "t": "",
-   "tier": "Other",
-   "src": "JPT, 18 Dec",
-   "url": "https://jpt.spe.org/constellation-and-foresea-merge-to-create-worlds-third-largest-offshore-floater-drilling-company",
-   "h": "Constellation and Foresea plan a floater merger",
-   "s": "The merger, planned for 2027, would make the third-largest floater driller, with a $4 billion backlog and 12 owned rigs (homepage summary read).",
-   "why": "Consolidation in deepwater rigs is the backdrop for offshore vessel demand.",
-   "tk": [
-    "HOS"
-   ],
-   "topic": "upstream",
-   "also": []
-  },
-  {
    "id": "l20261217-boe",
    "d": "2026-12-17",
    "t": "",
@@ -390,6 +420,24 @@
     "BDCO"
    ],
    "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "l20261217-cgep-china",
+   "d": "2026-12-17",
+   "t": "",
+   "tier": "Letter",
+   "src": "Center on Global Energy Policy letter, 17 Dec",
+   "url": "https://mailchi.mp/chimp/erica-downs-and-michal-meidan-on-why-china-isnt-the-new-opec",
+   "h": "Oxford study: China’s 2026 oil stockpiling does not make it a ‘new OPEC’",
+   "s": "On Columbia Energy Exchange, Erica Downs and Michal Meidan argue that although China’s 2026 crude stockpiling coincided with unusually steady oil prices, Beijing’s reserve management does not turn it into a swing price-setter.",
+   "why": "Key demand swing factor for 2027 crude balances alongside the IEA’s 2.5 million b/d surplus forecast.",
+   "tk": [
+    "APA",
+    "AMPY",
+    "TTE"
+   ],
+   "topic": "crude",
    "also": []
   },
   {
@@ -423,6 +471,22 @@
     "NUCL"
    ],
    "topic": "power",
+   "also": []
+  },
+  {
+   "id": "l20261217-vp-inflation",
+   "d": "2026-12-17",
+   "t": "",
+   "tier": "Letter",
+   "src": "Variant Perception letter, 17 Dec",
+   "url": "https://open.substack.com/pub/vperception/p/us-inflation-to-remain-stickier-than",
+   "h": "Variant Perception’s US leading indicators point to 3.4% core inflation",
+   "s": "Variant Perception’s December G3 Leading Indicator Watch flags investor complacency on inflation, with US leading gauges pointing toward 3.4% core and 4% headline.",
+   "why": "Supports higher-for-longer US yields near 5% on the 10-year and bears on utility cost of capital.",
+   "tk": [
+    "CPK"
+   ],
+   "topic": "macro",
    "also": []
   },
   {
@@ -549,6 +613,41 @@
     "NESR"
    ],
    "topic": "upstream",
+   "also": []
+  },
+  {
+   "id": "l20261216-rystad-2027",
+   "d": "2026-12-16",
+   "t": "",
+   "tier": "Letter",
+   "src": "Rystad Energy letter, 16 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro",
+   "h": "Rystad’s 2027 themes pair Hormuz risk with Europe’s gas squeeze and turbines",
+   "s": "Rystad Energy’s monthly briefing highlights 12 predictions for 2027 spanning the Middle East disruption, Europe’s tight gas storage, competition for gas turbines and Asian data-center power demand.",
+   "why": "Connects US LNG export pull, gas-fired generation bottlenecks and producer capital planning.",
+   "tk": [
+    "LNG",
+    "TTE",
+    "WMB",
+    "APA"
+   ],
+   "topic": "power",
+   "also": []
+  },
+  {
+   "id": "l20261216-uranium-day",
+   "d": "2026-12-16",
+   "t": "",
+   "tier": "Letter",
+   "src": "The Contrarian Capitalist letter, 16 Dec",
+   "url": "https://open.substack.com/pub/contrariancapitalist/p/is-uranium-the-most-compelling-commodity",
+   "h": "Uranium miners lag record long-term contract prices",
+   "s": "Sprott content creator Jesse Day argues that beaten-down uranium equities have diverged from record long-term contract pricing despite renewed nuclear buildout interest.",
+   "why": "Context for small-cap nuclear developers alongside CGEP’s findings on new-reactor economics.",
+   "tk": [
+    "NUCL"
+   ],
+   "topic": "power",
    "also": []
   },
   {
@@ -694,6 +793,22 @@
     "TTE"
    ],
    "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "l20261214-spgi-fed",
+   "d": "2026-12-14",
+   "t": "",
+   "tier": "Letter",
+   "src": "S&P Global letter, 14 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
+   "h": "S&P Global Ratings sees FOMC’s unanimous 25 bp hike leaving tightening open",
+   "s": "S&P Global Ratings says the Fed’s unanimous 25 bp rate hike does not close the tightening cycle while core PCE momentum remains above the 2% objective.",
+   "why": "Frames Treasury yield pressure ahead of Wednesday’s US PCE release.",
+   "tk": [
+    "CPK"
+   ],
+   "topic": "macro",
    "also": []
   },
   {
