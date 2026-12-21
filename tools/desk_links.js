@@ -10,22 +10,23 @@
   const isArchive = /\/data\/archive\//.test(location.pathname);
   const PREFIX = isArchive ? '../../' : '';
   const INDEX_URL = PREFIX + 'data/energy_desk_index.json';
-  const COMFORT_URL = PREFIX + 'tools/breve_comfort_theme.js?v=20261130e';
-  const VIVIFY_URL = PREFIX + 'tools/domus_vivify.js?v=20261130e';
+  const COMFORT_URL = PREFIX + 'tools/breve_comfort_theme.js?v=20261221a';
+  const VIVIFY_URL = PREFIX + 'tools/domus_vivify.js?v=20261221a';
+  const AUGMENT_URL = PREFIX + 'tools/breve_ui_augment.js?v=20261221a';
 
-  // Ensure price table alignment, adaptive comfort engine, Marian Nocturne theme, and Domus vivifier load automatically
-  if (!window.__BREVE_COMFORT_LOADED && !document.querySelector('script[src*="breve_comfort_theme.js"]')) {
-    const s = document.createElement('script');
-    s.src = COMFORT_URL;
-    s.defer = true;
-    document.head.appendChild(s);
-  }
-  if (!window.__BREVE_DOMUS_VIVIFY_LOADED && !document.querySelector('script[src*="domus_vivify.js"]')) {
-    const v = document.createElement('script');
-    v.src = VIVIFY_URL;
-    v.defer = true;
-    document.head.appendChild(v);
-  }
+  // Ensure companion screen-only scripts load automatically even on older archived copies
+  [
+    ['__BREVE_COMFORT_LOADED', 'breve_comfort_theme.js', COMFORT_URL],
+    ['__BREVE_DOMUS_VIVIFY_LOADED', 'domus_vivify.js', VIVIFY_URL],
+    ['__BREVE_UI_AUGMENT_LOADED', 'breve_ui_augment.js', AUGMENT_URL]
+  ].forEach(([flag, name, url]) => {
+    if (!window[flag] && !document.querySelector(`script[src*="${name}"]`)) {
+      const s = document.createElement('script');
+      s.src = url;
+      s.defer = true;
+      document.head.appendChild(s);
+    }
+  });
 
   const CSS = `
     /* Non-destructive screen typography & alignment guardrails */
@@ -155,8 +156,8 @@
     }
     .ed-card-close{
       flex-shrink:0;
-      width:28px;
-      height:28px;
+      width:32px;
+      height:32px;
       display:inline-flex;
       align-items:center;
       justify-content:center;
@@ -230,11 +231,16 @@
   }
 
   let modalBg = null;
+  let lastTrigger = null;
 
   function closeModal() {
     if (!modalBg) return;
     modalBg.classList.remove('is-open');
     modalBg.setAttribute('aria-hidden', 'true');
+    if (lastTrigger && typeof lastTrigger.focus === 'function') {
+      lastTrigger.focus();
+      lastTrigger = null;
+    }
   }
 
   function ensureModal() {
@@ -252,7 +258,8 @@
     return modalBg;
   }
 
-  function openBriefModal(entry, meta) {
+  function openBriefModal(entry, meta, triggerEl) {
+    lastTrigger = triggerEl || document.activeElement;
     const bg = ensureModal();
     const u = entry.urls || {};
     const statusText = entry.brief_ready
@@ -273,6 +280,7 @@
     card.className = 'ed-card';
     card.setAttribute('role', 'dialog');
     card.setAttribute('aria-modal', 'true');
+    card.setAttribute('aria-label', `${entry.ticker} ${entry.name} Energy Desk brief`);
 
     const head = document.createElement('div');
     head.className = 'ed-card-head';
@@ -344,6 +352,7 @@
     requestAnimationFrame(() => {
       bg.classList.add('is-open');
       bg.setAttribute('aria-hidden', 'false');
+      closeBtn.focus();
     });
   }
 
@@ -401,7 +410,7 @@
         btn.addEventListener('click', (e) => {
           e.preventDefault();
           e.stopPropagation();
-          openBriefModal(entry, data);
+          openBriefModal(entry, data, btn);
         });
         bar.appendChild(btn);
       });
