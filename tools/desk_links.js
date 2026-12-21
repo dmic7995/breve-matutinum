@@ -10,15 +10,17 @@
   const isArchive = /\/data\/archive\//.test(location.pathname);
   const PREFIX = isArchive ? '../../' : '';
   const INDEX_URL = PREFIX + 'data/energy_desk_index.json';
-  const COMFORT_URL = PREFIX + 'tools/breve_comfort_theme.js?v=20261221a';
-  const VIVIFY_URL = PREFIX + 'tools/domus_vivify.js?v=20261221a';
-  const AUGMENT_URL = PREFIX + 'tools/breve_ui_augment.js?v=20261221a';
+  const COMFORT_URL = PREFIX + 'tools/breve_comfort_theme.js?v=20261221b';
+  const VIVIFY_URL = PREFIX + 'tools/domus_vivify.js?v=20261221b';
+  const AUGMENT_URL = PREFIX + 'tools/breve_ui_augment.js?v=20261221b';
+  const MICRO_URL = PREFIX + 'tools/breve_micro_craft.js?v=20261221b';
 
   // Ensure companion screen-only scripts load automatically even on older archived copies
   [
     ['__BREVE_COMFORT_LOADED', 'breve_comfort_theme.js', COMFORT_URL],
     ['__BREVE_DOMUS_VIVIFY_LOADED', 'domus_vivify.js', VIVIFY_URL],
-    ['__BREVE_UI_AUGMENT_LOADED', 'breve_ui_augment.js', AUGMENT_URL]
+    ['__BREVE_UI_AUGMENT_LOADED', 'breve_ui_augment.js', AUGMENT_URL],
+    ['__BREVE_MICRO_CRAFT_LOADED', 'breve_micro_craft.js', MICRO_URL]
   ].forEach(([flag, name, url]) => {
     if (!window[flag] && !document.querySelector(`script[src*="${name}"]`)) {
       const s = document.createElement('script');

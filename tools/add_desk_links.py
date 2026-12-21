@@ -7,6 +7,8 @@ Scripts injected (in deterministic order):
   3. tools/desk_links.js          — Energy Desk news-to-brief bridge
   4. tools/breve_ui_augment.js    — Hierarchical skills augmentation (Cmd+K palette, Liquid Glass,
                                     U1/U3/T1/T2/T4/D3 motion & WCAG 2.1 AA accessibility floor)
+  5. tools/breve_micro_craft.js   — Microscopic aesthetic & interaction craft (sliding tab glider,
+                                    3-state table sorting, scroll shadows, optical typography, colophon)
 
 Idempotent: safe to run after every Gemini or Claude assembly run.
 Updates cache-buster query string so iPad/Safari always fetches the newest scripts.
@@ -20,12 +22,13 @@ import re
 import sys
 from pathlib import Path
 
-CACHE_VER = '20261221a'
+CACHE_VER = '20261221b'
 SCRIPTS = [
     'tools/breve_comfort_theme.js',
     'tools/domus_vivify.js',
     'tools/desk_links.js',
     'tools/breve_ui_augment.js',
+    'tools/breve_micro_craft.js',
 ]
 
 

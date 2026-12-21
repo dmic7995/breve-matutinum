@@ -1,0 +1,94 @@
+# Modular Mid-Task Skill Switching & Interchange Orchestrator
+# Repository: dmic7995/breve-matutinum
+# Constitutional Authority: DESIGN.md (immutable across all swaps)
+
+version: 2
+constitutional_authority: DESIGN.md
+motion_contract: .agents/ui-motion.yml
+session_skill_cap: 4
+
+# Mid-task switching protocol:
+# A single build or polish execution is decomposed into 5 atomic micro-phases.
+# Agents may dynamically switch (handoff) or interchange (swap primary <-> alternate)
+# skills between micro-phases to maximize aesthetic value, subject to:
+#   1. DESIGN.md palette, typography, contrast floor, and ?paged=1 PDF invariants ALWAYS win.
+#   2. Never load more than 4 total skills in one session; swap cleanly by closing the
+#      previous phase's scope before activating the next skill's rules.
+#   3. Phase E (axe-accessibility + print invariant check) is a mandatory final gate.
+
+phases:
+  - id: phase-a-typography-editorial
+    name: "Micro-Typography & Illuminated Manuscript Rhythm"
+    scope:
+      - "EB Garamond optical kerning, ligatures, hanging punctuation, orphans/widows"
+      - "Drop-cap illumination, tapered section hairlines, Domus Conspectus & Dispatches"
+      - "Booktabs table typography, tabular-nums lining-nums, row-top baseline"
+    primary_skill: impeccable
+    interchangeable_with:
+      - breve-theme-verify
+    swap_triggers:
+      - "Switch to breve-theme-verify when enforcing pre-1955 rubrication, Mensura/Nocturne tokens, or ?paged=1 PDF parity."
+      - "Switch to impeccable when tightening vertical rhythm, line measure, or eliminating generic AI card tells."
+    handoff_artifact: "CSS typography tokens, manuscript rules, and table alignment classes"
+
+  - id: phase-b-spatial-chrome-glass
+    name: "Apple HIG Spatial Chrome, Liquid Glass & iPad Ergonomics"
+    scope:
+      - "Floating top-right dock (Crucifix/Marian, Cmd+K, Aa), popovers, modals, scroll-to-top medallion"
+      - "Sticky tab bar frosted elevation, sliding active-tab glider, scroll-shadow affordances"
+      - "Fitts's Law >=44x44px coarse targets, env(safe-area-inset-*), reduced-transparency fallback"
+    primary_skill: apple-design
+    interchangeable_with:
+      - impeccable
+    swap_triggers:
+      - "Switch to apple-design for Liquid Glass specular edges, safe-area math, and iPadOS touch ergonomics."
+      - "Switch to impeccable when simplifying visual density or pruning redundant borders/chrome."
+    handoff_artifact: "Floating glass chrome styles, safe-area offsets, and touch target rules"
+
+  - id: phase-c-kinetic-micro-interactions
+    name: "Calming Motion & Precision Micro-Interactions"
+    scope:
+      - "Mode crossfade veil, U3 scale+blur icon swap, M6 Cmd+K palette, T1 rolling numbers"
+      - "T2 capped 35ms stagger, T4 origin-aware modals, U1 pulse+toast, sliding tab glider"
+      - "Interactive table column sorting, keyboard tab hopping (1-9, [ / ]), smooth <details>"
+    primary_skill: ui-motion-catalog
+    interchangeable_with:
+      - apple-design
+      - breve-theme-verify
+    swap_triggers:
+      - "Switch to ui-motion-catalog to select/verify timing curves, easing, and active catalog IDs."
+      - "Switch to apple-design if any motion feels abrupt or competes with native iPadOS scrolling."
+      - "Switch to breve-theme-verify to confirm zero excluded IDs (M1-M5, P2-P5, D5) entered."
+    handoff_artifact: "Interruptible CSS/WAAPI motion primitives with prefers-reduced-motion guards"
+
+  - id: phase-d-editorial-data-integrity
+    name: "Brief Content, Sourcing & Energy Desk Cross-Linking"
+    scope:
+      - "Daily JSON handoff assembly, Energy Desk brief chips & modal links, Fluxus feed"
+      - "Factual verification against data/daily/ snapshots and pre-1955 liturgical rules"
+    primary_skill: breve-daily-assemble
+    interchangeable_with:
+      - newsletter-review
+    swap_triggers:
+      - "Switch to newsletter-review before committing prose to audit figures, attribution, and no-buy/sell rules."
+    handoff_artifact: "Verified index.html, archive copy, feed.json, and energy_desk_index.json"
+
+  - id: phase-e-accessibility-print-gate
+    name: "WCAG 2.1 AA Accessibility & US Letter PDF Invariant Gate"
+    scope:
+      - "Contrast >=4.5:1 (Mensura & Nocturne), skip link, focus trap/restoration, aria-sort, aria-live"
+      - "@media print and ?paged=1 complete suppression of floating chrome and screen animations"
+      - "Cache-buster bump in tools/add_desk_links.py"
+    primary_skill: axe-accessibility
+    interchangeable_with:
+      - breve-theme-verify
+    mandatory: true
+    swap_triggers:
+      - "Interchange with breve-theme-verify whenever fixing a contrast token so Mensura/Nocturne harmony stays intact."
+    handoff_artifact: "Zero-violation WCAG 2.1 AA & clean US Letter PDF verification"
+
+conflict_resolution:
+  - rule: "DESIGN.md always overrides shared skills on color hexes, font families, and PDF layout."
+  - rule: "Liquid Glass (apple-design) is strictly limited to floating chrome; running prose stays solid archival parchment/navy (impeccable + DESIGN.md)."
+  - rule: "WCAG 2.1 AA contrast (axe-accessibility) overrides aesthetic subtlety whenever a muted color falls below 4.5:1."
+  - rule: "Print/PDF purity (breve-theme-verify) overrides all screen motion (ui-motion-catalog)."

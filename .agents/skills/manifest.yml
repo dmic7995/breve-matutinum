@@ -3,6 +3,7 @@ default_session_cap: 4
 
 design_authority: DESIGN.md
 motion_config: .agents/ui-motion.yml
+orchestrator_config: .agents/skills/orchestrator.yml
 router: dmic7995/ai-skills-library/.agents/skills/skill-router/SKILL.md
 non_web_router: dmic7995/ai-skills-library/directives/00-ROUTER.md
 
@@ -33,6 +34,18 @@ shared_from_hub:
     role: brief-qa
 
 skills:
+  - name: breve-aesthetic-orchestrator
+    source: local
+    path: .agents/skills/breve-aesthetic-orchestrator/SKILL.md
+    models: [claude, gemini]
+    triggers_files:
+      - .agents/skills/orchestrator.yml
+      - tools/breve_micro_craft.js
+      - tools/breve_ui_augment.js
+      - DESIGN.md
+    description: "Dynamically switch and interchange skills mid-task across 5 micro-phases (typography, Apple HIG chrome, calming motion, data integrity, axe a11y) for maximum aesthetic craft."
+    char_count: 179
+
   - name: breve-daily-assemble
     source: local
     path: .agents/skills/breve-daily-assemble/SKILL.md
@@ -57,6 +70,7 @@ skills:
       - templates/mensura.css
       - tools/breve_comfort_theme.js
       - tools/breve_ui_augment.js
+      - tools/breve_micro_craft.js
       - tools/domus_vivify.js
       - tools/desk_links.js
       - tools/breve_energy_desk_bridge.js
