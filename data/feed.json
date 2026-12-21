@@ -1,20 +1,20 @@
 {
- "built": "2026-12-20T13:15Z",
- "from": "2026-12-13",
- "to": "2026-12-20",
+ "built": "2026-12-21T13:15Z",
+ "from": "2026-12-14",
+ "to": "2026-12-21",
  "sources": {
   "wire": {
    "name": "Energy coverage tracker wire",
    "where": "Energy coverage tracker, Reuters + X feed",
    "url": "https://claude.ai/artifact/97ac8676-a99e-4ca2-9542-41cd95972608",
-   "read": 40,
-   "kept": 8
+   "read": 15,
+   "kept": 0
   },
   "letters": {
    "name": "Memoria Litterarum",
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
-   "last_run": "19 Dec 2026",
+   "last_run": "20 Dec 2026",
    "kept": 24
   }
  },
@@ -22,9 +22,117 @@
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Assembled locally via agy at 08:10 AM ET, 20 Dec: the tracker wire has no rows after 3 Dec, so the Reuters, newswire, analyst and rig items come from the gather’s searches; the letters were read to 19 Dec. A figure only one letter gives is marked (single source)."
+  "Assembled by Claude’s fallback on 21 Dec: the tracker wire has no new rows since early December, so the Reuters, analyst and other items come from the daily gathers’ searches; the letters were read to 20 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
+  {
+   "id": "brent-open-1221",
+   "d": "2026-12-21",
+   "t": "",
+   "tier": "Other",
+   "src": "The Nation (Thailand), 21 Dec",
+   "url": "https://www.nationthailand.com/news/world/40074861",
+   "h": "Brent opens the week above $90",
+   "s": "February Brent rose 0.6% to $90.57 and February WTI 0.5% to $81.09 by 7:37 AM Singapore time, after Brent closed Friday at $90.02, up 6.2% on the week; the January WTI contract expires today.",
+   "why": "The risk premium held through the weekend. By about 7:06 AM ET Yahoo's prints were lower than that Asian high; see markets.json pre_bell, like for like by contract.",
+   "tk": [
+    "FRO",
+    "APA",
+    "TTE"
+   ],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "tanker-sts-1221",
+   "d": "2026-12-21",
+   "t": "",
+   "tier": "Other",
+   "src": "The Nation (Thailand), 21 Dec",
+   "url": "https://www.nationthailand.com/news/world/40074861",
+   "h": "Iran widens attacks to ship-to-ship transfers",
+   "s": "Over the weekend Iran attacked tankers passing crude between ships outside the Persian Gulf, a practice that keeps Gulf oil moving; most Gulf producers still shipped near pre-war levels.",
+   "why": "Bears on tanker routes and rates (FRO) and on how durable the price premium is.",
+   "tk": [
+    "FRO"
+   ],
+   "topic": "tankers",
+   "also": [
+    {
+     "src": "The Merchant’s News letter, 18 Dec",
+     "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#tankers",
+     "text": "Attacks rose to about one a day, yet Gulf–China supertanker pay was about $260,000 a day on Thursday, 67% below October’s average."
+    }
+   ]
+  },
+  {
+   "id": "jazan-1221",
+   "d": "2026-12-21",
+   "t": "",
+   "tier": "Other",
+   "src": "The Nation (Thailand), 21 Dec; capacity from HDFC Sky, 21 Dec",
+   "url": "https://www.nationthailand.com/news/world/40074861",
+   "h": "Houthis strike the pier at Jazan",
+   "s": "The Saudi-led coalition said Houthi forces attacked a pier at the Red Sea port of Jazan, near the refinery there; HDFC Sky puts that refinery at 400,000 barrels a day (single source).",
+   "why": "A Red Sea refinery at risk bears on product supply for the refiners.",
+   "tk": [
+    "VLO",
+    "PSX",
+    "PARR"
+   ],
+   "topic": "refining",
+   "also": []
+  },
+  {
+   "id": "funds-iea-1221",
+   "d": "2026-12-21",
+   "t": "",
+   "tier": "Other",
+   "src": "The Nation (Thailand), 21 Dec",
+   "url": "https://www.nationthailand.com/news/world/40074861",
+   "h": "Funds triple net crude longs as shorts also build",
+   "s": "Fund managers more than tripled combined net bets on higher Brent and WTI in the week to 15 Dec, while bets on lower prices reached a 19-week high; the IEA's December report still puts 2027 supply about 2.5 million b/d above demand.",
+   "why": "Positioning turned before the week's rally, against a surplus forecast for next year.",
+   "tk": [
+    "APA",
+    "TTE"
+   ],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "l20261220-hedgeye",
+   "d": "2026-12-20",
+   "t": "",
+   "tier": "Letter",
+   "src": "Hedgeye letter, 20 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro",
+   "h": "Hedgeye long the dollar, wary of gold for now",
+   "s": "McCullough expects US growth and inflation to slow together and is short silver, though he thinks gold works later; PCE, Q3 GDP and EIA crude stocks are due 23 Dec.",
+   "why": "Wednesday’s data bear on the yields behind CPK and on crude for the producers.",
+   "tk": [
+    "CPK",
+    "APA"
+   ],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "bp-portfolio-1220",
+   "d": "2026-12-20",
+   "t": "",
+   "tier": "Other",
+   "src": "JPT, 20 Dec",
+   "url": "https://jpt.spe.org/bp-reshaping-upstream-portfolio-around-higher-returns-deepwater-growth",
+   "h": "BP trims low-margin barrels for deepwater",
+   "s": "BP is selling assets that earn little per barrel while it advances major projects with higher expected returns, JPT reports (homepage summary read).",
+   "why": "A capital-allocation case to set beside TotalEnergies.",
+   "tk": [
+    "TTE"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
   {
    "id": "l20261219-afe-brent",
    "d": "2026-12-19",
@@ -250,6 +358,22 @@
      "text": "Counts the same 612 US rigs, the gain all in oil."
     }
    ]
+  },
+  {
+   "id": "constellation-foresea-1218",
+   "d": "2026-12-18",
+   "t": "",
+   "tier": "Other",
+   "src": "JPT, 18 Dec",
+   "url": "https://jpt.spe.org/constellation-and-foresea-merge-to-create-worlds-third-largest-offshore-floater-drilling-company",
+   "h": "Constellation and Foresea plan a floater merger",
+   "s": "The merger, planned for 2027, would make the third-largest floater driller, with a $4 billion backlog and 12 owned rigs (homepage summary read).",
+   "why": "Consolidation in deepwater rigs is the backdrop for offshore vessel demand.",
+   "tk": [
+    "HOS"
+   ],
+   "topic": "upstream",
+   "also": []
   },
   {
    "id": "l20261217-boe",
@@ -608,20 +732,6 @@
    "topic": "gas",
    "also": [],
    "t": ""
-  },
-  {
-   "id": "l20261213-goldfix-ing-metals",
-   "d": "2026-12-13",
-   "t": "",
-   "tier": "Letter",
-   "src": "GoldFix (ING) letter, 13 Dec",
-   "url": "https://vblgoldfix.substack.com/p/ing-gold-recovery-to-build-through",
-   "h": "ING projects gold averaging $4,500 and silver $54 in 4Q 2027",
-   "s": "GoldFix relays ING’s 2027 metals outlook calling for gold to average $4,500/oz and silver $54/oz in Q4 2027, with the recovery starting well before Fed rate cuts.",
-   "why": "Benchmarks gold expectations against Friday’s $3,677.90 close and UBS’s $5,000 call.",
-   "tk": [],
-   "topic": "macro",
-   "also": []
   }
  ]
 }
