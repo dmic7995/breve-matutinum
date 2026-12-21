@@ -3,17 +3,15 @@
  * + axe-accessibility (Layer 3).
  *
  * Implements:
- *   - M6: Cmd/Ctrl+K Liquid Glass Command Palette (tabs, headings, Energy Desk tickers, archive, actions)
- *   - U3: Scale + blur icon crossfade (Crucifix <-> Crowned Marian)
+ *   - M6: Cmd/Ctrl+K Liquid Glass Command Palette (clean search icon on touch, ⌘K on desktop)
  *   - U1: Pulse-to-confirm feedback + calm bottom-center toast
  *   - T1: Tabular rolling/settling numbers on Conspectus market metrics
- *   - T2: Capped 35ms staggering on Conspectus, Dispatches, Moduli & Optiones
+ *   - T2: Capped 35ms staggering on Conspectus, Dispatches & Moduli cards
  *   - T4: Origin-aware popovers & Desk Brief modals
  *   - D2/D3: Hover-gated elevation & color-independent directional trend indicators (aria-label)
- *   - Apple HIG: Liquid Glass strictly on floating functional chrome, 44x44px coarse targets,
- *     prefers-reduced-transparency & prefers-reduced-motion fallbacks
- *   - axe-accessibility: Skip-to-content link, WCAG AA contrast floor, focus trapping & restoration,
- *     :focus-visible rings, aria-live polite announcer, semantic landmark & decorative SVG hardening
+ *   - Apple HIG: >=44x44px coarse targets, prefers-reduced-transparency & reduced-motion fallbacks
+ *   - axe-accessibility: Skip-to-content link, focus trapping & restoration, :focus-visible rings,
+ *     aria-live polite announcer, semantic landmark & decorative SVG hardening
  *
  * Strictly screen-only: aborts on ?paged=1 and hidden in @media print so US Letter PDFs stay static.
  */
@@ -30,19 +28,15 @@
   const prefersReducedMotion = () =>
     !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
 
+  const ICON_SEARCH = `<svg viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true"><circle cx="8.8" cy="8.8" r="5.6" stroke="currentColor" stroke-width="1.6"/><path d="M13.2 13.2l4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>`;
+
   const CSS = `
     /* ===== Layer 1 (DESIGN.md) + Layer 3 (axe-accessibility): WCAG AA Floor & Focus ===== */
     :root{
       --grey:#6E6250;
-      --bm-glass-bg:rgba(253,250,242,.82);
-      --bm-glass-border:rgba(161,26,30,.42);
-      --bm-glass-spec:inset 0 1px 0 rgba(255,255,255,.68), 0 8px 28px rgba(34,25,15,.14);
     }
     :root[data-theme="nocturne"]{
       --grey:#8CA7C9 !important;
-      --bm-glass-bg:rgba(18,33,61,.80);
-      --bm-glass-border:rgba(223,182,104,.50);
-      --bm-glass-spec:inset 0 1px 0 rgba(238,244,252,.18), 0 12px 32px rgba(0,0,0,.48);
     }
 
     /* Skip-to-content link (keyboard accessible) */
@@ -66,13 +60,8 @@
       outline:2px solid var(--ink,#22190F);
       outline-offset:2px;
     }
-    :root[data-theme="nocturne"] #bm-skip-link{
-      background:#DFB668;
-      color:#0B1528;
-    }
-    :root[data-theme="nocturne"] #bm-skip-link:focus-visible{
-      outline-color:#EEF4FC;
-    }
+    :root[data-theme="nocturne"] #bm-skip-link{background:#DFB668;color:#0B1528}
+    :root[data-theme="nocturne"] #bm-skip-link:focus-visible{outline-color:#EEF4FC}
 
     /* Universal crisp :focus-visible ring */
     @media screen {
@@ -95,47 +84,31 @@
       }
     }
 
-    /* Screen-reader live region */
     .bm-sr-only{
-      position:fixed;
-      width:1px;
-      height:1px;
-      padding:0;
-      margin:-1px;
-      overflow:hidden;
-      clip:rect(0,0,0,0);
-      white-space:nowrap;
-      border:0;
+      position:fixed;width:1px;height:1px;padding:0;margin:-1px;
+      overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
     }
 
     /* ===== Layer 2a (impeccable): Reading Progress Hairline & Tactile L3 Feedback ===== */
     #bm-read-prog{
-      position:fixed;
-      top:0;
-      left:0;
-      right:0;
-      height:2.5px;
-      z-index:2147483050;
-      pointer-events:none;
-      transform-origin:left center;
-      transform:scaleX(0);
+      position:fixed;top:0;left:0;right:0;height:2.5px;
+      z-index:2147483050;pointer-events:none;
+      transform-origin:left center;transform:scaleX(0);
       background:linear-gradient(90deg, #A11A1E 0%, #C89C4B 100%);
-      opacity:.88;
-      will-change:transform;
+      opacity:.88;will-change:transform;
     }
     :root[data-theme="nocturne"] #bm-read-prog{
       background:linear-gradient(90deg, #56A8DC 0%, #DFB668 100%);
     }
 
     @media screen {
-      /* L3 Doherty tactile press (<16ms visual acknowledgment) */
       button:active, a.go:active, .ed-chip:active, .bm-stat:active{
         transform:scale(0.982) !important;
         transition-duration:60ms !important;
       }
     }
 
-    /* D2: Hover elevation strictly gated behind fine hover pointers (zero sticky hover on iPad) */
+    /* D2: Hover elevation strictly gated behind fine hover pointers */
     @media (hover: hover) {
       .bm-stat:hover,
       .bm-disp:hover,
@@ -154,20 +127,7 @@
       }
     }
 
-    /* ===== Layer 2b (apple-design): Liquid Glass Functional Layer & E1 Fitts Targets ===== */
-    .bm-ctrl-btn{
-      background:var(--bm-glass-bg) !important;
-      border-color:var(--bm-glass-border) !important;
-      box-shadow:var(--bm-glass-spec) !important;
-      backdrop-filter:saturate(180%) blur(18px) !important;
-      -webkit-backdrop-filter:saturate(180%) blur(18px) !important;
-    }
-    .bm-pop,
-    .ed-card{
-      backdrop-filter:saturate(180%) blur(18px);
-      -webkit-backdrop-filter:saturate(180%) blur(18px);
-      box-shadow:var(--bm-glass-spec) !important;
-    }
+    /* ===== Layer 2b (apple-design): E1 Fitts Targets & Responsive Shortcut Hints ===== */
     .bm-kbd-hint{
       font:500 7.8pt/1 ui-monospace,SFMono-Regular,Menlo,monospace;
       opacity:.82;
@@ -176,9 +136,10 @@
       border-radius:3px;
       letter-spacing:0;
     }
-
-    /* E1 Fitts's Law: >=44x44px touch targets on coarse touch devices (iPad/iPhone) */
+    .bm-touch-ico{display:none}
     @media (pointer: coarse) {
+      .bm-kbd-hint{display:none}
+      .bm-touch-ico{display:inline-flex;align-items:center}
       .bm-ctrl-btn,
       .bm-seg button,
       .tabs button,
@@ -190,77 +151,35 @@
       .bm-cmd-item{
         min-height:44px !important;
       }
-      .bm-ctrl-btn{
-        padding-left:13px !important;
-        padding-right:13px !important;
-      }
+      .bm-ctrl-btn{padding-left:13px !important;padding-right:13px !important}
     }
 
-    /* Apple HIG: prefers-reduced-transparency fallback */
+    .ed-card{
+      backdrop-filter:saturate(180%) blur(18px);
+      -webkit-backdrop-filter:saturate(180%) blur(18px);
+      box-shadow:var(--bm-glass-spec) !important;
+    }
     @media (prefers-reduced-transparency: reduce) {
-      :root{
-        --bm-glass-bg:#FDFAF2;
-      }
-      :root[data-theme="nocturne"]{
-        --bm-glass-bg:#12213D;
-      }
-      .bm-ctrl-btn, .bm-pop, .ed-card, #bm-cmd-card, #bm-cmd-bg, .ed-modal-bg{
+      .ed-card, #bm-cmd-card, #bm-cmd-bg, .ed-modal-bg, #bm-toast{
         backdrop-filter:none !important;
         -webkit-backdrop-filter:none !important;
       }
     }
 
-    /* ===== Layer 2c (ui-motion-catalog): U1 Pulse, U3 Crossfade, T2 Stagger, D3 Trends ===== */
+    /* ===== Layer 2c (ui-motion-catalog): U1 Pulse, T2 Stagger, D3 Trends ===== */
     @keyframes bmPulseConfirm{
       0%{box-shadow:0 0 0 0 rgba(161,26,30,.48)}
       70%{box-shadow:0 0 0 9px rgba(161,26,30,0)}
       100%{box-shadow:0 0 0 0 rgba(161,26,30,0)}
     }
-    :root[data-theme="nocturne"] .bm-pulse{
-      animation-name:bmPulseConfirmGold !important;
-    }
+    :root[data-theme="nocturne"] .bm-pulse{animation-name:bmPulseConfirmGold !important}
     @keyframes bmPulseConfirmGold{
       0%{box-shadow:0 0 0 0 rgba(223,182,104,.55)}
       70%{box-shadow:0 0 0 9px rgba(223,182,104,0)}
       100%{box-shadow:0 0 0 0 rgba(223,182,104,0)}
     }
-    .bm-pulse{
-      animation:bmPulseConfirm 320ms cubic-bezier(0.22,1,0.36,1) !important;
-    }
+    .bm-pulse{animation:bmPulseConfirm 320ms cubic-bezier(0.22,1,0.36,1) !important}
 
-    /* U3: Overlapping scale + blur icon crossfade */
-    .bm-ico-slot{
-      position:relative;
-      display:inline-flex;
-      width:18px;
-      height:18px;
-      align-items:center;
-      justify-content:center;
-      flex-shrink:0;
-    }
-    .bm-ico-slot > svg{
-      position:absolute;
-      inset:0;
-      width:18px;
-      height:18px;
-      transition:
-        opacity 200ms ease-out,
-        transform 200ms cubic-bezier(0.22,1,0.36,1),
-        filter 200ms ease-out;
-    }
-    .bm-ico-slot > svg.is-hidden{
-      opacity:0;
-      transform:scale(0.65);
-      filter:blur(4px);
-      pointer-events:none;
-    }
-    .bm-ico-slot > svg.is-visible{
-      opacity:1;
-      transform:scale(1);
-      filter:blur(0);
-    }
-
-    /* T2: Capped stagger reveal */
     @keyframes bmStaggerIn{
       from{opacity:0;transform:translateY(8px)}
       to{opacity:1;transform:translateY(0)}
@@ -271,7 +190,6 @@
       animation-delay:calc(min(var(--bm-i, 0), 7) * 35ms);
     }
 
-    /* D3: Color-independent directional trend arrow */
     .bm-trend-ico{
       display:inline-block;
       font-style:normal;
@@ -281,7 +199,6 @@
       vertical-align:baseline;
     }
 
-    /* U1 Calm Toast */
     #bm-toast{
       position:fixed;
       left:50%;
@@ -307,39 +224,26 @@
       text-overflow:ellipsis;
       transition:opacity 240ms cubic-bezier(0.22,1,0.36,1), transform 280ms cubic-bezier(0.22,1,0.36,1), visibility 240ms;
     }
-    #bm-toast.is-open{
-      opacity:1;
-      visibility:visible;
-      transform:translate(-50%, 0);
+    @media (max-width:640px){
+      #bm-toast{bottom:max(68px, calc(env(safe-area-inset-bottom, 12px) + 56px))}
     }
+    #bm-toast.is-open{opacity:1;visibility:visible;transform:translate(-50%, 0)}
 
     /* ===== M6: Cmd/Ctrl+K Liquid Glass Command Palette ===== */
     #bm-cmd-bg{
-      position:fixed;
-      inset:0;
-      z-index:2147483200;
+      position:fixed;inset:0;z-index:2147483200;
       background:rgba(15,20,30,.46);
-      backdrop-filter:blur(5px);
-      -webkit-backdrop-filter:blur(5px);
-      display:flex;
-      align-items:flex-start;
-      justify-content:center;
+      backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);
+      display:flex;align-items:flex-start;justify-content:center;
       padding:13vh 16px 24px;
-      opacity:0;
-      visibility:hidden;
-      pointer-events:none;
+      opacity:0;visibility:hidden;pointer-events:none;
       transition:opacity 220ms cubic-bezier(0.22,1,0.36,1), visibility 220ms;
     }
-    #bm-cmd-bg.is-open{
-      opacity:1;
-      visibility:visible;
-      pointer-events:auto;
-    }
+    #bm-cmd-bg.is-open{opacity:1;visibility:visible;pointer-events:auto}
     #bm-cmd-card{
       width:min(560px, calc(100vw - 32px));
       max-height:70dvh;
-      display:flex;
-      flex-direction:column;
+      display:flex;flex-direction:column;
       border-radius:10px;
       border:2px double var(--red,#A11A1E);
       background:var(--bm-glass-bg);
@@ -352,137 +256,63 @@
       opacity:0;
       transition:transform 220ms cubic-bezier(0.22,1,0.36,1), opacity 200ms ease-out;
     }
-    #bm-cmd-bg.is-open #bm-cmd-card{
-      transform:translateY(0) scale(1);
-      opacity:1;
-    }
-    :root[data-theme="nocturne"] #bm-cmd-card{
-      border-color:#DFB668;
-      color:#EEF4FC;
-    }
+    #bm-cmd-bg.is-open #bm-cmd-card{transform:translateY(0) scale(1);opacity:1}
+    :root[data-theme="nocturne"] #bm-cmd-card{border-color:#DFB668;color:#EEF4FC}
     .bm-cmd-head{
-      display:flex;
-      align-items:center;
-      gap:10px;
-      padding:12px 14px;
-      border-bottom:1px solid var(--hair,#D9CBAE);
+      display:flex;align-items:center;gap:10px;
+      padding:12px 14px;border-bottom:1px solid var(--hair,#D9CBAE);
     }
-    :root[data-theme="nocturne"] .bm-cmd-head{
-      border-bottom-color:#274470;
-    }
+    :root[data-theme="nocturne"] .bm-cmd-head{border-bottom-color:#274470}
     #bm-cmd-input{
-      flex:1;
-      border:0;
-      background:transparent;
-      color:inherit;
-      font:12pt/1.3 "EB Garamond",Garamond,Georgia,serif;
-      outline:none !important;
-      min-width:0;
+      flex:1;border:0;background:transparent !important;color:inherit;
+      font:16px/1.3 "EB Garamond",Garamond,Georgia,serif;
+      outline:none !important;min-width:0;
     }
-    #bm-cmd-input::placeholder{
-      color:var(--soft,#5A4E3E);
-      font-style:italic;
-    }
+    #bm-cmd-input::placeholder{color:var(--soft,#5A4E3E);font-style:italic}
     .bm-cmd-esc{
       font:500 8pt/1 ui-monospace,SFMono-Regular,Menlo,monospace;
-      color:var(--soft,#5A4E3E);
-      border:1px solid var(--hair,#D9CBAE);
-      border-radius:3px;
-      padding:3px 6px;
-      background:transparent;
-      cursor:pointer;
+      color:var(--soft,#5A4E3E);border:1px solid var(--hair,#D9CBAE);
+      border-radius:3px;padding:4px 7px;background:transparent;cursor:pointer;
     }
     #bm-cmd-list{
-      list-style:none;
-      margin:0;
-      padding:6px;
-      overflow-y:auto;
-      overscroll-behavior:contain;
-      flex:1;
+      list-style:none;margin:0;padding:6px;
+      overflow-y:auto;overscroll-behavior:contain;flex:1;
     }
     .bm-cmd-item{
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:10px;
-      width:100%;
-      text-align:left;
-      border:0;
-      border-radius:6px;
-      padding:8px 10px;
-      background:transparent;
-      color:inherit;
-      cursor:pointer;
+      display:flex;align-items:center;justify-content:space-between;gap:10px;
+      width:100%;text-align:left;border:0;border-radius:6px;padding:8px 10px;
+      background:transparent;color:inherit;cursor:pointer;
       font:11pt/1.3 "EB Garamond",Garamond,Georgia,serif;
       transition:background-color 140ms ease, color 140ms ease;
     }
-    .bm-cmd-item[aria-selected="true"],
-    .bm-cmd-item:hover{
-      background:var(--tint,#F1E3CF);
-      color:var(--red,#A11A1E);
+    .bm-cmd-item[aria-selected="true"],.bm-cmd-item:hover{
+      background:var(--tint,#F1E3CF);color:var(--red,#A11A1E);
     }
     :root[data-theme="nocturne"] .bm-cmd-item[aria-selected="true"],
     :root[data-theme="nocturne"] .bm-cmd-item:hover{
-      background:rgba(30,78,140,.55);
-      color:#DFB668;
+      background:rgba(30,78,140,.55);color:#DFB668;
     }
-    .bm-cmd-main{
-      display:flex;
-      flex-direction:column;
-      min-width:0;
-    }
-    .bm-cmd-title{
-      font-weight:600;
-      white-space:nowrap;
-      overflow:hidden;
-      text-overflow:ellipsis;
-    }
-    .bm-cmd-sub{
-      font-size:9pt;
-      font-style:italic;
-      color:var(--soft,#5A4E3E);
-      white-space:nowrap;
-      overflow:hidden;
-      text-overflow:ellipsis;
-    }
+    .bm-cmd-main{display:flex;flex-direction:column;min-width:0}
+    .bm-cmd-title{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .bm-cmd-sub{font-size:9pt;font-style:italic;color:var(--soft,#5A4E3E);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     .bm-cmd-tag{
-      flex-shrink:0;
-      font:400 7.8pt/1.2 "IM FELL English SC",Georgia,serif;
-      letter-spacing:.05em;
-      color:var(--red,#A11A1E);
-      border:1px solid var(--hair,#D9CBAE);
-      border-radius:3px;
-      padding:2px 6px;
-      text-transform:lowercase;
+      flex-shrink:0;font:400 7.8pt/1.2 "IM FELL English SC",Georgia,serif;
+      letter-spacing:.05em;color:var(--red,#A11A1E);
+      border:1px solid var(--hair,#D9CBAE);border-radius:3px;padding:2px 6px;text-transform:lowercase;
     }
-    :root[data-theme="nocturne"] .bm-cmd-tag{
-      color:#DFB668;
-      border-color:#274470;
-    }
-    .bm-cmd-empty{
-      padding:18px 12px;
-      text-align:center;
-      font-style:italic;
-      color:var(--soft,#5A4E3E);
-    }
+    :root[data-theme="nocturne"] .bm-cmd-tag{color:#DFB668;border-color:#274470}
+    .bm-cmd-empty{padding:18px 12px;text-align:center;font-style:italic;color:var(--soft,#5A4E3E)}
     .bm-cmd-foot{
-      display:flex;
-      justify-content:space-between;
-      align-items:center;
-      padding:7px 14px;
-      border-top:1px solid var(--hair,#D9CBAE);
+      display:flex;justify-content:space-between;align-items:center;
+      padding:7px 14px;border-top:1px solid var(--hair,#D9CBAE);
       font:400 8pt/1.2 "IM FELL English SC",Georgia,serif;
-      color:var(--soft,#5A4E3E);
-      letter-spacing:.04em;
+      color:var(--soft,#5A4E3E);letter-spacing:.04em;
     }
-    :root[data-theme="nocturne"] .bm-cmd-foot{
-      border-top-color:#274470;
-    }
+    :root[data-theme="nocturne"] .bm-cmd-foot{border-top-color:#274470}
 
     @media (prefers-reduced-motion: reduce) {
       .bm-stagger{opacity:1 !important;animation:none !important}
       .bm-pulse{animation:none !important}
-      .bm-ico-slot > svg{transition:none !important;filter:none !important}
       #bm-cmd-bg, #bm-cmd-card, #bm-toast{transition:none !important}
     }
     @media print {
@@ -503,7 +333,6 @@
     document.head.appendChild(st);
   }
 
-  /* ===== Polite Screen-Reader Announcer & U1 Toast ===== */
   let srEl = null;
   let toastEl = null;
   let toastTimer = null;
@@ -518,9 +347,7 @@
       document.body.appendChild(srEl);
     }
     srEl.textContent = '';
-    requestAnimationFrame(() => {
-      srEl.textContent = msg;
-    });
+    requestAnimationFrame(() => { srEl.textContent = msg; });
   }
 
   function showToast(msg) {
@@ -545,11 +372,9 @@
     setTimeout(() => el.classList.remove('bm-pulse'), 360);
   }
 
-  /* ===== Layer 3 (axe-accessibility): Skip Link, Landmarks & Focus Trap ===== */
   function hardenAccessibility() {
     const main = document.querySelector('main');
     if (main && !main.id) main.id = 'bm-main-content';
-
     if (main && !document.getElementById('bm-skip-link')) {
       const skip = document.createElement('a');
       skip.id = 'bm-skip-link';
@@ -557,19 +382,11 @@
       skip.textContent = 'Skip to main content';
       document.body.insertBefore(skip, document.body.firstChild);
     }
-
-    // Ensure decorative masthead fleurons & terrain strokes are aria-hidden if lacking labels
     document.querySelectorAll('.mast svg, .frame').forEach((el) => {
-      if (!el.hasAttribute('aria-label') && !el.hasAttribute('role')) {
-        el.setAttribute('aria-hidden', 'true');
-      }
+      if (!el.hasAttribute('aria-label') && !el.hasAttribute('role')) el.setAttribute('aria-hidden', 'true');
     });
-
-    // Label tab navigation if present
     const tabBar = document.querySelector('.tabs, .tabbar, nav[role="tablist"]');
-    if (tabBar && !tabBar.getAttribute('aria-label')) {
-      tabBar.setAttribute('aria-label', 'Brief sections');
-    }
+    if (tabBar && !tabBar.getAttribute('aria-label')) tabBar.setAttribute('aria-label', 'Brief sections');
   }
 
   function trapFocusIn(container, onEscape) {
@@ -577,29 +394,18 @@
       [...container.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])')].filter(
         (el) => el.offsetParent !== null
       );
-
     return function onKey(e) {
-      if (e.key === 'Escape') {
-        e.preventDefault();
-        onEscape();
-        return;
-      }
+      if (e.key === 'Escape') { e.preventDefault(); onEscape(); return; }
       if (e.key !== 'Tab') return;
       const list = focusables();
       if (!list.length) return;
       const first = list[0];
       const last = list[list.length - 1];
-      if (e.shiftKey && document.activeElement === first) {
-        e.preventDefault();
-        last.focus();
-      } else if (!e.shiftKey && document.activeElement === last) {
-        e.preventDefault();
-        first.focus();
-      }
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     };
   }
 
-  /* ===== Reading Progress Hairline ===== */
   function setupReadingProgress() {
     if (document.getElementById('bm-read-prog')) return;
     const bar = document.createElement('div');
@@ -616,55 +422,22 @@
       bar.style.transform = `scaleX(${pct.toFixed(4)})`;
     };
     const onScroll = () => {
-      if (!ticking) {
-        ticking = true;
-        requestAnimationFrame(update);
-      }
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
     };
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll, { passive: true });
     update();
   }
 
-  /* ===== U3: Upgrade Theme Button to Dual-Slot Scale+Blur Icon Crossfade ===== */
-  const ICON_CRUCIFIX = `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.2v19.6M6.2 7.8h11.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M10.4 3.4h3.2M9.2 19.6h5.6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><circle cx="12" cy="5.7" r="1.25" fill="currentColor"/><path d="M9.3 8.1l2.7.9 2.7-.9M12 9v5.4M11.1 14.4l.9 2.6.9-2.6" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="2.2" r="1.1" fill="currentColor"/><circle cx="6.2" cy="7.8" r="1.05" fill="currentColor"/><circle cx="17.8" cy="7.8" r="1.05" fill="currentColor"/></svg>`;
-  const ICON_MARIAN = `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.2v6.6M9.6 4.7h4.8" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/><path d="M4.8 20.2V11.2l7.2 5.4 7.2-5.4v9" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.6 19.8h8.8" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" opacity=".75"/><circle cx="5.2" cy="6.2" r="1.05" fill="currentColor"/><circle cx="18.8" cy="6.2" r="1.05" fill="currentColor"/><circle cx="12" cy="11.2" r="1.0" fill="currentColor"/></svg>`;
-
-  function upgradeThemeIconCrossfade() {
-    const btn = document.getElementById('bm-theme-btn');
-    if (!btn || btn.dataset.bmU3 === '1') return;
-    btn.dataset.bmU3 = '1';
-
-    const syncSlot = () => {
-      const dark = document.documentElement.getAttribute('data-theme') === 'nocturne';
-      let slot = btn.querySelector('.bm-ico-slot');
-      if (!slot) {
-        btn.innerHTML =
-          `<span class="bm-ico-slot" aria-hidden="true">${ICON_CRUCIFIX}${ICON_MARIAN}</span>` +
-          `<span class="bm-lbl">${dark ? 'Nocturne' : 'Mensura'}</span>`;
-        slot = btn.querySelector('.bm-ico-slot');
-      }
-      const svgs = slot.querySelectorAll('svg');
-      if (svgs.length === 2) {
-        svgs[0].className = dark ? 'is-hidden' : 'is-visible';
-        svgs[1].className = dark ? 'is-visible' : 'is-hidden';
-      }
-      const lbl = btn.querySelector('.bm-lbl');
-      if (lbl) lbl.textContent = dark ? 'Nocturne' : 'Mensura';
-    };
-
-    syncSlot();
+  function watchThemeAnnouncements() {
     const obs = new MutationObserver(() => {
-      syncSlot();
       const dark = document.documentElement.getAttribute('data-theme') === 'nocturne';
       announce(dark ? 'Switched to Marian Nocturne dark mode' : 'Switched to Mensura light mode');
     });
     obs.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
   }
 
-  /* ===== T1 (Rolling Numbers) + T2 (Stagger) + D3 (Trend Arrows) ===== */
   function enhanceConspectusAndTrends() {
-    // T2: Stagger Conspectus cards, Dispatches, and Moduli cards
     document.querySelectorAll('.bm-conspectus .bm-stat, .bm-dispatches .bm-disp, .mods .mod').forEach((el, idx) => {
       if (el.dataset.bmStag === '1') return;
       el.dataset.bmStag = '1';
@@ -672,7 +445,6 @@
       el.classList.add('bm-stagger');
     });
 
-    // D3: Add color-independent directional trend icons + accessible labels
     document.querySelectorAll('.bm-stat-sub.is-pos, .bm-stat-sub.is-neg, td.bm-pos, td.bm-neg').forEach((el) => {
       if (el.dataset.bmD3 === '1') return;
       el.dataset.bmD3 = '1';
@@ -690,7 +462,6 @@
       }
     });
 
-    // T1: Subtle tabular-nums settle animation on Conspectus numeric metrics
     if (prefersReducedMotion()) return;
     document.querySelectorAll('.bm-conspectus .bm-stat-v').forEach((el) => {
       if (el.dataset.bmT1 === '1') return;
@@ -707,7 +478,7 @@
       const decimals = decMatch ? decMatch[1].length : 0;
       const useComma = numStr.includes(',');
       const start = target * 0.94;
-      const dur = 420;
+      const dur = 400;
       const t0 = performance.now();
 
       const fmt = (v) => {
@@ -729,10 +500,8 @@
     });
   }
 
-  /* ===== T4: Origin-Aware Modals & U1 Copy Confirm Pulse ===== */
   function setupOriginAndPulseHooks() {
     document.addEventListener('click', (e) => {
-      // Capture origin for Desk Brief modal
       const chip = e.target.closest('.ed-chip');
       if (chip) {
         const x = e.clientX;
@@ -747,7 +516,6 @@
           }
         });
       }
-      // U1 pulse + toast on copy prompt button inside Desk Brief modal or Comfort settings
       const btn = e.target.closest('.ed-btn, .bm-seg button');
       if (btn) {
         pulseConfirm(btn);
@@ -758,7 +526,6 @@
     });
   }
 
-  /* ===== M6: Cmd/Ctrl+K Command Palette ===== */
   let deskDataCache = null;
   let archiveDataCache = null;
 
@@ -778,17 +545,12 @@
     const btns = [...document.querySelectorAll('.tabs button, .tabbar button, [role="tab"]')];
     const match = btns.find((b) => (b.textContent || '').trim().toLowerCase() === norm) ||
       btns.find((b) => (b.textContent || '').trim().toLowerCase().includes(norm));
-    if (match) {
-      match.click();
-      return true;
-    }
+    if (match) { match.click(); return true; }
     return false;
   }
 
   function buildPaletteItems() {
     const items = [];
-
-    // 1. Live Tabs
     document.querySelectorAll('.tabs button, .tabbar button, [role="tab"]').forEach((btn) => {
       const name = (btn.textContent || '').trim();
       if (!name) return;
@@ -797,22 +559,27 @@
         sub: 'Switch brief tab',
         tag: 'tab',
         keywords: name.toLowerCase(),
-        run: () => {
-          btn.click();
-          showToast(`Opened ${name}`);
-        }
+        run: () => { btn.click(); showToast(`Opened ${name}`); }
       });
     });
 
-    // 2. Quick Actions
     items.push({
       title: 'Toggle Mensura / Marian Nocturne Theme',
       sub: 'Switch between Parchment Light Mode and Sanctuary Navy Dark Mode',
       tag: 'action',
       keywords: 'dark light nocturne mensura theme marian crucifix',
+      run: () => { const tb = document.getElementById('bm-theme-btn'); if (tb) tb.click(); }
+    });
+    items.push({
+      title: 'Toggle Focus Reading Mode (66ch)',
+      sub: 'Center a serene manuscript reading column',
+      tag: 'action',
+      keywords: 'focus reading mode narrow column zen 66ch',
       run: () => {
-        const tb = document.getElementById('bm-theme-btn');
-        if (tb) tb.click();
+        if (typeof window.__bmToggleFocus === 'function') {
+          const on = window.__bmToggleFocus();
+          showToast(on ? 'Focus Reading Mode on (66ch)' : 'Full-width layout restored');
+        }
       }
     });
     items.push({
@@ -820,10 +587,7 @@
       sub: 'Adjust text size, justification, and line density',
       tag: 'action',
       keywords: 'font size align comfort aa spacing',
-      run: () => {
-        const ab = document.getElementById('bm-aa-btn');
-        if (ab) ab.click();
-      }
+      run: () => { const ab = document.getElementById('bm-aa-btn'); if (ab) ab.click(); }
     });
     const pdfLink = document.querySelector('a[href$=".pdf"], a.go[href*="pdf"]');
     if (pdfLink) {
@@ -836,7 +600,6 @@
       });
     }
 
-    // 3. Section Headings
     document.querySelectorAll('h2').forEach((h2) => {
       const title = (h2.textContent || '').replace(/\s+/g, ' ').trim();
       if (!title) return;
@@ -859,7 +622,6 @@
       });
     });
 
-    // 4. Energy Desk Stocks
     if (deskDataCache && deskDataCache.stocks) {
       Object.values(deskDataCache.stocks).forEach((s) => {
         items.push({
@@ -871,17 +633,13 @@
             const existingChip = [...document.querySelectorAll('.ed-chip')].find((c) =>
               (c.textContent || '').includes(s.ticker)
             );
-            if (existingChip) {
-              existingChip.click();
-            } else if (s.urls && s.urls.retrieve_brief) {
-              window.open(s.urls.retrieve_brief, '_blank', 'noopener');
-            }
+            if (existingChip) existingChip.click();
+            else if (s.urls && s.urls.retrieve_brief) window.open(s.urls.retrieve_brief, '_blank', 'noopener');
           }
         });
       });
     }
 
-    // 5. Archived Briefs
     if (archiveDataCache && Array.isArray(archiveDataCache.briefs)) {
       archiveDataCache.briefs.slice(0, 12).forEach((b) => {
         items.push({
@@ -922,7 +680,7 @@
       <ul id="bm-cmd-list" role="listbox" aria-label="Results"></ul>
       <div class="bm-cmd-foot">
         <span>↑↓ Navigate · ↵ Open</span>
-        <span>Breve Matutinum · ⌘K</span>
+        <span>Breve Matutinum</span>
       </div>
     `;
 
@@ -959,10 +717,7 @@
         btn.innerHTML =
           `<span class="bm-cmd-main"><span class="bm-cmd-title">${item.title}</span><span class="bm-cmd-sub">${item.sub}</span></span>` +
           `<span class="bm-cmd-tag">${item.tag}</span>`;
-        btn.addEventListener('click', () => {
-          closePalette();
-          item.run();
-        });
+        btn.addEventListener('click', () => { closePalette(); item.run(); });
         li.appendChild(btn);
         listEl.appendChild(li);
       });
@@ -993,13 +748,8 @@
     function closePalette() {
       bg.classList.remove('is-open');
       bg.setAttribute('aria-hidden', 'true');
-      if (trapHandler) {
-        document.removeEventListener('keydown', trapHandler);
-        trapHandler = null;
-      }
-      if (returnFocus && typeof returnFocus.focus === 'function') {
-        returnFocus.focus();
-      }
+      if (trapHandler) { document.removeEventListener('keydown', trapHandler); trapHandler = null; }
+      if (returnFocus && typeof returnFocus.focus === 'function') returnFocus.focus();
     }
 
     input.addEventListener('input', filterItems);
@@ -1019,16 +769,11 @@
       } else if (e.key === 'Enter') {
         e.preventDefault();
         const chosen = filtered[activeIdx];
-        if (chosen) {
-          closePalette();
-          chosen.run();
-        }
+        if (chosen) { closePalette(); chosen.run(); }
       }
     });
 
-    bg.addEventListener('click', (e) => {
-      if (e.target === bg) closePalette();
-    });
+    bg.addEventListener('click', (e) => { if (e.target === bg) closePalette(); });
     escBtn.addEventListener('click', closePalette);
 
     document.addEventListener('keydown', (e) => {
@@ -1039,7 +784,6 @@
       }
     });
 
-    // Add a subtle Cmd+K button into the top-right floating dock once it exists
     const attachDockBtn = () => {
       const bar = document.getElementById('bm-ctrl');
       if (!bar || document.getElementById('bm-cmd-btn')) return;
@@ -1047,30 +791,39 @@
       btn.id = 'bm-cmd-btn';
       btn.type = 'button';
       btn.className = 'bm-ctrl-btn';
-      btn.setAttribute('aria-label', 'Open command palette (Command K)');
+      btn.setAttribute('aria-label', 'Quick jump and search');
       btn.title = 'Quick Jump & Search (⌘K / Ctrl+K)';
-      btn.innerHTML = `<span class="bm-kbd-hint">⌘K</span>`;
+      btn.innerHTML = `<span class="bm-kbd-hint">⌘K</span><span class="bm-touch-ico">${ICON_SEARCH}</span>`;
       btn.addEventListener('click', openPalette);
+
+      const div = document.createElement('span');
+      div.className = 'bm-ctrl-div';
+      div.setAttribute('aria-hidden', 'true');
+
       const aa = document.getElementById('bm-aa-btn');
-      if (aa) bar.insertBefore(btn, aa);
-      else bar.appendChild(btn);
+      if (aa) {
+        bar.insertBefore(btn, aa);
+        bar.insertBefore(div, aa);
+      } else {
+        bar.append(btn, div);
+      }
     };
 
     attachDockBtn();
-    setTimeout(attachDockBtn, 250);
-    setTimeout(attachDockBtn, 900);
+    setTimeout(attachDockBtn, 220);
+    setTimeout(attachDockBtn, 800);
   }
 
   function init() {
     injectStyle();
     hardenAccessibility();
     setupReadingProgress();
+    watchThemeAnnouncements();
     setupOriginAndPulseHooks();
     prefetchPaletteData();
     setupCommandPalette();
 
     const runPasses = () => {
-      upgradeThemeIconCrossfade();
       enhanceConspectusAndTrends();
       hardenAccessibility();
     };
@@ -1079,9 +832,10 @@
     setTimeout(runPasses, 260);
     setTimeout(runPasses, 800);
 
+    let mutTimer = null;
     const obs = new MutationObserver(() => {
-      upgradeThemeIconCrossfade();
-      enhanceConspectusAndTrends();
+      clearTimeout(mutTimer);
+      mutTimer = setTimeout(() => enhanceConspectusAndTrends(), 140);
     });
     obs.observe(document.body, { childList: true, subtree: true });
   }

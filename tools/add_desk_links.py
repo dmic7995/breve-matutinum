@@ -6,7 +6,7 @@ Scripts injected (in deterministic order):
   2. tools/domus_vivify.js        — Domus front-page Conspectus strip, woven intro & dispatches
   3. tools/desk_links.js          — Energy Desk news-to-brief bridge
   4. tools/breve_ui_augment.js    — Hierarchical skills augmentation (Cmd+K palette, Liquid Glass,
-                                    U1/U3/T1/T2/T4/D3 motion & WCAG 2.1 AA accessibility floor)
+                                    U1/T1/T2/T4/D3 motion & WCAG 2.1 AA accessibility floor)
   5. tools/breve_micro_craft.js   — Microscopic aesthetic & interaction craft (sliding tab glider,
                                     3-state table sorting, scroll shadows, optical typography, colophon)
 
@@ -22,7 +22,7 @@ import re
 import sys
 from pathlib import Path
 
-CACHE_VER = '20261221b'
+CACHE_VER = '20261221c'
 SCRIPTS = [
     'tools/breve_comfort_theme.js',
     'tools/domus_vivify.js',

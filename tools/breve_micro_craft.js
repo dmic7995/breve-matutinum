@@ -3,12 +3,13 @@
  *   Phase A (impeccable <-> breve-theme-verify): Optical kerning, ligatures, hanging punctuation,
  *     drop-cap illumination, tapered section hairlines, ambient parchment/sanctuary depth,
  *     and table row/column crosshair scanning precision.
- *   Phase B (apple-design <-> impeccable): Sliding active-tab ink glider, sticky tab bar frosted
- *     elevation on scroll, horizontal table scroll-shadow affordances, and Liquid Glass scroll-to-top medallion.
- *   Phase C (ui-motion-catalog <-> apple-design): Interactive 3-state table column sorting (asc/desc/orig),
- *     smooth <details> disclosure animation, and keyboard tab hopping (1-9, [ / ]).
- *   Phase E (axe-accessibility <-> breve-theme-verify): aria-sort attributes, polite live announcements,
- *     colophon reading-time indicator, full reduced-motion/transparency & ?paged=1 / @media print isolation.
+ *   Phase B (apple-design <-> impeccable): Single clean sliding active-tab ink glider (suppressing
+ *     native double-underline), auto-centering active tab on narrow horizontal scroll, sticky tab bar
+ *     frosted elevation, horizontal table scroll-shadow affordances, and scroll-to-top medallion.
+ *   Phase C (ui-motion-catalog <-> apple-design): Quiet 3-state table column sorting (hover-revealed
+ *     sort indicator, permanent arrow only on active sort column), smooth <details>, keyboard 1-9 / [ ].
+ *   Phase E (axe-accessibility <-> breve-theme-verify): aria-sort attributes, polite announcements,
+ *     pointer-aware colophon (no keyboard hints on touch-only phones), and ?paged=1 / print isolation.
  */
 (function () {
   if (window.__BREVE_MICRO_CRAFT_LOADED) return;
@@ -31,18 +32,15 @@
         orphans:3;
         widows:3;
       }
-      /* Warm vellum ambient depth in Mensura light mode (subtle, zero noise grain) */
       :root:not([data-theme="nocturne"]) body{
         background:radial-gradient(ellipse 90% 55% at 50% 0%, #FBF6E9 0%, #F7F0DE 62%, #F2E8D0 100%) fixed;
       }
-      /* Illuminated drop-cap halo */
       .lead::first-letter{
         text-shadow:0 1px 0 rgba(161,26,30,.14);
       }
       :root[data-theme="nocturne"] .lead::first-letter{
         text-shadow:0 0 18px rgba(223,182,104,.30);
       }
-      /* Tapered rubricated hairline beneath every major section heading */
       h2{
         position:relative;
         padding-bottom:6px;
@@ -58,78 +56,50 @@
       :root[data-theme="nocturne"] h2::after{
         background:linear-gradient(90deg, #DFB668 0%, rgba(86,168,220,.45) 58%, transparent 100%);
       }
-      /* Editorial blockquote / epigraph breathing room */
-      .epi{
-        position:relative;
-        letter-spacing:.01em;
-      }
+      .epi{position:relative;letter-spacing:.01em}
     }
 
-    /* ===== Phase A + C: Table Crosshair Precision, Sortable Headers & Scroll-Shadows ===== */
-    .bm-table-wrap{
-      position:relative;
-    }
-    .bm-table-wrap.is-scroll-right{
-      box-shadow:inset -14px 0 12px -12px rgba(34,25,15,.22);
-    }
-    .bm-table-wrap.is-scroll-left{
-      box-shadow:inset 14px 0 12px -12px rgba(34,25,15,.22);
-    }
+    /* ===== Phase A + C: Table Crosshair Precision, Quiet Sortable Headers & Scroll-Shadows ===== */
+    .bm-table-wrap{position:relative}
+    .bm-table-wrap.is-scroll-right{box-shadow:inset -14px 0 12px -12px rgba(34,25,15,.22)}
+    .bm-table-wrap.is-scroll-left{box-shadow:inset 14px 0 12px -12px rgba(34,25,15,.22)}
     .bm-table-wrap.is-scroll-left.is-scroll-right{
-      box-shadow:
-        inset 14px 0 12px -12px rgba(34,25,15,.22),
-        inset -14px 0 12px -12px rgba(34,25,15,.22);
+      box-shadow:inset 14px 0 12px -12px rgba(34,25,15,.22), inset -14px 0 12px -12px rgba(34,25,15,.22);
     }
-    :root[data-theme="nocturne"] .bm-table-wrap.is-scroll-right{
-      box-shadow:inset -16px 0 14px -12px rgba(0,0,0,.65);
-    }
-    :root[data-theme="nocturne"] .bm-table-wrap.is-scroll-left{
-      box-shadow:inset 16px 0 14px -12px rgba(0,0,0,.65);
-    }
+    :root[data-theme="nocturne"] .bm-table-wrap.is-scroll-right{box-shadow:inset -16px 0 14px -12px rgba(0,0,0,.65)}
+    :root[data-theme="nocturne"] .bm-table-wrap.is-scroll-left{box-shadow:inset 16px 0 14px -12px rgba(0,0,0,.65)}
     :root[data-theme="nocturne"] .bm-table-wrap.is-scroll-left.is-scroll-right{
-      box-shadow:
-        inset 16px 0 14px -12px rgba(0,0,0,.65),
-        inset -16px 0 14px -12px rgba(0,0,0,.65);
+      box-shadow:inset 16px 0 14px -12px rgba(0,0,0,.65), inset -16px 0 14px -12px rgba(0,0,0,.65);
     }
 
     @media (hover: hover) {
-      table.bm-price-tbl tbody tr{
-        transition:background-color 180ms ease;
-      }
-      table.bm-price-tbl tbody tr:hover{
-        background:rgba(161,26,30,.045);
-      }
-      :root[data-theme="nocturne"] table.bm-price-tbl tbody tr:hover{
-        background:rgba(86,168,220,.10);
-      }
-      table.bm-price-tbl thead th.bm-col-hot{
-        color:var(--red,#A11A1E) !important;
-      }
-      :root[data-theme="nocturne"] table.bm-price-tbl thead th.bm-col-hot{
-        color:#DFB668 !important;
-      }
+      table.bm-price-tbl tbody tr{transition:background-color 180ms ease}
+      table.bm-price-tbl tbody tr:hover{background:rgba(161,26,30,.045)}
+      :root[data-theme="nocturne"] table.bm-price-tbl tbody tr:hover{background:rgba(86,168,220,.10)}
+      table.bm-price-tbl thead th.bm-col-hot{color:var(--red,#A11A1E) !important}
+      :root[data-theme="nocturne"] table.bm-price-tbl thead th.bm-col-hot{color:#DFB668 !important}
     }
 
-    /* Interactive sortable headers on price & archive tables */
+    /* Quiet sortable headers: show indicator on hover/focus or when actively sorted */
     th.bm-sortable{
       cursor:pointer;
       user-select:none;
       -webkit-user-select:none;
       transition:color 180ms ease;
     }
-    th.bm-sortable:hover{
-      color:var(--red,#A11A1E) !important;
-    }
-    :root[data-theme="nocturne"] th.bm-sortable:hover{
-      color:#DFB668 !important;
-    }
+    th.bm-sortable:hover{color:var(--red,#A11A1E) !important}
+    :root[data-theme="nocturne"] th.bm-sortable:hover{color:#DFB668 !important}
     .bm-sort-mark{
       display:inline-block;
       margin-left:3px;
       font-size:0.78em;
-      opacity:.45;
+      opacity:0;
       vertical-align:baseline;
-      transition:opacity 180ms ease, transform 200ms cubic-bezier(0.22,1,0.36,1);
+      transition:opacity 180ms ease;
+    }
+    th.bm-sortable:hover .bm-sort-mark,
+    th.bm-sortable:focus-visible .bm-sort-mark{
+      opacity:.55;
     }
     th.bm-sortable[aria-sort="ascending"] .bm-sort-mark,
     th.bm-sortable[aria-sort="descending"] .bm-sort-mark{
@@ -141,7 +111,7 @@
       color:#DFB668;
     }
 
-    /* ===== Phase B: Sliding Active-Tab Glider & Sticky Glass Elevation ===== */
+    /* ===== Phase B: Single Sliding Active-Tab Glider (No Double Underline) & Sticky Glass ===== */
     .bm-tabbar-enhanced{
       position:sticky !important;
       top:0;
@@ -150,6 +120,12 @@
         background-color 320ms cubic-bezier(0.22,1,0.36,1),
         box-shadow 320ms cubic-bezier(0.22,1,0.36,1),
         border-color 320ms cubic-bezier(0.22,1,0.36,1);
+    }
+    /* Suppress native active-tab border-bottom when the sliding glider is live */
+    .bm-tabbar-enhanced.bm-has-glider button.on,
+    .bm-tabbar-enhanced.bm-has-glider button.active,
+    .bm-tabbar-enhanced.bm-has-glider [role="tab"][aria-selected="true"]{
+      border-bottom-color:transparent !important;
     }
     .bm-tabbar-enhanced.is-stuck{
       background:rgba(247,240,222,.84) !important;
@@ -163,19 +139,16 @@
     }
     @media (prefers-reduced-transparency: reduce) {
       .bm-tabbar-enhanced.is-stuck{
-        backdrop-filter:none !important;
-        -webkit-backdrop-filter:none !important;
+        backdrop-filter:none !important;-webkit-backdrop-filter:none !important;
         background:#F7F0DE !important;
       }
-      :root[data-theme="nocturne"] .bm-tabbar-enhanced.is-stuck{
-        background:#0B1528 !important;
-      }
+      :root[data-theme="nocturne"] .bm-tabbar-enhanced.is-stuck{background:#0B1528 !important}
     }
     #bm-tab-glider{
       position:absolute;
       bottom:0;
       left:0;
-      height:2.2px;
+      height:2.4px;
       width:0;
       border-radius:2px;
       background:var(--red,#A11A1E);
@@ -197,7 +170,7 @@
     #bm-top-btn{
       position:fixed;
       bottom:calc(.34in + 14px);
-      right:calc(.34in + 18px);
+      right:calc(.34in + 16px);
       z-index:2147482995;
       width:40px;
       height:40px;
@@ -224,29 +197,19 @@
         background-color 240ms ease,
         color 240ms ease;
     }
-    #bm-top-btn.is-visible{
-      opacity:1;
-      visibility:visible;
-      pointer-events:auto;
-      transform:translateY(0) scale(1);
-    }
-    #bm-top-btn:hover{
-      background:var(--red,#A11A1E);
-      color:var(--paper,#F7F0DE);
-    }
-    :root[data-theme="nocturne"] #bm-top-btn{
-      color:#DFB668;
-    }
-    :root[data-theme="nocturne"] #bm-top-btn:hover{
-      background:#1E4E8C;
-      color:#DFB668;
-      border-color:#DFB668;
-    }
+    #bm-top-btn.is-visible{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0) scale(1)}
+    #bm-top-btn:hover{background:var(--red,#A11A1E);color:var(--paper,#F7F0DE)}
+    :root[data-theme="nocturne"] #bm-top-btn{color:#DFB668}
+    :root[data-theme="nocturne"] #bm-top-btn:hover{background:#1E4E8C;color:#DFB668;border-color:#DFB668}
     @media (pointer: coarse) {
       #bm-top-btn{width:44px;height:44px}
     }
     @media (max-width:640px) {
-      #bm-top-btn{bottom:calc(.16in + 12px);right:calc(.16in + 12px)}
+      /* On phones, lift above the bottom-center capsule dock */
+      #bm-top-btn{
+        bottom:max(68px, calc(env(safe-area-inset-bottom, 12px) + 56px));
+        right:calc(.16in + 12px);
+      }
     }
 
     /* Classical Folio Colophon (Screen Only) */
@@ -264,17 +227,18 @@
       text-align:left !important;
       hyphens:none !important;
     }
-    :root[data-theme="nocturne"] #bm-colophon{
-      border-top-color:#274470;
-    }
+    :root[data-theme="nocturne"] #bm-colophon{border-top-color:#274470}
     #bm-colophon .bm-colo-sc{
       font:400 8.2pt/1.2 "IM FELL English SC",Georgia,serif;
       letter-spacing:.05em;
       color:var(--red,#A11A1E);
       font-style:normal;
     }
+    .bm-kbd-only{display:inline}
+    @media (pointer: coarse) {
+      .bm-kbd-only{display:none}
+    }
 
-    /* Smooth <details> disclosure */
     details.bm-smooth-det > *:not(summary){
       animation:bmDetReveal 280ms cubic-bezier(0.22,1,0.36,1) both;
     }
@@ -316,10 +280,9 @@
     }
   }
 
-  /* ===== Phase B: Sliding Active-Tab Ink Glider + Sticky Frosted Veil ===== */
   let gliderEl = null;
 
-  function updateTabGlider() {
+  function updateTabGlider(scrollIntoView) {
     const bar = document.querySelector('.tabs, .tabbar, nav[role="tablist"]');
     if (!bar) return;
     bar.classList.add('bm-tabbar-enhanced');
@@ -339,12 +302,17 @@
       return;
     }
 
+    bar.classList.add('bm-has-glider');
     const x = active.offsetLeft;
     const w = active.offsetWidth;
     if (w > 0) {
       gliderEl.style.width = w + 'px';
       gliderEl.style.transform = `translateX(${x}px)`;
       gliderEl.style.opacity = '1';
+      if (scrollIntoView && bar.scrollWidth > bar.clientWidth + 4) {
+        const targetScroll = Math.max(0, x - (bar.clientWidth - w) / 2);
+        bar.scrollTo({ left: targetScroll, behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
+      }
     }
   }
 
@@ -359,7 +327,6 @@
     onScroll();
   }
 
-  /* ===== Phase B: Liquid Glass Scroll-to-Top Medallion ===== */
   function setupScrollTopMedallion() {
     if (document.getElementById('bm-top-btn')) return;
     const btn = document.createElement('button');
@@ -375,7 +342,6 @@
     document.documentElement.appendChild(btn);
   }
 
-  /* ===== Phase A + C: Horizontal Scroll-Shadows, Crosshair Highlight & 3-State Table Sort ===== */
   function parseSortValue(txt) {
     const clean = String(txt || '').replace(/[↗↘*]/g, '').trim();
     if (!clean || clean === '—' || clean === '-' || clean === '–' || /^not\s/i.test(clean)) {
@@ -390,7 +356,6 @@
   }
 
   function enhanceTables() {
-    // 1. Scroll-shadow affordances
     document.querySelectorAll('.bm-table-wrap').forEach((wrap) => {
       if (wrap.dataset.bmScrollInit === '1') return;
       wrap.dataset.bmScrollInit = '1';
@@ -404,7 +369,6 @@
       syncShadows();
     });
 
-    // 2. Column crosshair highlight + 3-state sorting on price tables
     document.querySelectorAll('table.bm-price-tbl').forEach((tbl) => {
       if (tbl.dataset.bmMicroTbl === '1') return;
       const headRow = tbl.querySelector('thead tr');
@@ -412,13 +376,11 @@
       if (!headRow || !tbody) return;
       const rows = [...tbody.querySelectorAll('tr')];
       if (rows.length < 2) return;
-      // Skip tables containing colspan status rows when enabling sort to avoid misplacing them
       const hasColspan = rows.some((r) => [...r.children].some((td) => td.colSpan > 1));
 
       tbl.dataset.bmMicroTbl = '1';
       const ths = [...headRow.children];
 
-      // Column-header crosshair highlight on hover
       tbody.addEventListener('mouseover', (e) => {
         const td = e.target.closest('td');
         if (!td || !td.parentElement) return;
@@ -430,7 +392,6 @@
       });
 
       if (hasColspan) return;
-
       rows.forEach((tr, i) => { tr.dataset.bmOrigIdx = String(i); });
 
       ths.forEach((th, colIdx) => {
@@ -473,28 +434,22 @@
           }
           currentRows.forEach((tr) => tbody.appendChild(tr));
           const colName = (th.textContent || '').replace(/[↕↑↓]/g, '').trim();
-          announce(next === 'none' ? `Restored default table order` : `Sorted by ${colName}, ${next}`);
+          announce(next === 'none' ? 'Restored default table order' : `Sorted by ${colName}, ${next}`);
         };
 
         th.addEventListener('click', doSort);
         th.addEventListener('keydown', (e) => {
-          if (e.key === 'Enter' || e.key === ' ') {
-            e.preventDefault();
-            doSort();
-          }
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); doSort(); }
         });
       });
     });
   }
 
-  /* ===== Phase C: Keyboard Tab-Hopping (1-9, [ / ]) & Smooth <details> ===== */
   function setupKeyboardNavigation() {
     document.addEventListener('keydown', (e) => {
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       const tag = (e.target && e.target.tagName) || '';
-      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (e.target && e.target.isContentEditable)) {
-        return;
-      }
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (e.target && e.target.isContentEditable)) return;
       if (document.querySelector('#bm-cmd-bg.is-open, .ed-modal-bg.is-open')) return;
 
       const tabs = [...document.querySelectorAll('.tabs button, .tabbar button, [role="tab"]')];
@@ -502,10 +457,7 @@
 
       if (/^[1-9]$/.test(e.key)) {
         const idx = Number(e.key) - 1;
-        if (tabs[idx]) {
-          e.preventDefault();
-          tabs[idx].click();
-        }
+        if (tabs[idx]) { e.preventDefault(); tabs[idx].click(); }
       } else if (e.key === '[' || e.key === ']') {
         const curIdx = tabs.findIndex(
           (b) => b.getAttribute('aria-selected') === 'true' || b.classList.contains('on') || b.classList.contains('active')
@@ -521,7 +473,6 @@
     document.querySelectorAll('details').forEach((d) => d.classList.add('bm-smooth-det'));
   }
 
-  /* ===== Phase A + E: Classical Folio Colophon & Reading-Time Estimate ===== */
   function syncColophon() {
     const main = document.querySelector('main');
     if (!main) return;
@@ -548,7 +499,7 @@
 
     colo.innerHTML =
       `<span><span class="bm-colo-sc">Breve Matutinum</span> · ${modePhrase}</span>` +
-      `<span>~${mins} min read · Press <span class="bm-colo-sc">⌘K</span> or <span class="bm-colo-sc">1–9</span></span>`;
+      `<span>~${mins} min read<span class="bm-kbd-only"> · Press <span class="bm-colo-sc">⌘K</span> or <span class="bm-colo-sc">1–9</span></span></span>`;
   }
 
   function init() {
@@ -557,31 +508,35 @@
     setupStickyTabElevation();
     setupKeyboardNavigation();
 
-    const runPasses = () => {
-      updateTabGlider();
+    const runPasses = (scrollTab) => {
+      updateTabGlider(scrollTab);
       enhanceTables();
       syncColophon();
     };
 
-    runPasses();
-    setTimeout(runPasses, 240);
-    setTimeout(runPasses, 750);
+    runPasses(false);
+    setTimeout(() => runPasses(false), 240);
+    setTimeout(() => runPasses(false), 750);
 
-    window.addEventListener('resize', () => setTimeout(updateTabGlider, 100));
-    window.addEventListener('hashchange', () => setTimeout(runPasses, 60));
+    window.addEventListener('resize', () => setTimeout(() => updateTabGlider(false), 100));
+    window.addEventListener('hashchange', () => setTimeout(() => runPasses(true), 60));
 
     document.addEventListener('click', (e) => {
       if (e.target.closest('.tabs button, .tabbar button, [role="tab"]')) {
-        setTimeout(runPasses, 30);
+        setTimeout(() => runPasses(true), 30);
       }
     });
 
     const themeObs = new MutationObserver(() => syncColophon());
     themeObs.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 
+    let mutTimer = null;
     const domObs = new MutationObserver(() => {
-      enhanceTables();
-      updateTabGlider();
+      clearTimeout(mutTimer);
+      mutTimer = setTimeout(() => {
+        enhanceTables();
+        updateTabGlider(false);
+      }, 140);
     });
     domObs.observe(document.body, { childList: true, subtree: true });
   }
