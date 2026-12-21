@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-21",
+ "timezone": "America/New_York",
+ "gathered_at": "2026-12-21T07:27:03-05:00",
+ "gathered_by": "claude",
+ "files": [
+  "ordo.json",
+  "calendar.json",
+  "saint_mass.json",
+  "markets.json",
+  "inbox_letters.json",
+  "wire_news.json",
+  "work_status.json",
+  "task_runs.json"
+ ],
+ "headline_hint": "S. Thomæ Ap.; last class day of 2026 (n64); Brent Feb closed Fri at 90.02, +6.2% on the week",
+ "unreachable": [
+  "calendar (unattended cloud run)",
+  "Energy coverage tracker wire (no new rows since early December)",
+  "tracker developments/challenges (token budget)",
+  "X timelines (no browser)",
+  "S&P Global and McKinsey (search cap)",
+  "banks other than Saxo (search cap)",
+  "analysts and institutes (search cap)",
+  "company outlooks (search cap)",
+  "WCS (no OilPriceAPI key)",
+  "US 2y, UK, JGB and EA yields (stored values from 30 Nov – 2 Dec)",
+  "Cursus dashboard, trackers, artifacts (token budget)",
+  "recent chats (no tool)",
+  "Mac library (no device)",
+  "Wikimedia Commons (HTTP 429; Met used instead)"
+ ]
+}
