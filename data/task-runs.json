@@ -2264,6 +2264,71 @@
    "duration_s": 338,
    "failure_reason": null,
    "next_run_at": "2026-12-22T04:47:53.770914Z"
+  },
+  {
+   "date": "2026-12-22",
+   "task_id": "trig_014N8aZBYDWyNU2XGqQuvXy4",
+   "name": "Morning brief",
+   "cron": "46 13 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-22T07:46:29.239534Z",
+   "finished_at": "2026-12-22T07:53:24.136497Z",
+   "duration_s": 415,
+   "failure_reason": null,
+   "next_run_at": "2026-12-22T13:46:00Z"
+  },
+  {
+   "date": "2026-12-22",
+   "task_id": "trig_01K1cFzZpoSZeYXWVqg3Rd93",
+   "name": "Heartbeat",
+   "cron": "16 1,13,19 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-22T01:16:18.822677Z",
+   "finished_at": "2026-12-22T01:19:30.774467Z",
+   "duration_s": 192,
+   "failure_reason": null,
+   "next_run_at": "2026-12-22T13:16:00Z"
+  },
+  {
+   "date": "2026-12-22",
+   "task_id": "trig_019TReW7jaoas2AR4FEd6QaG",
+   "name": "Memoria Litterarum: read the inbox",
+   "cron": "CRON_TZ=America/New_York 54 21 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-22T02:54:19.092065Z",
+   "finished_at": "2026-12-22T03:00:50.817775Z",
+   "duration_s": 392,
+   "failure_reason": null,
+   "next_run_at": "2026-12-23T02:54:00Z"
+  },
+  {
+   "date": "2026-12-22",
+   "task_id": "trig_01UtzjzMpo61tHKajwzAvMDH",
+   "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "cron": "CRON_TZ=America/New_York 55 7 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-21T12:55:20.552472Z",
+   "finished_at": "2026-12-21T13:03:47.602927Z",
+   "duration_s": 507,
+   "failure_reason": null,
+   "next_run_at": "2026-12-22T12:55:00Z"
+  },
+  {
+   "date": "2026-12-22",
+   "task_id": "trig_019qHwwwhg4Vtf1pwGF3Ty6c",
+   "name": "Memoria Litterarum: backlog (nightly)",
+   "cron": "CRON_TZ=America/New_York 47 23 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-22T04:48:10.132607Z",
+   "finished_at": "2026-12-22T04:54:39.126004Z",
+   "duration_s": 389,
+   "failure_reason": null,
+   "next_run_at": "2026-12-23T04:47:53.770914Z"
   }
  ],
  "versions": [

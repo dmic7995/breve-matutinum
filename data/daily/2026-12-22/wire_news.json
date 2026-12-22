@@ -1,0 +1,118 @@
+{
+ "built": "2026-12-22T07:45-05:00",
+ "sources": {
+  "wire": {
+   "name": "Energy coverage tracker, collection wire",
+   "status": "no rows since the last brief",
+   "read": "query ts >= 2026-12-18 returned none; first page of the collection ends 23 Oct 2026"
+  },
+  "developments": {
+   "status": "not_reached",
+   "reason": "token budget"
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in an unattended cloud run"
+  },
+  "web_searches": {
+   "count": 4,
+   "queries": [
+    "Reuters oil prices Brent December 22 2026",
+    "Reuters LNG natural gas refinery news December 2026",
+    "Saxo Ole Hansen commodities weekly December 2026 (home.saxo, extended)",
+    "Baker Hughes rig count December 2026 drilling completions"
+   ]
+  },
+  "sp_global_mckinsey": {
+   "status": "not_reached",
+   "reason": "search cap (4)"
+  },
+  "analysts_institutes": {
+   "status": "not_reached",
+   "reason": "search cap (4)"
+  },
+  "company_outlooks": {
+   "status": "not_reached",
+   "reason": "search cap (4)"
+  }
+ },
+ "items": [
+  {
+   "group": "Petroleum engineering",
+   "h": "US rig count climbs to 612, highest since April 2024",
+   "s": "Baker Hughes counted 612 rigs in the week to 18 Dec, up 4 on the week and 70 (13%) on the year; oil rigs rose 4 to 476, their highest since April 2025, while gas rigs held at 126.",
+   "why": "More oil rigs feed demand for completion crews and services (LBRT, KLXE) and point to more Permian water and surface work (EROK).",
+   "tk": [
+    "LBRT",
+    "KLXE",
+    "EROK",
+    "APA"
+   ],
+   "src": "Reuters via BOE Report",
+   "date": "2026-12-18",
+   "url": "https://boereport.com/2026/12/18/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-says-baker-hughes/",
+   "tier": "Reuters",
+   "extra": "EIA expects US crude output of 13.9 mb/d in 2026 (13.7 record in 2025) and gas of 113.2 bcf/d (108.4), per the same report."
+  },
+  {
+   "group": "Your watchlist",
+   "h": "Qatar trims Petronet's 2027 LNG by a third",
+   "s": "QatarEnergy will deliver about 5 million t of LNG to India's Petronet in 2027 against 7.5 million contracted, after damage to its plants; Qatar declared force majeure in March.",
+   "why": "A tighter Asian LNG balance in 2027 bears on US exporters' spot cargoes (LNG) and on feed-gas demand for Appalachian producers (AR, RRC).",
+   "tk": [
+    "LNG",
+    "AR",
+    "RRC"
+   ],
+   "src": "Reuters via Pipeline & Gas Journal",
+   "date": "2026-12-14",
+   "url": "https://pgjonline.com/news/2026/december/25-million-metric-tons-qatarenergy-cuts-petronets-2027-lng-supply-by-a-third",
+   "tier": "Reuters",
+   "before_last_brief": true
+  },
+  {
+   "group": "Your watchlist",
+   "h": "Surplus fears outweigh Hormuz mine strikes in Brent",
+   "s": "Front-month Brent fell $1.42 to $84.14 at 09:00 GMT on 15 Dec as Gulf crude exports recovered to 12 mb/d and Hormuz throughput reached 44% of normal, even after Iran's navy said five tankers hit mines.",
+   "why": "The tug between a 2027 surplus and Gulf risk sets refiners' crude costs (VLO, PSX, PARR) and tanker rates (FRO).",
+   "tk": [
+    "VLO",
+    "PSX",
+    "PARR",
+    "FRO"
+   ],
+   "src": "Engine, citing Reuters",
+   "date": "2026-12-15",
+   "url": "https://engine.online/news/brent-eases-as-2027-surplus-concerns-outweigh-tanker-attacks-8594",
+   "tier": "Other",
+   "before_last_brief": true
+  }
+ ],
+ "banks": [
+  {
+   "bank": "Saxo Bank",
+   "date": "2026-12-16",
+   "call": "Ole Hansen sees Brent easing into a USD 70–90 range in 2027 as Middle East exports normalize, Americas output rises and OPEC+ chases share, citing the IEA's lowered 2027 surplus estimate of about 2.5 mb/d; he sees gold back at USD 4,000 early in 2027.",
+   "url": "https://www.home.saxo/en-mena/content/articles/commodities/commodity-outlook-2027-16122026",
+   "note": "Commodity outlook 2027; the last weekly found is 11 Dec ('Hawkish Fed, thinning liquidity and the search for peak dollar'). COT not read."
+  },
+  {
+   "bank": "Goldman Sachs, Morgan Stanley, J.P. Morgan, Bank of America, UBS, Citi, Barclays, Deutsche Bank",
+   "status": "not_reached",
+   "reason": "search cap (4)"
+  }
+ ],
+ "worth_reading": [
+  {
+   "title": "Commodity outlook 2027: Between cyclical headwinds and structural tailwinds",
+   "by": "Ole Hansen, Saxo",
+   "date": "2026-12-16",
+   "finding": "Brent to drift into USD 70–90/bbl; TTF curve near EUR 60/MWh this summer and EUR 55/MWh for winter 2027/28; the IEA's 2027 surplus estimate cut to about 2.5 mb/d (IEA figure, as cited).",
+   "why": "Sets a public range for the 2027 barrel and European gas against which refiners (VLO, PSX), LNG (LNG) and TTE can be read.",
+   "url": "https://www.home.saxo/en-mena/content/articles/commodities/commodity-outlook-2027-16122026"
+  }
+ ],
+ "market_note": "From markets.json: on Mon 21 Dec Brent (BZ=F) settled 90.61 (+0.66%), WTI (CL=F) 81.94 (+0.85%), Henry Hub 3.50 (−2.02%); gold 3,635.9 (−1.14%); S&P 500 7,349.16 (+0.66%).",
+ "no_items_since_last_brief": "No news item dated 21–22 Dec was reached within the four-search cap; the items above are the latest found.",
+ "no_study_questions": true
+}
