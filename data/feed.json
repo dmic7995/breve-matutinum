@@ -1,7 +1,7 @@
 {
- "built": "2026-12-21T13:18Z",
- "from": "2026-12-14",
- "to": "2026-12-21",
+ "built": "2026-12-22T13:10Z",
+ "from": "2026-12-15",
+ "to": "2026-12-22",
  "sources": {
   "wire": {
    "name": "Energy coverage tracker wire",
@@ -14,17 +14,54 @@
    "name": "Memoria Litterarum",
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
-   "last_run": "20 Dec 2026",
-   "kept": 31
+   "last_run": "21 Dec 2026",
+   "kept": 29
   }
  },
  "rules": [
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Assembled locally via agy at 08:10 AM ET, 21 Dec: the tracker wire has no rows after 3 Dec, so the Reuters, newswire, analyst, JPT and rig items come from the gather’s searches; the letters were read to 20 Dec. A figure only one letter gives is marked (single source)."
+  "Assembled by Claude's 7:55 AM ET fallback on 22 Dec from the 7:48 AM gather: the tracker wire has no rows after 18 Dec, so the Reuters, newswire and analyst items come from the gathers' searches; the letters were read to 21 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
+  {
+   "id": "l20261221-bloomberg-oil",
+   "d": "2026-12-21",
+   "t": "",
+   "tier": "Letter",
+   "src": "Bloomberg letter, 21 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+   "h": "Heating oil a dollar dearer than a year ago",
+   "s": "Bloomberg's Monday briefing put WTI at $80.99 early, with Brent near $90 after a rise of more than 6% last week and a Houthi strike on Saudi Arabia's Jazan port among the supply threats; US heating oil costs over $1 a gallon more than a year ago.",
+   "why": "The distillate premium is the refiners' margin.",
+   "tk": [
+    "VLO",
+    "PSX",
+    "PARR",
+    "BDCO"
+   ],
+   "topic": "refining",
+   "also": []
+  },
+  {
+   "id": "l20261221-merchant-commodities",
+   "d": "2026-12-21",
+   "t": "",
+   "tier": "Letter",
+   "src": "The Merchant's News letter, 21 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro",
+   "h": "Commodities down 17% in three months",
+   "s": "The Bloomberg Commodity Spot Index has lost 17% since 10 Sept; gold is a third below its record and silver down 40% this year, a slide the letter ties to a dollar up about 10% since its 27 Jan low.",
+   "why": "A stronger dollar weighs on the whole complex the coverage sells into.",
+   "tk": [
+    "APA",
+    "AMPY",
+    "TTE"
+   ],
+   "topic": "macro",
+   "also": []
+  },
   {
    "id": "brent-open-1221",
    "d": "2026-12-21",
@@ -755,98 +792,6 @@
    ],
    "topic": "gas",
    "also": []
-  },
-  {
-   "id": "l20261214-merchant-gas-lng",
-   "d": "2026-12-14",
-   "t": "",
-   "tier": "Letter",
-   "src": "The Merchant's News, 14 Dec",
-   "url": "https://themerchantsnews.substack.com/p/europes-gas-fell-18-and-americas",
-   "h": "US LNG exports hit 12.06 Mt as EU storage falls to a 15-year seasonal low",
-   "s": "EU gas storage stands near 58% full (Germany ~45%), a seasonal low since 2011, ahead of the 1 January Russian LNG ban, yet January TTF eased to €74.67 while US LNG exports reached a record 12.06 Mt in November, 9.33 Mt to Europe (single source).",
-   "why": "Record Atlantic LNG pull bears directly on US liquefaction, feedgas pipelines and gas producers.",
-   "tk": [
-    "LNG",
-    "AR",
-    "RRC",
-    "WMB",
-    "CPK",
-    "TTE"
-   ],
-   "topic": "gas",
-   "also": []
-  },
-  {
-   "id": "l20261214-rabobank",
-   "d": "2026-12-14",
-   "t": "",
-   "tier": "Letter",
-   "src": "GoldFix letter, 14 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
-   "h": "Rabobank: the war premium is out of crude",
-   "s": "GoldFix relays a Rabobank note that oil fell as markets removed the war premium and priced a 2027 slowdown.",
-   "why": "A lower floor for the barrel bears most on the producers.",
-   "tk": [
-    "APA",
-    "AMPY",
-    "TTE"
-   ],
-   "topic": "crude",
-   "also": []
-  },
-  {
-   "id": "l20261214-spgi-fed",
-   "d": "2026-12-14",
-   "t": "",
-   "tier": "Letter",
-   "src": "S&P Global letter, 14 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
-   "h": "S&P Global Ratings sees FOMC’s unanimous 25 bp hike leaving tightening open",
-   "s": "S&P Global Ratings says the Fed’s unanimous 25 bp rate hike does not close the tightening cycle while core PCE momentum remains above the 2% objective.",
-   "why": "Frames Treasury yield pressure ahead of Wednesday’s US PCE release.",
-   "tk": [
-    "CPK"
-   ],
-   "topic": "macro",
-   "also": []
-  },
-  {
-   "id": "l20261214-variant-liquidity",
-   "d": "2026-12-14",
-   "t": "",
-   "tier": "Letter",
-   "src": "Variant Perception, 14 Dec",
-   "url": "https://vperception.substack.com/p/a-liquidity-problem-not-a-growth",
-   "h": "Variant Perception: liquidity squeeze, not a growth slowdown",
-   "s": "Its US leading indicator points to above 2% annualized real growth in 1H 2027, arguing against a quick Fed pivot, with headline CPI leading indicator at 4.1% and core at 2.7% (single source).",
-   "why": "Higher-for-longer real rates constrain financing for leveraged services, refining and regulated utilities.",
-   "tk": [
-    "KLXE",
-    "BDCO",
-    "CPK",
-    "WMB"
-   ],
-   "topic": "macro",
-   "also": []
-  },
-  {
-   "id": "saxo-cot-2026-12-08",
-   "d": "2026-12-14",
-   "tier": "Analyst",
-   "src": "Saxo Bank (Ole Hansen), COT report (week to 8 Dec)",
-   "url": "https://www.home.saxo/content/articles/commodities/cot-commodity-exposure-hits-14-month-low-as-steady-dollar-positioning-masks-significant-rotations-14122026",
-   "h": "Speculators cut crude longs to a five-month low",
-   "s": "In the week to 8 Dec the combined Brent and WTI net long fell by 55,600 contracts to 185,000, while the natural gas net short rose to 289,000, near the 2020 record of 310,000; gold net longs rose 10%.",
-   "why": "A crowded gas short bears on AR, RRC and LNG if weather or LNG demand turns; light crude length leaves room either way for the producers.",
-   "tk": [
-    "AR",
-    "RRC",
-    "LNG"
-   ],
-   "topic": "gas",
-   "also": [],
-   "t": ""
   }
  ]
 }
