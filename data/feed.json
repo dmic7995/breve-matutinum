@@ -1,5 +1,5 @@
 {
- "built": "2026-12-22T13:10Z",
+ "built": "2026-12-22T13:15Z",
  "from": "2026-12-15",
  "to": "2026-12-22",
  "sources": {
@@ -15,14 +15,14 @@
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
    "last_run": "21 Dec 2026",
-   "kept": 29
+   "kept": 32
   }
  },
  "rules": [
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Assembled by Claude's 7:55 AM ET fallback on 22 Dec from the 7:48 AM gather: the tracker wire has no rows after 18 Dec, so the Reuters, newswire and analyst items come from the gathers' searches; the letters were read to 21 Dec. A figure only one letter gives is marked (single source)."
+  "Assembled locally via agy on 22 Dec (08:10 AM ET) from Claude's 7:48 AM gather and Memoria Litterarum: the tracker wire has no rows after 18 Dec, so the Reuters, newswire and analyst items come from the gathers' searches; the letters were read to 21 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
   {
@@ -60,6 +60,66 @@
     "TTE"
    ],
    "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "l20261221-goldfix-macro",
+   "d": "2026-12-21",
+   "t": "",
+   "tier": "Letter",
+   "src": "GoldFix letter, 21 Dec",
+   "url": "https://open.substack.com/pub/vblgoldfix/p/gold-and-silver-coiled-for-a-christmas",
+   "h": "US consumer confidence, Q3 GDP and PCE lead the week; UBS sees $5,000 gold in 2027",
+   "s": "GoldFix's Monday preview lists consumer confidence on 22 Dec (seen 102 vs 103.3) and Q3 GDP third estimate (4.3%) plus November PCE (3.7% y/y, core 3.3%) on 23 Dec, while noting UBS's $5,000 gold view for 2027 against Saxo's $4,000 call.",
+   "why": "Sets the rate-sensitive macro calendar and bullion backdrop alongside the ÷ Gold valuation yardstick.",
+   "tk": [],
+   "topic": "macro",
+   "also": [
+    {
+     "src": "GoldFix (Goldman preview), 21 Dec",
+     "url": "https://open.substack.com/pub/vblgoldfix/p/goldman-can-the-fed-spoil-golds-buy",
+     "text": "Goldman notes gold is down 13% this quarter, pulling a 5% allocation toward 4.4% and pointing to quarter-end rebalancing."
+    }
+   ]
+  },
+  {
+   "id": "l20261221-dollar-split",
+   "d": "2026-12-21",
+   "t": "",
+   "tier": "Letter",
+   "src": "Hedgeye letter, 21 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro",
+   "h": "Letters split on the dollar after a 0.7% weekly rise",
+   "s": "Hedgeye stays bullish on the US Dollar Index on its trade and trend signals with no positive signal for gold yet, while GoldPriceForecast reads last week's failed breakout above declining resistance as an invalidated move.",
+   "why": "Dollar direction drives commodity pricing and non-US energy names (TTE, ALVOF, TVK:CA).",
+   "tk": [
+    "TTE",
+    "ALVOF",
+    "TVK:CA"
+   ],
+   "topic": "macro",
+   "also": [
+    {
+     "src": "GoldPriceForecast.com (P. Radomski), 21 Dec",
+     "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro",
+     "text": "USD Index futures fell back below declining resistance on the weekly chart; gold miners held up on Friday while gold dropped 1.5%."
+    }
+   ]
+  },
+  {
+   "id": "l20261221-oilinvestidor-prio",
+   "d": "2026-12-21",
+   "t": "",
+   "tier": "Letter",
+   "src": "Oil Investidor letter, 21 Dec",
+   "url": "https://oilinvestidor.substack.com/p/orgao-autoriza-prio-retirar-o-leme",
+   "h": "Brazilian regulator clears PRIO to remove Frade FPSO rudder",
+   "s": "Oil Investidor reports Brazil's regulator approved PRIO's request to remove the Frade FPSO rudder two days after their meeting, with a schedule already set (details paywalled).",
+   "why": "Offshore FPSO maintenance read-through for deepwater vessel demand (HOS) and South Atlantic peers.",
+   "tk": [
+    "HOS"
+   ],
+   "topic": "upstream",
    "also": []
   },
   {

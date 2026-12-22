@@ -2,251 +2,62 @@
   "repo": "dmic7995/energy-desk",
   "repo_url": "https://github.com/dmic7995/energy-desk",
   "desk_local_url": "http://localhost:8770",
-  "generated_at": "2026-11-30T04:30:00Z",
-  "count": 23,
+  "generated_at": "2026-12-22T13:11:42Z",
+  "date": "2026-12-22",
+  "count": 62,
   "stocks": {
-    "PSX": {
-      "ticker": "PSX",
-      "name": "Phillips 66",
+    "AETUF": {
+      "ticker": "AETUF",
+      "name": "ARC Resources",
       "group": "Coverage",
+      "latest_close": null,
+      "chg_pct": null,
+      "price_date": null,
+      "fincept": {
+        "pe_trailing": 13.786517,
+        "pe_forward": 12.056959,
+        "ev_ebitda": 6.479442762662968,
+        "pb": 2.4120315824653975,
+        "dividend_yield": 0.0241,
+        "market_cap": null,
+        "roe": 0.16464001,
+        "next_earnings": null
+      },
       "brief_pdf": null,
       "writeup_md": null,
       "workbook_xlsx": null,
-      "has_brief_data": false,
+      "has_brief_data": true,
       "brief_ready": false,
       "urls": {
         "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
-        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+PSX&ticker=PSX",
-        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+PSX&ticker=PSX",
-        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/PSX",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+AETUF&ticker=AETUF",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+AETUF&ticker=AETUF",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/AETUF",
         "local_desk_briefs": "http://localhost:8770/#briefs",
-        "local_tabula": "http://localhost:8770/tabula/#psx-weekly"
-      }
-    },
-    "VLO": {
-      "ticker": "VLO",
-      "name": "Valero Energy",
-      "group": "Coverage",
-      "brief_pdf": null,
-      "writeup_md": null,
-      "workbook_xlsx": null,
-      "has_brief_data": false,
-      "brief_ready": false,
-      "urls": {
-        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
-        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+VLO&ticker=VLO",
-        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+VLO&ticker=VLO",
-        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/VLO",
-        "local_desk_briefs": "http://localhost:8770/#briefs",
-        "local_tabula": "http://localhost:8770/tabula/#vlo-weekly"
-      }
-    },
-    "PARR": {
-      "ticker": "PARR",
-      "name": "Par Pacific",
-      "group": "Coverage",
-      "brief_pdf": null,
-      "writeup_md": null,
-      "workbook_xlsx": null,
-      "has_brief_data": false,
-      "brief_ready": false,
-      "urls": {
-        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
-        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+PARR&ticker=PARR",
-        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+PARR&ticker=PARR",
-        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/PARR",
-        "local_desk_briefs": "http://localhost:8770/#briefs",
-        "local_tabula": "http://localhost:8770/tabula/#parr-weekly"
-      }
-    },
-    "AR": {
-      "ticker": "AR",
-      "name": "Antero Resources",
-      "group": "Coverage",
-      "brief_pdf": null,
-      "writeup_md": null,
-      "workbook_xlsx": null,
-      "has_brief_data": false,
-      "brief_ready": false,
-      "urls": {
-        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
-        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+AR&ticker=AR",
-        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+AR&ticker=AR",
-        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/AR",
-        "local_desk_briefs": "http://localhost:8770/#briefs",
-        "local_tabula": "http://localhost:8770/tabula/#ar-weekly"
-      }
-    },
-    "RRC": {
-      "ticker": "RRC",
-      "name": "Range Resources",
-      "group": "Coverage",
-      "brief_pdf": null,
-      "writeup_md": null,
-      "workbook_xlsx": null,
-      "has_brief_data": false,
-      "brief_ready": false,
-      "urls": {
-        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
-        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+RRC&ticker=RRC",
-        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+RRC&ticker=RRC",
-        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/RRC",
-        "local_desk_briefs": "http://localhost:8770/#briefs",
-        "local_tabula": "http://localhost:8770/tabula/#rrc-weekly"
-      }
-    },
-    "WMB": {
-      "ticker": "WMB",
-      "name": "Williams Companies",
-      "group": "Coverage",
-      "brief_pdf": null,
-      "writeup_md": null,
-      "workbook_xlsx": null,
-      "has_brief_data": false,
-      "brief_ready": false,
-      "urls": {
-        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
-        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+WMB&ticker=WMB",
-        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+WMB&ticker=WMB",
-        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/WMB",
-        "local_desk_briefs": "http://localhost:8770/#briefs",
-        "local_tabula": "http://localhost:8770/tabula/#wmb-weekly"
-      }
-    },
-    "MPLX": {
-      "ticker": "MPLX",
-      "name": "MPLX LP",
-      "group": "Coverage",
-      "brief_pdf": null,
-      "writeup_md": null,
-      "workbook_xlsx": null,
-      "has_brief_data": false,
-      "brief_ready": false,
-      "urls": {
-        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
-        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+MPLX&ticker=MPLX",
-        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+MPLX&ticker=MPLX",
-        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/MPLX",
-        "local_desk_briefs": "http://localhost:8770/#briefs",
-        "local_tabula": "http://localhost:8770/tabula/#mplx-weekly"
-      }
-    },
-    "LNG": {
-      "ticker": "LNG",
-      "name": "Cheniere Energy",
-      "group": "Coverage",
-      "brief_pdf": null,
-      "writeup_md": null,
-      "workbook_xlsx": null,
-      "has_brief_data": false,
-      "brief_ready": false,
-      "urls": {
-        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
-        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+LNG&ticker=LNG",
-        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+LNG&ticker=LNG",
-        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/LNG",
-        "local_desk_briefs": "http://localhost:8770/#briefs",
-        "local_tabula": "http://localhost:8770/tabula/#lng-weekly"
-      }
-    },
-    "FRO": {
-      "ticker": "FRO",
-      "name": "Frontline",
-      "group": "Coverage",
-      "brief_pdf": null,
-      "writeup_md": null,
-      "workbook_xlsx": null,
-      "has_brief_data": false,
-      "brief_ready": false,
-      "urls": {
-        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
-        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+FRO&ticker=FRO",
-        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+FRO&ticker=FRO",
-        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/FRO",
-        "local_desk_briefs": "http://localhost:8770/#briefs",
-        "local_tabula": "http://localhost:8770/tabula/#fro-weekly"
-      }
-    },
-    "HOS": {
-      "ticker": "HOS",
-      "name": "Hornbeck Offshore",
-      "group": "Coverage",
-      "brief_pdf": null,
-      "writeup_md": null,
-      "workbook_xlsx": null,
-      "has_brief_data": false,
-      "brief_ready": false,
-      "urls": {
-        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
-        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+HOS&ticker=HOS",
-        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+HOS&ticker=HOS",
-        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/HOS",
-        "local_desk_briefs": "http://localhost:8770/#briefs",
-        "local_tabula": "http://localhost:8770/tabula/#hos-weekly"
-      }
-    },
-    "NESR": {
-      "ticker": "NESR",
-      "name": "National Energy Services Reunited",
-      "group": "Coverage",
-      "brief_pdf": null,
-      "writeup_md": null,
-      "workbook_xlsx": null,
-      "has_brief_data": false,
-      "brief_ready": false,
-      "urls": {
-        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
-        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+NESR&ticker=NESR",
-        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+NESR&ticker=NESR",
-        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/NESR",
-        "local_desk_briefs": "http://localhost:8770/#briefs",
-        "local_tabula": "http://localhost:8770/tabula/#nesr-weekly"
-      }
-    },
-    "APA": {
-      "ticker": "APA",
-      "name": "APA Corporation",
-      "group": "Coverage",
-      "brief_pdf": null,
-      "writeup_md": null,
-      "workbook_xlsx": null,
-      "has_brief_data": false,
-      "brief_ready": false,
-      "urls": {
-        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
-        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+APA&ticker=APA",
-        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+APA&ticker=APA",
-        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/APA",
-        "local_desk_briefs": "http://localhost:8770/#briefs",
-        "local_tabula": "http://localhost:8770/tabula/#apa-weekly"
-      }
-    },
-    "TTE": {
-      "ticker": "TTE",
-      "name": "TotalEnergies",
-      "group": "Coverage",
-      "brief_pdf": null,
-      "writeup_md": null,
-      "workbook_xlsx": null,
-      "has_brief_data": false,
-      "brief_ready": false,
-      "urls": {
-        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
-        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+TTE&ticker=TTE",
-        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+TTE&ticker=TTE",
-        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/TTE",
-        "local_desk_briefs": "http://localhost:8770/#briefs",
-        "local_tabula": "http://localhost:8770/tabula/#tte-weekly"
+        "local_tabula": "http://localhost:8770/tabula/#aetuf-weekly"
       }
     },
     "ALVOF": {
       "ticker": "ALVOF",
       "name": "Alvopetro Energy",
       "group": "Coverage",
+      "latest_close": 5.87,
+      "chg_pct": 1.56,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": 6.7209306,
+        "pe_forward": 5.0701756,
+        "ev_ebitda": 4.124,
+        "pb": 1.9215426,
+        "dividend_yield": 8.5,
+        "market_cap": null,
+        "roe": 0.30586,
+        "next_earnings": null
+      },
       "brief_pdf": null,
       "writeup_md": null,
       "workbook_xlsx": null,
-      "has_brief_data": false,
+      "has_brief_data": true,
       "brief_ready": false,
       "urls": {
         "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
@@ -261,11 +72,24 @@
       "ticker": "AMPY",
       "name": "Amplify Energy",
       "group": "Coverage",
+      "latest_close": 3.48,
+      "chg_pct": 3.57,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": 6.0,
+        "pe_forward": 4.142857,
+        "ev_ebitda": -24.981,
+        "pb": 0.33921435,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": 0.06098,
+        "next_earnings": null
+      },
       "brief_pdf": null,
       "writeup_md": null,
       "workbook_xlsx": null,
-      "has_brief_data": false,
-      "brief_ready": false,
+      "has_brief_data": true,
+      "brief_ready": true,
       "urls": {
         "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
         "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+AMPY&ticker=AMPY",
@@ -275,33 +99,121 @@
         "local_tabula": "http://localhost:8770/tabula/#ampy-weekly"
       }
     },
-    "EROK": {
-      "ticker": "EROK",
-      "name": "EagleRock Land",
-      "group": "Queue",
+    "ANNA": {
+      "ticker": "ANNA",
+      "name": "AleAnna, Inc.",
+      "group": "Coverage",
+      "latest_close": 2.41,
+      "chg_pct": 17.85,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 12.863636,
+        "pe_forward": null,
+        "ev_ebitda": 5.569,
+        "pb": 2.579763,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": 0.20875,
+        "next_earnings": null
+      },
       "brief_pdf": null,
       "writeup_md": null,
       "workbook_xlsx": null,
-      "has_brief_data": false,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+ANNA&ticker=ANNA",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+ANNA&ticker=ANNA",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/ANNA",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#anna-weekly"
+      }
+    },
+    "APA": {
+      "ticker": "APA",
+      "name": "APA Corporation",
+      "group": "Coverage",
+      "latest_close": 40.82,
+      "chg_pct": 1.34,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": 6.6373982,
+        "pe_forward": 7.2155967,
+        "ev_ebitda": 2.823,
+        "pb": 1.9323992,
+        "dividend_yield": 2.55,
+        "market_cap": null,
+        "roe": 0.33321998,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
       "brief_ready": false,
       "urls": {
         "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
-        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+EROK&ticker=EROK",
-        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+EROK&ticker=EROK",
-        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/EROK",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+APA&ticker=APA",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+APA&ticker=APA",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/APA",
         "local_desk_briefs": "http://localhost:8770/#briefs",
-        "local_tabula": "http://localhost:8770/tabula/#erok-weekly"
+        "local_tabula": "http://localhost:8770/tabula/#apa-weekly"
+      }
+    },
+    "AR": {
+      "ticker": "AR",
+      "name": "Antero Resources",
+      "group": "Coverage",
+      "latest_close": 32.76,
+      "chg_pct": 0.15,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": 7.395034,
+        "pe_forward": 7.710539,
+        "ev_ebitda": null,
+        "pb": 1.1643445,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": 0.17386,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": false,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+AR&ticker=AR",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+AR&ticker=AR",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/AR",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#ar-weekly"
       }
     },
     "BDCO": {
       "ticker": "BDCO",
-      "name": "Blue Dolphin Energy",
+      "name": "Blue Dolphin Energy Company",
       "group": "Queue",
+      "latest_close": 7.46,
+      "chg_pct": 5.67,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": 2.1137724,
+        "pe_forward": null,
+        "ev_ebitda": 1.371,
+        "pb": 1.3376279,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": 0.92864,
+        "next_earnings": null
+      },
       "brief_pdf": null,
       "writeup_md": null,
       "workbook_xlsx": null,
-      "has_brief_data": false,
-      "brief_ready": false,
+      "has_brief_data": true,
+      "brief_ready": true,
       "urls": {
         "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
         "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+BDCO&ticker=BDCO",
@@ -311,68 +223,120 @@
         "local_tabula": "http://localhost:8770/tabula/#bdco-weekly"
       }
     },
-    "NUCL": {
-      "ticker": "NUCL",
-      "name": "Eagle Nuclear Energy",
-      "group": "Queue",
+    "BKV": {
+      "ticker": "BKV",
+      "name": "BKV Corporation",
+      "group": "Coverage",
+      "latest_close": 11.39,
+      "chg_pct": 3.64,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 4.837104,
+        "pe_forward": 4.518174,
+        "ev_ebitda": 4.497,
+        "pb": 0.5130051,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": 0.11132,
+        "next_earnings": null
+      },
       "brief_pdf": null,
       "writeup_md": null,
       "workbook_xlsx": null,
-      "has_brief_data": false,
-      "brief_ready": false,
+      "has_brief_data": true,
+      "brief_ready": true,
       "urls": {
         "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
-        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+NUCL&ticker=NUCL",
-        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+NUCL&ticker=NUCL",
-        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/NUCL",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+BKV&ticker=BKV",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+BKV&ticker=BKV",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/BKV",
         "local_desk_briefs": "http://localhost:8770/#briefs",
-        "local_tabula": "http://localhost:8770/tabula/#nucl-weekly"
+        "local_tabula": "http://localhost:8770/tabula/#bkv-weekly"
       }
     },
-    "KLXE": {
-      "ticker": "KLXE",
-      "name": "KLX Energy Services",
-      "group": "Queue",
+    "CLB": {
+      "ticker": "CLB",
+      "name": "Core Laboratories Inc.",
+      "group": "Coverage",
+      "latest_close": 8.42,
+      "chg_pct": -0.71,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 24.264706,
+        "pe_forward": 11.956522,
+        "ev_ebitda": 9.765,
+        "pb": 1.3595914,
+        "dividend_yield": 0.48,
+        "market_cap": null,
+        "roe": 0.0557,
+        "next_earnings": null
+      },
       "brief_pdf": null,
       "writeup_md": null,
       "workbook_xlsx": null,
-      "has_brief_data": false,
-      "brief_ready": false,
+      "has_brief_data": true,
+      "brief_ready": true,
       "urls": {
         "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
-        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+KLXE&ticker=KLXE",
-        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+KLXE&ticker=KLXE",
-        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/KLXE",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+CLB&ticker=CLB",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+CLB&ticker=CLB",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/CLB",
         "local_desk_briefs": "http://localhost:8770/#briefs",
-        "local_tabula": "http://localhost:8770/tabula/#klxe-weekly"
+        "local_tabula": "http://localhost:8770/tabula/#clb-weekly"
       }
     },
-    "TVK:CA": {
-      "ticker": "TVK:CA",
-      "name": "TerraVest Industries",
-      "group": "Queue",
+    "CNX": {
+      "ticker": "CNX",
+      "name": "CNX Resources Corporation",
+      "group": "Coverage",
+      "latest_close": 33.47,
+      "chg_pct": -4.64,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 5.52579,
+        "pe_forward": 8.334902,
+        "ev_ebitda": 3.921,
+        "pb": 0.9883634,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": 0.20392999,
+        "next_earnings": null
+      },
       "brief_pdf": null,
       "writeup_md": null,
       "workbook_xlsx": null,
-      "has_brief_data": false,
-      "brief_ready": false,
+      "has_brief_data": true,
+      "brief_ready": true,
       "urls": {
         "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
-        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+TVK%3ACA&ticker=TVK%3ACA",
-        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+TVK%3ACA&ticker=TVK%3ACA",
-        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/TVK_CA",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+CNX&ticker=CNX",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+CNX&ticker=CNX",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/CNX",
         "local_desk_briefs": "http://localhost:8770/#briefs",
-        "local_tabula": "http://localhost:8770/tabula/#tvk_ca-weekly"
+        "local_tabula": "http://localhost:8770/tabula/#cnx-weekly"
       }
     },
     "CPK": {
       "ticker": "CPK",
-      "name": "Chesapeake Utilities",
+      "name": "Chesapeake Utilities Corporation",
       "group": "Queue",
+      "latest_close": 130.94,
+      "chg_pct": 1.2,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": 20.652996,
+        "pe_forward": 17.94436,
+        "ev_ebitda": 12.941,
+        "pb": 1.866891,
+        "dividend_yield": 2.26,
+        "market_cap": null,
+        "roe": 0.09466,
+        "next_earnings": null
+      },
       "brief_pdf": null,
       "writeup_md": null,
       "workbook_xlsx": null,
-      "has_brief_data": false,
+      "has_brief_data": true,
       "brief_ready": false,
       "urls": {
         "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
@@ -383,14 +347,523 @@
         "local_tabula": "http://localhost:8770/tabula/#cpk-weekly"
       }
     },
+    "CRC": {
+      "ticker": "CRC",
+      "name": "California Resources Corporation",
+      "group": "Coverage",
+      "latest_close": 39.84,
+      "chg_pct": -8.08,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": null,
+        "pe_forward": 16.419785,
+        "ev_ebitda": 108.0,
+        "pb": 1.1748569,
+        "dividend_yield": 4.31,
+        "market_cap": null,
+        "roe": -0.15461001,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+CRC&ticker=CRC",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+CRC&ticker=CRC",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/CRC",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#crc-weekly"
+      }
+    },
+    "DHT": {
+      "ticker": "DHT",
+      "name": "DHT Holdings",
+      "group": "Coverage",
+      "latest_close": 21.54,
+      "chg_pct": -4.56,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 5.172811,
+        "pe_forward": 6.6985135,
+        "ev_ebitda": 4.882,
+        "pb": 2.5772011,
+        "dividend_yield": 27.63,
+        "market_cap": null,
+        "roe": 0.55978,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": false,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+DHT&ticker=DHT",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+DHT&ticker=DHT",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/DHT",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#dht-weekly"
+      }
+    },
+    "DINO": {
+      "ticker": "DINO",
+      "name": "HF Sinclair",
+      "group": "Coverage",
+      "latest_close": 82.0,
+      "chg_pct": -4.83,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 4.4485216,
+        "pe_forward": 4.9811096,
+        "ev_ebitda": 2.778,
+        "pb": 1.2870498,
+        "dividend_yield": 2.45,
+        "market_cap": null,
+        "roe": 0.33206,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": false,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+DINO&ticker=DINO",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+DINO&ticker=DINO",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/DINO",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#dino-weekly"
+      }
+    },
+    "EC": {
+      "ticker": "EC",
+      "name": "Ecopetrol",
+      "group": "Coverage",
+      "latest_close": 12.73,
+      "chg_pct": 0.24,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 5.3946185,
+        "pe_forward": 5.726226,
+        "ev_ebitda": 1.6077278353223798,
+        "pb": 1.048086093920206,
+        "dividend_yield": 5.18,
+        "market_cap": null,
+        "roe": 0.17006001,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": false,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+EC&ticker=EC",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+EC&ticker=EC",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/EC",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#ec-weekly"
+      }
+    },
+    "EOG": {
+      "ticker": "EOG",
+      "name": "EOG Resources, Inc.",
+      "group": "Coverage",
+      "latest_close": 140.0,
+      "chg_pct": -5.36,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 9.131053,
+        "pe_forward": 8.454127,
+        "ev_ebitda": 4.723,
+        "pb": 2.2216637,
+        "dividend_yield": 3.17,
+        "market_cap": null,
+        "roe": 0.25829,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+EOG&ticker=EOG",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+EOG&ticker=EOG",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/EOG",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#eog-weekly"
+      }
+    },
+    "EQT": {
+      "ticker": "EQT",
+      "name": "EQT Corporation",
+      "group": "Coverage",
+      "latest_close": 49.23,
+      "chg_pct": -3.34,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 10.983413,
+        "pe_forward": 14.708076,
+        "ev_ebitda": 5.718,
+        "pb": 1.1385689,
+        "dividend_yield": 1.49,
+        "market_cap": null,
+        "roe": 0.104890004,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": false,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+EQT&ticker=EQT",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+EQT&ticker=EQT",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/EQT",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#eqt-weekly"
+      }
+    },
+    "EROK": {
+      "ticker": "EROK",
+      "name": "EagleRock Land LLC",
+      "group": "Queue",
+      "latest_close": 22.71,
+      "chg_pct": 0.8,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": 7.9405594,
+        "pe_forward": 29.493505,
+        "ev_ebitda": 211.297,
+        "pb": 1.7305493,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": null,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+EROK&ticker=EROK",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+EROK&ticker=EROK",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/EROK",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#erok-weekly"
+      }
+    },
+    "ESOA": {
+      "ticker": "ESOA",
+      "name": "Energy Services of America Corporation",
+      "group": "Coverage",
+      "latest_close": 8.16,
+      "chg_pct": -0.24,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 19.266666,
+        "pe_forward": 9.815131,
+        "ev_ebitda": 7.015,
+        "pb": 1.8984016,
+        "dividend_yield": 1.98,
+        "market_cap": null,
+        "roe": 0.11144,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+ESOA&ticker=ESOA",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+ESOA&ticker=ESOA",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/ESOA",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#esoa-weekly"
+      }
+    },
+    "FRO": {
+      "ticker": "FRO",
+      "name": "Frontline",
+      "group": "Coverage",
+      "latest_close": 48.39,
+      "chg_pct": 1.51,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": 5.1643543,
+        "pe_forward": 6.037317,
+        "ev_ebitda": 6.338,
+        "pb": 3.5463538,
+        "dividend_yield": 16.79,
+        "market_cap": null,
+        "roe": 0.77861,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": false,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+FRO&ticker=FRO",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+FRO&ticker=FRO",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/FRO",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#fro-weekly"
+      }
+    },
+    "GEI:CA": {
+      "ticker": "GEI:CA",
+      "name": "Gibson Energy Inc.",
+      "group": "Coverage",
+      "latest_close": 33.28,
+      "chg_pct": -3.37,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 29.726496,
+        "pe_forward": 21.00254,
+        "ev_ebitda": 15.993,
+        "pb": 5.8483267,
+        "dividend_yield": 5.33,
+        "market_cap": null,
+        "roe": 0.21096,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+GEI%3ACA&ticker=GEI%3ACA",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+GEI%3ACA&ticker=GEI%3ACA",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/GEI:CA",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#gei_ca-weekly"
+      }
+    },
+    "HMH": {
+      "ticker": "HMH",
+      "name": "HMH Holding Inc.",
+      "group": "Coverage",
+      "latest_close": 11.22,
+      "chg_pct": -10.24,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": null,
+        "pe_forward": 7.4507804,
+        "ev_ebitda": null,
+        "pb": null,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": 0.030869998,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+HMH&ticker=HMH",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+HMH&ticker=HMH",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/HMH",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#hmh-weekly"
+      }
+    },
+    "HOS": {
+      "ticker": "HOS",
+      "name": "Hornbeck Offshore",
+      "group": "Coverage",
+      "latest_close": 5.65,
+      "chg_pct": 2.36,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": 13.142858,
+        "pe_forward": 10.222221,
+        "ev_ebitda": 8.486,
+        "pb": 0.88860273,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": -0.00672,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": false,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+HOS&ticker=HOS",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+HOS&ticker=HOS",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/HOS",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#hos-weekly"
+      }
+    },
+    "HP": {
+      "ticker": "HP",
+      "name": "Helmerich & Payne",
+      "group": "Coverage",
+      "latest_close": 31.61,
+      "chg_pct": -9.38,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": null,
+        "pe_forward": 11.971551,
+        "ev_ebitda": 5.924,
+        "pb": 1.6496621,
+        "dividend_yield": 3.0,
+        "market_cap": null,
+        "roe": -0.22309,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": false,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+HP&ticker=HP",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+HP&ticker=HP",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/HP",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#hp-weekly"
+      }
+    },
+    "INVX": {
+      "ticker": "INVX",
+      "name": "Innovex International, Inc.",
+      "group": "Coverage",
+      "latest_close": 21.15,
+      "chg_pct": -7.16,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 31.057142,
+        "pe_forward": 11.441564,
+        "ev_ebitda": 7.499,
+        "pb": 1.363779,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": 0.045089997,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+INVX&ticker=INVX",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+INVX&ticker=INVX",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/INVX",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#invx-weekly"
+      }
+    },
+    "JRNGF": {
+      "ticker": "JRNGF",
+      "name": "Journey Energy Inc.",
+      "group": "Coverage",
+      "latest_close": 3.04,
+      "chg_pct": -7.57,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 7.870732,
+        "pe_forward": null,
+        "ev_ebitda": 5.024801724300529,
+        "pb": 0.8810673082754594,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": 0.107,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+JRNGF&ticker=JRNGF",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+JRNGF&ticker=JRNGF",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/JRNGF",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#jrngf-weekly"
+      }
+    },
+    "KLXE": {
+      "ticker": "KLXE",
+      "name": "KLX Energy Services Holdings, Inc.",
+      "group": "Queue",
+      "latest_close": 0.85,
+      "chg_pct": -2.3,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": null,
+        "pe_forward": -4.582105,
+        "ev_ebitda": 4.561,
+        "pb": 217.64998,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": null,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": false,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+KLXE&ticker=KLXE",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+KLXE&ticker=KLXE",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/KLXE",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#klxe-weekly"
+      }
+    },
     "LBRT": {
       "ticker": "LBRT",
       "name": "Liberty Energy",
       "group": "Queue",
+      "latest_close": 12.6,
+      "chg_pct": -1.1,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": 53.083332,
+        "pe_forward": 94.41233,
+        "ev_ebitda": 6.56,
+        "pb": 1.0824128,
+        "dividend_yield": 3.05,
+        "market_cap": null,
+        "roe": 0.0202,
+        "next_earnings": null
+      },
       "brief_pdf": null,
       "writeup_md": null,
       "workbook_xlsx": null,
-      "has_brief_data": false,
+      "has_brief_data": true,
       "brief_ready": false,
       "urls": {
         "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
@@ -401,14 +874,120 @@
         "local_tabula": "http://localhost:8770/tabula/#lbrt-weekly"
       }
     },
-    "NC": {
-      "ticker": "NC",
-      "name": "NACCO Industries",
-      "group": "Queue",
+    "LNG": {
+      "ticker": "LNG",
+      "name": "Cheniere Energy",
+      "group": "Coverage",
+      "latest_close": 315.28,
+      "chg_pct": 2.82,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": 21.47269,
+        "pe_forward": 13.328528,
+        "ev_ebitda": 11.804,
+        "pb": 9.594181,
+        "dividend_yield": 0.82,
+        "market_cap": null,
+        "roe": 0.39681998,
+        "next_earnings": null
+      },
       "brief_pdf": null,
       "writeup_md": null,
       "workbook_xlsx": null,
-      "has_brief_data": false,
+      "has_brief_data": true,
+      "brief_ready": false,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+LNG&ticker=LNG",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+LNG&ticker=LNG",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/LNG",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#lng-weekly"
+      }
+    },
+    "MPLX": {
+      "ticker": "MPLX",
+      "name": "MPLX LP",
+      "group": "Coverage",
+      "latest_close": 57.79,
+      "chg_pct": 1.78,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": 12.817156,
+        "pe_forward": 11.845034,
+        "ev_ebitda": 13.456,
+        "pb": 4.0895996,
+        "dividend_yield": 8.57,
+        "market_cap": null,
+        "roe": 0.30442,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": false,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+MPLX&ticker=MPLX",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+MPLX&ticker=MPLX",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/MPLX",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#mplx-weekly"
+      }
+    },
+    "NBR": {
+      "ticker": "NBR",
+      "name": "Nabors Industries Ltd.",
+      "group": "Coverage",
+      "latest_close": 70.47,
+      "chg_pct": -6.97,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": null,
+        "pe_forward": 14.576499,
+        "ev_ebitda": 4.085,
+        "pb": 2.0562027,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": 0.02332,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+NBR&ticker=NBR",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+NBR&ticker=NBR",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/NBR",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#nbr-weekly"
+      }
+    },
+    "NC": {
+      "ticker": "NC",
+      "name": "NACCO Industries, Inc.",
+      "group": "Queue",
+      "latest_close": 31.04,
+      "chg_pct": 0.94,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": 14.855073,
+        "pe_forward": null,
+        "ev_ebitda": -134.228,
+        "pb": 0.52154887,
+        "dividend_yield": 3.59,
+        "market_cap": null,
+        "roe": 0.03428,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
       "brief_ready": false,
       "urls": {
         "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
@@ -417,6 +996,936 @@
         "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/NC",
         "local_desk_briefs": "http://localhost:8770/#briefs",
         "local_tabula": "http://localhost:8770/tabula/#nc-weekly"
+      }
+    },
+    "NESR": {
+      "ticker": "NESR",
+      "name": "National Energy Services Reunited",
+      "group": "Coverage",
+      "latest_close": 20.71,
+      "chg_pct": 1.52,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": 17.894737,
+        "pe_forward": 8.495823,
+        "ev_ebitda": 7.009,
+        "pb": 1.9287133,
+        "dividend_yield": 2.08,
+        "market_cap": null,
+        "roe": 0.10799,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": false,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+NESR&ticker=NESR",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+NESR&ticker=NESR",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/NESR",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#nesr-weekly"
+      }
+    },
+    "NUCL": {
+      "ticker": "NUCL",
+      "name": "Eagle Nuclear Energy Corp.",
+      "group": "Queue",
+      "latest_close": 2.05,
+      "chg_pct": 6.22,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": null,
+        "pe_forward": null,
+        "ev_ebitda": null,
+        "pb": -8.177966,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": -2.50754,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": false,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+NUCL&ticker=NUCL",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+NUCL&ticker=NUCL",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/NUCL",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#nucl-weekly"
+      }
+    },
+    "PARR": {
+      "ticker": "PARR",
+      "name": "Par Pacific",
+      "group": "Coverage",
+      "latest_close": 64.32,
+      "chg_pct": -0.33,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": 3.324575,
+        "pe_forward": 4.7220826,
+        "ev_ebitda": 2.417,
+        "pb": 1.3635498,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": 0.49907002,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": false,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+PARR&ticker=PARR",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+PARR&ticker=PARR",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/PARR",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#parr-weekly"
+      }
+    },
+    "PBF": {
+      "ticker": "PBF",
+      "name": "PBF Energy",
+      "group": "Coverage",
+      "latest_close": 56.3,
+      "chg_pct": -5.47,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 2.599136,
+        "pe_forward": 4.049027,
+        "ev_ebitda": 2.502,
+        "pb": 0.91756135,
+        "dividend_yield": 2.22,
+        "market_cap": null,
+        "roe": 0.40652,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": false,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+PBF&ticker=PBF",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+PBF&ticker=PBF",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/PBF",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#pbf-weekly"
+      }
+    },
+    "PBT": {
+      "ticker": "PBT",
+      "name": "Permian Basin Royalty Trust",
+      "group": "Coverage",
+      "latest_close": 27.68,
+      "chg_pct": -5.91,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 94.2069,
+        "pe_forward": null,
+        "ev_ebitda": null,
+        "pb": 9106.666,
+        "dividend_yield": 0.9,
+        "market_cap": null,
+        "roe": 81.28637,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+PBT&ticker=PBT",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+PBT&ticker=PBT",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/PBT",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#pbt-weekly"
+      }
+    },
+    "PCCYF": {
+      "ticker": "PCCYF",
+      "name": "PetroChina Company Limited",
+      "group": "Coverage",
+      "latest_close": 1.17,
+      "chg_pct": -2.5,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 8.285714,
+        "pe_forward": null,
+        "ev_ebitda": 3.9823493865789565,
+        "pb": 1.2063050565548625,
+        "dividend_yield": 6.41,
+        "market_cap": null,
+        "roe": 0.112349994,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+PCCYF&ticker=PCCYF",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+PCCYF&ticker=PCCYF",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/PCCYF",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#pccyf-weekly"
+      }
+    },
+    "PNRG": {
+      "ticker": "PNRG",
+      "name": "PrimeEnergy Resources Corporation",
+      "group": "Coverage",
+      "latest_close": 232.42,
+      "chg_pct": -5.38,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 25.46667,
+        "pe_forward": 11.306162,
+        "ev_ebitda": 3.304,
+        "pb": 1.6433468,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": 0.09859,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+PNRG&ticker=PNRG",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+PNRG&ticker=PNRG",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/PNRG",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#pnrg-weekly"
+      }
+    },
+    "PSX": {
+      "ticker": "PSX",
+      "name": "Phillips 66",
+      "group": "Coverage",
+      "latest_close": 248.6,
+      "chg_pct": 0.86,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": 7.743324,
+        "pe_forward": 8.6897745,
+        "ev_ebitda": 7.152,
+        "pb": 2.8004136,
+        "dividend_yield": 2.2,
+        "market_cap": null,
+        "roe": 0.39835998,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+PSX&ticker=PSX",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+PSX&ticker=PSX",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/PSX",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#psx-weekly"
+      }
+    },
+    "REX": {
+      "ticker": "REX",
+      "name": "REX American Resources Corporation",
+      "group": "Coverage",
+      "latest_close": 33.48,
+      "chg_pct": -1.53,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 8.266503,
+        "pe_forward": 14.894274,
+        "ev_ebitda": 6.17,
+        "pb": 1.5738026,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": 0.21089001,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+REX&ticker=REX",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+REX&ticker=REX",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/REX",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#rex-weekly"
+      }
+    },
+    "RGSI:CA": {
+      "ticker": "RGSI:CA",
+      "name": "Rockpoint Gas Storage Inc.",
+      "group": "Coverage",
+      "latest_close": 24.59,
+      "chg_pct": -1.21,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 9.36882,
+        "pe_forward": 8.488585,
+        "ev_ebitda": 9.139472311260311,
+        "pb": -4.2993507,
+        "dividend_yield": 5.43,
+        "market_cap": null,
+        "roe": null,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+RGSI%3ACA&ticker=RGSI%3ACA",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+RGSI%3ACA&ticker=RGSI%3ACA",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/RGSI:CA",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#rgsi_ca-weekly"
+      }
+    },
+    "RRC": {
+      "ticker": "RRC",
+      "name": "Range Resources",
+      "group": "Coverage",
+      "latest_close": 45.5,
+      "chg_pct": -1.11,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": 12.204244,
+        "pe_forward": 11.565909,
+        "ev_ebitda": 7.015,
+        "pb": 2.2068202,
+        "dividend_yield": 0.89,
+        "market_cap": null,
+        "roe": 0.19643,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+RRC&ticker=RRC",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+RRC&ticker=RRC",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/RRC",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#rrc-weekly"
+      }
+    },
+    "SGY:CA": {
+      "ticker": "SGY:CA",
+      "name": "Surge Energy Inc.",
+      "group": "Coverage",
+      "latest_close": 9.69,
+      "chg_pct": -6.74,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 24.317074,
+        "pe_forward": 6.2312503,
+        "ev_ebitda": 4.191,
+        "pb": 1.3496684,
+        "dividend_yield": 5.56,
+        "market_cap": null,
+        "roe": 0.05659,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+SGY%3ACA&ticker=SGY%3ACA",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+SGY%3ACA&ticker=SGY%3ACA",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/SGY:CA",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#sgy_ca-weekly"
+      }
+    },
+    "SOIL:CA": {
+      "ticker": "SOIL:CA",
+      "name": "Saturn Oil & Gas Inc.",
+      "group": "Coverage",
+      "latest_close": 7.51,
+      "chg_pct": -8.41,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": null,
+        "pe_forward": 4.481707,
+        "ev_ebitda": 5.275,
+        "pb": 1.5334862,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": -0.0070599997,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+SOIL%3ACA&ticker=SOIL%3ACA",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+SOIL%3ACA&ticker=SOIL%3ACA",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/SOIL:CA",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#soil_ca-weekly"
+      }
+    },
+    "STNG": {
+      "ticker": "STNG",
+      "name": "Scorpio Tankers",
+      "group": "Coverage",
+      "latest_close": 77.21,
+      "chg_pct": -4.42,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 3.9521914,
+        "pe_forward": 9.348887,
+        "ev_ebitda": 3.006,
+        "pb": 0.95540786,
+        "dividend_yield": 3.94,
+        "market_cap": null,
+        "roe": 0.27577,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": false,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+STNG&ticker=STNG",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+STNG&ticker=STNG",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/STNG",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#stng-weekly"
+      }
+    },
+    "TBN": {
+      "ticker": "TBN",
+      "name": "Tamboran Resources Corporation",
+      "group": "Coverage",
+      "latest_close": 20.62,
+      "chg_pct": -7.7,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": null,
+        "pe_forward": -43.262367,
+        "ev_ebitda": -25.284,
+        "pb": 0.91710526,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": -0.04776,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+TBN&ticker=TBN",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+TBN&ticker=TBN",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/TBN",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#tbn-weekly"
+      }
+    },
+    "TGS": {
+      "ticker": "TGS",
+      "name": "Transportadora de Gas del Sur S.A.",
+      "group": "Coverage",
+      "latest_close": 21.32,
+      "chg_pct": 0.09,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 8.51282,
+        "pe_forward": 9.117408,
+        "ev_ebitda": 5.415405880704264,
+        "pb": 1.8199653537528409,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": 0.1369,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+TGS&ticker=TGS",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+TGS&ticker=TGS",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/TGS",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#tgs-weekly"
+      }
+    },
+    "TK": {
+      "ticker": "TK",
+      "name": "Teekay Corporation Ltd.",
+      "group": "Coverage",
+      "latest_close": 13.24,
+      "chg_pct": -5.36,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 6.247663,
+        "pe_forward": 31.093023,
+        "ev_ebitda": 3.187,
+        "pb": 1.541388,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": 0.27109,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+TK&ticker=TK",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+TK&ticker=TK",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/TK",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#tk-weekly"
+      }
+    },
+    "TTE": {
+      "ticker": "TTE",
+      "name": "TotalEnergies",
+      "group": "Coverage",
+      "latest_close": 83.24,
+      "chg_pct": 2.03,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": 8.358606,
+        "pe_forward": 6.701783,
+        "ev_ebitda": 4.313,
+        "pb": 1.3566144,
+        "dividend_yield": 4.75,
+        "market_cap": null,
+        "roe": 0.17828,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": false,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+TTE&ticker=TTE",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+TTE&ticker=TTE",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/TTE",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#tte-weekly"
+      }
+    },
+    "TTI": {
+      "ticker": "TTI",
+      "name": "TETRA Technologies, Inc.",
+      "group": "Coverage",
+      "latest_close": 5.04,
+      "chg_pct": -9.52,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 81.0,
+        "pe_forward": 18.9,
+        "ev_ebitda": 10.814,
+        "pb": 2.025,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": 0.02848,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+TTI&ticker=TTI",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+TTI&ticker=TTI",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/TTI",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#tti-weekly"
+      }
+    },
+    "TVK:CA": {
+      "ticker": "TVK:CA",
+      "name": "TerraVest Industries Inc.",
+      "group": "Queue",
+      "latest_close": 134.07,
+      "chg_pct": 1.57,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": 31.807228,
+        "pe_forward": 27.65365,
+        "ev_ebitda": 12.579,
+        "pb": 3.703288,
+        "dividend_yield": 0.68,
+        "market_cap": null,
+        "roe": 0.15069,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+TVK%3ACA&ticker=TVK%3ACA",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+TVK%3ACA&ticker=TVK%3ACA",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/TVK:CA",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#tvk_ca-weekly"
+      }
+    },
+    "TWMIF": {
+      "ticker": "TWMIF",
+      "name": "Tidewater Midstream and Infrastructure Ltd.",
+      "group": "Coverage",
+      "latest_close": 15.4,
+      "chg_pct": 0.0,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": null,
+        "pe_forward": null,
+        "ev_ebitda": 7.523092199929889,
+        "pb": 2.700103262081889,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": -0.32519,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+TWMIF&ticker=TWMIF",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+TWMIF&ticker=TWMIF",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/TWMIF",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#twmif-weekly"
+      }
+    },
+    "VAL": {
+      "ticker": "VAL",
+      "name": "Valaris",
+      "group": "Coverage",
+      "latest_close": 78.14,
+      "chg_pct": 0.0,
+      "price_date": "2026-12-01",
+      "fincept": {
+        "pe_trailing": 6.933451,
+        "pe_forward": 10.914825,
+        "ev_ebitda": 14.386,
+        "pb": 1.6578618,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": 0.27713,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": false,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+VAL&ticker=VAL",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+VAL&ticker=VAL",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/VAL",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#val-weekly"
+      }
+    },
+    "VLERF": {
+      "ticker": "VLERF",
+      "name": "Valeura Energy Inc.",
+      "group": "Coverage",
+      "latest_close": 8.57,
+      "chg_pct": -6.27,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 13.099999,
+        "pe_forward": null,
+        "ev_ebitda": 1.601,
+        "pb": 1.5011797,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": 0.121350005,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+VLERF&ticker=VLERF",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+VLERF&ticker=VLERF",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/VLERF",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#vlerf-weekly"
+      }
+    },
+    "VLO": {
+      "ticker": "VLO",
+      "name": "Valero Energy",
+      "group": "Coverage",
+      "latest_close": 360.98,
+      "chg_pct": 1.01,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": 8.127359,
+        "pe_forward": 6.976567,
+        "ev_ebitda": 5.009,
+        "pb": 3.562698,
+        "dividend_yield": 1.38,
+        "market_cap": null,
+        "roe": 0.46872002,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+VLO&ticker=VLO",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+VLO&ticker=VLO",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/VLO",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#vlo-weekly"
+      }
+    },
+    "VTOL": {
+      "ticker": "VTOL",
+      "name": "Bristow Group Inc.",
+      "group": "Coverage",
+      "latest_close": 40.47,
+      "chg_pct": -2.01,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 14.950569,
+        "pe_forward": 7.4752846,
+        "ev_ebitda": 7.55,
+        "pb": 1.0442727,
+        "dividend_yield": 1.37,
+        "market_cap": null,
+        "roe": 0.07571,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+VTOL&ticker=VTOL",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+VTOL&ticker=VTOL",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/VTOL",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#vtol-weekly"
+      }
+    },
+    "WBI": {
+      "ticker": "WBI",
+      "name": "WaterBridge Infrastructure LLC",
+      "group": "Coverage",
+      "latest_close": 26.55,
+      "chg_pct": -3.98,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 147.52382,
+        "pe_forward": 28.18516,
+        "ev_ebitda": 10.841,
+        "pb": 2.2570305,
+        "dividend_yield": 0.67,
+        "market_cap": null,
+        "roe": 0.01289,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+WBI&ticker=WBI",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+WBI&ticker=WBI",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/WBI",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#wbi-weekly"
+      }
+    },
+    "WHK": {
+      "ticker": "WHK",
+      "name": "WhiteHawk Minerals Corp.",
+      "group": "Coverage",
+      "latest_close": 25.55,
+      "chg_pct": -0.85,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": null,
+        "pe_forward": 23.911646,
+        "ev_ebitda": 14.049,
+        "pb": 1.9005781,
+        "dividend_yield": 7.95,
+        "market_cap": null,
+        "roe": null,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+WHK&ticker=WHK",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+WHK&ticker=WHK",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/WHK",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#whk-weekly"
+      }
+    },
+    "WMB": {
+      "ticker": "WMB",
+      "name": "Williams Companies",
+      "group": "Coverage",
+      "latest_close": 73.68,
+      "chg_pct": 2.18,
+      "price_date": "2026-12-21",
+      "fincept": {
+        "pe_trailing": 27.734617,
+        "pe_forward": 28.37033,
+        "ev_ebitda": 18.218,
+        "pb": 5.746732,
+        "dividend_yield": 2.98,
+        "market_cap": null,
+        "roe": 0.18309,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": false,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+WMB&ticker=WMB",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+WMB&ticker=WMB",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/WMB",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#wmb-weekly"
+      }
+    },
+    "XOM": {
+      "ticker": "XOM",
+      "name": "ExxonMobil Holdings Corporation",
+      "group": "Coverage",
+      "latest_close": 152.54,
+      "chg_pct": -5.26,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 15.446446,
+        "pe_forward": 12.666986,
+        "ev_ebitda": 8.444,
+        "pb": 2.3682797,
+        "dividend_yield": 2.85,
+        "market_cap": null,
+        "roe": 0.15528,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+XOM&ticker=XOM",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+XOM&ticker=XOM",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/XOM",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#xom-weekly"
+      }
+    },
+    "XPRO": {
+      "ticker": "XPRO",
+      "name": "Expro Ltd",
+      "group": "Coverage",
+      "latest_close": 11.3,
+      "chg_pct": -6.69,
+      "price_date": "2026-12-11",
+      "fincept": {
+        "pe_trailing": 1070.0,
+        "pe_forward": 10.974359,
+        "ev_ebitda": 5.111,
+        "pb": 0.7969611,
+        "dividend_yield": null,
+        "market_cap": null,
+        "roe": 0.00104,
+        "next_earnings": null
+      },
+      "brief_pdf": null,
+      "writeup_md": null,
+      "workbook_xlsx": null,
+      "has_brief_data": true,
+      "brief_ready": true,
+      "urls": {
+        "retrieve_brief": "https://github.com/dmic7995/energy-desk/tree/main/data/briefs",
+        "request_brief": "https://github.com/dmic7995/energy-desk/issues/new?template=brief-request.yml&title=Brief%3A+XPRO&ticker=XPRO",
+        "request_charts": "https://github.com/dmic7995/energy-desk/issues/new?template=chart-request.yml&title=Charts%3A+XPRO&ticker=XPRO",
+        "research_dir": "https://github.com/dmic7995/energy-desk/tree/main/research/tickers/XPRO",
+        "local_desk_briefs": "http://localhost:8770/#briefs",
+        "local_tabula": "http://localhost:8770/tabula/#xpro-weekly"
       }
     }
   }
