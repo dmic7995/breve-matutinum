@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-22",
+ "timezone": "America/New_York",
+ "gathered_at": "2026-12-22T07:48:00-05:00",
+ "gathered_by": "claude",
+ "files": [
+  "ordo.json",
+  "calendar.json",
+  "saint_mass.json",
+  "markets.json",
+  "inbox_letters.json",
+  "wire_news.json",
+  "work_status.json",
+  "task_runs.json"
+ ],
+ "headline_hint": "S. Franciscæ Xav. Cabrini, dies ferialis; Brent 90.61 Mon (+0.7%); US rigs 612, most since Apr 2024",
+ "unreachable": [
+  "calendar (unattended cloud run)",
+  "Energy coverage tracker wire (no rows since the last brief)",
+  "tracker developments/challenges (token budget)",
+  "X timelines (no browser)",
+  "news dated 21–22 Dec (none reached within 4 searches)",
+  "S&P Global and McKinsey (search cap)",
+  "banks other than Saxo (search cap)",
+  "analysts and institutes (search cap)",
+  "company outlooks (search cap)",
+  "WCS (no OilPriceAPI key)",
+  "US 2y, UK, JGB and EA yields (stored stale values)",
+  "Tabula Mercatuum summary stale (18 Dec); Yahoo refetched",
+  "Cabrini proper Mass (no pre-1955 source reached; Common Dilexisti used)",
+  "Advent feria commemoration text (not copied)",
+  "Commons licence page for the portrait (not read)",
+  "Cursus dashboard, trackers, artifacts (token budget)",
+  "recent chats (no tool)",
+  "Mac library (no device)",
+  "list_triggers pages 3+ (disabled tasks)"
+ ]
+}
