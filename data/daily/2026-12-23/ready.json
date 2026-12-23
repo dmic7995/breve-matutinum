@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-23",
+ "timezone": "America/New_York",
+ "gathered_at": "2026-12-23T07:20:44-05:00",
+ "gathered_by": "claude",
+ "files": [
+  "ordo.json",
+  "calendar.json",
+  "saint_mass.json",
+  "markets.json",
+  "inbox_letters.json",
+  "wire_news.json",
+  "work_status.json",
+  "task_runs.json"
+ ],
+ "headline_hint": "Advent feria, dies ferialis; Brent 93.9 Tue, front month -3.1% early",
+ "unreachable": [
+  "calendar (unattended cloud run)",
+  "Energy coverage tracker wire (no rows since the last brief; newest 3 Dec)",
+  "tracker developments/challenges (token budget)",
+  "X timelines (no browser)",
+  "news dated 22–23 Dec (none reached within 4 searches)",
+  "S&P Global and McKinsey (search cap)",
+  "banks other than Saxo (search cap)",
+  "analysts and institutes (search cap)",
+  "company outlooks (search cap)",
+  "WCS (no OilPriceAPI key)",
+  "US 2y, UK, JGB and EA yields (stored stale values)",
+  "Tabula Mercatuum summary stale (18 Dec); Yahoo refetched",
+  "Yahoo continuous futures rolled 21–23 Dec (see markets.json roll_note)",
+  "Advent feria further orations (not copied)",
+  "Cursus dashboard, trackers, artifacts (token budget)",
+  "recent chats (no tool)",
+  "Mac library (no device)",
+  "list_triggers pages 2+ (disabled tasks)",
+  "tools/parallel_handoff.py (not in repo)"
+ ]
+}
