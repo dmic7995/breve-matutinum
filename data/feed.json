@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T13:20Z",
+ "built": "2026-12-23T13:15Z",
  "from": "2026-12-14",
  "to": "2026-12-22",
  "sources": {
@@ -15,14 +15,14 @@
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
    "last_run": "22 Dec 2026",
-   "kept": 21
+   "kept": 26
   }
  },
  "rules": [
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Built by Claude's 7:55 AM watchdog on 23 Dec from the 7:20 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the Reuters and other items come from the gather's searches (14–18 Dec); the letters were read to 22 Dec. A figure only one letter gives is marked (single source)."
+  "Assembled locally via agy on 23 Dec (08:10 AM ET) from Claude's 7:20 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the Reuters and other wire items come from the gather's searches (14–18 Dec); the letters were read to 22 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
   {
@@ -131,6 +131,81 @@
    "tk": [],
    "topic": "crude",
    "also": []
+  },
+  {
+   "id": "l20261222-prio",
+   "d": "2026-12-22",
+   "t": "",
+   "tier": "Letter",
+   "src": "Oil Investidor letter, 22 Dec",
+   "url": "https://open.substack.com/pub/oilinvestidor/p/prio-finaliza-a-perfuracao-de-poco",
+   "h": "PRIO finishes offshore drilling campaign after Frade FPSO rudder clearance",
+   "s": "Oil Investidor reports Brazil's PRIO completed drilling a well in a campaign begun in October (technical details paywalled), following regulatory clearance a day earlier to remove the Frade FPSO rudder.",
+   "why": "South Atlantic offshore drilling and FPSO maintenance bear on deepwater vessel demand (HOS).",
+   "tk": [
+    "HOS"
+   ],
+   "topic": "upstream",
+   "also": [
+    {
+     "src": "Oil Investidor letter, 21 Dec",
+     "url": "https://oilinvestidor.substack.com/p/orgao-autoriza-prio-retirar-o-leme",
+     "text": "Brazil's regulator approved PRIO's request to remove the Frade FPSO rudder two days after their meeting, with a timetable set."
+    }
+   ]
+  },
+  {
+   "id": "l20261222-credit",
+   "d": "2026-12-22",
+   "t": "",
+   "tier": "Letter",
+   "src": "Bloomberg letter, 22 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
+   "h": "$2.1 trillion high-yield maturity wall through 2030 meets 5% yields",
+   "s": "Bloomberg's evening letter notes $2.1 trillion of junk bonds and leveraged loans maturing through 2030 as rising debt costs squeeze weaker borrowers, while the Nasdaq 100 ended a four-day rally on US chip-export curbs.",
+   "why": "Higher refinancing costs frame balance-sheet risk for smaller energy names (BDCO, KLXE, CPK).",
+   "tk": [
+    "BDCO",
+    "KLXE",
+    "CPK"
+   ],
+   "topic": "macro",
+   "also": [
+    {
+     "src": "Advisor Perspectives letter, 22 Dec",
+     "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
+     "text": "Its Fed Policy Error Gauge sits at Watch: real yields, inflation expectations and the dollar signal tight policy while the front end still prices hikes."
+    }
+   ]
+  },
+  {
+   "id": "l20261222-gold-miners",
+   "d": "2026-12-22",
+   "t": "",
+   "tier": "Letter",
+   "src": "GoldPriceForecast.com letter, 22 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro",
+   "h": "Letters split on the dollar as junior miners diverge from bullion",
+   "s": "GoldPriceForecast.com notes gold fell over 2% across four sessions while junior miners gained about 1% and flags an invalidated weekly dollar breakout, contrasting with Hedgeye's bullish DXY trend signal after a 0.7% weekly rise.",
+   "why": "Dollar direction and bullion set the currency backdrop and the ÷ Gold valuation yardstick.",
+   "tk": [
+    "TTE",
+    "ALVOF",
+    "TVK:CA"
+   ],
+   "topic": "macro",
+   "also": [
+    {
+     "src": "Hedgeye (Keith McCullough), 21 Dec",
+     "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro",
+     "text": "Hedgeye remains bullish on the US Dollar Index on trade and trend signals with no positive signal yet for gold."
+    },
+    {
+     "src": "GoldFix (Goldman preview), 21 Dec",
+     "url": "https://open.substack.com/pub/vblgoldfix/p/goldman-can-the-fed-spoil-golds-buy",
+     "text": "Goldman notes gold's 13% quarterly drop pulls a 5% allocation toward 4.4%, pointing to quarter-end rebalancing purchases."
+    }
+   ]
   },
   {
    "id": "l20261221-29",
@@ -400,6 +475,41 @@
     "AR"
    ],
    "topic": "gas",
+   "also": []
+  },
+  {
+   "id": "l20261216-spglobal-power",
+   "d": "2026-12-16",
+   "t": "",
+   "tier": "Letter",
+   "src": "S&P Global letter, 16 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#power",
+   "h": "S&P Global CERA models a US power surplus if data-center load disappoints",
+   "s": "S&P Global Energy CERA's 'Power Surplus' report examines a 2035 scenario in which US data-center power demand slows after two years of heavy utility investment alongside easier permitting for renewable and fossil plants.",
+   "why": "Tests the gas-fired power demand case behind utilities, midstream and Appalachian gas (CPK, WMB, AR, RRC).",
+   "tk": [
+    "CPK",
+    "WMB",
+    "AR",
+    "RRC"
+   ],
+   "topic": "power",
+   "also": []
+  },
+  {
+   "id": "l20261216-uranium-cc",
+   "d": "2026-12-16",
+   "t": "",
+   "tier": "Letter",
+   "src": "The Contrarian Capitalist letter, 16 Dec",
+   "url": "https://open.substack.com/pub/contrariancapitalist/p/is-uranium-the-most-compelling-commodity",
+   "h": "Record long-term uranium contract prices diverge from beaten-down miners",
+   "s": "Podcast guest Jesse Day argues the gap between record long-term uranium contract prices and depressed uranium mining equities frames a 2027 nuclear theme.",
+   "why": "Nuclear fuel context alongside Columbia CGEP's reactor-economics review for NUCL.",
+   "tk": [
+    "NUCL"
+   ],
+   "topic": "power",
    "also": []
   },
   {
