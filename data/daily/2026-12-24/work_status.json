@@ -1,0 +1,152 @@
+{
+ "date": "2026-12-24",
+ "scheduled_tasks": {
+  "source": "list_triggers page one, read this run",
+  "enabled": 6,
+  "enabled_names": [
+   "Morning brief",
+   "Heartbeat",
+   "Memoria Litterarum: read the inbox",
+   "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "Breve Matutinum: Gather (Claude)",
+   "Memoria Litterarum: backlog (nightly)"
+  ],
+  "failed_last_run": [],
+  "attention": [],
+  "succeeded_since_last_brief": [
+   "Morning brief",
+   "Heartbeat",
+   "Memoria Litterarum: read the inbox",
+   "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "Memoria Litterarum: backlog (nightly)"
+  ],
+  "tasks": [
+   {
+    "name": "Morning brief",
+    "cron": "46 13 * * *",
+    "enabled": true,
+    "last": "SUCCEEDED",
+    "fired_at": "2026-12-24T07:46:21.368364Z",
+    "next_run_at": "2026-12-24T13:46:00Z"
+   },
+   {
+    "name": "Heartbeat",
+    "cron": "16 1,13,19 * * *",
+    "enabled": true,
+    "last": "SUCCEEDED",
+    "fired_at": "2026-12-24T01:16:30.446469Z",
+    "next_run_at": "2026-12-24T13:16:00Z"
+   },
+   {
+    "name": "Memoria Litterarum: read the inbox",
+    "cron": "CRON_TZ=America/New_York 54 21 * * *",
+    "enabled": true,
+    "last": "SUCCEEDED",
+    "fired_at": "2026-12-24T02:54:24.735604Z",
+    "next_run_at": "2026-12-25T02:54:00Z"
+   },
+   {
+    "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+    "cron": "CRON_TZ=America/New_York 55 7 * * *",
+    "enabled": true,
+    "last": "SUCCEEDED",
+    "fired_at": "2026-12-23T12:55:24.898149Z",
+    "next_run_at": "2026-12-24T12:55:00Z"
+   },
+   {
+    "name": "Breve Matutinum: Gather (Claude)",
+    "cron": "CRON_TZ=America/New_York 15 7 * * *",
+    "enabled": true,
+    "last": "PENDING",
+    "fired_at": "2026-12-24T12:15:24.015792Z",
+    "next_run_at": "2026-12-25T12:15:00Z"
+   },
+   {
+    "name": "Memoria Litterarum: backlog (nightly)",
+    "cron": "CRON_TZ=America/New_York 47 23 * * *",
+    "enabled": true,
+    "last": "SUCCEEDED",
+    "fired_at": "2026-12-24T04:48:11.889837Z",
+    "next_run_at": "2026-12-25T04:47:53.770914Z"
+   },
+   {
+    "name": "Energy write-ups: filings + newsletters + petroleum notes (on demand)",
+    "cron": "",
+    "enabled": false,
+    "last": null,
+    "fired_at": null,
+    "next_run_at": null
+   },
+   {
+    "name": "Recognitio Ordinis 2027 — daily proofreading",
+    "cron": "CRON_TZ=America/New_York 47 5 21-26 11 *",
+    "enabled": false,
+    "last": "SUCCEEDED",
+    "fired_at": "2026-11-26T15:55:07.689887Z",
+    "next_run_at": "2027-11-21T10:47:00Z"
+   },
+   {
+    "name": "Memoria Litterarum: read the inbox (old)",
+    "cron": "CRON_TZ=America/New_York 54 21 * * *",
+    "enabled": false,
+    "last": "SUCCEEDED",
+    "fired_at": "2026-12-10T16:07:51.343350Z",
+    "next_run_at": "2026-12-11T02:54:00Z"
+   },
+   {
+    "name": "Tabula Mercatuum: market watch (half past)",
+    "cron": "CRON_TZ=America/New_York 4 7-17 * * *",
+    "enabled": false,
+    "last": "SUCCEEDED",
+    "fired_at": "2026-11-20T14:05:35.665703Z",
+    "next_run_at": "2026-11-20T15:04:00Z"
+   }
+  ],
+  "disabled_seen": [
+   "Energy write-ups: filings + newsletters + petroleum notes (on demand)",
+   "Recognitio Ordinis 2027 — daily proofreading",
+   "Memoria Litterarum: read the inbox (old)",
+   "Tabula Mercatuum: market watch (half past)"
+  ]
+ },
+ "hebdomada": {
+  "applies": false,
+  "reason": "Thursday (Mondays only)"
+ },
+ "inbox_store": {
+  "source": "data/daily/2026-12-24/inbox_letters.json (committed by the Memoria Litterarum feed, read this run)",
+  "last_run": "23 Dec 2026",
+  "newest_done": "2026-12-23T17:51",
+  "fresh": true
+ },
+ "markets_store": {
+  "artifact": "Tabula Mercatuum (RhPEr74iQkkCqoFBw48UHT)",
+  "version": "1797882495-9587",
+  "summary_last_bars": "2026-12-18 (most series; some 2026-12-20)",
+  "stale": true,
+  "refetched_from_yahoo": true
+ },
+ "cursus_dashboard": {
+  "status": "not_reached",
+  "reason": "token budget"
+ },
+ "artifacts": {
+  "status": "not_reached",
+  "reason": "token budget"
+ },
+ "trackers": {
+  "energy_coverage_wire_newest": "2026-12-03 (830 rows read)",
+  "others": {
+   "status": "not_reached",
+   "reason": "token budget"
+  }
+ },
+ "recent_chats": {
+  "status": "not_reached",
+  "reason": "no tool"
+ },
+ "library": {
+  "status": "not_reached",
+  "reason": "no device in an unattended cloud run"
+ }
+}

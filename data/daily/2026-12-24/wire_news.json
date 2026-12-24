@@ -1,0 +1,159 @@
+{
+ "built": "2026-12-24T07:19-0500",
+ "sources": {
+  "wire": {
+   "name": "Energy coverage tracker, collection wire",
+   "read": 830,
+   "kept": 0,
+   "note": "db_list read this run; newest row dated 2026-12-03, none since the last brief (23 Dec)."
+  },
+  "developments": {
+   "status": "not_reached",
+   "reason": "token budget"
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in an unattended cloud run"
+  },
+  "web_searches": {
+   "used": 4,
+   "cap": 4,
+   "queries": [
+    "oil prices Reuters December 23 2026",
+    "natural gas LNG refining news December 23 2026",
+    "drilling completions rig count JPT Rigzone World Oil December 2026",
+    "Saxo Ole Hansen commodities weekly December 2026 (home.saxo)"
+   ],
+   "pages_read": 0,
+   "note": "Search results returned titles and URLs only; no page was opened, so items are headline-only and carry no figures beyond their titles. No Reuters item dated 23–24 Dec surfaced."
+  }
+ },
+ "items": [
+  {
+   "group": "Your watchlist",
+   "h": "Brent slides on 2027 oversupply fears",
+   "s": "Oilprice.com headline only, reached by search this run: 'Brent Buckles Under the Weight of 2027 Oversupply Fears'; no figures read.",
+   "why": "Bears on refiners' crude costs and producers' realizations across the coverage.",
+   "tk": [
+    "APA",
+    "TTE",
+    "VLO",
+    "PSX"
+   ],
+   "src": "Oilprice.com",
+   "date": null,
+   "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html",
+   "headline_only": true,
+   "tier": "Other (single source)"
+  },
+  {
+   "group": "Your watchlist",
+   "h": "QatarEnergy points to LNG supply recovery in 2027",
+   "s": "Oilprice.com news headline only, reached by search this run: 'QatarEnergy Signals LNG Supply Recovery in 2027'.",
+   "why": "More Qatari supply bears on export margins for LNG and on US gas pricing for AR, RRC and EQT.",
+   "tk": [
+    "LNG",
+    "AR",
+    "RRC"
+   ],
+   "src": "Oilprice.com",
+   "date": null,
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Signals-LNG-Supply-Recovery-in-2027.html",
+   "headline_only": true,
+   "tier": "Other (single source)"
+  },
+  {
+   "group": "Your watchlist",
+   "h": "Venture Global signs 20-year LNG supply deal with PetroChina",
+   "s": "BOE Report headline, 15 Dec: 'Venture Global inks 20-year LNG supply deal with PetroChina'; terms not read this run.",
+   "why": "Long contracts set the competitive field for Cheniere's next offtake deals.",
+   "tk": [
+    "LNG"
+   ],
+   "src": "BOE Report",
+   "date": "2026-12-15",
+   "url": "https://boereport.com/2026/12/15/venture-global-inks-20-year-lng-supply-deal-with-petrochina/amp/",
+   "headline_only": true,
+   "tier": "Newswire"
+  },
+  {
+   "group": "Petroleum engineering",
+   "h": "US rig count at highest since April 2024",
+   "s": "BOE Report (Baker Hughes) headline of 18 Dec: US drilling rig count rises to highest since April 2024; RBN Energy's headline gives 611, oil rigs leading.",
+   "why": "Activity bears on frac and service demand for LBRT, KLXE and NESR.",
+   "tk": [
+    "LBRT",
+    "KLXE",
+    "NESR"
+   ],
+   "src": "BOE Report; RBN Energy",
+   "date": "2026-12-18",
+   "url": "https://boereport.com/2026/12/18/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-says-baker-hughes/amp/",
+   "headline_only": true,
+   "tier": "Newswire",
+   "note": "Yesterday's snapshot read 612 from the BOE Report page; RBN's headline says 611 — reports differ."
+  },
+  {
+   "group": "Petroleum engineering",
+   "h": "JPT: LNG sector contracting after its expansion",
+   "s": "JPT headline only: 'Report: LNG sector contracts following massive expansion'; undated in the search result.",
+   "why": "Context for LNG and for his LNG-liquefaction studies.",
+   "tk": [
+    "LNG"
+   ],
+   "src": "JPT (SPE)",
+   "date": null,
+   "url": "https://jpt.spe.org/report-lng-sector-contracts-following-massive-expansion",
+   "headline_only": true,
+   "tier": "Other"
+  }
+ ],
+ "banks": [
+  {
+   "bank": "Saxo Bank",
+   "date": "2026-12-11",
+   "call": "Latest Commodities weekly found: 'Hawkish Fed, thinning liquidity and the search for peak dollar' (title only).",
+   "url": "https://www.home.saxo/en-mena/content/articles/commodities/commodities-weekly-hawkish-fed-thinning-liquidity-and-the-search-for-peak-dollar-11122026"
+  },
+  {
+   "bank": "Saxo Bank",
+   "date": "2026-12-14",
+   "call": "'Commodity outlook 2027: Between cyclical headwinds and structural tailwinds' (title only; URL dated 14122026).",
+   "url": "https://www.home.saxo/en-sg/content/articles/commodities/commodity-outlook-2027-between-cyclical-headwinds-and-structural-tailwinds-14122026"
+  },
+  {
+   "bank": "Goldman Sachs, Morgan Stanley, J.P. Morgan, Bank of America, UBS, Citi, Barclays, Deutsche Bank",
+   "date": null,
+   "call": "not reached (search cap)",
+   "url": null
+  }
+ ],
+ "cot": {
+  "latest_found": "not reached this run (search cap)",
+  "url": null
+ },
+ "worth_reading": [
+  {
+   "title": "Commodity outlook 2027: Between cyclical headwinds and structural tailwinds",
+   "by": "Saxo (Ole Hansen)",
+   "date": "2026-12-14",
+   "url": "https://www.home.saxo/en-sg/content/articles/commodities/commodity-outlook-2027-between-cyclical-headwinds-and-structural-tailwinds-14122026",
+   "note": "title only this run"
+  }
+ ],
+ "sp_global_mckinsey": {
+  "status": "not_reached",
+  "reason": "search cap"
+ },
+ "analysts_institutes": {
+  "status": "not_reached",
+  "reason": "search cap"
+ },
+ "company_outlooks": {
+  "status": "not_reached",
+  "reason": "search cap"
+ },
+ "market_note": "WTI settled 81.29 (-3.62%) and Brent 90.65 (-3.46%) on 23 Dec per Yahoo continuous futures (see markets.json roll notes).",
+ "no_items_since_last_brief": "No wire rows since 3 Dec; web items are headline-only.",
+ "no_study_questions": true
+}
