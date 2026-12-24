@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T13:12:56Z",
-  "date": "2026-12-23",
+  "generated_at": "2026-12-24T13:11:24Z",
+  "date": "2026-12-24",
   "repo": "dmic7995/energy-desk",
   "count": 62,
   "stocks": {
@@ -16,8 +16,8 @@
       "fincept": {
         "pe_trailing": 13.786517,
         "pe_forward": 12.056959,
-        "ev_ebitda": 6.489894370463924,
-        "pb": 2.416585442969457,
+        "ev_ebitda": 6.483453386397381,
+        "pb": 2.413779047675402,
         "dividend_yield": 0.0241,
         "market_cap": null,
         "roe": 0.16464001,
@@ -408,8 +408,8 @@
       "fincept": {
         "pe_trailing": 5.39738,
         "pe_forward": 5.8833046,
-        "ev_ebitda": 1.6678653193293818,
-        "pb": 1.0872900308841071,
+        "ev_ebitda": 1.6217329483441898,
+        "pb": 1.057216099558876,
         "dividend_yield": 5.4,
         "market_cap": null,
         "roe": 0.17006001,
@@ -716,8 +716,8 @@
       "fincept": {
         "pe_trailing": 8.268293,
         "pe_forward": null,
-        "ev_ebitda": 5.262023017065113,
-        "pb": 0.9273509974381942,
+        "ev_ebitda": 5.255016532351042,
+        "pb": 0.92598397866492,
         "dividend_yield": null,
         "market_cap": null,
         "roe": 0.107,
@@ -1052,8 +1052,8 @@
       "fincept": {
         "pe_trailing": 8.071428,
         "pe_forward": null,
-        "ev_ebitda": 3.882761390593989,
-        "pb": 1.1747739840233211,
+        "ev_ebitda": 3.869179222811654,
+        "pb": 1.1704736633547035,
         "dividend_yield": 6.41,
         "market_cap": null,
         "roe": 0.112349994,
@@ -1164,7 +1164,7 @@
       "fincept": {
         "pe_trailing": 9.171103,
         "pe_forward": 8.309443,
-        "ev_ebitda": 9.005365722433936,
+        "ev_ebitda": 9.01170992034144,
         "pb": -4.208618,
         "dividend_yield": 5.43,
         "market_cap": null,
@@ -1332,8 +1332,8 @@
       "fincept": {
         "pe_trailing": 9.014652,
         "pe_forward": 9.654881,
-        "ev_ebitda": 5.756762265550166,
-        "pb": 1.928437223147716,
+        "ev_ebitda": 5.760489952945438,
+        "pb": 1.9296217600078285,
         "dividend_yield": null,
         "market_cap": null,
         "roe": 0.1369,
@@ -1472,8 +1472,8 @@
       "fincept": {
         "pe_trailing": null,
         "pe_forward": null,
-        "ev_ebitda": 9.611300430088885,
-        "pb": 4.118984595197607,
+        "ev_ebitda": 9.60405071970303,
+        "pb": 4.114058611960675,
         "dividend_yield": null,
         "market_cap": null,
         "roe": -0.32519,
