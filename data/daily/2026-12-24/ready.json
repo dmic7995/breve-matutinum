@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-24",
+ "timezone": "America/New_York",
+ "gathered_at": "2026-12-24T07:20:16-05:00",
+ "gathered_by": "claude",
+ "files": [
+  "ordo.json",
+  "calendar.json",
+  "saint_mass.json",
+  "markets.json",
+  "inbox_letters.json",
+  "wire_news.json",
+  "work_status.json",
+  "task_runs.json"
+ ],
+ "headline_hint": "Vigil of the Nativity, dies ferialis; WTI 81.29 and Brent 90.65 on 23 Dec, both down about 3.5%",
+ "unreachable": [
+  "calendar (unattended cloud run)",
+  "Energy coverage tracker wire (no rows since the last brief; newest 3 Dec)",
+  "tracker developments/challenges (token budget)",
+  "X timelines (no browser)",
+  "news pages (search results gave headlines only; no Reuters item dated 23–24 Dec)",
+  "S&P Global and McKinsey (search cap)",
+  "banks other than Saxo (search cap)",
+  "Saxo COT (search cap)",
+  "analysts and institutes (search cap)",
+  "company outlooks (search cap)",
+  "WCS (no OilPriceAPI key)",
+  "US 2y, UK, JGB and EA yields (stored stale values)",
+  "Tabula Mercatuum summary stale (18 Dec); Yahoo refetched",
+  "Yahoo 5-minute futures bars ended 23:55 ET 23 Dec (no 8 AM pre-bell print)",
+  "Yahoo continuous futures roll mismatch on Brent, Henry Hub, copper, silver, palladium (see roll_note)",
+  "stock pre-market (no prints before 7:30 ET)",
+  "Cursus dashboard, trackers, artifacts (token budget)",
+  "artifact version labels (token budget)",
+  "recent chats (no tool)",
+  "Mac library (no device)",
+  "list_triggers pages 2+ (disabled tasks)",
+  "tools/parallel_handoff.py (not in repo)"
+ ]
+}
