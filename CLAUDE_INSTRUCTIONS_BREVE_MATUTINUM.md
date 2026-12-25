@@ -54,6 +54,7 @@ At **7:15 AM ET**, Claude gathers all upstream sources and commits the following
 6. **`wire_news.json`** — Energy coverage tracker `wire` rows + `datasets/developments` (`Challenges`), X timelines (World Oil, JPT_SPE, Rigzone, Hart Energy), Reuters/WSJ/petroleum-engineering web searches, S&P Global Energy, McKinsey, the 9 banks (including Saxo weekly & COT), analysts/institutes (Alhajji, Berman, Atlantic Council, Brookings, Oilprice, ZeroHedge), and covered-company macro outlooks.
 7. **`work_status.json`** — Scheduled tasks (`list_triggers` across all pages), recent chats (24h, or since Friday on Mondays), updated artifacts (24h/7d), tracker last-updated dates (Denzinger, Darras, Acts, Mensura Implementation, Energy coverage), and optional Mac library ping.
 8. **`task_runs.json`** — Appended deduplicated recurring task run records (`{date, task_id, name, cron, enabled, status, fired_at, finished_at, duration_s, failure_reason, next_run_at}`) and latest artifact version labels.
+- *Synced, not gathered:* `tools/sync_daily_inputs.py` also copies `energy_universe.json` from `dmic7995/energy-desk/exports/breve/` (sector medians and standouts among about 300 listed energy names; energy-desk CONTRACTS.md §J). It's optional and not listed in `ready.json`; the assembly rules for it are in `.agents/skills/breve-daily-assemble/SKILL.md`.
 9. **`ready.json`** *(commit LAST)*:
    ```json
    {

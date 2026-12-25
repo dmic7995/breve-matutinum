@@ -78,6 +78,9 @@ def main() -> None:
     if (exports / "fincept_corporate.json").exists():
         shutil.copy2(exports / "fincept_corporate.json", daily_dir / "fincept_corporate.json")
         print(f"Synced fincept_corporate.json -> {daily_dir / 'fincept_corporate.json'}")
+    if (exports / "energy_universe.json").exists():
+        shutil.copy2(exports / "energy_universe.json", daily_dir / "energy_universe.json")
+        print(f"Synced energy_universe.json -> {daily_dir / 'energy_universe.json'}")
 
     refresh_inbox_digests(daily_dir / "inbox_letters.json", today)
 
