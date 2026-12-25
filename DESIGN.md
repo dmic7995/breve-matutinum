@@ -53,6 +53,23 @@ All text/background pairs must meet **WCAG 2.1 AA** (`≥4.5:1` for body/small t
 | `--up` | `#5FD394` | Positive market delta | `10.2:1` (AAA) |
 | `--down` | `#F08277` | Negative market delta | `6.9:1` (AA) |
 
+### Emerald Nocturne (Dark Mode on Green Days — Screen Only)
+
+On days vested in green (Sundays and ferias after Epiphany and after Pentecost, pre-1955 rubrics; `tools/liturgical_color.py` reads the Ordo's first column and the assembler sets `<main data-season="green">`), dark mode uses Black Emerald / Velvet Jade / Electric Mint in place of Marian blue. `tools/breve_comfort_theme.js` derives it from every Nocturne rule on the page (its own and those of `domus_vivify.js`, `breve_ui_augment.js`, `breve_micro_craft.js`) by mapping the blues, so the two themes never drift apart. Gold leaf stays gold (orphreys on green vestments). Market colours keep their Nocturne values and their arrows. Mensura, print and `?paged=1` are untouched; the theme button reads "Emerald".
+
+| Token | Hex | Replaces | Contrast |
+|---|---|---|---|
+| `--paper` | `#06120D` | `#0B1528` | Black Emerald ground |
+| `--surface` / `--tint` | `#0C1E16` | `#12213D` | — |
+| top vignette | `#12301F` | `#182D52` | — |
+| `--hair` | `#1F4A36` | `#274470` | UI accent |
+| `--ink` | `#EAF7F0` | `#EEF4FC` | `17.3:1` on `--paper` |
+| `--soft` | `#A9CDBB` | `#A8C0DC` | `10.0:1` on `--surface` |
+| `--grey` | `#8DB8A3` | `#8CA7C9` | `7.9:1` on `--surface` |
+| `--azure` → Electric Mint | `#3EE6B0` | `#56A8DC` | `10.8:1` on `--surface` (links, inner rule) |
+| `--cobalt` → Velvet Jade | `#1C6B4A` | `#1E4E8C` | ink on it `5.9:1` (active button fill) |
+| `--gold` | `#DFB668` | unchanged | `9.1:1` on `--surface` |
+
 ---
 
 ## 3. Typography & Scale
