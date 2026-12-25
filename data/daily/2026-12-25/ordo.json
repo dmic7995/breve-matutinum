@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-25",
+ "weekday": "Feria VI (Friday)",
+ "line_as_printed": "25 Fri † | In Nativitate D.N. Jesu Christi, d. Iæ cl. cum Octava priv. IIIi ord. | S. Anastasiæ M | | FER",
+ "source": "docs/ordo-academicum-2026-27.md (December 2026, line 192), read this run",
+ "feast": "In Nativitate D.N. Jesu Christi",
+ "rank": "d. Iæ cl. cum Octava priv. IIIi ord.",
+ "feast_gloss": "The Nativity of Our Lord Jesus Christ; double of the first class with a privileged octave of the third order.",
+ "commemorations": [
+  "S. Anastasiæ M"
+ ],
+ "commemorations_note": "Printed in the Ordo's comm. column; the Missal makes it at the second Mass (at dawn).",
+ "marks": [
+  "†"
+ ],
+ "marks_display": [
+  "Holy day (†)"
+ ],
+ "abstinence": null,
+ "abstinence_note": "The Ordo prints no fish mark for 25 Dec although it is a Friday.",
+ "strip": "FER",
+ "notes": [],
+ "day_type": "dies ferialis on a first-class feast (doc rule 4 lists 25 Dec among FER feast days → C)",
+ "day_class": "OPEN (no classes)",
+ "horarium": "C. Horarium in Diebus Festivis et Sabbatis",
+ "horarium_times": "6:20 Surgunt · 7:00 Prima · 7:30 Meditatio · 8:05 Missa lecta · 9:00 Jentaculum · 12:40 Prandium · 1:00 Recreatio (until 4:55 PM) · 5:00 Vesperæ/Rosarium · 6:00 Cœna · 7:00 Recreatio · 7:55 Magnum Silentium · 8:00 Completorium · 9:30 in cubiculis · 10:00 lights out. N.B. no recreation before Prandium on feast days.",
+ "horarium_source": "docs/ordo-academicum-2026-27.md line 79, read this run",
+ "classes_today": [],
+ "classes_rule": "Classes only on days whose strip is a counter (nNN); today is FER.",
+ "tracker_next_items": {
+  "status": "not_applicable",
+  "reason": "no classes today"
+ },
+ "exam_today": [],
+ "exam_note": "Examina section dropped after 11 Dec 2026 (skill rule).",
+ "labores_sabbati": {
+  "applies": "no (Friday); tomorrow, Sat 26 Dec, is VAC, so no chores"
+ },
+ "milestones_next": [
+  {
+   "date": "2026-12-26",
+   "event": "Feriæ incipiunt (Christmas vacation); S. Stephani Protomartyris, d. IIæ cl.",
+   "days_until": 1
+  },
+  {
+   "date": "2027-01-07",
+   "event": "Seminaristæ redeunt ante 16:00",
+   "days_until": 13
+  },
+  {
+   "date": "2027-01-08",
+   "event": "Classes resume (day 65)",
+   "days_until": 14
+  }
+ ],
+ "milestones_source": "docs/ordo-academicum-2026-27.md milestone table (lines 41–44) and December line 193, read this run",
+ "counters": {
+  "year_instructional_day": 64,
+  "year_total": 147,
+  "year_pct": 44,
+  "note": "Last printed counter n64 (Mon 21 Dec); today is FER.",
+  "trimester": "Trimestre II, days 53–100 (3 Dec – 26 Feb): 12 of 48 done",
+  "instructional_days_left_in_trimester": 36,
+  "trimester_end": "Fri 26 Feb 2027, Cessant cursus 2ⁱ trimestris (day 100/147)",
+  "classes_resume_after_vacation": "Fri 8 Jan 2027 (day 65)"
+ },
+ "tomorrow": {
+  "date": "2026-12-26",
+  "line_as_printed": "26 Sat | S. Stephani Protomartyris, d. IIæ cl. cum oct. simp. | | | VAC · Feriæ incipiunt",
+  "day_type": "vacation (VAC)",
+  "horarium": "none (personal calendar governs)",
+  "classes": []
+ }
+}

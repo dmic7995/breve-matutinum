@@ -1,0 +1,92 @@
+{
+ "built": "2026-12-25T07:21:09-05:00",
+ "sources": {
+  "wire": {
+   "name": "Energy coverage tracker, collection wire",
+   "read": 830,
+   "kept": 0,
+   "note": "db_list read this run; newest row dated 2026-12-03, none since the last brief (24 Dec)."
+  },
+  "developments": {
+   "status": "not_reached",
+   "reason": "token budget"
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in an unattended cloud run"
+  },
+  "web_searches": {
+   "used": 4,
+   "cap": 4,
+   "queries": [
+    "Reuters oil prices Brent December 24 2026",
+    "natural gas LNG prices news December 24 2026",
+    "Baker Hughes rig count December 2026",
+    "Saxo Ole Hansen commodities weekly December 2026 (home.saxo)"
+   ],
+   "pages_read": 3,
+   "note": "Three pages opened with WebFetch: oilprice.com (TTF, 21 Dec 2026), pgjonline.com (Reuters LNG, dated 4 Dec: older than the window, not used), tradingeconomics.com Brent item (dated 24 Dec 2025: a year old, not used). No Reuters item dated 24–25 Dec surfaced; no new Saxo weekly after 11 Dec; no rig count newer than 18 Dec."
+  }
+ },
+ "items": [
+  {
+   "id": "ttf-2026-12-21",
+   "d": "2026-12-21",
+   "tier": "Other",
+   "src": "Oilprice.com",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html",
+   "h": "European gas slides to four-month low on record LNG arrivals",
+   "s": "Dutch TTF fell 5.2% to about €67.95/MWh early on 21 Dec, its lowest since late August, as Europe's December LNG imports head for a record 13 million tons, up 30% on a year earlier (Kpler data as cited; single source).",
+   "why": "Weaker European gas eases the pull on US cargoes' netbacks; bears on LNG and on US gas producers AR, RRC and EQT.",
+   "tk": [
+    "LNG",
+    "AR",
+    "RRC",
+    "EQT"
+   ],
+   "topic": "gas",
+   "also": []
+  }
+ ],
+ "banks": [
+  {
+   "bank": "Saxo Bank",
+   "date": "2026-12-14",
+   "call": "Latest found: 'Commodity outlook 2027: Between cyclical headwinds and structural tailwinds' (title only); latest Commodities weekly 11 Dec. No newer public call found.",
+   "url": "https://www.home.saxo/en-sg/content/articles/commodities/commodity-outlook-2027-between-cyclical-headwinds-and-structural-tailwinds-14122026"
+  },
+  {
+   "bank": "Goldman Sachs, Morgan Stanley, J.P. Morgan, Bank of America, UBS, Citi, Barclays, Deutsche Bank",
+   "status": "not_reached",
+   "reason": "search cap (4) under the token budget"
+  }
+ ],
+ "cot": {
+  "status": "not_reached",
+  "reason": "search cap; Christmas week"
+ },
+ "worth_reading": [
+  {
+   "title": "Commodity outlook 2027: Between cyclical headwinds and structural tailwinds",
+   "by": "Saxo (Ole Hansen)",
+   "date": "2026-12-14",
+   "url": "https://www.home.saxo/en-sg/content/articles/commodities/commodity-outlook-2027-between-cyclical-headwinds-and-structural-tailwinds-14122026",
+   "note": "title only this run; carried in recent briefs"
+  }
+ ],
+ "sp_global_mckinsey": {
+  "status": "not_reached",
+  "reason": "search cap"
+ },
+ "analysts_institutes": {
+  "status": "not_reached",
+  "reason": "search cap"
+ },
+ "company_outlooks": {
+  "status": "not_reached",
+  "reason": "search cap"
+ },
+ "market_note": "Christmas Day: US, CME and ICE markets closed. Last session 24 Dec (shortened): WTI 80.93 (−0.44%), Brent 90.80 (+0.17%), Henry Hub 3.444 (−2.79%), ULSD −3.85%, gold 3,646.7 (+0.78%), silver +2.32%, S&P 500 7,430.93 (+0.71%), from markets.json this run.",
+ "no_items_since_last_brief": "The wire has no rows since 3 Dec; the only new web item is the 21 Dec TTF story.",
+ "no_study_questions": true
+}
