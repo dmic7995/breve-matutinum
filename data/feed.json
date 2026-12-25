@@ -1,7 +1,7 @@
 {
- "built": "2026-12-24T13:15Z",
- "from": "2026-12-15",
- "to": "2026-12-23",
+ "built": "2026-12-25T13:05Z",
+ "from": "2026-12-18",
+ "to": "2026-12-24",
  "sources": {
   "wire": {
    "name": "Energy coverage tracker wire",
@@ -14,8 +14,8 @@
    "name": "Memoria Litterarum",
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
-   "last_run": "23 Dec 2026",
-   "kept": 17
+   "last_run": "24 Dec 2026",
+   "kept": 18
   }
  },
  "rules": [
@@ -25,6 +25,58 @@
   "Assembled locally via agy at 8:10 AM ET on 24 Dec from Claude's 7:20 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the other items are headlines from the gather's searches (15-18 Dec and undated); the letters were read to 23 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
+  {
+   "id": "l20261224-diesel",
+   "d": "2026-12-24",
+   "t": "",
+   "tier": "Letter",
+   "src": "Bloomberg letter, 24 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+   "h": "Retail diesel breaks under $5 as Brent holds near $90",
+   "s": "US average retail diesel fell below $5 a gallon for the first time since July, while Brent held near $90 as Washington paused new strikes on Iran and called Hormuz crude flows strong; the US and China extended their trade truce by six months.",
+   "why": "Product prices for the refiners, realizations for the producers.",
+   "tk": [
+    "VLO",
+    "PSX",
+    "PARR",
+    "BDCO",
+    "APA"
+   ],
+   "topic": "refining",
+   "also": []
+  },
+  {
+   "id": "l20261224-bullard",
+   "d": "2026-12-24",
+   "t": "",
+   "tier": "Letter",
+   "src": "MacroVoices letter, 24 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+   "h": "Bullard: US supply kept the war from $200 oil",
+   "s": "Nat Bullard (Halcyon) credits US output near 14 million b/d, lower Chinese imports and EV displacement with capping the barrel, and sees US LNG capacity nearly doubling by 2030; a view attributed to its author.",
+   "why": "A ceiling argument for the producers and a supply wave for LNG.",
+   "tk": [
+    "APA",
+    "TTE",
+    "LNG"
+   ],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "l20261224-gold",
+   "d": "2026-12-24",
+   "t": "",
+   "tier": "Letter",
+   "src": "Contrarian Capitalist letter, 24 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#metals",
+   "h": "A seasonal gold rally that has not come",
+   "s": "The author concedes his call for a seasonal gold rally has been wrong so far, with gold down another week against a firm dollar and falling 200-day and 10-week averages.",
+   "why": "Gold sets the ÷ Gold column for every covered name.",
+   "tk": [],
+   "topic": "macro",
+   "also": []
+  },
   {
    "id": "l20261223-0",
    "d": "2026-12-23",
@@ -256,6 +308,25 @@
    "also": []
   },
   {
+   "id": "ttf-2026-12-21",
+   "d": "2026-12-21",
+   "tier": "Other",
+   "src": "Oilprice.com",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html",
+   "h": "European gas slides to four-month low on record LNG arrivals",
+   "s": "Dutch TTF fell 5.2% to about €67.95/MWh early on 21 Dec, its lowest since late August, as Europe's December LNG imports head for a record 13 million tons, up 30% on a year earlier (Kpler data as cited; single source).",
+   "why": "Weaker European gas eases the pull on US cargoes' netbacks; bears on LNG and on US gas producers AR, RRC and EQT.",
+   "tk": [
+    "LNG",
+    "AR",
+    "RRC",
+    "EQT"
+   ],
+   "topic": "gas",
+   "also": [],
+   "t": ""
+  },
+  {
    "id": "l20261219-10",
    "d": "2026-12-19",
    "t": "",
@@ -357,55 +428,6 @@
     "TTE"
    ],
    "topic": "macro",
-   "also": []
-  },
-  {
-   "id": "l20261217-14",
-   "d": "2026-12-17",
-   "t": "",
-   "tier": "Letter",
-   "src": "AFE Leaks letter, 17 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream",
-   "h": "NOG reshuffles Delaware assets",
-   "s": "AFE Leaks said WTI topped $80 and Northern Oil and Gas is selling Texas Reeves and Ward assets (about 6,600 b/d expected in 2027) for $406 million while buying New Mexico properties (about 2,750 b/d) for $194 million; the roughly $212 million net is 4.7x–5.3x the $40–45 million of 2027 operating cash flow given up. BKV turned to Banpu for $300 million.",
-   "why": "Permian asset prices and surface value.",
-   "tk": [
-    "EROK",
-    "LBRT"
-   ],
-   "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "l20261217-15",
-   "d": "2026-12-17",
-   "t": "",
-   "tier": "Letter",
-   "src": "ING Economics letter, 17 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro",
-   "h": "ECB lifts the deposit rate to 2.75%",
-   "s": "The ECB raised rates another 25bp, taking the deposit rate to 2.75%, at Lagarde's penultimate meeting before she steps down in February. ING notes staff projections show inflation at 3.1% in 2026 and 2027, easing to 2.3% in 2028, slightly above September's forecasts.",
-   "why": "Euro rates for the European names.",
-   "tk": [
-    "TTE"
-   ],
-   "topic": "macro",
-   "also": []
-  },
-  {
-   "id": "w20261224-2",
-   "d": "2026-12-15",
-   "t": "",
-   "tier": "Newswire",
-   "src": "BOE Report",
-   "url": "https://boereport.com/2026/12/15/venture-global-inks-20-year-lng-supply-deal-with-petrochina/amp/",
-   "h": "Venture Global signs 20-year LNG supply deal with PetroChina",
-   "s": "BOE Report headline, 15 Dec: \"Venture Global inks 20-year LNG supply deal with PetroChina\"; terms not read this run.",
-   "why": "Long contracts set the competitive field for Cheniere's next offtake deals.",
-   "tk": [
-    "LNG"
-   ],
-   "topic": "gas",
    "also": []
   }
  ]
