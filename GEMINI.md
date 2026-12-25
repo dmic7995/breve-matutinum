@@ -38,6 +38,18 @@
 
 ---
 
+**Energy Universe (optional, `data/daily/YYYY-MM-DD/energy_universe.json`, synced from `dmic7995/energy-desk/exports/breve/energy_universe.json`):** one short block inside the markets tab, after the stock tables, titled *Universitas Energiae* with the subtitle "Listed energy companies, as of <as_of>". Show:
+- one line of sector medians (1-month and 12-month return, 60-day volatility, beta to oil), with each sector's `n`;
+- up to 3 names each from `leaders_1m` and `laggards_1m`;
+- up to 3 from `unusual_volatility`, `most_oil_sensitive` and `farthest_below_52w_high`;
+- the Coverage names' 1-month return and beta to oil, from `coverage`, skipping any whose values are empty.
+
+How to write it:
+- Every value comes from the file. Show returns as signed percentages with the `--data-up`/`--data-down` tokens, and betas to two decimals.
+- Put the file's `note` in small type under the block.
+- No buy/sell wording; describe position only ("furthest below its 52-week high").
+- If the file is missing, or `as_of` is more than 4 days before today, leave the block out rather than showing stale figures.
+
 ## 3. Output Files to Commit (`main`)
 
 In a single `push_files` commit (`chore(brief): assemble Breve Matutinum YYYY-MM-DD`):

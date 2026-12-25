@@ -18,6 +18,19 @@ Local Layer-1 skill for daily assembly of `dmic7995/breve-matutinum`.
 1. Verify `data/daily/YYYY-MM-DD/ready.json` exists for today (`America/New_York`).
 2. Read all 8 daily JSON snapshots plus `dmic7995/Cursus` progress and `dmic7995/energy-desk` (`exports/breve/desk_stocks.json` → `data/energy_desk_index.json`).
 3. Assemble `index.html`, `data/archive/YYYY-MM-DD.html`, `data/archive/index.json`, and `data/feed.json` using `DESIGN.md`, `templates/mensura.css`, and `templates/pager.js`.
+
+   **Energy Universe (optional, `data/daily/YYYY-MM-DD/energy_universe.json`, synced from `dmic7995/energy-desk/exports/breve/energy_universe.json`):** one short block inside the markets tab, after the stock tables, titled *Universitas Energiae* with the subtitle "Listed energy companies, as of <as_of>". Show:
+- one line of sector medians (1-month and 12-month return, 60-day volatility, beta to oil), with each sector's `n`;
+- up to 3 names each from `leaders_1m` and `laggards_1m`;
+- up to 3 from `unusual_volatility`, `most_oil_sensitive` and `farthest_below_52w_high`;
+- the Coverage names' 1-month return and beta to oil, from `coverage`, skipping any whose values are empty.
+
+How to write it:
+- Every value comes from the file. Show returns as signed percentages with the `--data-up`/`--data-down` tokens, and betas to two decimals.
+- Put the file's `note` in small type under the block.
+- No buy/sell wording; describe position only ("furthest below its 52-week high").
+- If the file is missing, or `as_of` is more than 4 days before today, leave the block out rather than showing stale figures.
+
 4. Run `python3 tools/add_desk_links.py index.html data/archive/YYYY-MM-DD.html` (and verify `.github/workflows/pages.yml` injects into `_site/`).
 5. Cross-check claims and figures with `newsletter-review` before committing.
 6. Confirm `.github/workflows/build-pdf.yml` renders US Letter `pdf/YYYY-MM-DD.pdf` cleanly with embedded Mensura fonts and zero floating web chrome.
