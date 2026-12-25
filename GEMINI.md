@@ -69,8 +69,8 @@ Pushing `index.html` automatically triggers `.github/workflows/build-pdf.yml` to
 
 This repo's skills are listed in `.agents/skills/manifest.yml`; agy and Gemini load shared skills from `~/ai-skills-library` (synced to `~/.gemini/skills` / `~/.agents/skills`).
 
-**Order for every request:**
-0. Resolve the 3-layer Matryoshka packet first (see `~/ai-skills-library/AGENTS.md`): `python3 ~/ai-skills-library/tools/resolve_chain.py --repo . --model gemini --task "<task>"`. Do this for every request, even a question: it logs the route for the probe. Say in one line which skill you use; if none fits, run `python3 ~/ai-skills-library/tools/route_log.py used <route id> none`. If the library isn't on this machine, say so and carry on.
+**Order for every request except quick questions:**
+0. Resolve the 3-layer Matryoshka packet first (see `~/ai-skills-library/AGENTS.md`): `python3 ~/ai-skills-library/tools/resolve_chain.py --repo . --model gemini --task "<task>"`. It logs the route for the probe, so do it even when you expect no skill to fit. Skip it for quick questions. Say in one line which skill you use; if none fits, run `python3 ~/ai-skills-library/tools/route_log.py used <route id> none`. If the library isn't on this machine, say so and carry on.
 1. This repo's own skill comes first when its job matches (`breve-daily-assemble` or `breve-theme-verify`), and the repo's `DESIGN.md` overrides every skill on palette, fonts, tone, and PDF invariants.
 2. For anything it doesn't cover, run `skill-router` (or `directives/00-ROUTER.md` in `ai-skills-library` for non-web tasks), which picks one shared skill (`impeccable`, `apple-design`, `newsletter-review`, etc.) to work under the local skill.
 3. Finish page changes with `axe-accessibility`.
