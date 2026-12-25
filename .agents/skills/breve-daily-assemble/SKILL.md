@@ -19,6 +19,8 @@ Local Layer-1 skill for daily assembly of `dmic7995/breve-matutinum`.
 2. Read all 8 daily JSON snapshots plus `dmic7995/Cursus` progress and `dmic7995/energy-desk` (`exports/breve/desk_stocks.json` → `data/energy_desk_index.json`).
 3. Assemble `index.html`, `data/archive/YYYY-MM-DD.html`, `data/archive/index.json`, and `data/feed.json` using `DESIGN.md`, `templates/mensura.css`, and `templates/pager.js`.
 
+**Liturgical colour:** when `data/daily/YYYY-MM-DD/ordo.json` has `"liturgical_color": "green"` (written by `tools/liturgical_color.py` during the sync: a Sunday or feria after Epiphany or Pentecost, read from the Ordo's first column), add `data-season="green"` to `<main>`. The screen theme script then shows Emerald Nocturne (Black Emerald, Velvet Jade, Electric Mint) in place of Marian Nocturne in dark mode. Mensura and the PDF don't change. Never set it by hand or on any other day.
+
    **Energy Universe (optional, `data/daily/YYYY-MM-DD/energy_universe.json`, synced from `dmic7995/energy-desk/exports/breve/energy_universe.json`):** one short block inside the markets tab, after the stock tables, titled *Universitas Energiae* with the subtitle "Listed energy companies, as of <as_of>". Show:
 - one line of sector medians (1-month and 12-month return, 60-day volatility, beta to oil), with each sector's `n`;
 - up to 3 names each from `leaders_1m` and `laggards_1m`;

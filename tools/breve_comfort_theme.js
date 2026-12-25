@@ -513,6 +513,7 @@
       background:#12213D !important;
       border-color:#2C4D7F !important;
     }
+    :root[data-theme="nocturne"] .mod .mh{color:#DFB668 !important}
     :root[data-theme="nocturne"] .bar{background:#1E355C !important}
     :root[data-theme="nocturne"] .bar > span{background:linear-gradient(90deg,#56A8DC,#DFB668) !important}
     :root[data-theme="nocturne"] .tabs,
@@ -795,12 +796,73 @@
     .paged img.bm-img-fade{opacity:1!important;transform:none!important;filter:none!important}
   `;
 
+  /* ===== Emerald Nocturne: the dark theme on green days =====
+     Black Emerald / Velvet Jade / Electric Mint, used in place of Marian Nocturne when the day's Mass is
+     vested in green (Sundays and ferias after Epiphany and Pentecost, read from the Ordo by
+     tools/liturgical_color.py and written by the assembler as <main data-season="green">). Light mode
+     (Mensura) and the PDF are unchanged. The rules are derived from the Nocturne block above, so the two
+     stay in step: every Nocturne rule is repeated under [data-season="green"] with its colours mapped.
+     Gold leaf stays gold (orphreys on green vestments); data colours (up/down) are unchanged. DESIGN.md §2. */
+  const EMERALD = {
+    '#0B1528': '#06120D', '#12213D': '#0C1E16', '#182D52': '#12301F', '#274470': '#1F4A36',
+    '#1E355C': '#183A2A', '#2C4D7F': '#24573F', '#1E4E8C': '#1C6B4A', '#EEF4FC': '#EAF7F0',
+    '#A8C0DC': '#A9CDBB', '#8CA7C9': '#8DB8A3', '#D6E4F7': '#D3EDE0', '#B8D0EC': '#B5DCC8',
+    '#CFE4FA': '#CCEBDC', '#56A8DC': '#3EE6B0', '#64B5F6': '#5CF0C0'
+  };
+  const EMERALD_RGB = { '18,33,61': '12,30,22', '238,244,252': '234,247,240', '86,168,220': '62,230,176',
+    '11,21,40': '6,18,13', '30,78,140': '28,107,74', '39,68,112': '31,74,54' };
+  function emeraldCSS(css) {
+    const out = [];
+    const rule = /([^{}]*:root\[data-theme="nocturne"\][^{}]*)\{([^{}]*)\}/g;
+    let m;
+    while ((m = rule.exec(css))) {
+      let changed = false;
+      const body = m[2]
+        .replace(/#[0-9a-fA-F]{6}\b/g, (h) => { const k = EMERALD[h.toUpperCase()]; if (k) { changed = true; return k; } return h; })
+        .replace(/rgba\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/g, (all, r, g, b) => {
+          const k = EMERALD_RGB[r + ',' + g + ',' + b]; if (k) { changed = true; return 'rgba(' + k; } return all; });
+      if (!changed) continue;
+      const sel = m[1].trim().replace(/^[;\s]+/, '').split(',')
+        .map((s) => s.replace(/:root\[data-theme="nocturne"\]/g, ':root[data-theme="nocturne"][data-season="green"]')).join(',');
+      out.push(sel + '{' + body + '}');
+    }
+    return out.join('\n');
+  }
+  function readSeason() {
+    const main = document.querySelector('main[data-season]');
+    const s = main && main.getAttribute('data-season');
+    if (s === 'green') document.documentElement.setAttribute('data-season', 'green');
+    else document.documentElement.removeAttribute('data-season');
+  }
+
+  // The other screen scripts (domus_vivify, breve_ui_augment, breve_micro_craft) add their own Nocturne
+  // rules, so Emerald is derived from every stylesheet on the page, and again when one is added.
+  function buildEmerald() {
+    let es = document.getElementById('bm-emerald-style');
+    if (!es) { es = document.createElement('style'); es.id = 'bm-emerald-style'; }
+    const all = Array.from(document.querySelectorAll('style')).filter((s) => s !== es).map((s) => s.textContent).join('\n');
+    const css = emeraldCSS(all);
+    if (es.textContent !== css) es.textContent = css;
+    if (es.parentNode !== document.head || document.head.lastElementChild !== es) document.head.appendChild(es);
+  }
+  let emeraldTimer = null;
+  function watchStyles() {
+    new MutationObserver((muts) => {
+      if (!muts.some((m) => Array.from(m.addedNodes).some((n) => n.nodeName === 'STYLE' && n.id !== 'bm-emerald-style'))) return;
+      clearTimeout(emeraldTimer);
+      emeraldTimer = setTimeout(buildEmerald, 60);
+    }).observe(document.head, { childList: true });
+  }
+
   function injectStyle() {
     if (document.getElementById('bm-comfort-style')) return;
     const st = document.createElement('style');
     st.id = 'bm-comfort-style';
     st.textContent = CSS;
     document.head.appendChild(st);
+    readSeason();
+    buildEmerald();
+    watchStyles();
   }
 
   /* ===== Gentle Picture Fade-In Engine ===== */
@@ -1123,16 +1185,18 @@
     const lbl = btn.querySelector('.bm-lbl');
     if (cSvg) cSvg.className.baseVal = 'bm-ico-c ' + (dark ? 'is-hidden' : 'is-visible');
     if (mSvg) mSvg.className.baseVal = 'bm-ico-m ' + (dark ? 'is-visible' : 'is-hidden');
-    if (lbl) lbl.textContent = dark ? 'Nocturne' : 'Mensura';
+    const green = document.documentElement.getAttribute('data-season') === 'green';
+    const darkName = green ? 'Emerald Nocturne' : 'Marian Nocturne';
+    if (lbl) lbl.textContent = dark ? (green ? 'Emerald' : 'Nocturne') : 'Mensura';
     btn.setAttribute(
       'aria-label',
       dark
-        ? 'Marian Nocturne dark mode active — switch to Mensura light mode'
-        : 'Mensura light mode active — switch to Marian Nocturne dark mode'
+        ? darkName + ' dark mode active — switch to Mensura light mode'
+        : 'Mensura light mode active — switch to ' + darkName + ' dark mode'
     );
     btn.title = dark
-      ? 'Marian Nocturne Dark Mode — click for Mensura Light Mode'
-      : 'Mensura Light Mode — click for Marian Nocturne Dark Mode';
+      ? darkName + ' Dark Mode — click for Mensura Light Mode'
+      : 'Mensura Light Mode — click for ' + darkName + ' Dark Mode' + (green ? ' (green vestments today)' : '');
   }
 
   function applyTheme(theme, animate) {

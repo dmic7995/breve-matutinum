@@ -2,6 +2,7 @@
 """Sync fresh Tabula/energy-desk exports into Breve Matutinum's daily folder
 and refresh stale digests in inbox_letters.json from its rolling 7-day facts."""
 import json
+import sys
 import os
 import shutil
 from collections import defaultdict
@@ -81,6 +82,11 @@ def main() -> None:
     if (exports / "energy_universe.json").exists():
         shutil.copy2(exports / "energy_universe.json", daily_dir / "energy_universe.json")
         print(f"Synced energy_universe.json -> {daily_dir / 'energy_universe.json'}")
+
+    ordo = daily_dir / "ordo.json"
+    if ordo.exists():   # green days switch the dark theme to Emerald Nocturne (tools/liturgical_color.py)
+        import subprocess
+        subprocess.run([sys.executable, str(BREVE / "tools" / "liturgical_color.py"), str(ordo), "--write"], check=False)
 
     refresh_inbox_digests(daily_dir / "inbox_letters.json", today)
 
