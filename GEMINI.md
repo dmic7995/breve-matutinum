@@ -69,7 +69,8 @@ Pushing `index.html` automatically triggers `.github/workflows/build-pdf.yml` to
 
 This repo's skills are listed in `.agents/skills/manifest.yml`; agy and Gemini load shared skills from `~/ai-skills-library` (synced to `~/.gemini/skills` / `~/.agents/skills`).
 
-**Order for website and drawing work:**
+**Order for any change (pages, code, data, briefs, PRs):**
+0. Resolve the 3-layer Matryoshka packet first (see `~/ai-skills-library/AGENTS.md`): `python3 ~/ai-skills-library/tools/resolve_chain.py --repo . --model gemini --task "<task>"`. Say in one line which skill it picked, or that none fits. Scheduled runs skip this and follow their own instructions.
 1. This repo's own skill comes first when its job matches (`breve-daily-assemble` or `breve-theme-verify`), and the repo's `DESIGN.md` overrides every skill on palette, fonts, tone, and PDF invariants.
 2. For anything it doesn't cover, run `skill-router` (or `directives/00-ROUTER.md` in `ai-skills-library` for non-web tasks), which picks one shared skill (`impeccable`, `apple-design`, `newsletter-review`, etc.) to work under the local skill.
 3. Finish page changes with `axe-accessibility`.
