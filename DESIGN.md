@@ -70,6 +70,42 @@ On days vested in green (Sundays and ferias after Epiphany and after Pentecost, 
 | `--cobalt` → Velvet Jade | `#1C6B4A` | `#1E4E8C` | ink on it `5.9:1` (active button fill) |
 | `--gold` | `#DFB668` | unchanged | `9.1:1` on `--surface` |
 
+### Ruby Nocturne (Dark Mode on Red Days — Screen Only)
+
+On days vested in red (pre-1955 rubrics: martyrs, apostles and evangelists, the Holy Cross, the Precious Blood, Pentecost with its vigil and octave, the Holy Innocents on a Sunday and their octave day; `tools/liturgical_color.py`, `<main data-season="red">`), dark mode uses Matte Black / Dark Red / Neon Red, derived the same way as Emerald. Neon red is kept to links, the inner rule and the active control; market colours keep their Nocturne values and their arrows, so red never stands for a market fall here. The theme button reads "Ruby".
+
+| Token | Hex | Replaces | Contrast |
+|---|---|---|---|
+| `--paper` | `#0E0B0B` | `#0B1528` | Matte Black ground |
+| `--surface` / `--tint` | `#161111` | `#12213D` | — |
+| top vignette | `#211717` | `#182D52` | — |
+| `--hair` | `#4A1F22` | `#274470` | UI accent |
+| `--ink` | `#F7EDEC` | `#EEF4FC` | `17.1:1` on `--paper` |
+| `--soft` | `#D4B3B1` | `#A8C0DC` | `9.7:1` on `--surface` |
+| `--grey` | `#C29A98` | `#8CA7C9` | `7.5:1` on `--surface` |
+| `--azure` → Neon Red | `#FF4D5A` | `#56A8DC` | `5.8:1` on `--surface` (links, inner rule) |
+| `--cobalt` → Dark Red | `#8B1A1A` | `#1E4E8C` | ink on it `8.1:1` (active button fill) |
+| `--gold` | `#DFB668` | unchanged | `9.8:1` on `--surface` |
+
+### Amethyst Nocturne (Dark Mode on Violet Days — Screen Only)
+
+On days vested in violet (pre-1955 rubrics: Advent, Christmas Eve, Septuagesima to the Wednesday of Holy Week with Palm Sunday, Ember Days outside Pentecost, vigils other than the Epiphany, Ascension and Pentecost, the Holy Innocents on a weekday; `<main data-season="violet">`), dark mode uses Dark Purple / Royal Purple / Electric Purple. Electric purple is lightened to `#BD6BFF` so it reads at 4.99:1 on every surface, above Marian Nocturne's own minimum. The theme button reads "Amethyst".
+
+| Token | Hex | Replaces | Contrast |
+|---|---|---|---|
+| `--paper` | `#0D0818` | `#0B1528` | Dark Purple ground |
+| `--surface` / `--tint` | `#160D28` | `#12213D` | — |
+| top vignette | `#1F1338` | `#182D52` | — |
+| `--hair` | `#3A2366` | `#274470` | UI accent |
+| `--ink` | `#F2EDFB` | `#EEF4FC` | `17.2:1` on `--paper` |
+| `--soft` | `#C4B4E2` | `#A8C0DC` | `9.8:1` on `--surface` |
+| `--grey` | `#AE9AD4` | `#8CA7C9` | `7.5:1` on `--surface` |
+| `--azure` → Electric Purple | `#BD6BFF` | `#56A8DC` | `6.0:1` on `--surface` (links, inner rule) |
+| `--cobalt` → Royal Purple | `#5B2A9E` | `#1E4E8C` | ink on it `8.1:1` (active button fill) |
+| `--gold` | `#DFB668` | unchanged | `9.8:1` on `--surface` |
+
+White days, Holy Thursday, Good Friday and Holy Saturday are not inferred and keep Marian Nocturne. Mensura, print and `?paged=1` are untouched in every season.
+
 ---
 
 ## 3. Typography & Scale
