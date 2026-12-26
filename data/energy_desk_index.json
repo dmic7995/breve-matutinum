@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T13:12:36Z",
-  "date": "2026-12-25",
+  "generated_at": "2026-12-26T13:12:07Z",
+  "date": "2026-12-26",
   "repo": "dmic7995/energy-desk",
   "count": 62,
   "stocks": {
@@ -1052,8 +1052,8 @@
       "fincept": {
         "pe_trailing": 7.9333334,
         "pe_forward": null,
-        "ev_ebitda": 4.066522487759963,
-        "pb": 1.232955539198812,
+        "ev_ebitda": 4.072418881885151,
+        "pb": 1.2348224271605297,
         "dividend_yield": 6.44,
         "market_cap": null,
         "roe": 0.112349994,
@@ -1078,7 +1078,7 @@
       "chg_mtd_pct": -3.29,
       "div_gold": 0.0621,
       "fincept": {
-        "pe_trailing": 26.464481,
+        "pe_trailing": 26.609888,
         "pe_forward": 11.74915,
         "ev_ebitda": 3.45,
         "pb": 1.707735,
@@ -1191,7 +1191,7 @@
       "div_gold": 0.0129,
       "fincept": {
         "pe_trailing": 12.710875,
-        "pe_forward": 12.0460415,
+        "pe_forward": 12.166728,
         "ev_ebitda": 7.284,
         "pb": 2.2984314,
         "dividend_yield": 0.83,
