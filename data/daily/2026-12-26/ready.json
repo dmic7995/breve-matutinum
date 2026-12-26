@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-26",
+ "timezone": "America/New_York",
+ "gathered_at": "2026-12-26T07:20:19-05:00",
+ "gathered_by": "claude",
+ "files": [
+  "ordo.json",
+  "calendar.json",
+  "saint_mass.json",
+  "markets.json",
+  "inbox_letters.json",
+  "wire_news.json",
+  "work_status.json",
+  "task_runs.json"
+ ],
+ "headline_hint": "St Stephen, Christmas vacation begins; markets shut, WTI 80.93 and gold 3,646.7 at the 24 Dec close",
+ "unreachable": [
+  "calendar (unattended cloud run)",
+  "Energy coverage tracker wire (no rows since 3 Dec)",
+  "tracker developments/challenges (token budget)",
+  "X timelines (no browser)",
+  "news pages (headlines only, not opened)",
+  "Reuters items for 25–26 Dec (none surfaced)",
+  "S&P Global and McKinsey (search cap)",
+  "banks other than Saxo (search cap)",
+  "Saxo COT (search cap)",
+  "analysts and institutes (search cap)",
+  "company outlooks (search cap)",
+  "WCS (no OilPriceAPI key)",
+  "US 2y, UK, JGB and EA yields (stored stale values)",
+  "Tabula Mercatuum summary stale (18 Dec); Yahoo refetched",
+  "pre-bell and pre-market prints (weekend)",
+  "Breviary lessons and Roman Martyrology (token budget)",
+  "Cursus dashboard, trackers, artifacts (token budget)",
+  "recent chats (no tool)",
+  "Mac library (no device)",
+  "list_triggers page 2 (token budget)"
+ ]
+}
