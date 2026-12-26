@@ -796,34 +796,66 @@
     .paged img.bm-img-fade{opacity:1!important;transform:none!important;filter:none!important}
   `;
 
-  /* ===== Emerald Nocturne: the dark theme on green days =====
-     Black Emerald / Velvet Jade / Electric Mint, used in place of Marian Nocturne when the day's Mass is
-     vested in green (Sundays and ferias after Epiphany and Pentecost, read from the Ordo by
-     tools/liturgical_color.py and written by the assembler as <main data-season="green">). Light mode
-     (Mensura) and the PDF are unchanged. The rules are derived from the Nocturne block above, so the two
-     stay in step: every Nocturne rule is repeated under [data-season="green"] with its colours mapped.
-     Gold leaf stays gold (orphreys on green vestments); data colours (up/down) are unchanged. DESIGN.md §2. */
-  const EMERALD = {
-    '#0B1528': '#06120D', '#12213D': '#0C1E16', '#182D52': '#12301F', '#274470': '#1F4A36',
-    '#1E355C': '#183A2A', '#2C4D7F': '#24573F', '#1E4E8C': '#1C6B4A', '#EEF4FC': '#EAF7F0',
-    '#A8C0DC': '#A9CDBB', '#8CA7C9': '#8DB8A3', '#D6E4F7': '#D3EDE0', '#B8D0EC': '#B5DCC8',
-    '#CFE4FA': '#CCEBDC', '#56A8DC': '#3EE6B0', '#64B5F6': '#5CF0C0'
+  /* ===== Seasonal Nocturnes: the dark theme follows the day's liturgical colour =====
+     Used in place of Marian Nocturne when the day's Mass is vested in green, red or violet (pre-1955
+     rubrics, read from the Ordo by tools/liturgical_color.py and written by the assembler as
+     <main data-season="green|red|violet">). White days and the Triduum keep Marian Nocturne.
+       green  → Emerald Nocturne: Black Emerald / Velvet Jade / Electric Mint
+       red    → Ruby Nocturne: Matte Black / Dark Red / Neon Red (martyrs, apostles, Pentecost, Holy Cross)
+       violet → Amethyst Nocturne: Dark Purple / Royal Purple / Electric Purple (Advent, Lent, Ember Days, vigils)
+     Light mode (Mensura) and the PDF are unchanged. The rules are derived from the Nocturne block above,
+     so every theme stays in step: each Nocturne rule is repeated under [data-season="…"] with its colours
+     mapped. Gold leaf stays gold (orphreys on every vestment); data colours (up/down) are unchanged, and
+     every mapped text colour reads at least as well as the Nocturne colour it replaces. DESIGN.md §2. */
+  const SEASONS = {
+    green: {
+      name: 'Emerald', note: 'green vestments today',
+      hex: {
+        '#0B1528': '#06120D', '#12213D': '#0C1E16', '#182D52': '#12301F', '#274470': '#1F4A36',
+        '#1E355C': '#183A2A', '#2C4D7F': '#24573F', '#1E4E8C': '#1C6B4A', '#EEF4FC': '#EAF7F0',
+        '#A8C0DC': '#A9CDBB', '#8CA7C9': '#8DB8A3', '#D6E4F7': '#D3EDE0', '#B8D0EC': '#B5DCC8',
+        '#CFE4FA': '#CCEBDC', '#56A8DC': '#3EE6B0', '#64B5F6': '#5CF0C0'
+      },
+      rgb: { '18,33,61': '12,30,22', '238,244,252': '234,247,240', '86,168,220': '62,230,176',
+        '11,21,40': '6,18,13', '30,78,140': '28,107,74', '39,68,112': '31,74,54' }
+    },
+    red: {
+      name: 'Ruby', note: 'red vestments today',
+      hex: {
+        '#0B1528': '#0E0B0B', '#12213D': '#161111', '#182D52': '#211717', '#274470': '#4A1F22',
+        '#1E355C': '#2A1A1B', '#2C4D7F': '#5C2428', '#1E4E8C': '#8B1A1A', '#EEF4FC': '#F7EDEC',
+        '#A8C0DC': '#D4B3B1', '#8CA7C9': '#C29A98', '#D6E4F7': '#F0DCDA', '#B8D0EC': '#E3C3C0',
+        '#CFE4FA': '#F2D7D5', '#56A8DC': '#FF4D5A', '#64B5F6': '#FF6B75'
+      },
+      rgb: { '18,33,61': '22,17,17', '238,244,252': '247,237,236', '86,168,220': '255,77,90',
+        '11,21,40': '14,11,11', '30,78,140': '139,26,26', '39,68,112': '74,31,34' }
+    },
+    violet: {
+      name: 'Amethyst', note: 'violet vestments today',
+      hex: {
+        '#0B1528': '#0D0818', '#12213D': '#160D28', '#182D52': '#1F1338', '#274470': '#3A2366',
+        '#1E355C': '#2A1A4A', '#2C4D7F': '#4A2E80', '#1E4E8C': '#5B2A9E', '#EEF4FC': '#F2EDFB',
+        '#A8C0DC': '#C4B4E2', '#8CA7C9': '#AE9AD4', '#D6E4F7': '#E3D8F5', '#B8D0EC': '#D0C0EE',
+        '#CFE4FA': '#DDD0F7', '#56A8DC': '#BD6BFF', '#64B5F6': '#C984FF'
+      },
+      rgb: { '18,33,61': '22,13,40', '238,244,252': '242,237,251', '86,168,220': '189,107,255',
+        '11,21,40': '13,8,24', '30,78,140': '91,42,158', '39,68,112': '58,35,102' }
+    }
   };
-  const EMERALD_RGB = { '18,33,61': '12,30,22', '238,244,252': '234,247,240', '86,168,220': '62,230,176',
-    '11,21,40': '6,18,13', '30,78,140': '28,107,74', '39,68,112': '31,74,54' };
-  function emeraldCSS(css) {
+  function seasonCSS(css, key) {
+    const map = SEASONS[key];
     const out = [];
     const rule = /([^{}]*:root\[data-theme="nocturne"\][^{}]*)\{([^{}]*)\}/g;
     let m;
     while ((m = rule.exec(css))) {
       let changed = false;
       const body = m[2]
-        .replace(/#[0-9a-fA-F]{6}\b/g, (h) => { const k = EMERALD[h.toUpperCase()]; if (k) { changed = true; return k; } return h; })
+        .replace(/#[0-9a-fA-F]{6}\b/g, (h) => { const k = map.hex[h.toUpperCase()]; if (k) { changed = true; return k; } return h; })
         .replace(/rgba\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/g, (all, r, g, b) => {
-          const k = EMERALD_RGB[r + ',' + g + ',' + b]; if (k) { changed = true; return 'rgba(' + k; } return all; });
+          const k = map.rgb[r + ',' + g + ',' + b]; if (k) { changed = true; return 'rgba(' + k; } return all; });
       if (!changed) continue;
       const sel = m[1].trim().replace(/^[;\s]+/, '').split(',')
-        .map((s) => s.replace(/:root\[data-theme="nocturne"\]/g, ':root[data-theme="nocturne"][data-season="green"]')).join(',');
+        .map((x) => x.replace(/:root\[data-theme="nocturne"\]/g, ':root[data-theme="nocturne"][data-season="' + key + '"]')).join(',');
       out.push(sel + '{' + body + '}');
     }
     return out.join('\n');
@@ -831,17 +863,18 @@
   function readSeason() {
     const main = document.querySelector('main[data-season]');
     const s = main && main.getAttribute('data-season');
-    if (s === 'green') document.documentElement.setAttribute('data-season', 'green');
+    if (s && SEASONS[s]) document.documentElement.setAttribute('data-season', s);
     else document.documentElement.removeAttribute('data-season');
   }
 
   // The other screen scripts (domus_vivify, breve_ui_augment, breve_micro_craft) add their own Nocturne
   // rules, so Emerald is derived from every stylesheet on the page, and again when one is added.
-  function buildEmerald() {
+  function buildEmerald() {   // builds the stylesheet for whichever season is on the page (name kept for callers)
     let es = document.getElementById('bm-emerald-style');
     if (!es) { es = document.createElement('style'); es.id = 'bm-emerald-style'; }
-    const all = Array.from(document.querySelectorAll('style')).filter((s) => s !== es).map((s) => s.textContent).join('\n');
-    const css = emeraldCSS(all);
+    const key = document.documentElement.getAttribute('data-season');
+    const all = Array.from(document.querySelectorAll('style')).filter((x) => x !== es).map((x) => x.textContent).join('\n');
+    const css = key && SEASONS[key] ? seasonCSS(all, key) : '';
     if (es.textContent !== css) es.textContent = css;
     if (es.parentNode !== document.head || document.head.lastElementChild !== es) document.head.appendChild(es);
   }
@@ -1185,9 +1218,9 @@
     const lbl = btn.querySelector('.bm-lbl');
     if (cSvg) cSvg.className.baseVal = 'bm-ico-c ' + (dark ? 'is-hidden' : 'is-visible');
     if (mSvg) mSvg.className.baseVal = 'bm-ico-m ' + (dark ? 'is-visible' : 'is-hidden');
-    const green = document.documentElement.getAttribute('data-season') === 'green';
-    const darkName = green ? 'Emerald Nocturne' : 'Marian Nocturne';
-    if (lbl) lbl.textContent = dark ? (green ? 'Emerald' : 'Nocturne') : 'Mensura';
+    const season = SEASONS[document.documentElement.getAttribute('data-season')] || null;
+    const darkName = season ? season.name + ' Nocturne' : 'Marian Nocturne';
+    if (lbl) lbl.textContent = dark ? (season ? season.name : 'Nocturne') : 'Mensura';
     btn.setAttribute(
       'aria-label',
       dark
@@ -1196,7 +1229,7 @@
     );
     btn.title = dark
       ? darkName + ' Dark Mode — click for Mensura Light Mode'
-      : 'Mensura Light Mode — click for ' + darkName + ' Dark Mode' + (green ? ' (green vestments today)' : '');
+      : 'Mensura Light Mode — click for ' + darkName + ' Dark Mode' + (season ? ' (' + season.note + ')' : '');
   }
 
   function applyTheme(theme, animate) {

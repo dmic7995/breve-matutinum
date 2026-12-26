@@ -22,7 +22,7 @@ import re
 import sys
 from pathlib import Path
 
-CACHE_VER = '20261225a'
+CACHE_VER = '20261226a'
 SCRIPTS = [
     'tools/breve_comfort_theme.js',
     'tools/domus_vivify.js',

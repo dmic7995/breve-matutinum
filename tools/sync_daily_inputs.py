@@ -84,7 +84,7 @@ def main() -> None:
         print(f"Synced energy_universe.json -> {daily_dir / 'energy_universe.json'}")
 
     ordo = daily_dir / "ordo.json"
-    if ordo.exists():   # green days switch the dark theme to Emerald Nocturne (tools/liturgical_color.py)
+    if ordo.exists():   # green, red and violet days switch the dark theme to Emerald, Ruby or Amethyst Nocturne (tools/liturgical_color.py)
         import subprocess
         subprocess.run([sys.executable, str(BREVE / "tools" / "liturgical_color.py"), str(ordo), "--write"], check=False)
 
