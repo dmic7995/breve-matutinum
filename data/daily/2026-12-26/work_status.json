@@ -1,0 +1,135 @@
+{
+ "date": "2026-12-26",
+ "scheduled_tasks": {
+  "source": "list_triggers page one, read this run (has_more true; page two not read: token budget)",
+  "enabled": 6,
+  "enabled_names": [
+   "Morning brief",
+   "Heartbeat",
+   "Memoria Litterarum: read the inbox",
+   "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "Breve Matutinum: Gather (Claude)",
+   "Memoria Litterarum: backlog (nightly)"
+  ],
+  "failed_last_run": [],
+  "attention": [],
+  "succeeded_since_last_brief": [
+   "Morning brief",
+   "Heartbeat",
+   "Memoria Litterarum: read the inbox",
+   "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "Memoria Litterarum: backlog (nightly)"
+  ],
+  "tasks": [
+   {
+    "name": "Morning brief",
+    "cron": "46 13 * * *",
+    "enabled": true,
+    "last": "SUCCEEDED",
+    "fired_at": "2026-12-26T07:46:23.140744Z",
+    "next_run_at": "2026-12-26T13:46:00Z"
+   },
+   {
+    "name": "Heartbeat",
+    "cron": "16 1,13,19 * * *",
+    "enabled": true,
+    "last": "SUCCEEDED",
+    "fired_at": "2026-12-26T01:16:21.352580Z",
+    "next_run_at": "2026-12-26T13:16:00Z"
+   },
+   {
+    "name": "Memoria Litterarum: read the inbox",
+    "cron": "CRON_TZ=America/New_York 54 21 * * *",
+    "enabled": true,
+    "last": "SUCCEEDED",
+    "fired_at": "2026-12-26T02:54:30.903080Z",
+    "next_run_at": "2026-12-27T02:54:00Z"
+   },
+   {
+    "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+    "cron": "CRON_TZ=America/New_York 55 7 * * *",
+    "enabled": true,
+    "last": "SUCCEEDED",
+    "fired_at": "2026-12-25T12:55:37.981940Z",
+    "next_run_at": "2026-12-26T12:55:00Z"
+   },
+   {
+    "name": "Breve Matutinum: Gather (Claude)",
+    "cron": "CRON_TZ=America/New_York 15 7 * * *",
+    "enabled": true,
+    "last": "PENDING",
+    "fired_at": "2026-12-26T12:15:34.677525Z",
+    "next_run_at": "2026-12-27T12:15:00Z"
+   },
+   {
+    "name": "Memoria Litterarum: backlog (nightly)",
+    "cron": "CRON_TZ=America/New_York 47 23 * * *",
+    "enabled": true,
+    "last": "SUCCEEDED",
+    "fired_at": "2026-12-26T04:48:19.500962Z",
+    "next_run_at": "2026-12-27T04:47:53.770914Z"
+   },
+   {
+    "name": "Energy write-ups: filings + newsletters + petroleum notes (on demand)",
+    "cron": "",
+    "enabled": false,
+    "last": null,
+    "fired_at": null,
+    "next_run_at": null
+   },
+   {
+    "name": "Recognitio Ordinis 2027 — daily proofreading",
+    "cron": "CRON_TZ=America/New_York 47 5 21-26 11 *",
+    "enabled": false,
+    "last": "SUCCEEDED",
+    "fired_at": "2026-11-26T15:55:07.689887Z",
+    "next_run_at": "2027-11-21T10:47:00Z"
+   },
+   {
+    "name": "Memoria Litterarum: read the inbox (old)",
+    "cron": "CRON_TZ=America/New_York 54 21 * * *",
+    "enabled": false,
+    "last": "SUCCEEDED",
+    "fired_at": "2026-12-10T16:07:51.343350Z",
+    "next_run_at": "2026-12-11T02:54:00Z"
+   },
+   {
+    "name": "Tabula Mercatuum: market watch (half past)",
+    "cron": "CRON_TZ=America/New_York 4 7-17 * * *",
+    "enabled": false,
+    "last": "SUCCEEDED",
+    "fired_at": "2026-11-20T14:05:35.665703Z",
+    "next_run_at": "2026-11-20T15:04:00Z"
+   }
+  ]
+ },
+ "recent_chats": {
+  "status": "not_reached",
+  "reason": "no recent-chats tool in this run"
+ },
+ "artifacts": {
+  "status": "not_reached",
+  "reason": "token budget (list_artifacts not run)"
+ },
+ "trackers": {
+  "status": "not_reached",
+  "reason": "token budget (Cursus dashboard, Denzinger, Darras, Acts, Mensura Implementation not read)"
+ },
+ "energy_coverage_tracker": {
+  "wire_rows": 830,
+  "newest_wire_row": "2026-12-03",
+  "note": "read this run via db_list"
+ },
+ "tabula_mercatuum": {
+  "version": "1797882495-9587",
+  "summary_last_bar": "2026-12-18",
+  "note": "summary.json read this run; stale behind the 24 Dec session, so Yahoo was used (see markets.json)"
+ },
+ "memoria_litterarum": {
+  "note": "data/daily/2026-12-26/inbox_letters.json was already committed by the Memoria Litterarum feed (commit 905fd39) and is kept as is."
+ },
+ "library": {
+  "status": "not_reached",
+  "reason": "no device in an unattended cloud run"
+ }
+}

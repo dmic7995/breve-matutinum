@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-26",
+ "weekday": "Sabbato (Saturday)",
+ "line_as_printed": "26 Sat | S. Stephani Protomartyris, d. IIæ cl. cum oct. simp. | | | VAC · Feriæ incipiunt",
+ "source": "docs/ordo-academicum-2026-27.md (December 2026, line 193), read this run",
+ "feast": "S. Stephani Protomartyris",
+ "rank": "d. IIæ cl. cum oct. simp.",
+ "feast_gloss": "St Stephen, the first martyr; double of the second class with a simple octave.",
+ "commemorations": [],
+ "commemorations_note": "The Ordo's comm. column is empty; the Missal (1922, read this run) prescribes 'Et fit Com. Octavæ Nativitatis' at Mass.",
+ "marks": [],
+ "marks_display": [],
+ "abstinence": null,
+ "strip": "VAC",
+ "notes": [
+  "Feriæ incipiunt"
+ ],
+ "day_type": "vacation (VAC): doc rule 1, no house horarium; his personal calendar governs",
+ "day_class": "OPEN (Christmas vacation begins)",
+ "horarium": null,
+ "horarium_note": "VAC: no house horarium (docs/ordo-academicum-2026-27.md line 86).",
+ "classes_today": [],
+ "classes_rule": "Classes only on days whose strip is a counter (nNN); today is VAC.",
+ "tracker_next_items": {
+  "status": "not_applicable",
+  "reason": "no classes today"
+ },
+ "exam_today": [],
+ "exam_note": "Examina section dropped after 11 Dec 2026 (skill rule).",
+ "labores_sabbati": {
+  "applies": false,
+  "reason": "Saturday, but VAC: the skill applies Labores Sabbati only on Saturdays that are not VAC or RET; docs/labores-sabbati.md not needed."
+ },
+ "milestones_next": [
+  {
+   "date": "2027-01-07",
+   "event": "Seminaristæ redeunt ante 16:00",
+   "days_until": 12
+  },
+  {
+   "date": "2027-01-08",
+   "event": "Classes resume (day 65)",
+   "days_until": 13
+  },
+  {
+   "date": "2027-02-10",
+   "event": "Ash Wednesday",
+   "days_until": 46
+  }
+ ],
+ "milestones_source": "docs/ordo-academicum-2026-27.md milestone table (lines 43–45) and January lines 207–208, read this run",
+ "counters": {
+  "year_instructional_day": 64,
+  "year_total": 147,
+  "year_pct": 44,
+  "note": "Last printed counter n64 (Mon 21 Dec); next n65 on Fri 8 Jan 2027 (line 208, printed '44%').",
+  "trimester": "Trimestre II, days 53–100 (3 Dec – 26 Feb): 12 of 48 done",
+  "instructional_days_left_in_trimester": 36,
+  "trimester_end": "Fri 26 Feb 2027, Cessant cursus 2ⁱ trimestris (day 100/147)"
+ },
+ "vacation": {
+  "from": "2026-12-26",
+  "to": "2027-01-07",
+  "note": "Every line 26 Dec – 7 Jan is printed VAC (lines 193–207)."
+ },
+ "tomorrow": {
+  "date": "2026-12-27",
+  "line_as_printed": "27 Sun † | S. Joannis Ap. et Ev., d. IIæ cl. cum oct. simp. | | | VAC",
+  "day_type": "vacation (VAC)",
+  "classes": []
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "built": "2026-12-26T07:20:05-05:00",
+ "sources": {
+  "wire": {
+   "name": "Energy coverage tracker, collection wire",
+   "read": 830,
+   "kept": 0,
+   "note": "db_list read this run; newest row dated 2026-12-03, none since the last brief (25 Dec)."
+  },
+  "developments": {
+   "status": "not_reached",
+   "reason": "token budget"
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in an unattended cloud run"
+  },
+  "web_searches": {
+   "used": 4,
+   "cap": 4,
+   "queries": [
+    "Reuters oil prices December 26 2026",
+    "Reuters natural gas LNG refining December 2026",
+    "Saxo Ole Hansen commodities weekly December 2026 (home.saxo, extended)",
+    "drilling completions rig count December 2026 Rigzone OR World Oil OR JPT"
+   ],
+   "pages_read": 0,
+   "note": "Headlines only: no page was opened, so items carry only what the result titles say. No Reuters item dated 25–26 Dec surfaced; newest Saxo weekly found is 11 Dec, newest Saxo piece 14 Dec."
+  }
+ },
+ "items": [
+  {
+   "id": "oil-2026-12-23",
+   "d": "2026-12-23",
+   "tier": "Other",
+   "src": "The Nation (Thailand)",
+   "url": "https://www.nationthailand.com/news/world/40075000",
+   "h": "Crude drops more than 3% as Iran strike fears fade",
+   "s": "Headline only: oil fell over 3% on 23 Dec as fears of strikes on Iran eased.",
+   "why": "Bears on the barrel for producers APA, AMPY and TTE and on the refiners' crude cost (VLO, PSX, PBF, DINO).",
+   "tk": [
+    "APA",
+    "AMPY",
+    "TTE",
+    "VLO",
+    "PSX"
+   ],
+   "topic": "crude",
+   "also": [],
+   "headline_only": true
+  },
+  {
+   "id": "oil-tanker-2026-12",
+   "d": "2026-12",
+   "tier": "Other",
+   "src": "New Straits Times",
+   "url": "https://www.nst.com.my/amp/business/economy/2026/12/1591947/oil-settles-us2-barrel-lower-market-weighs-mounting-supply-and",
+   "h": "Oil settles $2 lower on supply build and Gulf tanker attacks",
+   "s": "Headline only, day not given in the result: oil settled about US$2 a barrel lower as the market weighed mounting supply against attacks on tankers in the Gulf.",
+   "why": "Tanker attacks bear on crude tanker owners FRO and DHT as well as on the barrel.",
+   "tk": [
+    "FRO",
+    "DHT"
+   ],
+   "topic": "tankers",
+   "also": [],
+   "headline_only": true
+  },
+  {
+   "id": "rigs-2026-12",
+   "d": "2026-12",
+   "tier": "Analyst",
+   "src": "RBN Energy",
+   "url": "https://rbnenergy.com/daily-posts/analyst-insight/us-rig-count-two-613-ahead-christmas-permian-leads",
+   "h": "US rig count up two to 613 before Christmas, Permian leads",
+   "s": "Headline only: the US rig count rose by two to 613 in the week before Christmas, led by the Permian (week not dated in the result).",
+   "why": "Drilling activity bears on the drillers and services names HP, NESR and LBRT.",
+   "tk": [
+    "HP",
+    "NESR",
+    "LBRT"
+   ],
+   "topic": "upstream",
+   "also": [],
+   "headline_only": true
+  },
+  {
+   "id": "qatar-lng",
+   "d": "2026-12",
+   "tier": "Other",
+   "src": "Oilprice.com",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Signals-LNG-Supply-Recovery-in-2027.html",
+   "h": "QatarEnergy signals LNG supply recovery in 2027",
+   "s": "Headline only: QatarEnergy signalled a recovery in its LNG supply in 2027 (single source; date not given in the result).",
+   "why": "More Qatari supply competes with US cargoes; bears on LNG and the US gas producers AR, RRC and EQT.",
+   "tk": [
+    "LNG",
+    "AR",
+    "RRC",
+    "EQT"
+   ],
+   "topic": "gas",
+   "also": [],
+   "headline_only": true
+  }
+ ],
+ "banks": [
+  {
+   "bank": "Saxo Bank",
+   "date": "2026-12-14",
+   "call": "Latest found: 'Commodity outlook 2027: Between cyclical headwinds and structural tailwinds' (title only); latest Commodities weekly found is 11 Dec, 'Hawkish Fed, thinning liquidity and the search for peak dollar'. No newer public call found.",
+   "url": "https://www.home.saxo/en-sg/content/articles/commodities/commodity-outlook-2027-between-cyclical-headwinds-and-structural-tailwinds-14122026",
+   "weekly_url": "https://www.home.saxo/en-mena/content/articles/commodities/commodities-weekly-hawkish-fed-thinning-liquidity-and-the-search-for-peak-dollar-11122026"
+  },
+  {
+   "bank": "Goldman Sachs, Morgan Stanley, J.P. Morgan, Bank of America, UBS, Citi, Barclays, Deutsche Bank",
+   "status": "not_reached",
+   "reason": "search cap (4)"
+  }
+ ],
+ "saxo_cot": {
+  "status": "not_reached",
+  "reason": "search cap (4)"
+ },
+ "sp_global_mckinsey": {
+  "status": "not_reached",
+  "reason": "search cap (4)"
+ },
+ "analysts_institutes": {
+  "status": "not_reached",
+  "reason": "search cap (4)"
+ },
+ "company_outlooks": {
+  "status": "not_reached",
+  "reason": "search cap (4)"
+ },
+ "worth_reading": [
+  {
+   "title": "Commodity outlook 2027: Between cyclical headwinds and structural tailwinds",
+   "src": "Saxo (Ole Hansen)",
+   "date": "2026-12-14",
+   "url": "https://www.home.saxo/en-sg/content/articles/commodities/commodity-outlook-2027-between-cyclical-headwinds-and-structural-tailwinds-14122026",
+   "note": "Title only (not opened this run)."
+  }
+ ]
+}
