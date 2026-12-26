@@ -1,7 +1,7 @@
 {
- "built": "2026-12-25T13:15Z",
- "from": "2026-12-18",
- "to": "2026-12-24",
+ "built": "2026-12-26T12:58Z",
+ "from": "2026-12-19",
+ "to": "2026-12-26",
  "sources": {
   "wire": {
    "name": "Energy coverage tracker wire",
@@ -14,17 +14,71 @@
    "name": "Memoria Litterarum",
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
-   "last_run": "24 Dec 2026",
-   "kept": 18
+   "last_run": "25 Dec 2026",
+   "kept": 14
   }
  },
  "rules": [
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Assembled locally via agy at 8:10 AM ET on 25 Dec from Claude's 7:21 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the other items are the 21 Dec Oilprice.com TTF story and carried headlines within the 7-day window; the letters were read to 24 Dec. A figure only one letter gives is marked (single source)."
+  "Built by Claude's 7:55 AM ET fallback on 26 Dec from the 7:20 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the non-letter items are search headlines (no page opened) and carried items within the 7-day window; the letters were read to 25 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
+  {
+   "id": "rigs-2026-12",
+   "d": "2026-12-26",
+   "tier": "Analyst",
+   "src": "RBN Energy",
+   "url": "https://rbnenergy.com/daily-posts/analyst-insight/us-rig-count-two-613-ahead-christmas-permian-leads",
+   "h": "US rig count up two to 613 before Christmas, Permian leads (undated headline, found 26 Dec)",
+   "s": "Headline only: the US rig count rose by two to 613 in the week before Christmas, led by the Permian (week not dated in the result).",
+   "why": "Drilling activity bears on the drillers and services names HP, NESR and LBRT.",
+   "tk": [
+    "HP",
+    "NESR",
+    "LBRT"
+   ],
+   "topic": "upstream",
+   "also": [],
+   "t": ""
+  },
+  {
+   "id": "oil-tanker-2026-12",
+   "d": "2026-12-26",
+   "tier": "Other",
+   "src": "New Straits Times",
+   "url": "https://www.nst.com.my/amp/business/economy/2026/12/1591947/oil-settles-us2-barrel-lower-market-weighs-mounting-supply-and",
+   "h": "Oil settles $2 lower on supply build and Gulf tanker attacks (undated headline, found 26 Dec)",
+   "s": "Headline only, day not given in the result: oil settled about US$2 a barrel lower as the market weighed mounting supply against attacks on tankers in the Gulf.",
+   "why": "Tanker attacks bear on crude tanker owners FRO and DHT as well as on the barrel.",
+   "tk": [
+    "FRO",
+    "DHT"
+   ],
+   "topic": "tankers",
+   "also": [],
+   "t": ""
+  },
+  {
+   "id": "qatar-lng",
+   "d": "2026-12-26",
+   "tier": "Other",
+   "src": "Oilprice.com",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Signals-LNG-Supply-Recovery-in-2027.html",
+   "h": "QatarEnergy signals LNG supply recovery in 2027 (undated headline, found 26 Dec)",
+   "s": "Headline only: QatarEnergy signalled a recovery in its LNG supply in 2027 (single source; date not given in the result).",
+   "why": "More Qatari supply competes with US cargoes; bears on LNG and the US gas producers AR, RRC and EQT.",
+   "tk": [
+    "LNG",
+    "AR",
+    "RRC",
+    "EQT"
+   ],
+   "topic": "gas",
+   "also": [],
+   "t": ""
+  },
   {
    "id": "l20261224-diesel",
    "d": "2026-12-24",
@@ -219,6 +273,26 @@
    "also": []
   },
   {
+   "id": "oil-2026-12-23",
+   "d": "2026-12-23",
+   "tier": "Other",
+   "src": "The Nation (Thailand)",
+   "url": "https://www.nationthailand.com/news/world/40075000",
+   "h": "Crude drops more than 3% as Iran strike fears fade",
+   "s": "Headline only: oil fell over 3% on 23 Dec as fears of strikes on Iran eased.",
+   "why": "Bears on the barrel for producers APA, AMPY and TTE and on the refiners' crude cost (VLO, PSX, PBF, DINO).",
+   "tk": [
+    "APA",
+    "AMPY",
+    "TTE",
+    "VLO",
+    "PSX"
+   ],
+   "topic": "crude",
+   "also": [],
+   "t": ""
+  },
+  {
    "id": "l20261222-5",
    "d": "2026-12-22",
    "t": "",
@@ -344,90 +418,6 @@
     "LNG"
    ],
    "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "w20261224-3",
-   "d": "2026-12-18",
-   "t": "",
-   "tier": "Newswire",
-   "src": "BOE Report; RBN Energy",
-   "url": "https://boereport.com/2026/12/18/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-says-baker-hughes/amp/",
-   "h": "US rig count at highest since April 2024",
-   "s": "BOE Report (Baker Hughes) headline of 18 Dec: US drilling rig count rises to highest since April 2024; RBN Energy\"s headline gives 611, oil rigs leading.",
-   "why": "Activity bears on frac and service demand for LBRT, KLXE and NESR.",
-   "tk": [
-    "LBRT",
-    "KLXE",
-    "NESR"
-   ],
-   "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "l20261218-11",
-   "d": "2026-12-18",
-   "t": "",
-   "tier": "Letter",
-   "src": "OilPrice Intel letter, 18 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#tankers",
-   "h": "VLCC pay at a three-month low despite attacks",
-   "s": "OilPrice Intel said ICE Brent was back at $90/bbl, recovering a $7 mid-week drop as Iranian attacks on Hormuz shipping continued; VLCC earnings on the Gulf of Oman–China route fell to a three-month low of $274,000/day from $913,000/day in early October, per the Baltic Exchange, as more tankers chased fewer cargoes.",
-   "why": "Tanker rates for FRO.",
-   "tk": [
-    "FRO",
-    "HOS"
-   ],
-   "topic": "tankers",
-   "also": []
-  },
-  {
-   "id": "l20261218-12",
-   "d": "2026-12-18",
-   "t": "",
-   "tier": "Letter",
-   "src": "The Merchant's News letter, 18 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#tankers",
-   "h": "Gulf attacks daily, supertanker pay down two-thirds",
-   "s": "The Merchant's News counted attacks on Gulf shipping rising from about 10 a month to about one a day, with at least 7 ships hit on Wednesday, yet a Gulf–China supertanker earned about $260,000/day on Thursday versus an October average near $799,000, 67% lower, while Brent rose 7.8% in two days.",
-   "why": "Why danger pays less.",
-   "tk": [
-    "FRO",
-    "HOS"
-   ],
-   "topic": "tankers",
-   "also": []
-  },
-  {
-   "id": "l20261218-13",
-   "d": "2026-12-18",
-   "t": "",
-   "tier": "Letter",
-   "src": "Center on Global Energy Policy letter, 18 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#power",
-   "h": "Economics, not licensing, holds back reactors",
-   "s": "CGEP's weekly digest included Matt Bowen's review of 43 reactor-related NRC applications since 2000, finding nearly all approved, withdrawn or stalled, so economics rather than licensing is the main barrier to new reactors; Erica Downs and Michal Meidan also explained why China's falling crude imports do not make it a 'new OPEC'.",
-   "why": "The cost case for small reactors.",
-   "tk": [
-    "NUCL"
-   ],
-   "topic": "power",
-   "also": []
-  },
-  {
-   "id": "l20261218-16",
-   "d": "2026-12-18",
-   "t": "",
-   "tier": "Letter",
-   "src": "S&P Global letter, 18 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro",
-   "h": "Hormuz threatens Gulf fertilizer supply",
-   "s": "S&P Global flagged that Hormuz disruption also threatens Gulf fertilizer supply such as urea and sulfur, said volatility will drive where upstream oil and gas capital goes in 2027, noted December flash PMIs tempering eurozone rate-hike expectations, and reported G20 leaders urging cooperation on energy supply and petroleum reserves.",
-   "why": "Upstream capital in 2027.",
-   "tk": [
-    "TTE"
-   ],
-   "topic": "macro",
    "also": []
   }
  ]
