@@ -1,0 +1,159 @@
+{
+ "built": "2026-12-27T07:30-05:00",
+ "sources": {
+  "wire": {
+   "name": "Energy coverage tracker wire",
+   "slug": "97ac8676-a99e-4ca2-9542-41cd95972608",
+   "read": 830,
+   "kept": 0,
+   "note": "db_list 'wire' read this run: newest row updated 2026-12-03, nothing since the last brief."
+  },
+  "developments": {
+   "status": "not_reached",
+   "reason": "token budget"
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in an unattended cloud run"
+  },
+  "web_search": {
+   "searches": 4,
+   "mode": "standard",
+   "note": "Headlines and links only; no article opened (token budget). Figures come only from the headlines themselves."
+  }
+ },
+ "items": [
+  {
+   "id": "w1",
+   "d": "2026-12-24",
+   "tier": "Other",
+   "src": "The Nation (Thailand)",
+   "url": "https://www.nationthailand.com/news/world/40075037",
+   "h": "Brent steady into Christmas",
+   "s": "A headline of 24 Dec puts Brent at $90.80 a barrel on Christmas Eve; Yahoo's front-month BZ=F settled at 87.94 the same session, so reports differ (likely a different contract or time).",
+   "why": "Sets the year-end level for the refiners and producers in coverage.",
+   "tk": [
+    "PSX",
+    "VLO",
+    "APA",
+    "TTE"
+   ],
+   "topic": "crude",
+   "note": "headline only (search result title; article not opened)"
+  },
+  {
+   "id": "w2",
+   "d": "2026-12-18",
+   "tier": "Reuters",
+   "src": "Reuters via BOE Report",
+   "url": "https://boereport.com/2026/12/18/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium/amp/",
+   "h": "Tanker attacks put a risk premium back in crude",
+   "s": "Oil headed for a weekly gain of about 5% in the week to 18 Dec as Middle East tanker attacks revived a risk premium; a separate headline puts Brent up 6.2% that week.",
+   "why": "Tanker risk bears on FRO, DHT and STNG rates and on crude-dependent refiners.",
+   "tk": [
+    "FRO",
+    "DHT",
+    "STNG"
+   ],
+   "topic": "tankers",
+   "note": "headline only (search result title; article not opened)",
+   "also": [
+    {
+     "src": "The Nation (Thailand), 18 Dec",
+     "url": "https://nationthailand.com/news/world/40074805",
+     "text": "Brent rises 6.2% in week to Dec 18 after tanker attacks (headline)."
+    }
+   ]
+  },
+  {
+   "id": "w3",
+   "d": "2026-12-24",
+   "tier": "Other",
+   "src": "RBN Energy",
+   "url": "https://rbnenergy.com/daily-posts/analyst-insight/us-rig-count-two-613-ahead-christmas-permian-leads",
+   "h": "US rig count up two to 613 before Christmas",
+   "s": "RBN's headline has the US rig count up two to 613 ahead of Christmas with the Permian leading; a Reuters/Baker Hughes headline of 18 Dec called the count the highest since April 2024.",
+   "why": "A rising rig count bears on HP, LBRT, KLXE and NESR activity.",
+   "tk": [
+    "HP",
+    "LBRT",
+    "KLXE",
+    "NESR"
+   ],
+   "topic": "upstream",
+   "note": "headline only (search result title; article not opened)",
+   "also": [
+    {
+     "src": "Reuters via BOE Report, 18 Dec",
+     "url": "https://boereport.com/2026/12/18/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-says-baker-hughes/amp/",
+     "text": "US drilling rig count rises to highest since April 2024, Baker Hughes (headline)."
+    }
+   ]
+  },
+  {
+   "id": "w4",
+   "d": "2026-12-17",
+   "tier": "Analyst",
+   "src": "Wood Mackenzie",
+   "url": "https://www.woodmac.com/reports/lng-global-gas-and-lng-weekly-summary-17-december-2026-150531682/",
+   "h": "Wood Mackenzie's gas and LNG weekly, 17 Dec",
+   "s": "Wood Mackenzie published its global gas and LNG weekly summary for 17 Dec (subscription; title only).",
+   "why": "Context for LNG and the gas producers AR, RRC and EQT.",
+   "tk": [
+    "LNG",
+    "AR",
+    "RRC",
+    "EQT"
+   ],
+   "topic": "gas",
+   "note": "headline only (search result title; article not opened)"
+  }
+ ],
+ "banks": {
+  "status": "partial",
+  "rows": [
+   {
+    "bank": "Saxo Bank",
+    "date": "2026-12-14",
+    "call": "'Commodity outlook 2027: Between cyclical headwinds and structural tailwinds' (title only, not opened).",
+    "url": "https://www.home.saxo/en-sg/content/articles/commodities/commodity-outlook-2027-between-cyclical-headwinds-and-structural-tailwinds-14122026"
+   }
+  ],
+  "others": {
+   "status": "not_reached",
+   "reason": "search cap (4 searches)"
+  }
+ },
+ "saxo_cot": {
+  "status": "not_reached",
+  "reason": "search cap"
+ },
+ "sp_global_mckinsey": {
+  "status": "not_reached",
+  "reason": "search cap"
+ },
+ "analysts_institutes": {
+  "status": "not_reached",
+  "reason": "search cap"
+ },
+ "company_outlooks": {
+  "status": "not_reached",
+  "reason": "search cap"
+ },
+ "worth_reading": [
+  {
+   "title": "Commodities weekly: Hawkish Fed, thinning liquidity and the search for peak dollar",
+   "by": "Ole Hansen, Saxo",
+   "date": "2026-12-11",
+   "url": "https://www.home.saxo/en-mena/content/articles/commodities/commodities-weekly-hawkish-fed-thinning-liquidity-and-the-search-for-peak-dollar-11122026",
+   "note": "Newest Saxo weekly found this run; title only, findings not read."
+  },
+  {
+   "title": "Commodity outlook 2027: Between cyclical headwinds and structural tailwinds",
+   "by": "Saxo",
+   "date": "2026-12-14",
+   "url": "https://www.home.saxo/en-sg/content/articles/commodities/commodity-outlook-2027-between-cyclical-headwinds-and-structural-tailwinds-14122026",
+   "note": "Title only."
+  }
+ ]
+}
