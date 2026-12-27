@@ -1,7 +1,7 @@
 {
- "built": "2026-12-26T13:15Z",
- "from": "2026-12-19",
- "to": "2026-12-26",
+ "built": "2026-12-27T13:05Z",
+ "from": "2026-12-20",
+ "to": "2026-12-27",
  "sources": {
   "wire": {
    "name": "Energy coverage tracker wire",
@@ -14,17 +14,54 @@
    "name": "Memoria Litterarum",
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
-   "last_run": "25 Dec 2026",
-   "kept": 14
+   "last_run": "26 Dec 2026",
+   "kept": 15
   }
  },
  "rules": [
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Assembled locally via agy at 8:10 AM ET on 26 Dec from Claude's 7:20 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the non-letter items are search headlines (no page opened) and carried items within the 7-day window; the letters were read to 25 Dec. A figure only one letter gives is marked (single source)."
+  "Assembled by Claude's 7:55 AM ET watchdog (fallback) on 27 Dec from Claude's 7:20 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the non-letter items are search headlines (no page opened) and carried items within the 7-day window; the letters were read to 26 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
+  {
+   "id": "merchants-2026-review",
+   "d": "2026-12-26",
+   "t": "",
+   "tier": "Letter",
+   "src": "The Merchant's News letter, 26 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+   "h": "A year-end review counts the war’s cut at up to 16 mb/d",
+   "s": "The Merchant's News reviews 2026: up to 16 mb/d cut at worst after the Iran war began on 28 Feb, which the IEA called the largest supply disruption ever; Brent from $61 to almost $120 in March and $88 at the close of Christmas week; the SPR at 267 mb on 4 Dec, lowest since 1982; US LNG exports a record 12.06 Mt in November, 77% to Europe.",
+   "why": "Sets the year’s frame for the producers, refiners and LNG exporters in coverage.",
+   "tk": [
+    "APA",
+    "TTE",
+    "VLO",
+    "PSX",
+    "LNG"
+   ],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "contrarian-dxy-2027",
+   "d": "2026-12-26",
+   "t": "",
+   "tier": "Letter",
+   "src": "The Contrarian Capitalist letter, 26 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#fx",
+   "h": "The dollar above 106 named the key 2027 variable",
+   "s": "The Contrarian Capitalist calls the DXY, still above 106 after eight straight weekly gains and one down week, the key variable for 2027; the S&P 500 closed the week at 7,430.93 (+1.78%).",
+   "why": "A strong dollar weighs on dollar-priced crude and metals and on the gold ratios in Tabula IV.",
+   "tk": [
+    "APA",
+    "TTE"
+   ],
+   "topic": "macro",
+   "also": []
+  },
   {
    "id": "rigs-2026-12",
    "d": "2026-12-26",
@@ -381,26 +418,6 @@
    "topic": "gas",
    "also": [],
    "t": ""
-  },
-  {
-   "id": "l20261219-10",
-   "d": "2026-12-19",
-   "t": "",
-   "tier": "Letter",
-   "src": "AFE Leaks letter, 19 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream",
-   "h": "612 US rigs, every addition in oil",
-   "s": "February Brent settled Dec 18 at $90.02 (+36c) and February WTI at $80.69, crude's biggest weekly gain in two months as Iran widened tanker attacks. Baker Hughes counted 612 US rigs (+4, all oil); Canada fell 21 to 223. TotalEnergies signed a 20-year deal for 1.5 Mtpa from NextDecade's proposed Rio Grande Train 6 and is taking a 25% stake in each new train.",
-   "why": "Activity bears on frac and service demand; Rio Grande Train 6 offtake for TTE.",
-   "tk": [
-    "LBRT",
-    "KLXE",
-    "NESR",
-    "TTE",
-    "LNG"
-   ],
-   "topic": "upstream",
-   "also": []
   }
  ]
 }
