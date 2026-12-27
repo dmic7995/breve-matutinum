@@ -1,5 +1,5 @@
 {
- "built": "2026-12-27T13:05Z",
+ "built": "2026-12-27T13:15Z",
  "from": "2026-12-20",
  "to": "2026-12-27",
  "sources": {
@@ -22,7 +22,7 @@
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Assembled by Claude's 7:55 AM ET watchdog (fallback) on 27 Dec from Claude's 7:20 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the non-letter items are search headlines (no page opened) and carried items within the 7-day window; the letters were read to 26 Dec. A figure only one letter gives is marked (single source)."
+  "Assembled locally via agy at 8:10 AM ET on 27 Dec from Claude's 7:20 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the non-letter items are search headlines (no page opened) and carried items within the 7-day window; the letters were read to 26 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
   {
@@ -61,24 +61,6 @@
    ],
    "topic": "macro",
    "also": []
-  },
-  {
-   "id": "rigs-2026-12",
-   "d": "2026-12-26",
-   "tier": "Analyst",
-   "src": "RBN Energy",
-   "url": "https://rbnenergy.com/daily-posts/analyst-insight/us-rig-count-two-613-ahead-christmas-permian-leads",
-   "h": "US rig count up two to 613 before Christmas, Permian leads (undated headline, found 26 Dec)",
-   "s": "Headline only: the US rig count rose by two to 613 in the week before Christmas, led by the Permian (week not dated in the result).",
-   "why": "Drilling activity bears on the drillers and services names HP, NESR and LBRT.",
-   "tk": [
-    "HP",
-    "NESR",
-    "LBRT"
-   ],
-   "topic": "upstream",
-   "also": [],
-   "t": ""
   },
   {
    "id": "oil-tanker-2026-12",
@@ -167,6 +149,31 @@
    "tk": [],
    "topic": "macro",
    "also": []
+  },
+  {
+   "id": "rigs-2026-12",
+   "d": "2026-12-24",
+   "t": "",
+   "tier": "Analyst",
+   "src": "RBN Energy",
+   "url": "https://rbnenergy.com/daily-posts/analyst-insight/us-rig-count-two-613-ahead-christmas-permian-leads",
+   "h": "US rig count up two to 613 before Christmas, Permian leads",
+   "s": "RBN Energy headline only: the US rig count rose by two to 613 ahead of Christmas with the Permian leading; a Reuters/Baker Hughes headline of 18 Dec called the count the highest since April 2024.",
+   "why": "Drilling activity bears on the drillers and services names HP, LBRT, KLXE and NESR.",
+   "tk": [
+    "HP",
+    "LBRT",
+    "KLXE",
+    "NESR"
+   ],
+   "topic": "upstream",
+   "also": [
+    {
+     "src": "Reuters via BOE Report, 18 Dec",
+     "url": "https://boereport.com/2026/12/18/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-says-baker-hughes/amp/",
+     "text": "US drilling rig count rises to highest since April 2024, Baker Hughes (headline)."
+    }
+   ]
   },
   {
    "id": "l20261223-0",

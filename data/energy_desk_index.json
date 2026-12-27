@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T13:12:07Z",
-  "date": "2026-12-26",
+  "generated_at": "2026-12-27T13:11:38Z",
+  "date": "2026-12-27",
   "repo": "dmic7995/energy-desk",
   "count": 62,
   "stocks": {
@@ -1694,7 +1694,7 @@
       "chg_mtd_pct": -7.26,
       "div_gold": 0.0407,
       "fincept": {
-        "pe_trailing": 16.194136,
+        "pe_trailing": 16.477365,
         "pe_forward": 13.147202,
         "ev_ebitda": 8.75,
         "pb": 2.458063,
