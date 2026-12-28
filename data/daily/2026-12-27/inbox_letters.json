@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-27T12:29-05:00",
+ "generated_at": "2026-12-27T21:57-05:00",
  "date": "2026-12-27",
  "source": "dmic7995/memoria-litterarum",
  "private": true,
  "freshness": {
-  "last_run": "26 Dec 2026",
+  "last_run": "27 Dec 2026",
   "last_backlog": "1 Dec 2026",
-  "newest_done": "2026-12-26T11:56",
-  "unread_left": 3601,
-  "read_total": 1641
+  "newest_done": "2026-12-27T11:29",
+  "unread_left": 3553,
+  "read_total": 1646
  },
  "days": 7,
  "digests": {
@@ -180,6 +180,217 @@
   }
  },
  "facts": [
+  {
+   "date": "2026-12-27",
+   "src": "The Market Ear",
+   "cat": "Private analyst",
+   "topics": [
+    "equities",
+    "positioning"
+   ],
+   "tickers": [],
+   "kind": "data",
+   "text": "Per GS Prime data cited by The Market Ear, US fundamental long/short gross leverage stood at the 9th and net leverage at the 6th one-year percentile as of 24 Dec. Hedge funds made their largest weekly net sale of US equities in three months, led by index and ETF selling, while single stocks were net bought a fifth straight week (about 2.1 long buys per short sale); tech exposure sits at the 7th percentile of its 12-month range.",
+   "subj": "Single on Christmas Eve",
+   "by": "claude",
+   "cite": {
+    "source": "The Market Ear",
+    "author": "",
+    "title": "Single on Christmas Eve",
+    "published": "2026-12-27",
+    "url": "https://themarketear.com",
+    "loc": "¶3–7"
+   },
+   "links": [],
+   "web": "https://themarketear.com",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-27",
+   "src": "The Market Ear",
+   "cat": "Private analyst",
+   "topics": [
+    "equities",
+    "semis",
+    "volatility"
+   ],
+   "tickers": [],
+   "kind": "data",
+   "text": "Net hedge-fund exposure to Asian semiconductors fell to the 2nd percentile of its 12-month range, though still the 83rd since 2020. Morgan Stanley's TMT momentum basket logged 76 daily moves of 5% or more in 2026, over twice the prior 20 years combined, and 2026 holds four of the five largest daily moves on record.",
+   "subj": "Single on Christmas Eve",
+   "by": "claude",
+   "cite": {
+    "source": "The Market Ear",
+    "author": "",
+    "title": "Single on Christmas Eve",
+    "published": "2026-12-27",
+    "url": "https://themarketear.com",
+    "loc": "¶8–10"
+   },
+   "links": [],
+   "web": "https://themarketear.com",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-27",
+   "src": "The Contrarian Capitalist",
+   "cat": "Private analyst",
+   "topics": [
+    "macro",
+    "rates",
+    "usd"
+   ],
+   "tickers": [],
+   "kind": "view",
+   "text": "Rob Smallbone scored his January 2026 macro thesis at 5.5 out of 9 calls right; Western interest rates and US dollar strength were the two clear misses. For 2027 the thesis will be merged with his annual 'crazy predictions' list.",
+   "subj": "2026 Macro Thesis Review: What I Got Right and Wrong",
+   "by": "claude",
+   "cite": {
+    "source": "The Contrarian Capitalist",
+    "author": "Rob Smallbone",
+    "title": "2026 Macro Thesis Review: What I Got Right and Wrong",
+    "published": "2026-12-27",
+    "url": "https://contrariancapitalist.substack.com/p/2026-macro-thesis-review-what-i-got",
+    "loc": "¶6, ¶12–13"
+   },
+   "links": [],
+   "web": "https://contrariancapitalist.substack.com/p/2026-macro-thesis-review-what-i-got",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-27",
+   "src": "Hedgeye",
+   "cat": "Private analyst",
+   "topics": [
+    "equities",
+    "semis",
+    "macro",
+    "fed"
+   ],
+   "tickers": [
+    "NVDA"
+   ],
+   "kind": "view",
+   "text": "Hedgeye says its Nvidia short signal was up 37% as of 23 Dec with the stock 44% below its all-time high, capturing about 84% of the decline. It describes the Fed as hiking into Quad 4 (growth and inflation slowing together), and Keith McCullough says South Korea's market is 43% off its high, which he treats as the lead edge of a semiconductor unwind; he advises against owning chip stocks.",
+   "subj": "Quad Before XMas. Bubbles Popping. 2027 Breakout?",
+   "by": "claude",
+   "cite": {
+    "source": "Hedgeye",
+    "author": "Keith McCullough",
+    "title": "Quad Before XMas. Bubbles Popping. 2027 Breakout?",
+    "published": "2026-12-27",
+    "url": "https://info.hedgeye.com/webmail/764243/2635156772/ff8f752853085fe6a853c75e8ed4f8b22523b20504160c084f7f1d51dfd44046",
+    "loc": "¶11, ¶13, ¶26–27"
+   },
+   "links": [],
+   "web": "https://info.hedgeye.com/webmail/764243/2635156772/ff8f752853085fe6a853c75e8ed4f8b22523b20504160c084f7f1d51dfd44046",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-27",
+   "src": "Hedgeye",
+   "cat": "Private analyst",
+   "topics": [
+    "usd",
+    "gold",
+    "equities"
+   ],
+   "tickers": [],
+   "kind": "view",
+   "text": "McCullough notes the US dollar rose almost 7% in three months to 21 Dec, more than the S&P 500's gain for the whole year; on gold his stance remains 'not yet'. Portfolio manager Sam Rahman expects hyperscalers to outperform once capex slows and free cash flow bottoms, sees owning semis ahead of earnings cuts as risky, and expects cybersecurity spending to jump in 2027.",
+   "subj": "Quad Before XMas. Bubbles Popping. 2027 Breakout?",
+   "by": "claude",
+   "cite": {
+    "source": "Hedgeye",
+    "author": "Keith McCullough",
+    "title": "Quad Before XMas. Bubbles Popping. 2027 Breakout?",
+    "published": "2026-12-27",
+    "url": "https://info.hedgeye.com/webmail/764243/2635156772/ff8f752853085fe6a853c75e8ed4f8b22523b20504160c084f7f1d51dfd44046",
+    "loc": "¶17–19, ¶22–23"
+   },
+   "links": [],
+   "web": "https://info.hedgeye.com/webmail/764243/2635156772/ff8f752853085fe6a853c75e8ed4f8b22523b20504160c084f7f1d51dfd44046",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-27",
+   "src": "Hedgeye",
+   "cat": "Private analyst",
+   "topics": [
+    "oil",
+    "calendar"
+   ],
+   "tickers": [],
+   "kind": "event",
+   "text": "Hedgeye's calendar for the week of 28 Dec lists the API crude stock report (4:30pm ET) and EIA crude inventories (10:30am ET), FOMC minutes of the 8–9 Dec meeting (2pm ET), the Dallas Fed manufacturing index, Case-Shiller and FHFA house prices, jobless claims, and an early bond-market close.",
+   "subj": "Quad Before XMas. Bubbles Popping. 2027 Breakout?",
+   "by": "claude",
+   "cite": {
+    "source": "Hedgeye",
+    "author": "",
+    "title": "Quad Before XMas. Bubbles Popping. 2027 Breakout?",
+    "published": "2026-12-27",
+    "url": "https://info.hedgeye.com/webmail/764243/2635156772/ff8f752853085fe6a853c75e8ed4f8b22523b20504160c084f7f1d51dfd44046",
+    "loc": "¶30–40"
+   },
+   "links": [],
+   "web": "https://info.hedgeye.com/webmail/764243/2635156772/ff8f752853085fe6a853c75e8ed4f8b22523b20504160c084f7f1d51dfd44046",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-27",
+   "src": "Oil Investidor",
+   "cat": "Private analyst",
+   "topics": [
+    "oil",
+    "brazil",
+    "m&a"
+   ],
+   "tickers": [
+    "PRIO3"
+   ],
+   "kind": "view",
+   "text": "Gabriel Bitencourt argues that talk of an imminent PRIO acquisition is unfounded: the company cancelled all its treasury shares and implied it did not buy back stock in December, which sparked M&A rumours, but he says the cancellation does not signal a deal and warns against shallow readings. The rest of the post is paywalled.",
+   "subj": "PRIO está na iminência de mais um M&A? Minha opinião: Não!",
+   "by": "claude",
+   "cite": {
+    "source": "Oil Investidor",
+    "author": "Gabriel Bitencourt",
+    "title": "PRIO está na iminência de mais um M&A? Minha opinião: Não!",
+    "published": "2026-12-27",
+    "url": "https://oilinvestidor.substack.com/p/prio-esta-na-iminencia-de-mais-um",
+    "loc": "¶2–6"
+   },
+   "links": [],
+   "web": "https://oilinvestidor.substack.com/p/prio-esta-na-iminencia-de-mais-um",
+   "chart_note": ""
+  },
+  {
+   "date": "2026-12-27",
+   "src": "GoldFix",
+   "cat": "Private analyst",
+   "topics": [
+    "gold",
+    "central banks",
+    "forecast"
+   ],
+   "tickers": [],
+   "kind": "forecast",
+   "text": "GoldFix relays Amundi's view that gold will top $5,000 by end-2027, and asks who will buy the next 1,000 tonnes if central banks are mainly buying dips rather than chasing rallies. The full post is paywalled.",
+   "subj": "Amundi: Who Buys the Next 1,000 Tonnes of Gold?",
+   "by": "claude",
+   "cite": {
+    "source": "GoldFix",
+    "author": "VBL",
+    "title": "Amundi: Who Buys the Next 1,000 Tonnes of Gold?",
+    "published": "2026-12-27",
+    "url": "https://vblgoldfix.substack.com/p/amundi-who-buys-the-next-1000-tonnes",
+    "loc": "¶2–3"
+   },
+   "links": [],
+   "web": "https://vblgoldfix.substack.com/p/amundi-who-buys-the-next-1000-tonnes",
+   "chart_note": ""
+  },
   {
    "date": "2026-12-26",
    "src": "The Merchant's News",
