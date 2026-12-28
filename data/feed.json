@@ -1,7 +1,7 @@
 {
- "built": "2026-12-27T13:15Z",
- "from": "2026-12-20",
- "to": "2026-12-27",
+ "built": "2026-12-28T13:10Z",
+ "from": "2026-12-22",
+ "to": "2026-12-28",
  "sources": {
   "wire": {
    "name": "Energy coverage tracker wire",
@@ -14,17 +14,77 @@
    "name": "Memoria Litterarum",
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
-   "last_run": "26 Dec 2026",
-   "kept": 15
+   "last_run": "27 Dec 2026",
+   "kept": 18
   }
  },
  "rules": [
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Assembled locally via agy at 8:10 AM ET on 27 Dec from Claude's 7:20 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the non-letter items are search headlines (no page opened) and carried items within the 7-day window; the letters were read to 26 Dec. A figure only one letter gives is marked (single source)."
+  "Assembled by Claude's 7:55 AM watchdog fallback on 28 Dec from the 7:45 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the non-letter items are search headlines (no page opened) and carried items within the 7-day window; the letters were read to 27 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
+  {
+   "id": "l1228a",
+   "d": "2026-12-27",
+   "t": "",
+   "tier": "Letter",
+   "src": "Hedgeye letter, 27 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+   "h": "The week’s crude stock reports and Fed minutes",
+   "s": "Hedgeye’s calendar for the week of 28 Dec lists the API and EIA crude stock reports and the minutes of the Fed’s 8–9 Dec meeting.",
+   "why": "The inventory prints bear on the refiners’ crack and the producers’ realizations.",
+   "tk": [
+    "VLO",
+    "PSX",
+    "PARR"
+   ],
+   "topic": "oil",
+   "also": []
+  },
+  {
+   "id": "l1228b",
+   "d": "2026-12-27",
+   "t": "",
+   "tier": "Letter",
+   "src": "Hedgeye letter, 27 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
+   "h": "Dollar up almost 7% in three months",
+   "s": "Hedgeye notes the dollar rose almost 7% in the three months to 21 Dec, more than the S&P 500 gained in the year, and keeps “not yet” on gold.",
+   "why": "A firm dollar weighs on dollar-priced crude and metals.",
+   "tk": [],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "l1228c",
+   "d": "2026-12-27",
+   "t": "",
+   "tier": "Letter",
+   "src": "GoldFix letter, 27 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
+   "h": "Amundi sees gold above $5,000 by end-2027",
+   "s": "GoldFix relays Amundi’s view that gold tops $5,000 by the end of 2027 and asks who buys the next 1,000 tonnes (single source).",
+   "why": "Gold is the divisor in the brief’s ÷ Gold column.",
+   "tk": [],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "l1228d",
+   "d": "2026-12-27",
+   "t": "",
+   "tier": "Letter",
+   "src": "The Market Ear letter, 27 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
+   "h": "Hedge funds sold US equities into the holiday",
+   "s": "Per GS Prime data cited by The Market Ear, gross and net long/short leverage sat at the 9th and 6th one-year percentiles on 24 Dec, after the largest weekly net sale in three months.",
+   "why": "Thin positioning into year end can exaggerate moves in small names such as the To-write list.",
+   "tk": [],
+   "topic": "macro",
+   "also": []
+  },
   {
    "id": "merchants-2026-review",
    "d": "2026-12-26",
@@ -174,6 +234,25 @@
      "text": "US drilling rig count rises to highest since April 2024, Baker Hughes (headline)."
     }
    ]
+  },
+  {
+   "id": "w1",
+   "d": "2026-12-24",
+   "tier": "Other",
+   "src": "The Nation (Thailand)",
+   "url": "https://www.nationthailand.com/news/world/40075037",
+   "h": "Brent holds near $91 into Christmas",
+   "s": "A headline of 24 Dec puts Brent at $90.80 a barrel on Christmas Eve, the same figure as Yahoo's BZ=F settlement fetched this run.",
+   "why": "Sets the year-end level for the refiners and producers in coverage; the month is still down about 5% (markets.json mtd).",
+   "tk": [
+    "PSX",
+    "VLO",
+    "APA",
+    "TTE"
+   ],
+   "topic": "crude",
+   "t": "",
+   "also": []
   },
   {
    "id": "l20261223-0",
@@ -389,42 +468,6 @@
    ],
    "topic": "crude",
    "also": []
-  },
-  {
-   "id": "l20261221-9",
-   "d": "2026-12-21",
-   "t": "",
-   "tier": "Letter",
-   "src": "Bloomberg letter, 21 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
-   "h": "Brent near $90 after a 6% weekly rise",
-   "s": "Bloomberg's morning briefing put WTI futures at $80.99 (+0.4%) early on 21 Dec, with Brent near $90 after rising more than 6% last week as attacks on Middle East shipping and ports, including a Houthi strike on Saudi Arabia's Jazan port, threaten supply. US heating oil costs over $1 a gallon more than a year ago.",
-   "why": "Shipping attacks and the barrel.",
-   "tk": [
-    "APA",
-    "VLO"
-   ],
-   "topic": "crude",
-   "also": []
-  },
-  {
-   "id": "ttf-2026-12-21",
-   "d": "2026-12-21",
-   "tier": "Other",
-   "src": "Oilprice.com",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html",
-   "h": "European gas slides to four-month low on record LNG arrivals",
-   "s": "Dutch TTF fell 5.2% to about €67.95/MWh early on 21 Dec, its lowest since late August, as Europe's December LNG imports head for a record 13 million tons, up 30% on a year earlier (Kpler data as cited; single source).",
-   "why": "Weaker European gas eases the pull on US cargoes' netbacks; bears on LNG and on US gas producers AR, RRC and EQT.",
-   "tk": [
-    "LNG",
-    "AR",
-    "RRC",
-    "EQT"
-   ],
-   "topic": "gas",
-   "also": [],
-   "t": ""
   }
  ]
 }
