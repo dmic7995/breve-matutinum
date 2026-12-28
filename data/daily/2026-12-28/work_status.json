@@ -85,7 +85,7 @@
   "note": "Stale against the 24 Dec session; Yahoo-served series refetched for markets.json, the artifact itself not rebuilt (token budget rule)."
  },
  "memoria_litterarum": {
-  "inbox_letters_file": "built from data/daily/2026-12-27/inbox_letters.json (memoria feed, evening run of 27 Dec)",
+  "inbox_letters_file": "written by the memoria feed (generated 2026-12-28T07:19-05:00; inbox last_run 27 Dec 2026); kept in place of this run's own copy",
   "artifact_cursor": {
    "last_run": "3 Dec 2026",
    "last_backlog": "27 Dec 2026",
