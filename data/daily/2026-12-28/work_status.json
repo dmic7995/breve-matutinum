@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-28",
+ "scheduled_tasks": {
+  "source": "list_triggers page one, read this run (has_more true; page two not read: token budget)",
+  "enabled": 6,
+  "enabled_names": [
+   "Morning brief",
+   "Heartbeat",
+   "Memoria Litterarum: read the inbox",
+   "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "Breve Matutinum: Gather (Claude)",
+   "Memoria Litterarum: backlog (nightly)"
+  ],
+  "failed_last_run": [],
+  "last_runs": [
+   {
+    "name": "Morning brief",
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-28T07:46:28.987985Z",
+    "finished_at": "2026-12-28T07:56:05.727564Z",
+    "next_run_at": "2026-12-28T13:46:00Z"
+   },
+   {
+    "name": "Heartbeat",
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-28T01:16:32.159309Z",
+    "finished_at": "2026-12-28T01:17:50.004145Z",
+    "next_run_at": "2026-12-28T13:16:00Z"
+   },
+   {
+    "name": "Memoria Litterarum: read the inbox",
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-28T02:54:19.765200Z",
+    "finished_at": "2026-12-28T02:57:54.371493Z",
+    "next_run_at": "2026-12-29T02:54:00Z"
+   },
+   {
+    "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-27T12:55:30.104816Z",
+    "finished_at": "2026-12-27T13:02:15.454596Z",
+    "next_run_at": "2026-12-28T12:55:00Z"
+   },
+   {
+    "name": "Breve Matutinum: Gather (Claude)",
+    "status": "PENDING",
+    "fired_at": "2026-12-28T12:15:36.504978Z",
+    "finished_at": null,
+    "next_run_at": "2026-12-29T12:15:00Z"
+   },
+   {
+    "name": "Memoria Litterarum: backlog (nightly)",
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-28T04:48:09.813004Z",
+    "finished_at": "2026-12-28T04:53:29.944630Z",
+    "next_run_at": "2026-12-29T04:47:53.770914Z"
+   }
+  ],
+  "note": "All enabled tasks' last runs succeeded; this Gather run shows as PENDING. The Reuters + X feed task is not on page one."
+ },
+ "recent_chats": {
+  "status": "not_reached",
+  "reason": "no recent-chats tool in this run"
+ },
+ "artifacts": {
+  "status": "not_reached",
+  "reason": "token budget"
+ },
+ "trackers": {
+  "status": "not_reached",
+  "reason": "token budget (Cursus dashboard, Denzinger, Darras, Acts, Mensura Implementation not read)"
+ },
+ "energy_coverage_tracker": {
+  "wire_rows": 830,
+  "newest_wire_update": "2026-12-03",
+  "note": "No wire rows since 3 Dec."
+ },
+ "tabula_mercatuum": {
+  "version": "1797882495-9587",
+  "summary_last_dates": {
+   "2026-12-18": 91,
+   "2026-12-20": 31,
+   "2026-12-17": 3
+  },
+  "note": "Stale against the 24 Dec session; Yahoo-served series refetched for markets.json, the artifact itself not rebuilt (token budget rule)."
+ },
+ "memoria_litterarum": {
+  "inbox_letters_file": "built from data/daily/2026-12-27/inbox_letters.json (memoria feed, evening run of 27 Dec)",
+  "artifact_cursor": {
+   "last_run": "3 Dec 2026",
+   "last_backlog": "27 Dec 2026",
+   "updated": "2026-12-28T04:53Z"
+  },
+  "repo_last_run": "27 Dec 2026"
+ },
+ "library": {
+  "status": "not_reached",
+  "reason": "no device in an unattended cloud run"
+ }
+}

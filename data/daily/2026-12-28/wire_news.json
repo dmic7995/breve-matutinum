@@ -1,0 +1,142 @@
+{
+ "built": "2026-12-28T07:40-05:00",
+ "sources": {
+  "wire": {
+   "name": "Energy coverage tracker wire",
+   "slug": "97ac8676-a99e-4ca2-9542-41cd95972608",
+   "read": 830,
+   "kept": 0,
+   "note": "db_list 'wire' read this run: newest row updated 2026-12-03, nothing since the last brief."
+  },
+  "developments": {
+   "status": "not_reached",
+   "reason": "token budget"
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in an unattended cloud run"
+  },
+  "web_search": {
+   "searches": 4,
+   "mode": "3 standard, 1 extended (Saxo)",
+   "note": "Headlines and links only; no article opened (token budget). Figures come only from the headlines themselves or from this run's markets.json."
+  }
+ },
+ "items": [
+  {
+   "id": "w1",
+   "d": "2026-12-24",
+   "tier": "Other",
+   "src": "The Nation (Thailand)",
+   "url": "https://www.nationthailand.com/news/world/40075037",
+   "h": "Brent holds near $91 into Christmas",
+   "s": "A headline of 24 Dec puts Brent at $90.80 a barrel on Christmas Eve, the same figure as Yahoo's BZ=F settlement fetched this run.",
+   "why": "Sets the year-end level for the refiners and producers in coverage; the month is still down about 5% (markets.json mtd).",
+   "tk": [
+    "PSX",
+    "VLO",
+    "APA",
+    "TTE"
+   ],
+   "topic": "crude",
+   "note": "headline only (search result title; article not opened)"
+  },
+  {
+   "id": "w2",
+   "d": "2026-12-23",
+   "d_note": "date not printed in the search result; the headline says 'ahead of Christmas'",
+   "tier": "Analyst",
+   "src": "RBN Energy",
+   "url": "https://rbnenergy.com/daily-posts/analyst-insight/us-rig-count-two-613-ahead-christmas-permian-leads",
+   "h": "US rig count at 613 before Christmas, Permian leading",
+   "s": "RBN's weekly rig note, by its headline, puts the US count at 613 rigs ahead of Christmas with the Permian leading the change.",
+   "why": "Rig activity is the demand line for drillers and frac crews in coverage and To-write (HP, LBRT, KLXE).",
+   "tk": [
+    "HP",
+    "LBRT",
+    "KLXE"
+   ],
+   "topic": "upstream",
+   "note": "headline only (search result title; article not opened)"
+  },
+  {
+   "id": "w3",
+   "d": "2026-12-18",
+   "tier": "Other",
+   "src": "BOE Report",
+   "url": "https://boereport.com/2026/12/18/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-says-baker-hughes/amp/",
+   "h": "Rig count highest since April 2024, Baker Hughes says",
+   "s": "A BOE Report headline of 18 Dec says the US drilling rig count rose to its highest since April 2024, per Baker Hughes; RBN's note of the same week puts it at 611.",
+   "why": "A rising count through a soft December tape matters for HP, LBRT and the gas producers' supply outlook (AR, RRC, EQT).",
+   "tk": [
+    "HP",
+    "LBRT",
+    "AR",
+    "RRC",
+    "EQT"
+   ],
+   "topic": "upstream",
+   "also": [
+    {
+     "src": "RBN Energy",
+     "url": "https://rbnenergy.com/daily-posts/analyst-insight/us-rig-count-four-611-highest-april-2024-oil-rigs-lead",
+     "text": "Headline: US rig count at 611, highest since April 2024, oil rigs lead."
+    }
+   ],
+   "note": "headlines only"
+  }
+ ],
+ "banks": {
+  "status": "partial",
+  "rows": [
+   {
+    "bank": "Saxo Bank",
+    "date": "2026-11-20",
+    "call": "Newest Commodities weekly surfaced by this run's search: 'Metal rout deepens as falling diesel offers inflation hope' (title only, not opened); no newer public call found this run.",
+    "url": "https://www.home.saxo/content/articles/commodities/commodities-weekly-metal-rout-deepens-as-falling-diesel-offers-inflation-hope-20112026"
+   }
+  ],
+  "others": {
+   "status": "not_reached",
+   "reason": "search cap (4 searches)"
+  },
+  "note": "The 27 Dec snapshot recorded newer Saxo pieces (11 Dec weekly, 14 Dec 2027 outlook); this run's search did not surface them again."
+ },
+ "saxo_cot": {
+  "status": "not_reached",
+  "reason": "search cap"
+ },
+ "sp_global_mckinsey": {
+  "status": "partial",
+  "rows": [
+   {
+    "src": "S&P Global Commodity Insights",
+    "title": "Commodities 2027 (topic page)",
+    "date": null,
+    "url": "https://www.spglobal.com/content/spglobal/energy/us/en/news-research/topics/commodities-2027",
+    "note": "Topic page found by search; not opened, contents not read. Nothing dated since the last brief surfaced."
+   }
+  ],
+  "mckinsey": {
+   "status": "not_reached",
+   "reason": "search cap"
+  }
+ },
+ "analysts_institutes": {
+  "status": "not_reached",
+  "reason": "search cap (4 searches)"
+ },
+ "company_outlooks": {
+  "status": "not_reached",
+  "reason": "search cap"
+ },
+ "worth_reading": [
+  {
+   "title": "Commodities 2027",
+   "by": "S&P Global Commodity Insights",
+   "date": null,
+   "url": "https://www.spglobal.com/content/spglobal/energy/us/en/news-research/topics/commodities-2027",
+   "note": "S&P's year-ahead series page; not opened this run."
+  }
+ ]
+}

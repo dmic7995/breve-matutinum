@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-28",
+ "appended_to": "data/task-runs.json",
+ "source": "list_triggers page one, read this run (has_more true; page two not read: token budget)",
+ "new_records": [
+  {
+   "date": "2026-12-28",
+   "task_id": "trig_014N8aZBYDWyNU2XGqQuvXy4",
+   "name": "Morning brief",
+   "cron": "46 13 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-28T07:46:28.987985Z",
+   "finished_at": "2026-12-28T07:56:05.727564Z",
+   "duration_s": 576,
+   "failure_reason": null,
+   "next_run_at": "2026-12-28T13:46:00Z"
+  },
+  {
+   "date": "2026-12-28",
+   "task_id": "trig_01K1cFzZpoSZeYXWVqg3Rd93",
+   "name": "Heartbeat",
+   "cron": "16 1,13,19 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-28T01:16:32.159309Z",
+   "finished_at": "2026-12-28T01:17:50.004145Z",
+   "duration_s": 77,
+   "failure_reason": null,
+   "next_run_at": "2026-12-28T13:16:00Z"
+  },
+  {
+   "date": "2026-12-28",
+   "task_id": "trig_019TReW7jaoas2AR4FEd6QaG",
+   "name": "Memoria Litterarum: read the inbox",
+   "cron": "CRON_TZ=America/New_York 54 21 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-28T02:54:19.765200Z",
+   "finished_at": "2026-12-28T02:57:54.371493Z",
+   "duration_s": 214,
+   "failure_reason": null,
+   "next_run_at": "2026-12-29T02:54:00Z"
+  },
+  {
+   "date": "2026-12-28",
+   "task_id": "trig_01UtzjzMpo61tHKajwzAvMDH",
+   "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "cron": "CRON_TZ=America/New_York 55 7 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-27T12:55:30.104816Z",
+   "finished_at": "2026-12-27T13:02:15.454596Z",
+   "duration_s": 405,
+   "failure_reason": null,
+   "next_run_at": "2026-12-28T12:55:00Z"
+  },
+  {
+   "date": "2026-12-28",
+   "task_id": "trig_019qHwwwhg4Vtf1pwGF3Ty6c",
+   "name": "Memoria Litterarum: backlog (nightly)",
+   "cron": "CRON_TZ=America/New_York 47 23 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-28T04:48:09.813004Z",
+   "finished_at": "2026-12-28T04:53:29.944630Z",
+   "duration_s": 320,
+   "failure_reason": null,
+   "next_run_at": "2026-12-29T04:47:53.770914Z"
+  }
+ ],
+ "current_run": [
+  {
+   "date": "2026-12-28",
+   "task_id": "trig_01JLHwErYKJggWwc7Qgsd2Yz",
+   "name": "Breve Matutinum: Gather (Claude)",
+   "cron": "CRON_TZ=America/New_York 15 7 * * *",
+   "enabled": true,
+   "status": "PENDING",
+   "fired_at": "2026-12-28T12:15:36.504978Z",
+   "finished_at": null,
+   "duration_s": null,
+   "failure_reason": null,
+   "next_run_at": "2026-12-29T12:15:00Z"
+  }
+ ],
+ "skipped_as_duplicates": 3,
+ "artifact_versions": [
+  {
+   "date": "2026-12-28",
+   "artifact": "Tabula Mercatuum",
+   "version": "1797882495-9587"
+  }
+ ],
+ "artifact_versions_note": "Cursus dashboard, Tempus et Relativitas and Ordotools dashboard labels not read (token budget)."
+}
