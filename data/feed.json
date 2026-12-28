@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28T13:10Z",
+ "built": "2026-12-28T13:15Z",
  "from": "2026-12-22",
  "to": "2026-12-28",
  "sources": {
@@ -22,7 +22,7 @@
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Assembled by Claude's 7:55 AM watchdog fallback on 28 Dec from the 7:45 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the non-letter items are search headlines (no page opened) and carried items within the 7-day window; the letters were read to 27 Dec. A figure only one letter gives is marked (single source)."
+  "Assembled locally via agy at 8:10 AM ET on 28 Dec from Claude's 7:45 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the non-letter items are search headlines (no page opened) and carried items within the 7-day window; the letters were read to 27 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
   {
@@ -40,7 +40,7 @@
     "PSX",
     "PARR"
    ],
-   "topic": "oil",
+   "topic": "crude",
    "also": []
   },
   {

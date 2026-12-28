@@ -70,5 +70,7 @@
  "hebdomada": {
   "applies": true,
   "note": "Monday: the assembler adds the 3P block from work_status.json and task_runs.json."
- }
+ },
+ "liturgical_color": "violet",
+ "liturgical_color_note": "violet: Advent, Septuagesima to Holy Week, an Ember Day, a vigil, or the Holy Innocents on a weekday, read from the Ordo's first column by tools/liturgical_color.py"
 }
