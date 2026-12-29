@@ -1,7 +1,7 @@
 {
- "built": "2026-12-28T13:15Z",
- "from": "2026-12-22",
- "to": "2026-12-28",
+ "built": "2026-12-29T13:20Z",
+ "from": "2026-12-23",
+ "to": "2026-12-29",
  "sources": {
   "wire": {
    "name": "Energy coverage tracker wire",
@@ -14,17 +14,133 @@
    "name": "Memoria Litterarum",
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
-   "last_run": "27 Dec 2026",
-   "kept": 18
+   "last_run": "28 Dec 2026",
+   "kept": 19
   }
  },
  "rules": [
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Assembled locally via agy at 8:10 AM ET on 28 Dec from Claude's 7:45 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the non-letter items are search headlines (no page opened) and carried items within the 7-day window; the letters were read to 27 Dec. A figure only one letter gives is marked (single source)."
+  "Assembled by Claude’s 7:55 AM fallback on 29 Dec from Claude’s 7:20 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the non-letter items are search headlines (no page opened) and carried items within the 7-day window; the letters were read to 28 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
+  {
+   "id": "w1229a",
+   "d": "2026-12",
+   "t": "",
+   "tier": "Other",
+   "src": "Pipeline & Gas Journal",
+   "url": "https://pgjonline.com/news/2026/december/27mmbtu-asia-spot-lng-prices-slip-as-supply-rises-eu-storage-at-decade-low",
+   "h": "Asian spot LNG slips as supply rises",
+   "s": "A December headline says Asian spot LNG prices slipped as supply rose, with EU storage at a decade low (headline only).",
+   "why": "Bears on cargo margins and US gas demand.",
+   "tk": [
+    "LNG",
+    "AR",
+    "RRC",
+    "EQT"
+   ],
+   "topic": "gas",
+   "also": []
+  },
+  {
+   "id": "l1229a",
+   "d": "2026-12-28",
+   "t": "",
+   "tier": "Letter",
+   "src": "The Merchant’s News letter, 28 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+   "h": "A strike on Cuba beside the Gulf Coast export lanes",
+   "s": "US strikes hit Havana while, by EIA data the letter cites, 95.9% of US crude exports and 95.4% of LNG leave the Gulf Coast past Cuba; it had Brent down 1.2% to $89.73.",
+   "why": "Bears on Gulf Coast freight and the exporters.",
+   "tk": [
+    "LNG",
+    "FRO",
+    "PSX",
+    "VLO"
+   ],
+   "topic": "tankers",
+   "also": [
+    {
+     "src": "Bloomberg letter, 28 Dec",
+     "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+     "text": "Cuba and defence analysts doubted the drone claim behind the strike."
+    }
+   ]
+  },
+  {
+   "id": "l1229b",
+   "d": "2026-12-28",
+   "t": "",
+   "tier": "Letter",
+   "src": "AFE Leaks letter, 28 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#gas",
+   "h": "Henry Hub slides on a warm forecast and record output",
+   "s": "January gas traded $3.19 early on the 28th, 78¢ under its 10 Dec level; December output a record 115.81 Bcf/d, storage 227 Bcf above the five-year average.",
+   "why": "The realized price for the gas producers and LNG’s feedgas cost.",
+   "tk": [
+    "AR",
+    "RRC",
+    "EQT",
+    "LNG"
+   ],
+   "topic": "gas",
+   "also": []
+  },
+  {
+   "id": "l1229c",
+   "d": "2026-12-28",
+   "t": "",
+   "tier": "Letter",
+   "src": "AFE Leaks letter, 28 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+   "h": "A jury prices disposal water reaching an oil zone",
+   "s": "A Reeves County jury awarded Stateline Operating $50M against Devon over disposal water; Delaware disposal capacity is seen falling to 8.1 MMb/d by 2036 as water rises to 19.9.",
+   "why": "Bears on Permian surface water rights and producers’ water costs.",
+   "tk": [
+    "EROK",
+    "APA"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
+  {
+   "id": "l1229d",
+   "d": "2026-12-28",
+   "t": "",
+   "tier": "Letter",
+   "src": "AFE Leaks letter, 28 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream",
+   "h": "614 US rigs, all net gains in the Permian",
+   "s": "The US rig count rose 2 to 614 on 23 Dec, its third gain; the Permian holds 280 rigs, 33 more than a year ago.",
+   "why": "The demand line for drillers and frac crews.",
+   "tk": [
+    "HP",
+    "LBRT",
+    "KLXE"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
+  {
+   "id": "l1229e",
+   "d": "2026-12-28",
+   "t": "",
+   "tier": "Letter",
+   "src": "GoldFix letter, 28 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+   "h": "The reserve at its lowest since 1982",
+   "s": "The Strategic Petroleum Reserve has fallen to 255.7 million barrels (single source).",
+   "why": "Less to release against a supply shock.",
+   "tk": [
+    "PSX",
+    "VLO",
+    "APA"
+   ],
+   "topic": "crude",
+   "also": []
+  },
   {
    "id": "l1228a",
    "d": "2026-12-27",
@@ -396,78 +512,6 @@
    "topic": "crude",
    "also": [],
    "t": ""
-  },
-  {
-   "id": "l20261222-5",
-   "d": "2026-12-22",
-   "t": "",
-   "tier": "Letter",
-   "src": "OilPrice.com letter, 22 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
-   "h": "Brent back near $94 on Gulf strikes; LNG money at a record",
-   "s": "OilPrice's Intelligence Report says ICE Brent rose back to $94 a barrel, about $10 higher on the week, on tanker strikes in Iraqi waters, Houthi attacks on Saudi product terminals and short-covering by CTAs. It also notes a record $99 billion committed to new LNG projects in 2026, with the year's JKM averaging $20.5/MMBtu.",
-   "why": "The barrel and LNG commitments for the coverage.",
-   "tk": [
-    "APA",
-    "TTE",
-    "LNG",
-    "VLO"
-   ],
-   "topic": "crude",
-   "also": []
-  },
-  {
-   "id": "l20261222-6",
-   "d": "2026-12-22",
-   "t": "",
-   "tier": "Letter",
-   "src": "Goehring & Rozencwajg letter, 22 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
-   "h": "Goehring & Rozencwajg doubt the 2027 glut",
-   "s": "Goehring & Rozencwajg's Q3 2026 commentary, 'When Fundamentals and Sentiment Part Company', argues the widely expected 2027 oil glut may never arrive and that uranium equities have sold off despite strengthening fundamentals; the firm calls the current natural-resource opportunity among the most compelling it can remember.",
-   "why": "Counterpoint to the glut call; uranium for NUCL.",
-   "tk": [
-    "APA",
-    "NUCL"
-   ],
-   "topic": "crude",
-   "also": []
-  },
-  {
-   "id": "l20261222-7",
-   "d": "2026-12-22",
-   "t": "",
-   "tier": "Letter",
-   "src": "AFE Leaks letter, 22 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream",
-   "h": "Brent and WTI up early on tanker hits; Diamondback closes Double Eagle",
-   "s": "AFE Leaks reports February Brent at $92.05 (+$1.44) and WTI at $82.91 early Dec 22 after tankers were hit near Basra and Jazan. Diamondback closed its roughly $5 billion Double Eagle buy on Dec 18 and bought back 5.58 million shares for $991 million since Oct 1; Targa signed a $7 billion term loan for its Kinetik deal.",
-   "why": "Permian deals and the barrel.",
-   "tk": [
-    "APA",
-    "EROK",
-    "LBRT"
-   ],
-   "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "l20261222-8",
-   "d": "2026-12-22",
-   "t": "",
-   "tier": "Letter",
-   "src": "GoldFix letter, 22 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
-   "h": "Goldman: surplus priced too early",
-   "s": "GoldFix relays Goldman Sachs' view that the market is pricing an oil surplus too early, leaving room for a rally in the first half of 2027 before Brent slides into the high $70s by year-end. The rest is in the app.",
-   "why": "A rally in early 2027 before a slide would shape both sides of the coverage.",
-   "tk": [
-    "APA",
-    "TTE",
-    "VLO"
-   ],
-   "topic": "crude",
-   "also": []
   }
  ]
 }
