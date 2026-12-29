@@ -2745,6 +2745,72 @@
    "duration_s": 320,
    "failure_reason": null,
    "next_run_at": "2026-12-29T04:47:53.770914Z"
+  },
+  {
+   "date": "2026-12-29",
+   "task_id": "trig_01K1cFzZpoSZeYXWVqg3Rd93",
+   "name": "Heartbeat",
+   "cron": "16 1,13,19 * * *",
+   "enabled": false,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-28T19:16:25.014163Z",
+   "finished_at": "2026-12-28T19:17:51.661906Z",
+   "duration_s": 87,
+   "failure_reason": null,
+   "next_run_at": "2026-12-29T13:16:00Z",
+   "suspension_reason": "owner_idle"
+  },
+  {
+   "date": "2026-12-29",
+   "task_id": "trig_019TReW7jaoas2AR4FEd6QaG",
+   "name": "Memoria Litterarum: read the inbox",
+   "cron": "CRON_TZ=America/New_York 54 21 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-29T02:54:25.584644Z",
+   "finished_at": "2026-12-29T02:59:22.117408Z",
+   "duration_s": 297,
+   "failure_reason": null,
+   "next_run_at": "2026-12-30T02:54:00Z"
+  },
+  {
+   "date": "2026-12-29",
+   "task_id": "trig_01UtzjzMpo61tHKajwzAvMDH",
+   "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "cron": "CRON_TZ=America/New_York 55 7 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-28T12:55:35.782079Z",
+   "finished_at": "2026-12-28T13:02:52.269060Z",
+   "duration_s": 436,
+   "failure_reason": null,
+   "next_run_at": "2026-12-29T12:55:00Z"
+  },
+  {
+   "date": "2026-12-29",
+   "task_id": "trig_01JLHwErYKJggWwc7Qgsd2Yz",
+   "name": "Breve Matutinum: Gather (Claude)",
+   "cron": "CRON_TZ=America/New_York 15 7 * * *",
+   "enabled": true,
+   "status": "PENDING",
+   "fired_at": "2026-12-29T12:15:32.954493Z",
+   "finished_at": null,
+   "duration_s": null,
+   "failure_reason": null,
+   "next_run_at": "2026-12-30T12:15:00Z"
+  },
+  {
+   "date": "2026-12-29",
+   "task_id": "trig_019qHwwwhg4Vtf1pwGF3Ty6c",
+   "name": "Memoria Litterarum: backlog (nightly)",
+   "cron": "CRON_TZ=America/New_York 47 23 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-29T04:48:08.097355Z",
+   "finished_at": "2026-12-29T04:53:09.331888Z",
+   "duration_s": 301,
+   "failure_reason": null,
+   "next_run_at": "2026-12-30T04:47:53.770914Z"
   }
  ],
  "versions": [
@@ -2998,6 +3064,11 @@
    "date": "2026-12-26",
    "artifact": "Tabula Mercatuum",
    "label": "1797882495-9587"
+  },
+  {
+   "date": "2026-12-29",
+   "artifact": "Tabula Mercatuum",
+   "version": "1797882495-9587"
   }
  ],
  "started": "2026-11-13"

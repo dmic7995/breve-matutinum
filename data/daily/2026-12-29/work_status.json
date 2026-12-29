@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-29",
+ "scheduled_tasks": {
+  "source": "list_triggers page one, read this run (has_more true; page two not read: token budget)",
+  "enabled": 4,
+  "enabled_names": [
+   "Memoria Litterarum: read the inbox",
+   "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "Breve Matutinum: Gather (Claude)",
+   "Memoria Litterarum: backlog (nightly)"
+  ],
+  "suspended": [
+   {
+    "name": "Morning brief",
+    "suspension_reason": "owner_idle",
+    "last_run": "SUCCEEDED 2026-12-28T07:46Z"
+   },
+   {
+    "name": "Heartbeat",
+    "suspension_reason": "owner_idle",
+    "last_run": "SUCCEEDED 2026-12-28T19:16Z"
+   }
+  ],
+  "failed_last_run": [],
+  "last_runs": [
+   {
+    "name": "Morning brief",
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-28T07:46:28.987985Z",
+    "finished_at": "2026-12-28T07:56:05.727564Z",
+    "next_run_at": "2026-12-29T13:46:00Z"
+   },
+   {
+    "name": "Heartbeat",
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-28T19:16:25.014163Z",
+    "finished_at": "2026-12-28T19:17:51.661906Z",
+    "next_run_at": "2026-12-29T13:16:00Z"
+   },
+   {
+    "name": "Memoria Litterarum: read the inbox",
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-29T02:54:25.584644Z",
+    "finished_at": "2026-12-29T02:59:22.117408Z",
+    "next_run_at": "2026-12-30T02:54:00Z"
+   },
+   {
+    "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-28T12:55:35.782079Z",
+    "finished_at": "2026-12-28T13:02:52.269060Z",
+    "next_run_at": "2026-12-29T12:55:00Z"
+   },
+   {
+    "name": "Breve Matutinum: Gather (Claude)",
+    "status": "PENDING",
+    "fired_at": "2026-12-29T12:15:32.954493Z",
+    "finished_at": null,
+    "next_run_at": "2026-12-30T12:15:00Z"
+   },
+   {
+    "name": "Memoria Litterarum: backlog (nightly)",
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-29T04:48:08.097355Z",
+    "finished_at": "2026-12-29T04:53:09.331888Z",
+    "next_run_at": "2026-12-30T04:47:53.770914Z"
+   }
+  ],
+  "note": "No failures. 'Morning brief' and 'Heartbeat' are now on hold (suspension_reason owner_idle; enabled false) after succeeding yesterday; they were enabled in yesterday's snapshot. An owner_idle hold usually lifts when Daniel next uses Claude. This Gather run shows as PENDING."
+ },
+ "recent_chats": {
+  "status": "not_reached",
+  "reason": "no recent-chats tool in this run"
+ },
+ "artifacts": {
+  "status": "not_reached",
+  "reason": "token budget"
+ },
+ "trackers": {
+  "status": "not_reached",
+  "reason": "token budget (Cursus dashboard, Denzinger, Darras, Acts, Mensura Implementation not read)"
+ },
+ "energy_coverage_tracker": {
+  "wire_rows": 830,
+  "newest_wire_update": "2026-12-03",
+  "note": "No wire rows since 3 Dec."
+ },
+ "tabula_mercatuum": {
+  "version": "1797882495-9587",
+  "summary_updated_at": "2026-12-21T19:45:16Z",
+  "summary_last_dates": {
+   "2026-12-18": 91,
+   "2026-12-20": 31,
+   "2026-12-17": 3
+  },
+  "note": "Stale against the 28 Dec session; Yahoo-served series refetched for markets.json, the artifact itself not rebuilt (token budget rule)."
+ },
+ "memoria_litterarum": {
+  "inbox_letters_file": "written by the memoria feed (generated 2026-12-29T06:32-05:00; inbox last_run 28 Dec 2026); kept in place of this run's own copy",
+  "repo_last_run": "28 Dec 2026"
+ },
+ "library": {
+  "status": "not_reached",
+  "reason": "no device in an unattended cloud run"
+ }
+}

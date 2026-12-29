@@ -1,0 +1,149 @@
+{
+ "built": "2026-12-29T07:25-05:00",
+ "sources": {
+  "wire": {
+   "name": "Energy coverage tracker wire",
+   "slug": "97ac8676-a99e-4ca2-9542-41cd95972608",
+   "read": 830,
+   "kept": 0,
+   "note": "db_list 'wire' read this run: newest row updated 2026-12-03, nothing since the last brief."
+  },
+  "developments": {
+   "status": "not_reached",
+   "reason": "token budget"
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in an unattended cloud run"
+  },
+  "web_search": {
+   "searches": 4,
+   "mode": "standard",
+   "note": "Headlines and links only; no article opened (token budget). Most results to the crude query were dated 2025 or mid-December 2026 and are not used; figures come only from headlines or from this run's markets.json."
+  }
+ },
+ "items": [
+  {
+   "id": "w1",
+   "d": "2026-12-28",
+   "tier": "Other",
+   "src": "Yahoo Finance chart API (markets.json)",
+   "url": "https://finance.yahoo.com/quote/BZ=F",
+   "h": "Crude slips again into the year's last week",
+   "s": "Brent settled at 90.15 (-0.72%) and WTI at 79.89 (-1.29%) on 28 Dec, by this run's Yahoo pull; no wire or news story on the session surfaced in this run's searches.",
+   "why": "Sets the year-end level for the refiners and producers in coverage.",
+   "tk": [
+    "PSX",
+    "VLO",
+    "APA",
+    "TTE"
+   ],
+   "topic": "crude",
+   "note": "market data, not a news report"
+  },
+  {
+   "id": "w2",
+   "d": "2026-12",
+   "d_note": "December 2026 per the URL path; day not printed in the search result",
+   "tier": "Other",
+   "src": "Pipeline & Gas Journal",
+   "url": "https://pgjonline.com/news/2026/december/27mmbtu-asia-spot-lng-prices-slip-as-supply-rises-eu-storage-at-decade-low",
+   "h": "Asian spot LNG slips as supply rises; EU storage low",
+   "s": "A Pipeline & Gas Journal headline from December says Asian spot LNG prices slipped as supply rose, with EU gas storage at a decade low.",
+   "why": "Low European storage against looser Asian prices bears on Cheniere's cargo margins (LNG) and the Appalachian gas producers (AR, RRC, EQT).",
+   "tk": [
+    "LNG",
+    "AR",
+    "RRC",
+    "EQT"
+   ],
+   "topic": "gas",
+   "note": "headline only (search result title; article not opened)"
+  },
+  {
+   "id": "w3",
+   "d": "2026-12-21",
+   "tier": "Other",
+   "src": "Global LNG Hub",
+   "url": "https://globallnghub.com/natural-gas-prices-weekly-update-jkm-ttf-and-henry-hub-21-december-2026/",
+   "h": "Weekly JKM, TTF and Henry Hub update of 21 Dec",
+   "s": "Global LNG Hub's weekly gas-price note of 21 Dec covers JKM, TTF and Henry Hub; Henry Hub's continuous front month settled at 2.987 on 28 Dec (-13.27%) by this run's Yahoo pull, a move that may reflect a contract roll.",
+   "why": "Henry Hub is the feedgas cost for LNG and the realized price for AR, RRC and EQT.",
+   "tk": [
+    "LNG",
+    "AR",
+    "RRC",
+    "EQT"
+   ],
+   "topic": "gas",
+   "note": "headline only; Henry Hub figure from markets.json"
+  },
+  {
+   "id": "w4",
+   "d": null,
+   "d_note": "date not printed in the search result",
+   "tier": "Analyst",
+   "src": "RBN Energy",
+   "url": "https://rbnenergy.com/daily-posts/analyst-insight/us-rig-count-edges-one-607-anadarko-leads-gain",
+   "h": "RBN: US rig count at 607, Anadarko leading",
+   "s": "An RBN rig note, by its headline, puts the US count at 607 with the Anadarko leading the gain; its date was not shown, so it may predate the 613 pre-Christmas note recorded yesterday.",
+   "why": "Rig activity is the demand line for drillers and frac crews (HP, LBRT, KLXE).",
+   "tk": [
+    "HP",
+    "LBRT",
+    "KLXE"
+   ],
+   "topic": "upstream",
+   "note": "headline only; undated"
+  }
+ ],
+ "banks": {
+  "status": "partial",
+  "rows": [
+   {
+    "bank": "Saxo Bank",
+    "date": "2026-12-16",
+    "call": "'Commodity outlook 2027' (title only, not opened); no newer public piece found this run.",
+    "url": "https://www.home.saxo/content/articles/commodities/commodity-outlook-2027-16122026"
+   },
+   {
+    "bank": "Saxo Bank",
+    "date": "2026-12-11",
+    "call": "Commodities weekly: 'Hawkish Fed, thinning liquidity and the search for peak dollar' (title only).",
+    "url": "https://www.home.saxo/content/articles/commodities/commodities-weekly-hawkish-fed-thinning-liquidity-and-the-search-for-peak-dollar-11122026"
+   }
+  ],
+  "others": {
+   "status": "not_reached",
+   "reason": "search cap (4 searches)"
+  }
+ },
+ "saxo_cot": {
+  "status": "partial",
+  "date": "2026-12-14",
+  "title": "COT: Commodity exposure hits 14-month low as steady dollar positioning masks significant rotations",
+  "url": "https://www.home.saxo/content/articles/commodities/cot-commodity-exposure-hits-14-month-low-as-steady-dollar-positioning-masks-significant-rotations-14122026",
+  "note": "Newest COT surfaced by this run's search; title only, nothing newer found."
+ },
+ "sp_global_mckinsey": {
+  "status": "not_reached",
+  "reason": "search cap (4 searches)"
+ },
+ "analysts_institutes": {
+  "status": "not_reached",
+  "reason": "search cap (4 searches)"
+ },
+ "company_outlooks": {
+  "status": "not_reached",
+  "reason": "search cap"
+ },
+ "worth_reading": [
+  {
+   "title": "Commodity outlook 2027",
+   "by": "Saxo Bank (Ole Hansen and team)",
+   "date": "2026-12-16",
+   "url": "https://www.home.saxo/content/articles/commodities/commodity-outlook-2027-16122026",
+   "note": "Title only; not opened this run."
+  }
+ ]
+}
