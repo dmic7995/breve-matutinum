@@ -1,6 +1,6 @@
 {
- "built": "2026-12-29T13:15Z",
- "from": "2026-12-23",
+ "built": "2026-12-30T13:20Z",
+ "from": "2026-12-24",
  "to": "2026-12-29",
  "sources": {
   "wire": {
@@ -14,7 +14,7 @@
    "name": "Memoria Litterarum",
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
-   "last_run": "28 Dec 2026",
+   "last_run": "29 Dec 2026",
    "kept": 19
   }
  },
@@ -25,6 +25,137 @@
   "Assembled locally via agy at 8:10 AM ET on 29 Dec from Claude’s 7:20 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the non-letter items are search headlines (no page opened) and carried items within the 7-day window; the letters were read to 28 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
+  {
+   "id": "l1230a",
+   "d": "2026-12-29",
+   "t": "",
+   "tier": "Letter",
+   "src": "OilPrice.com letter, 29 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+   "h": "Ship attacks near Hormuz hit the year’s monthly high",
+   "s": "UKMTO counted 43 attacks on ships in the Gulf and Hormuz by 29 Dec, above October’s 35, with outbound transits the slowest since August; the strike on Cuba barely moved commodities.",
+   "why": "The lane premium in the barrel and tanker rates.",
+   "tk": [
+    "FRO",
+    "APA",
+    "TTE"
+   ],
+   "topic": "crude",
+   "also": [
+    {
+     "src": "Axios PM letter, 29 Dec",
+     "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
+     "text": "Washington weighs renewed combat in Iran within weeks while Vance and Bessent propose direct talks."
+    }
+   ]
+  },
+  {
+   "id": "l1230b",
+   "d": "2026-12-29",
+   "t": "",
+   "tier": "Letter",
+   "src": "OilPrice.com letter, 29 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#gas",
+   "h": "EU’s Russian LNG ban takes effect on 1 January",
+   "s": "The ban removes 25–30 bcm a year; EU storage is 54.8%, ten points below a year ago, and EU imports of US LNG hit a record 6.5 Mt.",
+   "why": "Demand pull for US export capacity and Henry Hub.",
+   "tk": [
+    "LNG",
+    "AR",
+    "RRC",
+    "CPK"
+   ],
+   "topic": "gas",
+   "also": []
+  },
+  {
+   "id": "l1230c",
+   "d": "2026-12-29",
+   "t": "",
+   "tier": "Letter",
+   "src": "OilPrice.com letter, 29 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#products",
+   "h": "China to lift January diesel exports by a third",
+   "s": "To about 310,000 b/d on weak home demand; ULSD settled 2.31% lower on 29 Dec.",
+   "why": "Weighs on the diesel crack the refiners earn.",
+   "tk": [
+    "VLO",
+    "PSX",
+    "PARR",
+    "BDCO"
+   ],
+   "topic": "refining",
+   "also": []
+  },
+  {
+   "id": "l1230d",
+   "d": "2026-12-29",
+   "t": "",
+   "tier": "Letter",
+   "src": "OilPrice.com letter, 29 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#gas",
+   "h": "Altamira LNG restarts after a turbine outage",
+   "s": "New Fortress brought its 1.4 mtpa plant off Mexico back after three months down.",
+   "why": "A small addition to Atlantic LNG supply.",
+   "tk": [
+    "LNG"
+   ],
+   "topic": "gas",
+   "also": []
+  },
+  {
+   "id": "l1230e",
+   "d": "2026-12-29",
+   "t": "",
+   "tier": "Letter",
+   "src": "Hedgeye letter, 29 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#rates",
+   "h": "Hedgeye sees Quad 4 in the first quarter",
+   "s": "Growth and inflation slowing together, a regime it says has favoured bonds, gold and the dollar over commodities.",
+   "why": "Macro backdrop for the coverage and the ÷ Gold column.",
+   "tk": [],
+   "topic": "macro",
+   "also": [
+    {
+     "src": "GoldFix letter, 29 Dec",
+     "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#metals",
+     "text": "Goldman expects about 720 tonnes of central-bank gold buying in 2027."
+    }
+   ]
+  },
+  {
+   "id": "w1230b",
+   "d": "2026-12-29",
+   "t": "",
+   "tier": "Analyst",
+   "src": "Saxo Bank",
+   "url": "https://www.home.saxo/content/articles/commodities/commodities-enter-2027-unloved-under-positioned-and-technically-challenged-29122026",
+   "h": "Saxo: commodities enter 2027 unloved and under-positioned",
+   "s": "Saxo’s 29 Dec piece, by its title, finds the complex under-positioned and technically challenged (title only).",
+   "why": "Positioning context for the closes in Tabula Mercatuum.",
+   "tk": [],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "w1230a",
+   "d": "2026-12-29",
+   "t": "",
+   "tier": "Other",
+   "src": "Yahoo Finance (markets.json)",
+   "url": "https://finance.yahoo.com/quote/BZ=F",
+   "h": "Crude eases again in the year’s last week",
+   "s": "Brent settled at 89.37 (−0.87%) and WTI at 78.93 (−1.20%) on 29 Dec; Henry Hub rose 3.11% to 3.08.",
+   "why": "Year-end levels for the refiners and producers.",
+   "tk": [
+    "PSX",
+    "VLO",
+    "APA",
+    "TTE"
+   ],
+   "topic": "crude",
+   "also": []
+  },
   {
    "id": "w1229a",
    "d": "2026-12-29",
@@ -369,149 +500,6 @@
    "topic": "crude",
    "t": "",
    "also": []
-  },
-  {
-   "id": "l20261223-0",
-   "d": "2026-12-23",
-   "t": "",
-   "tier": "Letter",
-   "src": "Bloomberg letter, 23 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
-   "h": "Oil ends its five-day rally on Iran remark",
-   "s": "Bloomberg's morning briefing says oil fell, ending a five-day rally, after Trump said he has no immediate plan to attack Iran; the war is deadlocked in its 10th month. Investors still price a Fed rate hike next month, and about $9 billion of Bitcoin options expire Dec. 25.",
-   "why": "The barrel for the producers, the crude cost for the refiners.",
-   "tk": [
-    "APA",
-    "TTE",
-    "VLO",
-    "PSX"
-   ],
-   "topic": "crude",
-   "also": []
-  },
-  {
-   "id": "l20261223-1",
-   "d": "2026-12-23",
-   "t": "",
-   "tier": "Letter",
-   "src": "GoldFix letter, 23 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
-   "h": "Goldman asks where the oil surplus is",
-   "s": "GoldFix's morning rundown highlights TD Cowen's view that gold could reach $5,000 before the Fed's first rate cut, and a Goldman note questioning where the expected oil surplus actually is.",
-   "why": "A deferred glut bears on producer realizations.",
-   "tk": [
-    "APA",
-    "TTE"
-   ],
-   "topic": "crude",
-   "also": []
-  },
-  {
-   "id": "l20261223-2",
-   "d": "2026-12-23",
-   "t": "",
-   "tier": "Letter",
-   "src": "Offshore Network letter, 23 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream",
-   "h": "Sixth Guyana umbilicals award for OneSubsea",
-   "s": "Offshore Network reports OneSubsea won its sixth straight umbilicals contract from ExxonMobil Guyana, for Longtail; Noble BlackHawk got a one-well US Gulf job for 2027; and Australia's Federal Court dismissed challenges to Woodside's North West Shelf extension approval.",
-   "why": "Subsea and rig work for deepwater development.",
-   "tk": [
-    "SLB",
-    "XOM",
-    "NE"
-   ],
-   "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "l20261223-3",
-   "d": "2026-12-23",
-   "t": "",
-   "tier": "Letter",
-   "src": "Channelchek letter, 23 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#macro",
-   "h": "Hot November PCE strengthens a January hike",
-   "s": "Channelchek reports November PCE inflation at 3.8%, hotter than expected, strengthening expectations of a Fed rate hike in January; it also notes Xerox and Kodak shares rallied as AI cyberattack fears spurred interest in analog office technology.",
-   "why": "Rates above 5% weigh on financing for small and regulated names.",
-   "tk": [
-    "CPK",
-    "NC"
-   ],
-   "topic": "macro",
-   "also": []
-  },
-  {
-   "id": "l20261223-4",
-   "d": "2026-12-23",
-   "t": "",
-   "tier": "Letter",
-   "src": "Columbia Energy Exchange letter, 23 Dec",
-   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#oil",
-   "h": "Venezuela rewrites its oil law",
-   "s": "Columbia's energy podcast notes Venezuela's interim government has rewritten its oil law and signed dozens of contracts with foreign firms as output rose this year; Jason Bordoff interviews Gustavo Baquero, Machado's senior energy adviser, on reforms to attract investment before the 2027 election.",
-   "why": "More Venezuelan supply bears on the glut question.",
-   "tk": [
-    "APA",
-    "TTE"
-   ],
-   "topic": "crude",
-   "also": []
-  },
-  {
-   "id": "w20261224-0",
-   "d": "2026-12-23",
-   "t": "",
-   "tier": "Other",
-   "src": "Oilprice.com",
-   "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html",
-   "h": "Brent slides on 2027 oversupply fears",
-   "s": "Oilprice.com headline only, reached by search this run: \"Brent Buckles Under the Weight of 2027 Oversupply Fears\"; no figures read.",
-   "why": "Bears on refiners' crude costs and producers' realizations across the coverage.",
-   "tk": [
-    "APA",
-    "TTE",
-    "VLO",
-    "PSX"
-   ],
-   "topic": "crude",
-   "also": []
-  },
-  {
-   "id": "w20261224-4",
-   "d": "2026-12-23",
-   "t": "",
-   "tier": "Other",
-   "src": "JPT (SPE)",
-   "url": "https://jpt.spe.org/report-lng-sector-contracts-following-massive-expansion",
-   "h": "JPT: LNG sector contracting after its expansion",
-   "s": "JPT headline only: \"Report: LNG sector contracts following massive expansion\"; undated in the search result.",
-   "why": "Context for LNG and for his LNG-liquefaction studies.",
-   "tk": [
-    "LNG"
-   ],
-   "topic": "gas",
-   "also": []
-  },
-  {
-   "id": "oil-2026-12-23",
-   "d": "2026-12-23",
-   "tier": "Other",
-   "src": "The Nation (Thailand)",
-   "url": "https://www.nationthailand.com/news/world/40075000",
-   "h": "Crude drops more than 3% as Iran strike fears fade",
-   "s": "Headline only: oil fell over 3% on 23 Dec as fears of strikes on Iran eased.",
-   "why": "Bears on the barrel for producers APA, AMPY and TTE and on the refiners' crude cost (VLO, PSX, PBF, DINO).",
-   "tk": [
-    "APA",
-    "AMPY",
-    "TTE",
-    "VLO",
-    "PSX"
-   ],
-   "topic": "crude",
-   "also": [],
-   "t": ""
   }
  ]
 }
