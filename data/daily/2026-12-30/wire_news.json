@@ -1,0 +1,191 @@
+{
+ "built": "2026-12-30T07:19:43-05:00",
+ "sources": {
+  "wire": {
+   "name": "Energy coverage tracker wire",
+   "slug": "97ac8676-a99e-4ca2-9542-41cd95972608",
+   "read": 830,
+   "kept": 0,
+   "note": "db_list 'wire' read this run: newest row updated 2026-12-03, nothing since the last brief."
+  },
+  "developments": {
+   "status": "not_reached",
+   "reason": "token budget"
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in an unattended cloud run"
+  },
+  "web_search": {
+   "searches": 4,
+   "mode": "standard",
+   "queries": [
+    "Reuters oil prices December 30 2026",
+    "Reuters natural gas LNG December 29 2026",
+    "Saxo Ole Hansen commodities oil gold December 2026 (home.saxo)",
+    "Baker Hughes rig count December 2026 drilling"
+   ],
+   "note": "Headlines and links only; no article opened (token budget). Results dated 2025 are not used; figures come only from headlines or from this run's markets.json."
+  },
+  "sp_global_mckinsey": {
+   "status": "not_reached",
+   "reason": "search cap (4) used on empty wire groups"
+  },
+  "banks": {
+   "status": "partial",
+   "reason": "only Saxo searched (search cap)",
+   "saxo": [
+    {
+     "date": "2026-12-29",
+     "title": "Commodities enter 2027 unloved, under-positioned and technically challenged",
+     "url": "https://www.home.saxo/content/articles/commodities/commodities-enter-2027-unloved-under-positioned-and-technically-challenged-29122026"
+    },
+    {
+     "date": "2026-12-16",
+     "title": "Commodity outlook 2027",
+     "url": "https://www.home.saxo/en-mena/content/articles/commodities/commodity-outlook-2027-16122026"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "Commodities weekly: Hawkish Fed, thinning liquidity and the search for peak dollar",
+     "url": "https://www.home.saxo/content/articles/commodities/commodities-weekly-hawkish-fed-thinning-liquidity-and-the-search-for-peak-dollar-11122026"
+    }
+   ]
+  },
+  "analysts": {
+   "status": "not_reached",
+   "reason": "search cap"
+  },
+  "company_outlooks": {
+   "status": "not_reached",
+   "reason": "search cap"
+  }
+ },
+ "items": [
+  {
+   "id": "w1",
+   "d": "2026-12-29",
+   "tier": "Other",
+   "src": "Yahoo Finance chart API (markets.json)",
+   "url": "https://finance.yahoo.com/quote/BZ=F",
+   "h": "Crude eases again in the year's last week",
+   "s": "Brent settled at 89.37 (-0.87%) and WTI at 78.93 (-1.20%) on 29 Dec, by this run's Yahoo pull; WTI's latest 5-minute bar before the gather was 76.79 (-2.71%), possibly the front-month roll (not checked).",
+   "why": "Sets the year-end level for the refiners and producers in coverage.",
+   "tk": [
+    "PSX",
+    "VLO",
+    "APA",
+    "TTE"
+   ],
+   "topic": "crude",
+   "note": "market data, not a news report"
+  },
+  {
+   "id": "w2",
+   "d": "2026-12",
+   "d_note": "last week of December 2026 per the headline; day not shown in the search result",
+   "tier": "Other",
+   "src": "FinanceFeeds",
+   "url": "https://financefeeds.com/brent-crude-near-91-last-week-of-2026/",
+   "h": "Brent opened the year's final week near $91 on Iran talks",
+   "s": "A FinanceFeeds headline put Brent near $91 at the start of the last week of 2026, with talks involving Iran hanging over supply (headline only; article not opened).",
+   "why": "Supply-risk premium is the swing factor for the producers and tankers in coverage.",
+   "tk": [
+    "APA",
+    "FRO",
+    "DHT",
+    "STNG"
+   ],
+   "topic": "crude",
+   "note": "headline only (single source)"
+  },
+  {
+   "id": "w3",
+   "d": "2026-12",
+   "d_note": "December 2026 per the URL path",
+   "tier": "Other",
+   "src": "Pipeline & Gas Journal",
+   "url": "https://pgjonline.com/news/2026/december/27mmbtu-asia-spot-lng-prices-slip-as-supply-rises-eu-storage-at-decade-low",
+   "h": "Asian spot LNG slips near $27 as EU storage sits at decade low",
+   "s": "Pipeline & Gas Journal's headline: Asian spot LNG prices slipped to about $27/mmBtu as supply rose, with EU gas storage at a decade low (headline only).",
+   "why": "International spreads drive the export margin for LNG and the Appalachian gas names.",
+   "tk": [
+    "LNG",
+    "EQT",
+    "AR",
+    "RRC"
+   ],
+   "topic": "gas",
+   "note": "headline only"
+  },
+  {
+   "id": "w4",
+   "d": "2026-12-29",
+   "tier": "Other",
+   "src": "Yahoo Finance chart API (markets.json)",
+   "url": "https://finance.yahoo.com/quote/NG=F",
+   "h": "Henry Hub up 3% at the settle, sharply lower before the bell",
+   "s": "Henry Hub futures settled at 3.08 (+3.11%) on 29 Dec; the latest 5-minute bar before this run was 2.761 (-10.36%), a gap that may reflect the contract roll (not checked).",
+   "why": "Gas price path for EQT, AR, RRC and LNG feedgas economics.",
+   "tk": [
+    "EQT",
+    "AR",
+    "RRC",
+    "LNG"
+   ],
+   "topic": "gas",
+   "note": "market data, not a news report"
+  },
+  {
+   "id": "w5",
+   "d": "2026-12-23",
+   "tier": "Newswire",
+   "src": "BOE Report (Reuters/Baker Hughes)",
+   "url": "https://boereport.com/2026/12/23/us-energy-firms-add-drilling-rigs-for-third-week-in-a-row-baker-hughes-says/amp/",
+   "h": "US drillers add rigs for a third straight week",
+   "s": "Per the headline, US energy firms added drilling rigs for a third week in a row in Baker Hughes' count; RBN's note put the total up two at 613 ahead of Christmas, led by the Permian (headlines only).",
+   "why": "Rig additions bear on demand for HP and the services names, and on Permian supply.",
+   "tk": [
+    "HP",
+    "LBRT",
+    "NESR"
+   ],
+   "topic": "upstream",
+   "also": [
+    {
+     "src": "RBN Energy",
+     "url": "https://rbnenergy.com/daily-posts/analyst-insight/us-rig-count-two-613-ahead-christmas-permian-leads",
+     "text": "US rig count up two to 613 ahead of Christmas; Permian leads (headline)."
+    }
+   ]
+  },
+  {
+   "id": "w6",
+   "d": "2026-12-29",
+   "tier": "Analyst",
+   "src": "Saxo Bank",
+   "url": "https://www.home.saxo/content/articles/commodities/commodities-enter-2027-unloved-under-positioned-and-technically-challenged-29122026",
+   "h": "Saxo: commodities enter 2027 unloved and under-positioned",
+   "s": "Saxo's 29 Dec commodities piece, by its title, finds the complex entering 2027 unloved, under-positioned and technically challenged (title only; not opened).",
+   "why": "Positioning context for the oil, gas and metals closes in Tabula Mercatuum.",
+   "tk": [],
+   "topic": "macro",
+   "note": "headline only"
+  }
+ ],
+ "worth_reading": [
+  {
+   "title": "Commodity outlook 2027",
+   "src": "Saxo Bank",
+   "date": "2026-12-16",
+   "url": "https://www.home.saxo/en-mena/content/articles/commodities/commodity-outlook-2027-16122026",
+   "note": "title only; not opened this run"
+  }
+ ],
+ "rules": [
+  "Wire empty since 3 Dec; items come from four standard web searches (headlines only) and this run's market data.",
+  "Each headline and sentence is in Claude's own words.",
+  "A figure only one lower-tier source gives is marked single source.",
+  "No price targets or buy/sell language."
+ ]
+}
