@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T13:20Z",
+ "built": "2026-12-30T13:15Z",
  "from": "2026-12-24",
  "to": "2026-12-29",
  "sources": {
@@ -22,7 +22,7 @@
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Assembled locally via agy at 8:10 AM ET on 29 Dec from Claude’s 7:20 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the non-letter items are search headlines (no page opened) and carried items within the 7-day window; the letters were read to 28 Dec. A figure only one letter gives is marked (single source)."
+  "Assembled locally via agy at 8:12 AM ET on 30 Dec from Claude’s 7:20 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the non-letter items are search headlines (no page opened) and carried items within the 7-day window; the letters were read to 29 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
   {
@@ -489,7 +489,7 @@
    "src": "The Nation (Thailand)",
    "url": "https://www.nationthailand.com/news/world/40075037",
    "h": "Brent holds near $91 into Christmas",
-   "s": "A headline of 24 Dec puts Brent at $90.80 a barrel on Christmas Eve, the same figure as Yahoo's BZ=F settlement fetched this run.",
+   "s": "A headline of 24 Dec puts Brent at $90.80 a barrel on Christmas Eve, the same figure as Yahoo's 24 Dec BZ=F settlement.",
    "why": "Sets the year-end level for the refiners and producers in coverage; the month is still down about 5% (markets.json mtd).",
    "tk": [
     "PSX",
