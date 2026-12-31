@@ -2863,6 +2863,58 @@
    "duration_s": 303,
    "failure_reason": null,
    "next_run_at": "2026-12-31T04:47:53.770914Z"
+  },
+  {
+   "date": "2026-12-31",
+   "task_id": "trig_019TReW7jaoas2AR4FEd6QaG",
+   "name": "Memoria Litterarum: read the inbox",
+   "cron": "CRON_TZ=America/New_York 54 21 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-31T02:54:27.903334Z",
+   "finished_at": "2026-12-31T02:59:18.224136Z",
+   "duration_s": 290,
+   "failure_reason": null,
+   "next_run_at": "2027-01-01T02:54:00Z"
+  },
+  {
+   "date": "2026-12-31",
+   "task_id": "trig_01UtzjzMpo61tHKajwzAvMDH",
+   "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "cron": "CRON_TZ=America/New_York 55 7 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-30T12:55:30.443725Z",
+   "finished_at": "2026-12-30T13:03:28.517670Z",
+   "duration_s": 478,
+   "failure_reason": null,
+   "next_run_at": "2026-12-31T12:55:00Z"
+  },
+  {
+   "date": "2026-12-31",
+   "task_id": "trig_01JLHwErYKJggWwc7Qgsd2Yz",
+   "name": "Breve Matutinum: Gather (Claude)",
+   "cron": "CRON_TZ=America/New_York 15 7 * * *",
+   "enabled": true,
+   "status": "PENDING",
+   "fired_at": "2026-12-31T12:15:35.819691Z",
+   "finished_at": null,
+   "duration_s": null,
+   "failure_reason": null,
+   "next_run_at": "2027-01-01T12:15:00Z"
+  },
+  {
+   "date": "2026-12-31",
+   "task_id": "trig_019qHwwwhg4Vtf1pwGF3Ty6c",
+   "name": "Memoria Litterarum: backlog (nightly)",
+   "cron": "CRON_TZ=America/New_York 47 23 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-31T04:48:04.508426Z",
+   "finished_at": "2026-12-31T04:54:18.743530Z",
+   "duration_s": 374,
+   "failure_reason": null,
+   "next_run_at": "2027-01-01T04:47:53.770914Z"
   }
  ],
  "versions": [

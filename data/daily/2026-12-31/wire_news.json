@@ -1,0 +1,179 @@
+{
+ "built": "2026-12-31T07:40-05:00",
+ "from": "2026-12-30",
+ "to": "2026-12-31",
+ "sources": {
+  "wire": {
+   "name": "Energy coverage tracker wire",
+   "slug": "97ac8676-a99e-4ca2-9542-41cd95972608",
+   "read": 830,
+   "kept": 0,
+   "note": "db_list 'wire' read this run: newest row updated 2026-12-03, nothing since the last brief."
+  },
+  "developments": {
+   "status": "not_reached",
+   "reason": "token budget"
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in an unattended cloud run"
+  },
+  "web_search": {
+   "searches": 4,
+   "mode": "standard",
+   "queries": [
+    "Reuters oil prices December 30 2026",
+    "Reuters natural gas LNG refining news December 30 2026",
+    "Saxo Ole Hansen commodities oil December 2026 (home.saxo)",
+    "drilling completions rig count news December 2026 (rigzone, jpt.spe.org, worldoil, hartenergy)"
+   ],
+   "note": "Headlines and links only; no article opened (token budget). Results dated 2025 are not used; figures come only from headlines or from this run's markets.json."
+  },
+  "sp_global_mckinsey": {
+   "status": "not_reached",
+   "reason": "search cap (4) used on empty wire groups"
+  },
+  "banks": {
+   "status": "partial",
+   "reason": "only Saxo searched (search cap)",
+   "saxo": [
+    {
+     "date": "2026-12-16",
+     "title": "Commodity outlook 2027",
+     "url": "https://www.home.saxo/content/articles/commodities/commodity-outlook-2027-16122026"
+    },
+    {
+     "date": "2026-12-14",
+     "title": "Commodity outlook 2027: Between cyclical headwinds and structural tailwinds",
+     "url": "https://www.home.saxo/en-sg/content/articles/commodities/commodity-outlook-2027-between-cyclical-headwinds-and-structural-tailwinds-14122026"
+    }
+   ],
+   "saxo_note": "No Saxo piece newer than the 29 Dec article already in yesterday's snapshot appeared in this run's search."
+  },
+  "analysts_institutes": {
+   "status": "not_reached",
+   "reason": "search cap"
+  },
+  "company_outlooks": {
+   "status": "not_reached",
+   "reason": "search cap"
+  }
+ },
+ "items": [
+  {
+   "id": "w1",
+   "d": "2026-12-30",
+   "tier": "Other",
+   "src": "Yahoo Finance chart API (markets.json)",
+   "url": "https://finance.yahoo.com/quote/CL=F",
+   "h": "Crude falls again on the year's second-last session",
+   "s": "WTI settled at 76.36 (-3.26%) and Brent at 87.03 (-2.62%) on 30 Dec, by this run's Yahoo pull; the latest 30-minute bars before the gather were 80.69 and 89.08, possibly the front-month roll (not checked).",
+   "why": "Sets the year-end level for the refiners and producers in coverage.",
+   "tk": [
+    "PSX",
+    "VLO",
+    "APA",
+    "TTE"
+   ],
+   "topic": "crude",
+   "note": "market data, not a news report"
+  },
+  {
+   "id": "w2",
+   "d": "2026-12-30",
+   "tier": "Other",
+   "src": "Yahoo Finance chart API (markets.json)",
+   "url": "https://finance.yahoo.com/quote/NG=F",
+   "h": "Henry Hub gas drops about a tenth in one session",
+   "s": "The front-month Henry Hub contract settled at 2.748 on 30 Dec, -10.78% on the day, by this run's Yahoo pull.",
+   "why": "Weighs on the gas producers in coverage and on feed costs for LNG exporters.",
+   "tk": [
+    "AR",
+    "RRC",
+    "LNG",
+    "WMB"
+   ],
+   "topic": "gas",
+   "note": "market data, not a news report"
+  },
+  {
+   "id": "w3",
+   "d": "2026-12-30",
+   "tier": "Newswire",
+   "src": "Bloomberg Government (headline only)",
+   "url": "https://news.bgov.com/international-trade/oil-steadies-with-us-iran-deadlock-and-attacks-on-ships-in-focus",
+   "h": "Oil near $90 in thin holiday trade, Hormuz in view",
+   "s": "A Bloomberg headline in this run's search has oil holding near $90 in quiet holiday trading, with the focus on the Strait of Hormuz and the US–Iran deadlock; date not shown in the result.",
+   "why": "Shipping risk through Hormuz is what keeps a premium under Brent and tanker rates.",
+   "tk": [
+    "FRO",
+    "DHT",
+    "STNG"
+   ],
+   "topic": "crude",
+   "note": "headline only; not opened"
+  },
+  {
+   "id": "w4",
+   "d": "2026-12-28",
+   "tier": "Other",
+   "src": "Rigzone",
+   "url": "https://www.rigzone.com/news/north_america_drops_more_than_60_rigs_week_on_week-28-dec-2026-185414-article/",
+   "h": "North American rig count falls by more than sixty",
+   "s": "Rigzone's report on the Baker Hughes count of 28 Dec says North America dropped more than 60 rigs week on week, after almost 20 the week before (21 Dec).",
+   "why": "A year-end slide in rigs bears on activity for the drillers and service names in coverage.",
+   "tk": [
+    "HP",
+    "NESR",
+    "LBRT",
+    "KLXE"
+   ],
+   "topic": "upstream",
+   "note": "headline only; seasonal Canadian drop likely but not checked"
+  },
+  {
+   "id": "w5",
+   "d": "2026-12-24",
+   "tier": "Other",
+   "src": "Rigzone",
+   "url": "https://rigzone.com/news/kmg_brings_chevron_shell_china_oil_majors_to_probe_precaspian_potential-24-dec-2026-185398-article",
+   "h": "Kazakhstan's KMG draws majors to the Pre-Caspian basin",
+   "s": "KazMunayGas has brought Chevron, Shell and Chinese majors in to study the Pre-Caspian's potential, by Rigzone's headline of 24 Dec.",
+   "why": "Deep sub-salt exploration of the kind his reservoir and drilling studies cover.",
+   "tk": [],
+   "topic": "upstream",
+   "note": "headline only"
+  },
+  {
+   "id": "w6",
+   "d": "2026-12-28",
+   "tier": "Other",
+   "src": "FinanceFeeds (single source)",
+   "url": "https://financefeeds.com/brent-crude-near-91-last-week-of-2026/",
+   "h": "Brent opened the year's last week near $91",
+   "s": "A FinanceFeeds headline has Brent starting the last week of 2026 near $91 with Iran talks hanging over supply (single source).",
+   "why": "Frames the 30 Dec settlement at 87.03 against the week's start.",
+   "tk": [
+    "TTE",
+    "APA"
+   ],
+   "topic": "crude",
+   "note": "headline only; lower tier"
+  }
+ ],
+ "worth_reading": [
+  {
+   "title": "Commodity outlook 2027",
+   "src": "Saxo Bank",
+   "date": "2026-12-16",
+   "url": "https://www.home.saxo/content/articles/commodities/commodity-outlook-2027-16122026",
+   "note": "title only; not opened this run"
+  }
+ ],
+ "rules": [
+  "Wire empty since 3 Dec; items come from four standard web searches (headlines only) and this run's market data.",
+  "Each headline and sentence is in Claude's own words.",
+  "A figure only one lower-tier source gives is marked single source.",
+  "No price targets or buy/sell language."
+ ]
+}

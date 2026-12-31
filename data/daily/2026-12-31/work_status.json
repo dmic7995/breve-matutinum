@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-31",
+ "scheduled_tasks": {
+  "source": "list_triggers page one, read this run (has_more true; page two not read: token budget)",
+  "enabled": 4,
+  "enabled_names": [
+   "Memoria Litterarum: read the inbox",
+   "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "Breve Matutinum: Gather (Claude)",
+   "Memoria Litterarum: backlog (nightly)"
+  ],
+  "suspended": [
+   {
+    "name": "Morning brief",
+    "suspension_reason": "owner_idle",
+    "last_run": "SUCCEEDED 2026-12-28T07:46Z"
+   },
+   {
+    "name": "Heartbeat",
+    "suspension_reason": "owner_idle",
+    "last_run": "SUCCEEDED 2026-12-28T19:16Z"
+   }
+  ],
+  "disabled_on_page": [
+   "Energy write-ups: filings + newsletters + petroleum notes (on demand)",
+   "Recognitio Ordinis 2027 — daily proofreading",
+   "Memoria Litterarum: read the inbox (old copy, trig_01PWprHiXnh1gpj97cJjKbWt)",
+   "Tabula Mercatuum: market watch (half past)"
+  ],
+  "failed_last_run": [],
+  "last_runs": [
+   {
+    "name": "Memoria Litterarum: read the inbox",
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-31T02:54:27.903334Z",
+    "finished_at": "2026-12-31T02:59:18.224136Z",
+    "next_run_at": "2027-01-01T02:54:00Z"
+   },
+   {
+    "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-30T12:55:30.443725Z",
+    "finished_at": "2026-12-30T13:03:28.517670Z",
+    "next_run_at": "2026-12-31T12:55:00Z"
+   },
+   {
+    "name": "Breve Matutinum: Gather (Claude)",
+    "status": "PENDING",
+    "fired_at": "2026-12-31T12:15:35.819691Z",
+    "finished_at": null,
+    "next_run_at": "2027-01-01T12:15:00Z"
+   },
+   {
+    "name": "Memoria Litterarum: backlog (nightly)",
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-31T04:48:04.508426Z",
+    "finished_at": "2026-12-31T04:54:18.743530Z",
+    "next_run_at": "2027-01-01T04:47:53.770914Z"
+   }
+  ]
+ },
+ "recent_chats": {
+  "status": "not_reached",
+  "reason": "no tool in this run"
+ },
+ "artifacts": {
+  "status": "not_reached",
+  "reason": "token budget"
+ },
+ "trackers": {
+  "status": "not_reached",
+  "reason": "token budget",
+  "energy_coverage_wire_newest": "2026-12-03 (db_list 'wire', 830 rows, this run)"
+ },
+ "tabula_mercatuum": {
+  "version": "1797882495-9587",
+  "summary_updated_at": "2026-12-21T19:45:16Z",
+  "note": "stored bars end 17–20 Dec; the database was not rebuilt (token budget); markets.json refetched from Yahoo"
+ },
+ "memoria_litterarum": {
+  "inbox_letters_generated_at": "2026-12-31T06:29-05:00",
+  "last_run": "30 Dec 2026",
+  "newest_done": "2026-12-30T18:01"
+ },
+ "library": {
+  "status": "not_reached",
+  "reason": "unattended cloud run, no device bridge"
+ }
+}
