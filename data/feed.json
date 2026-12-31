@@ -1,7 +1,7 @@
 {
- "built": "2026-12-30T13:15Z",
+ "built": "2026-12-31T13:05Z",
  "from": "2026-12-24",
- "to": "2026-12-29",
+ "to": "2026-12-30",
  "sources": {
   "wire": {
    "name": "Energy coverage tracker wire",
@@ -14,17 +14,136 @@
    "name": "Memoria Litterarum",
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
-   "last_run": "29 Dec 2026",
-   "kept": 19
+   "last_run": "30 Dec 2026",
+   "kept": 23
   }
  },
  "rules": [
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Assembled locally via agy at 8:12 AM ET on 30 Dec from Claude’s 7:20 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the non-letter items are search headlines (no page opened) and carried items within the 7-day window; the letters were read to 29 Dec. A figure only one letter gives is marked (single source)."
+  "Assembled by Claude’s 7:55 AM fallback on 31 Dec from the 7:22 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the non-letter items are search headlines (no page opened), market data and carried items within the 7-day window; the letters were read to 30 Dec. A figure only one letter gives is marked (single source)."
  ],
  "items": [
+  {
+   "id": "w1231w3",
+   "d": "2026-12-30",
+   "tier": "Newswire",
+   "src": "Bloomberg Government (headline only)",
+   "url": "https://news.bgov.com/international-trade/oil-steadies-with-us-iran-deadlock-and-attacks-on-ships-in-focus",
+   "h": "Oil near $90 in thin holiday trade, Hormuz in view",
+   "s": "A Bloomberg headline in this run's search has oil holding near $90 in quiet holiday trading, with the focus on the Strait of Hormuz and the US–Iran deadlock; date not shown in the result.",
+   "why": "Shipping risk through Hormuz is what keeps a premium under Brent and tanker rates.",
+   "tk": [
+    "FRO",
+    "DHT",
+    "STNG"
+   ],
+   "topic": "crude",
+   "t": "",
+   "also": []
+  },
+  {
+   "id": "l1231a",
+   "d": "2026-12-30",
+   "t": "",
+   "tier": "Letter",
+   "src": "Offshore Network letter, 30 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream",
+   "h": "Harriet Alpha platform removed off Western Australia",
+   "s": "McDermott finished removing Santos’ Harriet Alpha platform as Australia tightens offshore decommissioning oversight.",
+   "why": "Decommissioning work for offshore service names.",
+   "tk": [
+    "HOS"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
+  {
+   "id": "l1231b",
+   "d": "2026-12-30",
+   "t": "",
+   "tier": "Letter",
+   "src": "AFE Leaks letter, 30 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#upstream",
+   "h": "A monthly monitor of operator changes",
+   "s": "AFE Leaks launches an Operator Change Monitor built from state production data, to spot wells that change hands without an announcement.",
+   "why": "Off-market deals among producers and land owners.",
+   "tk": [
+    "EROK"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
+  {
+   "id": "l1231c",
+   "d": "2026-12-30",
+   "t": "",
+   "tier": "Letter",
+   "src": "GoldFix letter, 30 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#metals",
+   "h": "J.P. Morgan’s 2027 metals view, as relayed",
+   "s": "GoldFix relays J.P. Morgan seeing gold back at $4,500 in 2027 with no Fed cut and a 54-million-ounce silver surplus.",
+   "why": "The ÷ Gold column and the dollar’s pull on the coverage.",
+   "tk": [],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "l1231d",
+   "d": "2026-12-30",
+   "t": "",
+   "tier": "Letter",
+   "src": "GoldPriceForecast letter, 30 Dec",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#metals",
+   "h": "Dollar index at a new 2026 high",
+   "s": "The letter has the dollar index at a new 2026 high while gold made no new low, calling the breakout small and unconfirmed (single source).",
+   "why": "The dollar bears on TVK:CA and on reported results abroad.",
+   "tk": [
+    "TVK:CA",
+    "TTE"
+   ],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "w1231w1",
+   "d": "2026-12-30",
+   "tier": "Other",
+   "src": "Yahoo Finance chart API (markets.json)",
+   "url": "https://finance.yahoo.com/quote/CL=F",
+   "h": "Crude falls again on the year's second-last session",
+   "s": "WTI settled at 76.36 (-3.26%) and Brent at 87.03 (-2.62%) on 30 Dec, by this run's Yahoo pull; the latest 30-minute bars before the gather were 80.69 and 89.08, possibly the front-month roll (not checked).",
+   "why": "Sets the year-end level for the refiners and producers in coverage.",
+   "tk": [
+    "PSX",
+    "VLO",
+    "APA",
+    "TTE"
+   ],
+   "topic": "crude",
+   "t": "",
+   "also": []
+  },
+  {
+   "id": "w1231w2",
+   "d": "2026-12-30",
+   "tier": "Other",
+   "src": "Yahoo Finance chart API (markets.json)",
+   "url": "https://finance.yahoo.com/quote/NG=F",
+   "h": "Henry Hub gas drops about a tenth in one session",
+   "s": "The front-month Henry Hub contract settled at 2.748 on 30 Dec, -10.78% on the day, by this run's Yahoo pull.",
+   "why": "Weighs on the gas producers in coverage and on feed costs for LNG exporters.",
+   "tk": [
+    "AR",
+    "RRC",
+    "LNG",
+    "WMB"
+   ],
+   "topic": "gas",
+   "t": "",
+   "also": []
+  },
   {
    "id": "l1230a",
    "d": "2026-12-29",
@@ -273,6 +392,42 @@
    "also": []
   },
   {
+   "id": "w1231w4",
+   "d": "2026-12-28",
+   "tier": "Other",
+   "src": "Rigzone",
+   "url": "https://www.rigzone.com/news/north_america_drops_more_than_60_rigs_week_on_week-28-dec-2026-185414-article/",
+   "h": "North American rig count falls by more than sixty",
+   "s": "Rigzone's report on the Baker Hughes count of 28 Dec says North America dropped more than 60 rigs week on week, after almost 20 the week before (21 Dec).",
+   "why": "A year-end slide in rigs bears on activity for the drillers and service names in coverage.",
+   "tk": [
+    "HP",
+    "NESR",
+    "LBRT",
+    "KLXE"
+   ],
+   "topic": "upstream",
+   "t": "",
+   "also": []
+  },
+  {
+   "id": "w1231w6",
+   "d": "2026-12-28",
+   "tier": "Other",
+   "src": "FinanceFeeds (single source)",
+   "url": "https://financefeeds.com/brent-crude-near-91-last-week-of-2026/",
+   "h": "Brent opened the year's last week near $91",
+   "s": "A FinanceFeeds headline has Brent starting the last week of 2026 near $91 with Iran talks hanging over supply (single source).",
+   "why": "Frames the 30 Dec settlement at 87.03 against the week's start.",
+   "tk": [
+    "TTE",
+    "APA"
+   ],
+   "topic": "crude",
+   "t": "",
+   "also": []
+  },
+  {
    "id": "l1228a",
    "d": "2026-12-27",
    "t": "",
@@ -481,6 +636,20 @@
      "text": "US drilling rig count rises to highest since April 2024, Baker Hughes (headline)."
     }
    ]
+  },
+  {
+   "id": "w1231w5",
+   "d": "2026-12-24",
+   "tier": "Other",
+   "src": "Rigzone",
+   "url": "https://rigzone.com/news/kmg_brings_chevron_shell_china_oil_majors_to_probe_precaspian_potential-24-dec-2026-185398-article",
+   "h": "Kazakhstan's KMG draws majors to the Pre-Caspian basin",
+   "s": "KazMunayGas has brought Chevron, Shell and Chinese majors in to study the Pre-Caspian's potential, by Rigzone's headline of 24 Dec.",
+   "why": "Deep sub-salt exploration of the kind his reservoir and drilling studies cover.",
+   "tk": [],
+   "topic": "upstream",
+   "t": "",
+   "also": []
   },
   {
    "id": "w1",
