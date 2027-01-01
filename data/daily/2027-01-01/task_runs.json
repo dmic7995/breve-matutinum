@@ -1,0 +1,52 @@
+{
+ "date": "2027-01-01",
+ "appended_to": "data/task-runs.json",
+ "source": "list_triggers page one (recurring), read this run (has_more true; page two not read: token budget); this run's own PENDING record not appended",
+ "new_records": [
+  {
+   "date": "2027-01-01",
+   "task_id": "trig_019TReW7jaoas2AR4FEd6QaG",
+   "name": "Memoria Litterarum: read the inbox",
+   "cron": "CRON_TZ=America/New_York 54 21 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2027-01-01T02:54:20.137412Z",
+   "finished_at": "2027-01-01T02:59:33.887341Z",
+   "duration_s": 314,
+   "failure_reason": null,
+   "next_run_at": "2027-01-02T02:54:00Z"
+  },
+  {
+   "date": "2027-01-01",
+   "task_id": "trig_01UtzjzMpo61tHKajwzAvMDH",
+   "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "cron": "CRON_TZ=America/New_York 55 7 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2026-12-31T12:55:36.853647Z",
+   "finished_at": "2026-12-31T13:02:27.936134Z",
+   "duration_s": 411,
+   "failure_reason": null,
+   "next_run_at": "2027-01-01T12:55:00Z"
+  },
+  {
+   "date": "2027-01-01",
+   "task_id": "trig_019qHwwwhg4Vtf1pwGF3Ty6c",
+   "name": "Memoria Litterarum: backlog (nightly)",
+   "cron": "CRON_TZ=America/New_York 47 23 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2027-01-01T04:48:09.853167Z",
+   "finished_at": "2027-01-01T04:53:39.446892Z",
+   "duration_s": 330,
+   "failure_reason": null,
+   "next_run_at": "2027-01-02T04:47:53.770914Z"
+  }
+ ],
+ "appended": 3,
+ "skipped_duplicates": 6,
+ "versions": {
+  "status": "not_reached",
+  "reason": "token budget (get_artifact not called)"
+ }
+}

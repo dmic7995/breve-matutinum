@@ -1,0 +1,168 @@
+{
+ "built": "2027-01-01T07:30-05:00",
+ "from": "2026-12-31",
+ "to": "2027-01-01",
+ "sources": {
+  "wire": {
+   "name": "Energy coverage tracker wire",
+   "slug": "97ac8676-a99e-4ca2-9542-41cd95972608",
+   "read": 830,
+   "kept": 0,
+   "note": "db_list 'wire' read this run: newest row dated 2026-12-03, nothing since the last brief."
+  },
+  "developments": {
+   "status": "not_reached",
+   "reason": "token budget"
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in an unattended cloud run"
+  },
+  "web_search": {
+   "searches": 4,
+   "queries": [
+    "Reuters oil prices year end 2026 Brent WTI (standard)",
+    "Reuters natural gas LNG December 31 2026 (standard)",
+    "Saxo Ole Hansen commodities weekly oil gold (home.saxo, extended)",
+    "drilling completions rig count Baker Hughes December 2026 (standard)"
+   ],
+   "note": "Headlines and links only; no article opened (token budget). Results dated 2025 or early 2026 are not used."
+  },
+  "sp_global_mckinsey": {
+   "status": "not_reached",
+   "reason": "search cap (4) used on empty wire groups"
+  },
+  "banks": {
+   "status": "partial",
+   "reason": "only Saxo searched (search cap)",
+   "saxo": [
+    {
+     "date": "2026-11-20",
+     "title": "Commodities weekly: Metal rout deepens as falling diesel offers inflation hope",
+     "url": "https://www.home.saxo/content/articles/commodities/commodities-weekly-metal-rout-deepens-as-falling-diesel-offers-inflation-hope-20112026",
+     "note": "Newest Saxo commodities weekly returned by this run's search; no newer piece surfaced (holiday weeks). Not opened."
+    }
+   ]
+  },
+  "analysts_institutes": {
+   "status": "not_reached",
+   "reason": "search cap (4)"
+  },
+  "company_outlooks": {
+   "status": "not_reached",
+   "reason": "search cap (4)"
+  }
+ },
+ "items": [
+  {
+   "id": "w1",
+   "d": "2026-12-31",
+   "tier": "Reuters",
+   "src": "Reuters via The Korea Times",
+   "url": "https://koreatimes.co.kr/world/20261231/oil-down-3-as-us-inventories-rise-prices-still-up-sharply-for-year",
+   "h": "Crude fell about 3% on a US stock build, yet ends the year well up",
+   "s": "Reuters reported oil down 3% as US inventories rose, with prices still up sharply for the year (headline; matches the 30 Dec settlement drop in markets.json, WTI −3.26%).",
+   "why": "Sets the year-end tone for the refiners and producers in the coverage.",
+   "tk": [
+    "PSX",
+    "VLO",
+    "APA",
+    "TTE"
+   ],
+   "topic": "crude",
+   "note": "Headline and link only; article not opened (token budget)."
+  },
+  {
+   "id": "w2",
+   "d": "2026-12",
+   "tier": "Newswire",
+   "src": "Pipeline & Gas Journal (Reuters copy)",
+   "url": "https://www.pgjonline.com/news/2026/december/4-us-natural-gas-futures-climb-on-near-record-lng-feedgas-lower-daily-output",
+   "h": "Gas futures rose on near-record LNG feedgas and lower output",
+   "s": "US natural gas futures climbed as LNG feedgas ran near a record and daily output slipped (headline, December 2026; day not given in the link).",
+   "why": "Feedgas at record levels bears on Cheniere's throughput and on EQT, AR and RRC volumes.",
+   "tk": [
+    "LNG",
+    "EQT",
+    "AR",
+    "RRC"
+   ],
+   "topic": "gas",
+   "note": "Headline and link only; article not opened (token budget)."
+  },
+  {
+   "id": "w3",
+   "d": "2026-12",
+   "tier": "Newswire",
+   "src": "Pipeline & Gas Journal (Reuters copy)",
+   "url": "https://www.pgjonline.com/news/2026/december/2049-bft3d-us-lng-feedgas-on-track-for-daily-record-as-natural-gas-futures-edge-up",
+   "h": "US LNG feedgas on track for a daily record near 20.5 bcfd",
+   "s": "The headline puts US LNG feedgas on track for a daily record of 20.49 bcfd as futures edged up (headline figure, December 2026).",
+   "why": "Same read-through for LNG and the Appalachian and Haynesville producers.",
+   "tk": [
+    "LNG",
+    "EQT",
+    "AR"
+   ],
+   "topic": "gas",
+   "note": "Headline and link only; article not opened (token budget). Figure from the headline's URL slug (single source)."
+  },
+  {
+   "id": "w4",
+   "d": "2026-12-23",
+   "tier": "Newswire",
+   "src": "BOE Report (Reuters copy)",
+   "url": "https://boereport.com/2026/12/23/asia-europe-lng-competition-to-keep-market-tight-despite-2027-supply-gains/",
+   "h": "Asia–Europe competition keeps LNG tight despite 2027 supply",
+   "s": "Reuters-sourced piece: competition between Asia and Europe for cargoes is expected to keep the LNG market tight even as 2027 supply grows (headline, 23 Dec).",
+   "why": "Bears on Cheniere's spot margins and on the 2027 contracting picture.",
+   "tk": [
+    "LNG",
+    "TTE"
+   ],
+   "topic": "gas",
+   "note": "Headline and link only; article not opened (token budget)."
+  },
+  {
+   "id": "w5",
+   "d": "2026-12-23",
+   "tier": "Newswire",
+   "src": "BOE Report (Reuters copy)",
+   "url": "https://boereport.com/2026/12/23/us-energy-firms-add-drilling-rigs-for-third-week-in-a-row-baker-hughes-says/amp/",
+   "h": "US drillers added rigs for a third straight week",
+   "s": "Baker Hughes data, as reported 23 Dec: US energy firms added drilling rigs for a third week in a row; RBN's note put the count at 613 ahead of Christmas, Permian leading (headlines).",
+   "why": "Rising activity bears on the drillers and service names.",
+   "tk": [
+    "HP",
+    "LBRT",
+    "NESR",
+    "VAL"
+   ],
+   "topic": "upstream",
+   "note": "Headline and link only; article not opened (token budget). RBN figure from its headline (https://rbnenergy.com/daily-posts/analyst-insight/us-rig-count-two-613-ahead-christmas-permian-leads)."
+  },
+  {
+   "id": "w6",
+   "d": "2026-12-18",
+   "tier": "Newswire",
+   "src": "BOE Report (Reuters copy)",
+   "url": "https://boereport.com/2026/12/18/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-says-baker-hughes/amp/",
+   "h": "Rig count at its highest since April 2024",
+   "s": "Baker Hughes, 18 Dec: the US drilling rig count rose to its highest since April 2024; RBN's note gave 611 (headlines).",
+   "why": "Context for the services group and for petroleum-engineering reading on activity.",
+   "tk": [
+    "HP",
+    "LBRT"
+   ],
+   "topic": "upstream",
+   "note": "Headline and link only; article not opened (token budget)."
+  }
+ ],
+ "worth_reading": [],
+ "rules": [
+  "Wire empty since 3 Dec, so this run's four web searches filled the crude, gas/LNG, banks (Saxo) and petroleum-engineering groups.",
+  "Items are headline-only paraphrases; no figure is used that the headline or markets.json does not give.",
+  "A figure only one lower-tier source gives is marked single source.",
+  "No price targets and no buy or sell language."
+ ]
+}

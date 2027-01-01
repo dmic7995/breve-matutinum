@@ -1,0 +1,148 @@
+{
+ "date": "2027-01-01",
+ "scheduled_tasks": {
+  "source": "list_triggers page one (recurring), read this run; page two not read (token budget)",
+  "listed": 11,
+  "enabled": 5,
+  "failed_last_run": [],
+  "tasks": [
+   {
+    "id": "trig_01Ps8gqR2ZU3caDvbC9NChg7",
+    "name": "Liquidity desk: 7:20 AM CT morning brief",
+    "schedule": "CRON_TZ=America/Chicago 14 7 * * 1-5",
+    "enabled": true,
+    "last_run": null,
+    "fired_at": null,
+    "finished_at": null,
+    "next_run_at": "2027-01-01T13:14:00Z"
+   },
+   {
+    "id": "trig_014N8aZBYDWyNU2XGqQuvXy4",
+    "name": "Morning brief",
+    "schedule": "46 13 * * *",
+    "enabled": false,
+    "last_run": "SUCCEEDED",
+    "fired_at": "2026-12-28T07:46:28.987985Z",
+    "finished_at": "2026-12-28T07:56:05.727564Z",
+    "next_run_at": "2026-12-29T13:46:00Z"
+   },
+   {
+    "id": "trig_01K1cFzZpoSZeYXWVqg3Rd93",
+    "name": "Heartbeat",
+    "schedule": "16 1,13,19 * * *",
+    "enabled": false,
+    "last_run": "SUCCEEDED",
+    "fired_at": "2026-12-28T19:16:25.014163Z",
+    "finished_at": "2026-12-28T19:17:51.661906Z",
+    "next_run_at": "2026-12-29T13:16:00Z"
+   },
+   {
+    "id": "trig_019TReW7jaoas2AR4FEd6QaG",
+    "name": "Memoria Litterarum: read the inbox",
+    "schedule": "CRON_TZ=America/New_York 54 21 * * *",
+    "enabled": true,
+    "last_run": "SUCCEEDED",
+    "fired_at": "2027-01-01T02:54:20.137412Z",
+    "finished_at": "2027-01-01T02:59:33.887341Z",
+    "next_run_at": "2027-01-02T02:54:00Z"
+   },
+   {
+    "id": "trig_01UtzjzMpo61tHKajwzAvMDH",
+    "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+    "schedule": "CRON_TZ=America/New_York 55 7 * * *",
+    "enabled": true,
+    "last_run": "SUCCEEDED",
+    "fired_at": "2026-12-31T12:55:36.853647Z",
+    "finished_at": "2026-12-31T13:02:27.936134Z",
+    "next_run_at": "2027-01-01T12:55:00Z"
+   },
+   {
+    "id": "trig_01JLHwErYKJggWwc7Qgsd2Yz",
+    "name": "Breve Matutinum: Gather (Claude)",
+    "schedule": "CRON_TZ=America/New_York 15 7 * * *",
+    "enabled": true,
+    "last_run": "PENDING",
+    "fired_at": "2027-01-01T12:15:37.097098Z",
+    "finished_at": null,
+    "next_run_at": "2027-01-02T12:15:00Z"
+   },
+   {
+    "id": "trig_01PeQ2cqqfGkLedxSsdLKpPy",
+    "name": "Recognitio Ordinis 2027 — daily proofreading",
+    "schedule": "CRON_TZ=America/New_York 47 5 21-26 11 *",
+    "enabled": false,
+    "last_run": "SUCCEEDED",
+    "fired_at": "2026-11-26T15:55:07.689887Z",
+    "finished_at": "2026-11-26T16:02:36.785558Z",
+    "next_run_at": "2027-11-21T10:47:00Z"
+   },
+   {
+    "id": "trig_019qHwwwhg4Vtf1pwGF3Ty6c",
+    "name": "Memoria Litterarum: backlog (nightly)",
+    "schedule": "CRON_TZ=America/New_York 47 23 * * *",
+    "enabled": true,
+    "last_run": "SUCCEEDED",
+    "fired_at": "2027-01-01T04:48:09.853167Z",
+    "finished_at": "2027-01-01T04:53:39.446892Z",
+    "next_run_at": "2027-01-02T04:47:53.770914Z"
+   },
+   {
+    "id": "trig_01PWprHiXnh1gpj97cJjKbWt",
+    "name": "Memoria Litterarum: read the inbox (old)",
+    "schedule": "CRON_TZ=America/New_York 54 21 * * *",
+    "enabled": false,
+    "last_run": "SUCCEEDED",
+    "fired_at": "2026-12-10T16:07:51.343350Z",
+    "finished_at": "2026-12-10T16:10:56.279584Z",
+    "next_run_at": "2026-12-11T02:54:00Z"
+   },
+   {
+    "id": "trig_01685rKApwS3LNnihhkrSXza",
+    "name": "Tabula Mercatuum: market watch (half past)",
+    "schedule": "CRON_TZ=America/New_York 4 7-17 * * *",
+    "enabled": false,
+    "last_run": "SUCCEEDED",
+    "fired_at": "2026-11-20T14:05:35.665703Z",
+    "finished_at": "2026-11-20T14:06:06.518874Z",
+    "next_run_at": "2026-11-20T15:04:00Z"
+   },
+   {
+    "id": "trig_015k7okKfWTWMZ83vJk7GaYh",
+    "name": "Tabula Mercatuum: market watch",
+    "schedule": "CRON_TZ=America/New_York 34 9,11,13,15,17 * * 1-5",
+    "enabled": false,
+    "last_run": "SUCCEEDED",
+    "fired_at": "2026-12-03T22:34:34.845369Z",
+    "finished_at": "2026-12-03T22:45:08.184474Z",
+    "next_run_at": "2026-12-04T14:34:00Z"
+   }
+  ],
+  "note": "No failures on page one. The Liquidity desk task (created 31 Dec) has not run yet; its first run is due 13:14 UTC today. 'Morning brief' and 'Heartbeat' are paused with suspension_reason owner_idle."
+ },
+ "recent_chats": {
+  "status": "not_reached",
+  "reason": "no tool in this run"
+ },
+ "artifacts": {
+  "status": "not_reached",
+  "reason": "token budget"
+ },
+ "trackers": {
+  "status": "not_reached",
+  "reason": "token budget; Energy coverage tracker wire read (newest row 2026-12-03)"
+ },
+ "tabula_mercatuum": {
+  "version": "1797882495-9587",
+  "summary_dates": "stored bars end 2026-12-17/20 (summary.json read this run); not rebuilt",
+  "stale": true
+ },
+ "memoria_litterarum": {
+  "inbox_letters_file": "data/daily/2027-01-01/inbox_letters.json (written by the memoria feed, generated 2027-01-01T06:44-05:00)",
+  "last_run": "31 Dec 2026",
+  "unread_left": 3391
+ },
+ "library": {
+  "status": "not_reached",
+  "reason": "no device bridge in an unattended cloud run"
+ }
+}

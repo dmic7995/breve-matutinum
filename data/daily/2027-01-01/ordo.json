@@ -1,0 +1,80 @@
+{
+ "date": "2027-01-01",
+ "weekday": "Feria VI (Friday)",
+ "line_as_printed": "01 Fri † | In Circumcisione D.N.J.C. & Oct. Nativitatis, d. IIæ cl. | | | VAC",
+ "source": "docs/ordo-academicum-2026-27.md (January 2027, line 201), read this run",
+ "feast": "In Circumcisione D.N.J.C. & Oct. Nativitatis",
+ "rank": "d. IIæ cl.",
+ "feast_gloss": "The Circumcision of Our Lord Jesus Christ and the Octave Day of the Nativity; double of the second class.",
+ "commemorations": [],
+ "commemorations_note": "The Ordo's comm. column is empty; the Missal (1922, read this run) prints a single Oratio for the day (djvu text lines 16619–16631).",
+ "marks": [
+  "†"
+ ],
+ "marks_display": [
+  "† (holy day)"
+ ],
+ "abstinence": null,
+ "strip": "VAC",
+ "notes": [],
+ "day_type": "vacation (VAC): doc rule 1, no house horarium; his personal calendar governs (holy day †)",
+ "day_class": "OPEN (Christmas vacation)",
+ "horarium": null,
+ "horarium_note": "VAC: no house horarium (docs/ordo-academicum-2026-27.md line 86, rule 1).",
+ "classes_today": [],
+ "classes_rule": "Classes only on days whose strip is a counter (nNN); today is VAC.",
+ "tracker_next_items": {
+  "status": "not_applicable",
+  "reason": "no classes today"
+ },
+ "exam_today": [],
+ "exam_note": "Examina section dropped after 11 Dec 2026 (skill rule).",
+ "labores_sabbati": {
+  "applies": false,
+  "reason": "Friday; tomorrow (Sat 2 Jan) is VAC, so no chores preview"
+ },
+ "milestones_next": [
+  {
+   "date": "2027-01-07",
+   "event": "Seminaristæ redeunt ante 16:00",
+   "days_until": 6
+  },
+  {
+   "date": "2027-01-08",
+   "event": "Classes resume (day 65)",
+   "days_until": 7
+  },
+  {
+   "date": "2027-02-10",
+   "event": "Ash Wednesday",
+   "days_until": 40
+  }
+ ],
+ "milestones_source": "docs/ordo-academicum-2026-27.md milestone table (lines 43–45), read this run",
+ "counters": {
+  "year_instructional_day": 64,
+  "year_total": 147,
+  "year_pct": 44,
+  "note": "Last printed counter n64 (Mon 21 Dec); next n65 on Fri 8 Jan 2027 (line 208, printed 'n65 (44%)').",
+  "trimester": "Trimestre II, days 53–100 (3 Dec – 26 Feb): 12 of 48 done",
+  "instructional_days_left_in_trimester": 36,
+  "trimester_end": "Fri 26 Feb 2027, Cessant cursus 2ⁱ trimestris (day 100/147)"
+ },
+ "vacation": {
+  "from": "2026-12-26",
+  "to": "2027-01-07",
+  "note": "Every line 26 Dec – 7 Jan is printed VAC; 7 Jan adds 'Seminaristæ redeunt ante 16:00'."
+ },
+ "tomorrow": {
+  "date": "2027-01-02",
+  "line_as_printed": "02 Sat | In Oct. S. Stephani Protomartyris, sp. | | | VAC",
+  "day_type": "vacation (VAC)",
+  "classes": []
+ },
+ "hebdomada": {
+  "applies": false,
+  "note": "Not a Monday."
+ },
+ "liturgical_color": null,
+ "liturgical_color_note": "not inferred from the Ordo's first column (white days and the Triduum keep Marian Nocturne)"
+}
