@@ -1,14 +1,14 @@
 {
- "generated_at": "2027-01-01T13:59-05:00",
+ "generated_at": "2027-01-01T21:58-05:00",
  "date": "2027-01-01",
  "source": "dmic7995/memoria-litterarum",
  "private": true,
  "freshness": {
-  "last_run": "31 Dec 2026",
+  "last_run": "1 Jan 2027",
   "last_backlog": "1 Dec 2026",
-  "newest_done": "2026-12-31T18:02",
-  "unread_left": 3391,
-  "read_total": 1700
+  "newest_done": "2027-01-01T15:46",
+  "unread_left": 3353,
+  "read_total": 1705
  },
  "days": 7,
  "digests": {
@@ -180,6 +180,237 @@
   }
  },
  "facts": [
+  {
+   "date": "2027-01-01",
+   "src": "Axios PM",
+   "cat": "News",
+   "topics": [
+    "geopolitics",
+    "iran"
+   ],
+   "tickers": [],
+   "kind": "event",
+   "text": "Trump spoke by phone with Israeli PM Gadi Eisenkot on 31 Dec about Iran, per U.S. officials cited by Axios, as the president and his advisers weigh next steps ahead of a planned meeting on Iran.",
+   "subj": "🔥 Axios PM: Hot 2027 trends",
+   "by": "claude",
+   "cite": {
+    "source": "Axios PM",
+    "author": "Mike Allen",
+    "title": "🔥 Axios PM: Hot 2027 trends",
+    "published": "2027-01-01",
+    "url": "https://www.axios.com/newsletters/axios-pm-4639516d-5648-4f35-a478-ff94fac64ded.html",
+    "loc": "¶23"
+   },
+   "links": [],
+   "web": "https://www.axios.com/newsletters/axios-pm-4639516d-5648-4f35-a478-ff94fac64ded.html",
+   "chart_note": ""
+  },
+  {
+   "date": "2027-01-01",
+   "src": "Axios PM",
+   "cat": "News",
+   "topics": [
+    "geopolitics",
+    "cuba"
+   ],
+   "tickers": [],
+   "kind": "event",
+   "text": "A newly declassified intelligence letter to Congress says Cuba has been building military drone capability and deepening security ties with U.S. adversaries in anticipation of possible American military action, following the recent U.S. strikes on Cuba.",
+   "subj": "🔥 Axios PM: Hot 2027 trends",
+   "by": "claude",
+   "cite": {
+    "source": "Axios PM",
+    "author": "Mike Allen",
+    "title": "🔥 Axios PM: Hot 2027 trends",
+    "published": "2027-01-01",
+    "url": "https://www.axios.com/newsletters/axios-pm-4639516d-5648-4f35-a478-ff94fac64ded.html",
+    "loc": "¶24"
+   },
+   "links": [],
+   "web": "https://www.axios.com/newsletters/axios-pm-4639516d-5648-4f35-a478-ff94fac64ded.html",
+   "chart_note": ""
+  },
+  {
+   "date": "2027-01-01",
+   "src": "Axios PM",
+   "cat": "News",
+   "topics": [
+    "cyber",
+    "ai"
+   ],
+   "tickers": [],
+   "kind": "event",
+   "text": "Virginia Gov. Abigail Spanberger declared a cyber emergency after attacks on state agencies, the fifth state in a month (after Maryland, Missouri, Kansas and Wyoming) to invoke emergency powers as AI-assisted hacking grows.",
+   "subj": "🔥 Axios PM: Hot 2027 trends",
+   "by": "claude",
+   "cite": {
+    "source": "Axios PM",
+    "author": "Mike Allen",
+    "title": "🔥 Axios PM: Hot 2027 trends",
+    "published": "2027-01-01",
+    "url": "https://www.axios.com/newsletters/axios-pm-4639516d-5648-4f35-a478-ff94fac64ded.html",
+    "loc": "¶37"
+   },
+   "links": [],
+   "web": "https://www.axios.com/newsletters/axios-pm-4639516d-5648-4f35-a478-ff94fac64ded.html",
+   "chart_note": ""
+  },
+  {
+   "date": "2027-01-01",
+   "src": "GoldFix",
+   "cat": "Private analyst",
+   "topics": [
+    "fx",
+    "china",
+    "dollar"
+   ],
+   "tickers": [],
+   "kind": "data",
+   "text": "GoldFix reports the euro has overtaken the U.S. dollar in the weighting of China's yuan currency basket; the dollar's weight fell 2.36 percentage points, over four times the euro's gain, which the letter ties to a shift in China's trade relationships.",
+   "subj": "Euro Overtakes Dollar in China’s Yuan Basket",
+   "by": "claude",
+   "cite": {
+    "source": "GoldFix",
+    "author": "VBL",
+    "title": "Euro Overtakes Dollar in China’s Yuan Basket",
+    "published": "2027-01-01",
+    "url": "https://open.substack.com/pub/vblgoldfix/p/euro-overtakes-dollar-in-chinas-yuan",
+    "loc": "¶3–4"
+   },
+   "links": [],
+   "web": "https://open.substack.com/pub/vblgoldfix/p/euro-overtakes-dollar-in-chinas-yuan",
+   "chart_note": ""
+  },
+  {
+   "date": "2027-01-01",
+   "src": "GoldFix",
+   "cat": "Private analyst",
+   "topics": [
+    "macro",
+    "gasoline",
+    "capex"
+   ],
+   "tickers": [],
+   "kind": "view",
+   "text": "GoldFix's 2026 review in 11 charts points to gasoline near $4.50 and Big Tech spending of about $720 billion, and says Americans ended the year more pessimistic than during the 2008 financial crisis.",
+   "subj": "2026: A Year of Disruption in 11 Charts",
+   "by": "claude",
+   "cite": {
+    "source": "GoldFix",
+    "author": "VBL",
+    "title": "2026: A Year of Disruption in 11 Charts",
+    "published": "2027-01-01",
+    "url": "https://open.substack.com/pub/vblgoldfix/p/2026-a-year-of-disruption-in-11-charts",
+    "loc": "¶3"
+   },
+   "links": [],
+   "web": "https://open.substack.com/pub/vblgoldfix/p/2026-a-year-of-disruption-in-11-charts",
+   "chart_note": ""
+  },
+  {
+   "date": "2027-01-01",
+   "src": "Mises Institute",
+   "cat": "Think tank",
+   "topics": [
+    "geopolitics",
+    "cuba"
+   ],
+   "tickers": [],
+   "kind": "view",
+   "text": "Mises Institute argues the Trump administration has given three different justifications for striking Cuba, and that these should be read as attempts to legitimize the operation rather than as its real motives.",
+   "subj": "Don’t Confuse the Government’s Excuses with Its Motives",
+   "by": "claude",
+   "cite": {
+    "source": "Mises Institute",
+    "author": "",
+    "title": "Don’t Confuse the Government’s Excuses with Its Motives",
+    "published": "2027-01-01",
+    "url": "",
+    "loc": "¶2"
+   },
+   "links": [],
+   "web": "",
+   "chart_note": ""
+  },
+  {
+   "date": "2027-01-01",
+   "src": "The Contrarian Capitalist",
+   "cat": "Private analyst",
+   "topics": [
+    "metals",
+    "cobalt",
+    "nickel",
+    "cuba"
+   ],
+   "tickers": [],
+   "kind": "view",
+   "text": "The Contrarian Capitalist argues U.S. pressure on Cuba is about critical minerals, not oil: citing USGS, it puts U.S. cobalt reserves at about 70,000 t versus about 500,000 t for Cuba, roughly 4.2% of world reserves and fifth largest; the author concedes there is no public evidence linking the strikes to minerals.",
+   "subj": "Commodity Wrap 01/01/2027 – Carry on Cobalt",
+   "by": "claude",
+   "cite": {
+    "source": "The Contrarian Capitalist",
+    "author": "The Contrarian Capitalist",
+    "title": "Commodity Wrap 01/01/2027 – Carry on Cobalt",
+    "published": "2027-01-01",
+    "url": "https://open.substack.com/pub/contrariancapitalist/p/commodity-wrap-01012027-carry-on",
+    "loc": "¶18–22"
+   },
+   "links": [],
+   "web": "https://open.substack.com/pub/contrariancapitalist/p/commodity-wrap-01012027-carry-on",
+   "chart_note": ""
+  },
+  {
+   "date": "2027-01-01",
+   "src": "The Contrarian Capitalist",
+   "cat": "Private analyst",
+   "topics": [
+    "metals",
+    "nickel"
+   ],
+   "tickers": [],
+   "kind": "data",
+   "text": "Per the USGS figures the letter cites, U.S. nickel reserves are only about 340,000 t with weak mine output; Cuban cobalt and nickel occur together in laterite ores centred on the Moa district in eastern Cuba.",
+   "subj": "Commodity Wrap 01/01/2027 – Carry on Cobalt",
+   "by": "claude",
+   "cite": {
+    "source": "The Contrarian Capitalist",
+    "author": "The Contrarian Capitalist",
+    "title": "Commodity Wrap 01/01/2027 – Carry on Cobalt",
+    "published": "2027-01-01",
+    "url": "https://open.substack.com/pub/contrariancapitalist/p/commodity-wrap-01012027-carry-on",
+    "loc": "¶26–28"
+   },
+   "links": [],
+   "web": "https://open.substack.com/pub/contrariancapitalist/p/commodity-wrap-01012027-carry-on",
+   "chart_note": ""
+  },
+  {
+   "date": "2027-01-01",
+   "src": "The Contrarian Capitalist",
+   "cat": "Private analyst",
+   "topics": [
+    "metals",
+    "copper",
+    "platinum",
+    "silver"
+   ],
+   "tickers": [],
+   "kind": "view",
+   "text": "Despite the new U.S. copper tariffs, the author is not convinced on copper for 2027 and names platinum and silver as the two precious metals to watch this year.",
+   "subj": "Commodity Wrap 01/01/2027 – Carry on Cobalt",
+   "by": "claude",
+   "cite": {
+    "source": "The Contrarian Capitalist",
+    "author": "The Contrarian Capitalist",
+    "title": "Commodity Wrap 01/01/2027 – Carry on Cobalt",
+    "published": "2027-01-01",
+    "url": "https://open.substack.com/pub/contrariancapitalist/p/commodity-wrap-01012027-carry-on",
+    "loc": "¶10, ¶30"
+   },
+   "links": [],
+   "web": "https://open.substack.com/pub/contrariancapitalist/p/commodity-wrap-01012027-carry-on",
+   "chart_note": ""
+  },
   {
    "date": "2026-12-31",
    "src": "GoldFix",
