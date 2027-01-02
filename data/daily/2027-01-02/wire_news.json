@@ -1,0 +1,126 @@
+{
+ "built": "2027-01-02T07:40-05:00",
+ "from": "2027-01-01",
+ "to": "2027-01-02",
+ "sources": {
+  "wire": {
+   "name": "Energy coverage tracker wire",
+   "slug": "97ac8676-a99e-4ca2-9542-41cd95972608",
+   "read": 830,
+   "kept": 0,
+   "note": "db_list 'wire' read this run: 830 rows, newest dated 2026-12-03; nothing since the last brief."
+  },
+  "developments": {
+   "status": "not_reached",
+   "reason": "token budget"
+  },
+  "x_timelines": {
+   "status": "not_reached",
+   "reason": "no browser in an unattended cloud run"
+  },
+  "web_search": {
+   "searches": 4,
+   "queries": [
+    "Reuters oil prices Brent WTI January 2 2027 (standard)",
+    "Reuters natural gas LNG refining news January 2027 (standard)",
+    "drilling completions rig count news January 2027 (JPT, Rigzone, World Oil, Hart Energy; standard)",
+    "Saxo Ole Hansen commodities oil gold outlook 2027 (home.saxo; standard)"
+   ],
+   "note": "The crude, gas/LNG and rig-count searches returned only items dated 2025 or January 2026 (not used) and a Rigzone management-change item on Tamboran (30 Dec 2026; not a covered name, dropped). No new Reuters item for 1–2 Jan 2027 surfaced. One page opened: Saxo's Commodity outlook 2027."
+  },
+  "sp_global_mckinsey": {
+   "status": "not_reached",
+   "reason": "search cap (4)"
+  },
+  "banks": {
+   "status": "partial",
+   "reason": "only Saxo searched (search cap)",
+   "saxo": [
+    {
+     "date": "2026-12-16",
+     "title": "Commodity outlook 2027",
+     "author": "Ole Hansen",
+     "url": "https://www.home.saxo/content/articles/commodities/commodity-outlook-2027-16122026",
+     "call": "Hansen expects Brent to drift lower into a USD 70–90 range; he notes the IEA cut its projected 2027 surplus to about 2.5 mb/d; the TTF curve points to about EUR 60/MWh this summer and EUR 55/MWh in winter 2027/28; he sees gold possibly back at USD 4,000 early in 2027, and toward and past USD 4,500 if the Fed pivots.",
+     "note": "Date from the URL (16122026); data collected 14 Dec 2026 per the page. Read this run through WebFetch (stored copy)."
+    },
+    {
+     "date": "2026-12-04",
+     "title": "Commodities weekly: Mounting headwinds test resilience as year-end approaches",
+     "url": "https://www.home.saxo/en-mena/content/articles/commodities/commodities-weekly-mounting-headwinds-test-resilience-as-year-end-approaches-04122026",
+     "note": "Newest commodities weekly returned by this run's search; headline only, not opened."
+    }
+   ]
+  },
+  "analysts_institutes": {
+   "status": "not_reached",
+   "reason": "search cap (4)"
+  },
+  "company_outlooks": {
+   "status": "not_reached",
+   "reason": "search cap (4)"
+  }
+ },
+ "items": [
+  {
+   "id": "saxo-2027-outlook",
+   "d": "2026-12-16",
+   "t": null,
+   "tier": "Analyst",
+   "src": "Saxo Bank (Ole Hansen)",
+   "url": "https://www.home.saxo/content/articles/commodities/commodity-outlook-2027-16122026",
+   "h": "Saxo sees Brent easing into a 70–90 dollar band",
+   "s": "In Saxo's 2027 commodity outlook, Ole Hansen expects Brent to drift gradually into a USD 70–90 range, citing an IEA 2027 surplus estimate trimmed to about 2.5 million barrels a day.",
+   "why": "Sets a public bank view against Brent's 90.33 close of 31 Dec (markets.json) for the producers and refiners in the coverage.",
+   "tk": [
+    "APA",
+    "TTE",
+    "AMPY",
+    "VLO",
+    "PSX"
+   ],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "saxo-2027-gas-gold",
+   "d": "2026-12-16",
+   "t": null,
+   "tier": "Analyst",
+   "src": "Saxo Bank (Ole Hansen)",
+   "url": "https://www.home.saxo/content/articles/commodities/commodity-outlook-2027-16122026",
+   "h": "European gas curve slopes lower into next winter",
+   "s": "The same outlook reads the TTF futures curve at about EUR 60/MWh for summer 2027 and EUR 55/MWh for winter 2027/28, and sees gold possibly back at USD 4,000 early in the year.",
+   "why": "A softer European gas curve bears on US LNG netbacks for LNG and on the gas producers AR and RRC; gold frames the ÷ Gold column.",
+   "tk": [
+    "LNG",
+    "AR",
+    "RRC"
+   ],
+   "topic": "gas",
+   "also": []
+  }
+ ],
+ "worth_reading": [
+  {
+   "title": "Commodity outlook 2027",
+   "date": "2026-12-16",
+   "src": "Saxo Bank, Ole Hansen",
+   "url": "https://www.home.saxo/content/articles/commodities/commodity-outlook-2027-16122026",
+   "finding": "Brent expected to drift into USD 70–90; IEA 2027 surplus about 2.5 mb/d (IEA's estimate, as cited by Saxo).",
+   "tickers": [
+    "APA",
+    "TTE",
+    "LNG",
+    "AR",
+    "RRC"
+   ]
+  }
+ ],
+ "rules": [
+  "Wire empty since 3 Dec, so this run's four web searches covered crude, gas/LNG, rig counts and the banks (Saxo); only the Saxo outlook gave anything dated since the last items.",
+  "Items are paraphrases of the page as read; every figure appears in the linked source or markets.json.",
+  "A figure only one lower-tier source gives is marked single source.",
+  "No price targets of our own and no buy or sell language; bank calls are attributed."
+ ]
+}

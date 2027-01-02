@@ -1,0 +1,65 @@
+{
+ "date": "2027-01-02",
+ "appended_to": "data/task-runs.json",
+ "source": "list_triggers pages one and two, read this run (has_more true after page two; page three not read: token budget); this run's own PENDING record not appended",
+ "new_records": [
+  {
+   "date": "2027-01-02",
+   "task_id": "trig_01Ps8gqR2ZU3caDvbC9NChg7",
+   "name": "Liquidity desk: 7:20 AM CT morning brief",
+   "cron": "CRON_TZ=America/Chicago 14 7 * * 1-5",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2027-01-01T13:14:20.775175Z",
+   "finished_at": "2027-01-01T13:17:28.470702Z",
+   "duration_s": 188,
+   "failure_reason": null,
+   "next_run_at": "2027-01-04T13:14:00Z"
+  },
+  {
+   "date": "2027-01-02",
+   "task_id": "trig_019TReW7jaoas2AR4FEd6QaG",
+   "name": "Memoria Litterarum: read the inbox",
+   "cron": "CRON_TZ=America/New_York 54 21 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2027-01-02T02:54:16.575268Z",
+   "finished_at": "2027-01-02T02:58:26.065996Z",
+   "duration_s": 249,
+   "failure_reason": null,
+   "next_run_at": "2027-01-03T02:54:00Z"
+  },
+  {
+   "date": "2027-01-02",
+   "task_id": "trig_01UtzjzMpo61tHKajwzAvMDH",
+   "name": "Breve Matutinum: Watchdog & Fallback (Claude)",
+   "cron": "CRON_TZ=America/New_York 55 7 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2027-01-01T12:55:21.716743Z",
+   "finished_at": "2027-01-01T13:03:06.317922Z",
+   "duration_s": 465,
+   "failure_reason": null,
+   "next_run_at": "2027-01-02T12:55:00Z"
+  },
+  {
+   "date": "2027-01-02",
+   "task_id": "trig_019qHwwwhg4Vtf1pwGF3Ty6c",
+   "name": "Memoria Litterarum: backlog (nightly)",
+   "cron": "CRON_TZ=America/New_York 47 23 * * *",
+   "enabled": true,
+   "status": "SUCCEEDED",
+   "fired_at": "2027-01-02T04:48:17.906523Z",
+   "finished_at": "2027-01-02T04:53:04.562410Z",
+   "duration_s": 287,
+   "failure_reason": null,
+   "next_run_at": "2027-01-03T04:47:53.770914Z"
+  }
+ ],
+ "appended": 4,
+ "skipped_duplicates": 9,
+ "versions": {
+  "status": "not_reached",
+  "reason": "artifact version labels not read (token budget)"
+ }
+}
