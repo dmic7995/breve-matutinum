@@ -1,5 +1,5 @@
 {
- "built": "2027-01-02T12:58Z",
+ "built": "2027-01-02T13:20Z",
  "from": "2026-12-26",
  "to": "2027-01-02",
  "sources": {
@@ -7,8 +7,8 @@
    "name": "Energy coverage tracker wire",
    "where": "Energy coverage tracker, Reuters + X feed",
    "url": "https://claude.ai/artifact/97ac8676-a99e-4ca2-9542-41cd95972608",
-   "read": 830,
-   "kept": 0
+   "read": 980,
+   "kept": 12
   },
   "letters": {
    "name": "Memoria Litterarum",
@@ -22,9 +22,78 @@
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Claude’s fallback assembly at 7:55 AM ET on Sat 2 Jan from the 7:44 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the non-letter items are search headlines, carried items within the 7-day window and Saxo’s 2027 outlook; the letters were read to 1 Jan. A figure only one letter gives is marked (single source)."
+  "Assembled locally via agy at 8:20 AM ET on Sat 2 Jan from Claude’s 7:44 AM gather, Memoria Litterarum (letters read to 1 Jan) and Energy Desk’s 150-item wire sync (OilPrice, Rigzone, gCaptain to 1 Jan; 12 new wire items merged). A figure only one letter gives is marked (single source)."
  ],
  "items": [
+  {
+   "id": "ed0102a",
+   "d": "2027-01-01",
+   "t": "07:00Z",
+   "tier": "Newswire",
+   "src": "Rigzone (EIA data)",
+   "url": "https://www.rigzone.com/news/usa_crude_oil_stocks_rise_5mm_barrels_week_on_week-01-jan-2027-185442-article/?rss=true",
+   "h": "US commercial crude stocks climb 5 million barrels to 428.3 MMb",
+   "s": "EIA weekly data for the week ended 25 December put commercial crude stocks (ex-SPR) at 428.269 million barrels, up 5 million barrels week-on-week.",
+   "why": "Inventory counterweight to Thursday’s crude spike for refiners and producers.",
+   "tk": [
+    "VLO",
+    "PSX",
+    "APA",
+    "TTE"
+   ],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "ed0102b",
+   "d": "2027-01-01",
+   "t": "07:00Z",
+   "tier": "Newswire",
+   "src": "Rigzone / gCaptain",
+   "url": "https://www.rigzone.com/news/wire/china_lng_imports_set_for_8year_low-01-jan-2027-185450-article/?rss=true",
+   "h": "China LNG imports poised for an eight-year low as war prices curb buying",
+   "s": "Chinese liquefied natural gas imports are set to fall to an eight-year low after war-elevated prices curtailed demand.",
+   "why": "Balances Europe’s record December LNG pull for Cheniere and US gas producers.",
+   "tk": [
+    "LNG",
+    "TTE",
+    "AR",
+    "RRC"
+   ],
+   "topic": "gas",
+   "also": []
+  },
+  {
+   "id": "ed0102c",
+   "d": "2027-01-01",
+   "t": "13:00Z",
+   "tier": "Newswire",
+   "src": "Rigzone",
+   "url": "https://www.rigzone.com/news/wire/karpowership_deploys_1st_of_2_power_barges_in_venezuela-01-jan-2027-185431-article/?rss=true",
+   "h": "Karpowership deploys first of two power barges in Venezuela",
+   "s": "The Turkish fleet operator sent its first floating power barge to address chronic blackouts in Venezuela’s primary oil-producing region.",
+   "why": "Grid reliability remains a binding constraint on heavy-crude output.",
+   "tk": [
+    "VLO",
+    "PSX"
+   ],
+   "topic": "power",
+   "also": []
+  },
+  {
+   "id": "ed0102d",
+   "d": "2027-01-01",
+   "t": "22:00Z",
+   "tier": "Specialist",
+   "src": "OilPrice",
+   "url": "https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-Trumps-Grip-on-US-Foreign-Policy.html",
+   "h": "120th US Congress convenes 3 January with foreign-policy oversight in focus",
+   "s": "Incoming Democratic majorities in both chambers prepare to contest executive foreign-policy authority when Congress is sworn in on 3 January.",
+   "why": "Policy backdrop for sanctions, tariffs and Middle East military risk.",
+   "tk": [],
+   "topic": "power",
+   "also": []
+  },
   {
    "id": "l0102a",
    "d": "2027-01-01",
@@ -114,6 +183,62 @@
    "also": []
   },
   {
+   "id": "ed0102e",
+   "d": "2026-12-31",
+   "t": "13:09Z",
+   "tier": "Specialist",
+   "src": "gCaptain",
+   "url": "https://gcaptain.com/arctic-lng-tanker-heads-to-africa-for-unprecedented-cargo-transfer-hours-before-eu-ban/",
+   "h": "Russian Arctic LNG icebreaker prepares ship-to-ship transfer off Morocco",
+   "s": "Hours before the EU’s 1 January Russian LNG ban, a specialized icebreaking LNG tanker prepared an unprecedented ship-to-ship cargo transfer off Morocco.",
+   "why": "Tracks how sanctioned Russian LNG volumes reroute around European terminals.",
+   "tk": [
+    "LNG",
+    "TTE"
+   ],
+   "topic": "tankers",
+   "also": []
+  },
+  {
+   "id": "ed0102f",
+   "d": "2026-12-31",
+   "t": "12:50Z",
+   "tier": "Specialist",
+   "src": "gCaptain",
+   "url": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/",
+   "h": "Iran warns it is ready for open warfare as Washington weighs new strikes",
+   "s": "Tehran stated readiness for open warfare after reports US security officials discussed resuming major strikes on Iran.",
+   "why": "Direct driver of the Hormuz risk premium in Brent and VLCC tanker rates.",
+   "tk": [
+    "FRO",
+    "DHT",
+    "STNG",
+    "APA",
+    "TTE"
+   ],
+   "topic": "tankers",
+   "also": []
+  },
+  {
+   "id": "ed0102g",
+   "d": "2026-12-31",
+   "t": "09:30Z",
+   "tier": "Specialist",
+   "src": "OilPrice (Baker Hughes)",
+   "url": "https://oilprice.com/Energy/Crude-Oil/US-Rig-Count-Holds-at-614-in-Final-Baker-Hughes-Report-of-2026.html",
+   "h": "US rig count holds at 614, posting its first annual gain since 2022",
+   "s": "Baker Hughes’ final 2026 tally held active US drilling rigs steady at 614, marking the first annual increase in four years.",
+   "why": "Activity baseline for North American drillers and pressure pumpers.",
+   "tk": [
+    "HP",
+    "LBRT",
+    "KLXE",
+    "NESR"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
+  {
    "id": "l0101a",
    "d": "2026-12-31",
    "t": "",
@@ -175,6 +300,93 @@
    ],
    "topic": "crude",
    "t": "",
+   "also": []
+  },
+  {
+   "id": "ed0102j",
+   "d": "2026-12-30",
+   "t": "15:31Z",
+   "tier": "Newswire",
+   "src": "Rigzone",
+   "url": "https://www.rigzone.com/news/wire/europe_jet_fuel_crack_spread_back_to_prewar_levels-30-dec-2026-185437-article/?rss=true",
+   "h": "European jet fuel crack spread returns to pre-war levels",
+   "s": "Ample aviation-fuel availability has returned Europe’s jet fuel crack spread to pre-conflict levels.",
+   "why": "Distillate margin context for covered refiners VLO, PSX, PARR and BDCO.",
+   "tk": [
+    "VLO",
+    "PSX",
+    "PARR",
+    "BDCO"
+   ],
+   "topic": "refining",
+   "also": []
+  },
+  {
+   "id": "ed0102k",
+   "d": "2026-12-30",
+   "t": "14:00Z",
+   "tier": "Newswire",
+   "src": "Rigzone",
+   "url": "https://www.rigzone.com/news/tamboran_expands_executive_team_names_sheffield_chair-30-dec-2026-185433-article/?rss=true",
+   "h": "Tamboran Resources names Scott Sheffield chair, expands executive team",
+   "s": "Beetaloo Basin gas developer Tamboran named Scott Sheffield chair and expanded its executive team with Dale Kokoski.",
+   "why": "Governance update for covered name TBN.",
+   "tk": [
+    "TBN"
+   ],
+   "topic": "gas",
+   "also": []
+  },
+  {
+   "id": "ed0102l",
+   "d": "2026-12-30",
+   "t": "14:30Z",
+   "tier": "Newswire",
+   "src": "Rigzone",
+   "url": "https://www.rigzone.com/news/ngl_energy_partners_sells_crude_logistics_business-30-dec-2026-185435-article/?rss=true",
+   "h": "NGL Energy Partners divests crude logistics business for ~$500 million",
+   "s": "NGL Energy Partners sold substantially all of its crude oil logistics assets across four transactions generating roughly $500 million.",
+   "why": "Midstream asset valuation benchmark relevant to MPLX and Permian logistics.",
+   "tk": [
+    "MPLX",
+    "EROK"
+   ],
+   "topic": "upstream",
+   "also": []
+  },
+  {
+   "id": "ed0102h",
+   "d": "2026-12-30",
+   "t": "17:47Z",
+   "tier": "Specialist",
+   "src": "gCaptain",
+   "url": "https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks/",
+   "h": "Gulf ship-to-ship crude transfers expand; Iraq ships second cargo via Syria",
+   "s": "Covert Gulf cargo transfers have spread further afield to evade Iranian tanker attacks, while Iraq exported a second overland crude cargo through Syria.",
+   "why": "Alternative lifting routes shape VLCC ton-miles and Middle East crude differentials.",
+   "tk": [
+    "FRO",
+    "DHT",
+    "STNG"
+   ],
+   "topic": "tankers",
+   "also": []
+  },
+  {
+   "id": "ed0102i",
+   "d": "2026-12-30",
+   "t": "17:30Z",
+   "tier": "Specialist",
+   "src": "OilPrice",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Brazils-Pre-Salt-Mero-Oilfield-Tops-800000-Barrels-a-Day.html",
+   "h": "Brazil’s pre-salt Mero field tops 800,000 b/d",
+   "s": "Petrobras lifted production at the ultra-deepwater Mero field above 800,000 barrels a day after scheduled shutdowns ended.",
+   "why": "Adds non-OPEC deepwater crude supply into the Atlantic Basin.",
+   "tk": [
+    "TTE",
+    "APA"
+   ],
+   "topic": "upstream",
    "also": []
   },
   {
