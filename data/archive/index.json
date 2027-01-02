@@ -2,6 +2,17 @@
  "note": "The archive begins with the brief of 13 Nov 2026; earlier mornings were not saved as files. Prices are the prior session's closes (gold, WTI and silver front-month futures; US 10y Treasury yield).",
  "briefs": [
   {
+   "date": "2027-01-02",
+   "feast": "In Oct. S. Stephani Protomartyris, sp.",
+   "href": "data/archive/2027-01-02.html",
+   "gold": 3596.7,
+   "wti": 80.87,
+   "silver": 42.442,
+   "spx": 7265.61,
+   "us10y": 5.2,
+   "pdf": "pdf/2027-01-02.pdf"
+  },
+  {
    "date": "2027-01-01",
    "feast": "In Circumcisione D.N.J.C. & Oct. Nativitatis, d. IIæ cl.",
    "href": "data/archive/2027-01-01.html",

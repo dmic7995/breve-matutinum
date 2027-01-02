@@ -1,7 +1,7 @@
 {
- "built": "2027-01-01T13:15Z",
- "from": "2026-12-25",
- "to": "2027-01-01",
+ "built": "2027-01-02T12:58Z",
+ "from": "2026-12-26",
+ "to": "2027-01-02",
  "sources": {
   "wire": {
    "name": "Energy coverage tracker wire",
@@ -14,17 +14,49 @@
    "name": "Memoria Litterarum",
    "where": "Proton Mail letters, read nightly",
    "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT",
-   "last_run": "31 Dec 2026",
-   "kept": 23
+   "last_run": "1 Jan 2027",
+   "kept": 25
   }
  },
  "rules": [
   "Kept: items bearing on the watchlist and the To-write names, petroleum engineering, gas and LNG, tankers, and the rates and policy moves that drive them.",
   "Dropped: items with no read on a covered name, politics without a market angle, promotions, and modern Catholic outlets.",
   "Ranked within each day: Reuters, then newswires, then letters, then analysts and other outlets.",
-  "Assembled locally via agy at 8:15 AM ET on Fri 1 Jan from Claude’s 7:36 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the non-letter items are search headlines (no page opened) and carried items within the 7-day window; the letters were read to 31 Dec. A figure only one letter gives is marked (single source)."
+  "Claude’s fallback assembly at 7:55 AM ET on Sat 2 Jan from the 7:44 AM gather and Memoria Litterarum: the tracker wire has no rows after 3 Dec, so the non-letter items are search headlines, carried items within the 7-day window and Saxo’s 2027 outlook; the letters were read to 1 Jan. A figure only one letter gives is marked (single source)."
  ],
  "items": [
+  {
+   "id": "l0102a",
+   "d": "2027-01-01",
+   "t": "",
+   "tier": "Letter",
+   "src": "GoldFix letter, 1 Jan",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#fx",
+   "h": "Euro overtakes the dollar in the yuan basket",
+   "s": "China’s yuan basket now weights the euro above the dollar, the dollar’s weight down 2.36 points, over four times the euro’s gain.",
+   "why": "A softer dollar share in China’s trade bears on the DXY that frames TTE’s reporting and the ÷ Gold column.",
+   "tk": [
+    "TTE"
+   ],
+   "topic": "macro",
+   "also": []
+  },
+  {
+   "id": "l0102b",
+   "d": "2027-01-01",
+   "t": "",
+   "tier": "Letter",
+   "src": "The Contrarian Capitalist letter, 1 Jan",
+   "url": "https://claude.ai/artifact/R6ZKqpzUinJrz6Xk8xvSVT#metals",
+   "h": "Cuba read as a cobalt and nickel story, not oil",
+   "s": "The letter puts Cuban cobalt reserves near 500,000 t against about 70,000 t in the US on USGS figures, and names platinum and silver as the metals to watch in 2027 (single source; the author concedes no public evidence ties the strikes to minerals).",
+   "why": "Critical-minerals policy is the backdrop for the uranium and small-reactor name in the To-write list.",
+   "tk": [
+    "NUCL"
+   ],
+   "topic": "macro",
+   "also": []
+  },
   {
    "id": "w0101w1",
    "d": "2026-12-31",
@@ -663,56 +695,41 @@
    "t": ""
   },
   {
-   "id": "w0101w4",
-   "d": "2026-12-23",
-   "t": "",
-   "tier": "Newswire",
-   "src": "BOE Report (Reuters copy) (headline only)",
-   "url": "https://boereport.com/2026/12/23/asia-europe-lng-competition-to-keep-market-tight-despite-2027-supply-gains/",
-   "h": "Asia–Europe competition keeps LNG tight despite 2027 supply",
-   "s": "Reuters-sourced piece: competition between Asia and Europe for cargoes is expected to keep the LNG market tight even as 2027 supply grows (headline, 23 Dec).",
-   "why": "Bears on Cheniere's spot margins and on the 2027 contracting picture.",
+   "id": "saxo-2027-outlook",
+   "d": "2026-12-16",
+   "t": null,
+   "tier": "Analyst",
+   "src": "Saxo Bank (Ole Hansen)",
+   "url": "https://www.home.saxo/content/articles/commodities/commodity-outlook-2027-16122026",
+   "h": "Saxo sees Brent easing into a 70–90 dollar band",
+   "s": "In Saxo's 2027 commodity outlook, Ole Hansen expects Brent to drift gradually into a USD 70–90 range, citing an IEA 2027 surplus estimate trimmed to about 2.5 million barrels a day.",
+   "why": "Sets a public bank view against Brent's 90.33 close of 31 Dec for the producers and refiners in the coverage.",
+   "tk": [
+    "APA",
+    "TTE",
+    "AMPY",
+    "VLO",
+    "PSX"
+   ],
+   "topic": "crude",
+   "also": []
+  },
+  {
+   "id": "saxo-2027-gas-gold",
+   "d": "2026-12-16",
+   "t": null,
+   "tier": "Analyst",
+   "src": "Saxo Bank (Ole Hansen)",
+   "url": "https://www.home.saxo/content/articles/commodities/commodity-outlook-2027-16122026",
+   "h": "European gas curve slopes lower into next winter",
+   "s": "The same outlook reads the TTF futures curve at about EUR 60/MWh for summer 2027 and EUR 55/MWh for winter 2027/28, and sees gold possibly back at USD 4,000 early in the year.",
+   "why": "A softer European gas curve bears on US LNG netbacks for LNG and on the gas producers AR and RRC; gold frames the ÷ Gold column.",
    "tk": [
     "LNG",
-    "TTE"
+    "AR",
+    "RRC"
    ],
    "topic": "gas",
-   "also": []
-  },
-  {
-   "id": "w0101w5",
-   "d": "2026-12-23",
-   "t": "",
-   "tier": "Newswire",
-   "src": "BOE Report (Reuters copy) (headline only)",
-   "url": "https://boereport.com/2026/12/23/us-energy-firms-add-drilling-rigs-for-third-week-in-a-row-baker-hughes-says/amp/",
-   "h": "US drillers added rigs for a third straight week",
-   "s": "Baker Hughes data, as reported 23 Dec: US energy firms added drilling rigs for a third week in a row; RBN's note put the count at 613 ahead of Christmas, Permian leading (headlines).",
-   "why": "Rising activity bears on the drillers and service names.",
-   "tk": [
-    "HP",
-    "LBRT",
-    "NESR",
-    "VAL"
-   ],
-   "topic": "upstream",
-   "also": []
-  },
-  {
-   "id": "w0101w6",
-   "d": "2026-12-18",
-   "t": "",
-   "tier": "Newswire",
-   "src": "BOE Report (Reuters copy) (headline only)",
-   "url": "https://boereport.com/2026/12/18/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-says-baker-hughes/amp/",
-   "h": "Rig count at its highest since April 2024",
-   "s": "Baker Hughes, 18 Dec: the US drilling rig count rose to its highest since April 2024; RBN's note gave 611 (headlines).",
-   "why": "Context for the services group and for petroleum-engineering reading on activity.",
-   "tk": [
-    "HP",
-    "LBRT"
-   ],
-   "topic": "upstream",
    "also": []
   }
  ]
