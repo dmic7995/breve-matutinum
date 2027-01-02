@@ -1,0 +1,25 @@
+{
+ "date": "2027-01-02",
+ "timezone": "America/New_York",
+ "gathered_at": "2027-01-02T07:44:00-05:00",
+ "gathered_by": "claude",
+ "files": [
+  "ordo.json",
+  "calendar.json",
+  "saint_mass.json",
+  "markets.json",
+  "inbox_letters.json",
+  "wire_news.json",
+  "work_status.json",
+  "task_runs.json"
+ ],
+ "headline_hint": "Octave of St Stephen, vacation; WTI 80.87, Brent 90.33, gold 3,596.7 at the 31 Dec close",
+ "unreachable": [
+  "calendar.json: device calendar (unattended cloud run)",
+  "wire_news.json: tracker wire empty since 3 Dec; developments, X timelines, S&P Global/McKinsey, banks other than Saxo, analysts and institutes, company outlooks (token budget / search cap / no browser)",
+  "work_status.json: recent chats, artifacts, trackers, library (no tool or token budget); list_triggers page three not read",
+  "markets.json: non-Yahoo yields (US2Y, UK, JGB, EA) are stored values dated 17–18 Dec; WCS not connected; 1D intraday sparks for futures not reached; no pre-bell (Saturday)",
+  "saint_mass.json: life and portrait carried from the 26 Dec snapshot (same saint); Breviary and Martyrology not read",
+  "task_runs.json: artifact version labels (token budget)"
+ ]
+}
